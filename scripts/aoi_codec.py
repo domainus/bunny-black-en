@@ -557,29 +557,92 @@ def decode_agf(raw: bytes) -> tuple[bytes, int, int, bytes]:
 
 
 def encode_agf(orig_hdr: bytes, bgra: bytes) -> bytes:
-    """Encode 32-bit BGRA pixels into valid AGF v1 (fmt 0x8101) using RLE + RAW."""
+    """Encode 32-bit BGRA pixels into compact valid AGF v1 (fmt 0x8101)
+    using RLE (op=2), LZ77 lookback (op=4, including scanline-back dist=width),
+    and RAW (op=1) for minimal up110.vfs footprint.
+    """
     hdr = bytearray(orig_hdr)
+    w = struct.unpack_from("<I", orig_hdr, 28)[0]
     total_px = len(bgra) // 4
+    # Unpack pixels as tuple of uint32 for fast Python equality/hashing
+    pxs = struct.unpack(f"<{total_px}I", bgra)
     out = bytearray()
+    raw_start = -1
+    last_pos: dict[int, int] = {}
+
+    def flush_raw(end_idx: int) -> None:
+        nonlocal raw_start
+        if raw_start >= 0:
+            raw_len = end_idx - raw_start
+            out.extend(struct.pack("<I", 1 | (raw_len << 8)))
+            out.extend(bgra[raw_start * 4 : end_idx * 4])
+            raw_start = -1
+
     i = 0
     while i < total_px:
-        px = bgra[i * 4 : i * 4 + 4]
-        j = i + 1
-        while j < total_px and j - i < 0xFFFFFF and bgra[j * 4 : j * 4 + 4] == px:
-            j += 1
-        if j - i >= 2:
-            out.extend(struct.pack("<I", 2 | ((j - i) << 8)))
-            out.extend(px)
-            i = j
+        p = pxs[i]
+        # 1. Measure RLE run (op=2: 8 bytes total, beats RAW whenever run >= 2)
+        rle_end = i + 1
+        rle_lim = min(total_px, i + 0xFFFFFF)
+        while rle_end < rle_lim and pxs[rle_end] == p:
+            rle_end += 1
+        rle_len = rle_end - i
+
+        # 2. Measure LZ77 match (op=4: 4 bytes total, beats RAW whenever len >= 2, beats RLE when len > rle_len)
+        best_lz_len = 0
+        best_lz_dist = 0
+        lz_lim = min(total_px, i + 4095)
+        # Candidate A: exact 1 scanline back (dist == w, very common in UI gradients/borders)
+        if 0 < w <= 4095 and i >= w and pxs[i - w] == p:
+            src = i - w
+            k = 1
+            while i + k < lz_lim and pxs[src + k] == pxs[i + k]:
+                k += 1
+            best_lz_len = k
+            best_lz_dist = w
+        # Candidate B: most recent occurrence of 2-pixel pair within 4095 pixels
+        if i + 1 < total_px:
+            pair = (p << 32) | pxs[i + 1]
+            prev = last_pos.get(pair)
+            if prev is not None:
+                dist = i - prev
+                if 1 <= dist <= 4095 and dist != best_lz_dist:
+                    k = 2
+                    while i + k < lz_lim and pxs[prev + k] == pxs[i + k]:
+                        k += 1
+                    if k > best_lz_len:
+                        best_lz_len = k
+                        best_lz_dist = dist
+
+        # Pick best token (if in a RAW run, switching costs 4B header; op=4 saves bytes at len>=2, op=2 at len>=3 or len>=2 when not in RAW)
+        use_lz = best_lz_len >= 2 and (best_lz_len >= rle_len) and (best_lz_len >= 2 if raw_start < 0 else best_lz_len >= 3)
+        use_rle = (not use_lz) and (rle_len >= 2 if raw_start < 0 else rle_len >= 3)
+
+        if use_lz:
+            flush_raw(i)
+            out.extend(struct.pack("<I", 4 | (best_lz_dist << 8) | (best_lz_len << 20)))
+            # Index boundary pair
+            if i + 1 < total_px:
+                last_pos[(p << 32) | pxs[i + 1]] = i
+            i += best_lz_len
+        elif use_rle:
+            flush_raw(i)
+            out.extend(struct.pack("<I", 2 | (rle_len << 8)))
+            out.extend(bgra[i * 4 : i * 4 + 4])
+            if i + 1 < total_px:
+                last_pos[(p << 32) | pxs[i + 1]] = i
+            i += rle_len
         else:
-            start = i
+            if raw_start < 0:
+                raw_start = i
+            elif i - raw_start >= 0xFFFFFF:
+                flush_raw(i)
+                raw_start = i
+            if i + 1 < total_px:
+                last_pos[(p << 32) | pxs[i + 1]] = i
             i += 1
-            while i < total_px and i - start < 0xFFFFFF:
-                if i + 1 < total_px and bgra[i * 4 : i * 4 + 4] == bgra[(i + 1) * 4 : (i + 1) * 4 + 4]:
-                    break
-                i += 1
-            out.extend(struct.pack("<I", 1 | ((i - start) << 8)))
-            out.extend(bgra[start * 4 : i * 4])
+
+    flush_raw(total_px)
     struct.pack_into("<I", hdr, 8, len(hdr) + len(out))
     return bytes(hdr) + bytes(out)
 

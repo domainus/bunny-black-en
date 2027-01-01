@@ -265,6 +265,7 @@ def main() -> None:
     parser.add_argument("--game-dir", type=Path, default=ac.DEFAULT_GAME_DIR)
     parser.add_argument("--backup-dir", type=Path, default=ORIG_BACKUP_DIR)
     parser.add_argument("--max-line-chars", type=int, default=DEFAULT_MAX_LINE_CHARS)
+    parser.add_argument("--no-ui-graphics", action="store_true", help="Skip localized UI .agf graphics (smaller text-only build)")
     parser.add_argument("--install", action="store_true", help="Copy dist/up110.vfs and dist/BunnyDRM.exe into game-dir")
     args = parser.parse_args()
 
@@ -286,10 +287,18 @@ def main() -> None:
         args.game_dir, arg_counts, glossary, dungeon_name_map, item_name_map, args.max_line_chars
     )
 
+    patched_agfs: dict[str, bytes] = {}
+    if not args.no_ui_graphics:
+        import localize_ui_agf
+        ui_out = REPO_ROOT / "work" / "ui_agf_out"
+        patched_agfs = localize_ui_agf.generate_localized_agfs(args.game_dir, out_dir=ui_out)
+        print(f"Localized {len(patched_agfs)} UI .agf graphics ({sum(len(v) for v in patched_agfs.values()):,} bytes)")
+
     # Merge overlays into up110.vfs (update existing entries in place, append new overrides)
     overlays: dict[str, bytes] = {}
     overlays.update(patched_objs)
     overlays.update(patched_boxes)
+    overlays.update(patched_agfs)
 
     out_entries: list[ac.VfsEntry] = []
     seen_names: set[str] = set()
