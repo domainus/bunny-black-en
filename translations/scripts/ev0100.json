@@ -9,7 +9,7 @@
       "op": "0x07",
       "speaker_jp": "",
       "jp": "製品版のまま！",
-      "en": ""
+      "en": "Retail Original!"
     },
     {
       "id": "ev0101.txt:0x0005e",
@@ -18,7 +18,7 @@
       "op": "0x07",
       "speaker_jp": "",
       "jp": "製品版改！",
-      "en": ""
+      "en": "Retail Revised!"
     },
     {
       "id": "ev0101.txt:0x00072",
@@ -27,7 +27,7 @@
       "op": "0x07",
       "speaker_jp": "",
       "jp": "ちょっと強い！",
-      "en": ""
+      "en": "A Bit Tougher!"
     },
     {
       "id": "ev0101.txt:0x0008a",
@@ -36,7 +36,7 @@
       "op": "0x07",
       "speaker_jp": "",
       "jp": "かなり強い！",
-      "en": ""
+      "en": "Pretty Tough!"
     },
     {
       "id": "ev0101.txt:0x000a0",
@@ -46,7 +46,7 @@
       "line_count": 3,
       "speaker_jp": "",
       "jp": "　敵の強さを調整できます。\n　どうしますか？\n（初めての方は、是非“製品版改！”で！）",
-      "en": ""
+      "en": "You can adjust enemy strength.\nWhich would you like?\n(First-timers: try \"Retail Revised!\")"
     },
     {
       "id": "ev0101.txt:0x00190",
@@ -56,7 +56,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　俺が生活している場所は、魔王の森の最下層。",
-      "en": ""
+      "en": "My home sits at the very bottom of the Demon Lord's Forest."
     },
     {
       "id": "ev0101.txt:0x001c0",
@@ -66,7 +66,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　生活区と呼ばれる場所だ。",
-      "en": ""
+      "en": "A district called the Living Quarters."
     },
     {
       "id": "ev0101.txt:0x001de",
@@ -76,7 +76,7 @@
       "line_count": 3,
       "speaker_jp": "",
       "jp": "　魔法壁によって、転移魔法による侵入を阻み、構\n　造的に厳重な警備を超えなければ立ち入る事は出\n　来ない。",
-      "en": ""
+      "en": "Magic barriers block teleportation, and nobody gets in without breaching layers of heavy security."
     },
     {
       "id": "ev0101.txt:0x0024e",
@@ -86,7 +86,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　前にメリルが魔王様の居る場所よりも安全だと言っ\n　ていたが、事実のようだ。",
-      "en": ""
+      "en": "Merril once claimed it's even safer than Lady Demon Lord's own palace, and she wasn't kidding."
     },
     {
       "id": "ev0101.txt:0x0029f",
@@ -96,7 +96,7 @@
       "line_count": 3,
       "speaker_jp": "",
       "jp": "　どうしてこんな場所があるのかを推測すると、俺\n　にはラキアさんの居るギュンギュスカー商会の力\n　じゃないかとの結論を出すが、真相はわからない。",
-      "en": ""
+      "en": "If I had to guess, Rakia's Gyungyuscar Trading Co. is behind a setup like this, though who really knows."
     },
     {
       "id": "ev0101.txt:0x00335",
@@ -106,7 +106,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　ともかく、この生活区では大小様々な魔物が生活\n　できるようにあらゆる施設が揃っている。",
-      "en": ""
+      "en": "Either way, the Living Quarters has every amenity monsters of all shapes and sizes need to live."
     },
     {
       "id": "ev0101.txt:0x00392",
@@ -116,7 +116,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　様々な商品を取り扱っているラキアさんのお店。",
-      "en": ""
+      "en": "There's Rakia's shop, stocking practically everything under the sun."
     },
     {
       "id": "ev0101.txt:0x003c4",
@@ -126,7 +126,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　それに対抗するように、大小の商店が並び、それ\n　らを取り囲むように魔物達が住む部屋が存在する。",
-      "en": ""
+      "en": "Competing shops big and small line the street around it, surrounded by residential quarters for monsters."
     },
     {
       "id": "ev0101.txt:0x00429",
@@ -136,7 +136,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　俺の住んでいるのも、そういった部屋の一つだ。",
-      "en": ""
+      "en": "My place is one of those rooms."
     },
     {
       "id": "ev0101.txt:0x0045b",
@@ -146,7 +146,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　驚いた事に、上下水道が完備されているのに、部\n　屋のランク的には下の方らしい。",
-      "en": ""
+      "en": "Shockingly, it even has full plumbing and sewage--yet somehow counts as a low-tier room here."
     },
     {
       "id": "ev0101.txt:0x004b0",
@@ -156,7 +156,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　俺が冒険者生活をやっていた頃に比べれば、格段\n　に良い部屋なんだが……",
-      "en": ""
+      "en": "Still way nicer than any dump I stayed in back in my adventuring days..."
     },
     {
       "id": "ev0101.txt:0x004fd",
@@ -166,7 +166,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　まあ、とにかく……",
-      "en": ""
+      "en": "Well, anyway..."
     },
     {
       "id": "ev0101.txt:0x00522",
@@ -176,7 +176,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「すみません。\n　隣に引っ越してきたものですが……」",
-      "en": ""
+      "en": "\"Excuse me. I just moved in next door...\""
     },
     {
       "id": "ev0101.txt:0x0055b",
@@ -186,7 +186,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　近所付き合いは、キッチリする俺だった。",
-      "en": ""
+      "en": "Hey, I'm a guy who does his neighborly duties right."
     },
     {
       "id": "ev0102.txt:0x00034",
@@ -196,7 +196,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「うーむ」",
-      "en": ""
+      "en": "\"Hmm...\""
     },
     {
       "id": "ev0102.txt:0x0008a",
@@ -206,7 +206,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「何か困り事ですか？」",
-      "en": ""
+      "en": "\"Something troubling you?\""
     },
     {
       "id": "ev0102.txt:0x000b1",
@@ -216,7 +216,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「ちょっとな。\n　周りからまだ怖がられていると言うか、怯えられ\n　ている感じがあって……」",
-      "en": ""
+      "en": "\"A little. Feels like the neighbors are still scared stiff of me...\""
     },
     {
       "id": "ev0102.txt:0x0012b",
@@ -226,7 +226,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「あー、ダークス様の住んでいる部屋の周りは、比\n　較的大人しい方ばかりですからね」",
-      "en": ""
+      "en": "\"Ah, the residents around your room are mostly the quiet, timid sort, you see.\""
     },
     {
       "id": "ev0102.txt:0x0019c",
@@ -236,7 +236,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「人間というだけで、怖がっているのかもしれませ\n　ん」",
-      "en": ""
+      "en": "\"They might be spooked simply because you're human.\""
     },
     {
       "id": "ev0102.txt:0x001e4",
@@ -246,7 +246,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なんとかしたいんだが……」",
-      "en": ""
+      "en": "\"I'd like to fix that if I can...\""
     },
     {
       "id": "ev0102.txt:0x0021e",
@@ -256,7 +256,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "ev0102.txt:0x00239",
@@ -266,7 +266,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんが、かなり驚いた顔をした。",
-      "en": ""
+      "en": "Rakia gave me a genuinely stunned look."
     },
     {
       "id": "ev0102.txt:0x00270",
@@ -276,7 +276,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……そんなに変な事を言ったか？」",
-      "en": ""
+      "en": "\"...Did I say something that weird?\""
     },
     {
       "id": "ev0102.txt:0x002de",
@@ -286,7 +286,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「い、いえ。\n　ダークス様は、そういった事を気にしないタイプ\n　だと思っていましたので」",
-      "en": ""
+      "en": "\"N-No, not at all. I just pegged you as the type who wouldn't care about that sort of thing.\""
     },
     {
       "id": "ev0102.txt:0x00349",
@@ -296,7 +296,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ははは。\n　偉そうなヤツには逆らうけどな」",
-      "en": ""
+      "en": "\"Hahaha. Hey, I only pick fights with high-and-mighty jerks.\""
     },
     {
       "id": "ev0102.txt:0x00394",
@@ -306,7 +306,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「見境無く敵を作るよりは良いですね。\n　とりあえず、怖がられるのはダークス様を知らな\n　い事による恐怖でしょう」",
-      "en": ""
+      "en": "\"Better than making enemies left and right. Most likely, they only fear you because they don't know you.\""
     },
     {
       "id": "ev0102.txt:0x00424",
@@ -316,7 +316,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ダークス様をもっと知らしめる為の活動をしてみ\n　ては如何ですか？」",
-      "en": ""
+      "en": "\"Why not do something around the block to help folks get to know you?\""
     },
     {
       "id": "ev0102.txt:0x0047a",
@@ -326,7 +326,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「知らしめる活動ね……」",
-      "en": ""
+      "en": "\"Get to know me, huh...\""
     },
     {
       "id": "ev0102.txt:0x004a5",
@@ -336,7 +336,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　なにをすれば良いんだろう。",
-      "en": ""
+      "en": "What the heck am I even supposed to do?"
     },
     {
       "id": "ev0102.txt:0x004c5",
@@ -346,7 +346,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　……",
-      "en": ""
+      "en": "..."
     },
     {
       "id": "ev0102.txt:0x004cf",
@@ -356,7 +356,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　とりあえず、部屋の前の掃除をするようにしてみ\n　た。",
-      "en": ""
+      "en": "For starters, I started sweeping up outside my front door."
     },
     {
       "id": "ev0103.txt:0x00034",
@@ -366,7 +366,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「こんにちは」",
-      "en": ""
+      "en": "\"Hello there.\""
     },
     {
       "id": "ev0103.txt:0x0008c",
@@ -376,7 +376,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「こんにちは」",
-      "en": ""
+      "en": "\"Hello!\""
     },
     {
       "id": "ev0103.txt:0x0009e",
@@ -386,7 +386,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "　俺は近所に住む鬼族の娘、マキに挨拶をした。",
-      "en": ""
+      "en": "I greeted Maki, an oni girl who lived right in my neighborhood."
     },
     {
       "id": "ev0103.txt:0x000e6",
@@ -396,7 +396,7 @@
       "line_count": 4,
       "speaker_jp": "マキ",
       "jp": "「あ、あの、昨日、ドブの掃除をしてくれたの、ダー\n　クスさんですよね。\n　すみません。\n　ありがとうございます」",
-      "en": ""
+      "en": "\"U-Um, you're the one who cleaned out the gutter yesterday, right, Darkus? Sorry for the trouble--and thank you!\""
     },
     {
       "id": "ev0103.txt:0x00175",
@@ -406,7 +406,7 @@
       "line_count": 2,
       "speaker_jp": "マキ",
       "jp": "「やらなきゃと思っていたのになかなか手が出なく\n　て……」",
-      "en": ""
+      "en": "\"I kept meaning to get to it myself, I just never found the chance...\""
     },
     {
       "id": "ev0103.txt:0x001c1",
@@ -416,7 +416,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「気にするな。\n　いつも世話になっているからな」",
-      "en": ""
+      "en": "\"Don't sweat it. You're always helping me out around here anyway.\""
     },
     {
       "id": "ev0103.txt:0x00205",
@@ -426,7 +426,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　そう、色々と世話になっている。",
-      "en": ""
+      "en": "Seriously, she's bailed me out plenty of times."
     },
     {
       "id": "ev0103.txt:0x0026f",
@@ -436,7 +436,7 @@
       "line_count": 4,
       "speaker_jp": "マキ",
       "jp": "「そんな……\n　あ、お礼と言ってはなんですけど、今朝焼いたパ\n　ンがあるんです。\n　後でお部屋に届けますね」",
-      "en": ""
+      "en": "\"Oh, no, it's nothing! Um, as a thank-you, I baked some bread this morning. I'll bring some by your room later!\""
     },
     {
       "id": "ev0103.txt:0x002ef",
@@ -446,7 +446,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「悪いな」",
-      "en": ""
+      "en": "\"Much obliged.\""
     },
     {
       "id": "ev0103.txt:0x00315",
@@ -456,7 +456,7 @@
       "line_count": 2,
       "speaker_jp": "マキ",
       "jp": "「それと、困った事があったら言ってくださいね。\n　できる事ならなんでもしますから」",
-      "en": ""
+      "en": "\"And if you ever need a hand with anything, just say the word. I'll do whatever I can!\""
     },
     {
       "id": "ev0103.txt:0x00379",
@@ -466,7 +466,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ああ、頼りにしている」",
-      "en": ""
+      "en": "\"Yeah, I'm counting on you.\""
     },
     {
       "id": "ev0103.txt:0x003a4",
@@ -476,7 +476,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　ずいぶんと、ここの生活にも慣れた。",
-      "en": ""
+      "en": "I've really settled into life down here."
     },
     {
       "id": "ev0103.txt:0x003cc",
@@ -486,7 +486,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "　たとえ魔物だろうと、生きていく為には食ったり\n　寝たりしなきゃいけない。\n（一部、特殊なのは除く）",
-      "en": ""
+      "en": "Monster or not, you still gotta eat and sleep to get by.\n(Barring a few weirdos.)"
     },
     {
       "id": "ev0103.txt:0x00436",
@@ -496,7 +496,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "　人間型の魔物は、ほとんど人間と変わらない生活\n　を送っているので、俺もなんとかやっていけてい\n　る。",
-      "en": ""
+      "en": "Humanoid monsters live almost identically to humans, so fitting in hasn't been too tough."
     },
     {
       "id": "ev0103.txt:0x004a2",
@@ -506,7 +506,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　まあ、最初は色々とビックリしたけど……",
-      "en": ""
+      "en": "Sure, plenty of stuff threw me for a loop at first, though..."
     },
     {
       "id": "ev0104.txt:0x00014",
@@ -516,7 +516,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　自分の住んでいる所を再確認する。",
-      "en": ""
+      "en": "I took stock of where I'm actually living."
     },
     {
       "id": "ev0104.txt:0x0003a",
@@ -526,7 +526,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　ウルル通り二十六番。",
-      "en": ""
+      "en": "26 Ululu Street."
     },
     {
       "id": "ev0104.txt:0x00054",
@@ -536,7 +536,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　これが俺の部屋番号だ。",
-      "en": ""
+      "en": "That's my room address."
     },
     {
       "id": "ev0104.txt:0x00070",
@@ -546,7 +546,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　そして、ウルル通りに面する部屋が集まって一つ\n　の町内を形成している。",
-      "en": ""
+      "en": "All the rooms lining Ululu Street make up a single neighborhood block."
     },
     {
       "id": "ev0104.txt:0x000bd",
@@ -556,7 +556,7 @@
       "line_count": 3,
       "speaker_jp": "",
       "jp": "　空き部屋もいくつかあるが、番号は三桁にまで達\n　しているので、町内に所属する数はそれなりに多\n　い。",
-      "en": ""
+      "en": "A few units are vacant, sure, but the room numbers hit triple digits--so plenty of folks live on this block."
     },
     {
       "id": "ev0104.txt:0x00129",
@@ -566,7 +566,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　通りはクリリ通りに繋がっており、そこにラキア\n　さんの店がある。",
-      "en": ""
+      "en": "The street feeds into Kuriri Street, which is where Rakia's shop sits."
     },
     {
       "id": "ev0104.txt:0x00170",
@@ -576,7 +576,7 @@
       "line_count": 3,
       "speaker_jp": "",
       "jp": "　クリリ通りには、ラキアさんの店以外にも多種多\n　様な店が並んでおり、言ってみれば商店街のよう\n　な場所だ。",
-      "en": ""
+      "en": "Kuriri Street is packed with all kinds of other shops too--basically a full-blown market district."
     },
     {
       "id": "ev0104.txt:0x001e2",
@@ -586,7 +586,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　そこにウルル通りのような住宅通りが何本も繋がっ\n　ている。",
-      "en": ""
+      "en": "And dozens of residential lanes like Ululu Street branch right off it."
     },
     {
       "id": "ev0104.txt:0x00223",
@@ -596,7 +596,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　とすると、この生活区と称される場所に住む魔物\n　の数はかなり多いと想像できる。",
-      "en": ""
+      "en": "Which means the total monster population living in these Living Quarters has to be massive."
     },
     {
       "id": "ev0104.txt:0x00278",
@@ -606,7 +606,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　そんな数が、この魔王の森に住んでいるのか……",
-      "en": ""
+      "en": "That many monsters live down here inside the Demon Lord's Forest..."
     },
     {
       "id": "ev0104.txt:0x002f0",
@@ -616,7 +616,7 @@
       "line_count": 2,
       "speaker_jp": "マキ",
       "jp": "「あ、ダークスさん。\n　お買い物ですか？」",
-      "en": ""
+      "en": "\"Oh, Darkus! Out doing some shopping?\""
     },
     {
       "id": "ev0104.txt:0x0031f",
@@ -626,7 +626,7 @@
       "line_count": 2,
       "speaker_jp": "マキ",
       "jp": "　まあ、戦闘向きじゃない者達が大半だから、数が\n　多いからと脅威に思ったりはしないが……",
-      "en": ""
+      "en": "Well, most of them aren't fighters, so their sheer numbers don't really feel threatening..."
     },
     {
       "id": "ev0104.txt:0x00394",
@@ -636,7 +636,7 @@
       "line_count": 2,
       "speaker_jp": "マキ",
       "jp": "「どうしたんです？\n　急に笑って」",
-      "en": ""
+      "en": "\"What's wrong? Why'd you suddenly start laughing?\""
     },
     {
       "id": "ev0104.txt:0x003c8",
@@ -646,7 +646,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「いや、昔の俺ならビビッてたなぁと思って」",
-      "en": ""
+      "en": "\"Nothing. Just thinking the old me would've wet his pants seeing this.\""
     },
     {
       "id": "ev0104.txt:0x0040e",
@@ -656,7 +656,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「は？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "ev0104.txt:0x00427",
@@ -666,7 +666,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「いや、気にするな」",
-      "en": ""
+      "en": "\"Eh, never mind.\""
     },
     {
       "id": "ev0105.txt:0x00059",
@@ -676,7 +676,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「回覧板でーす」",
-      "en": ""
+      "en": "\"Neighborhood bulletin!\""
     },
     {
       "id": "ev0105.txt:0x0007a",
@@ -686,7 +686,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「おう」",
-      "en": ""
+      "en": "\"Hey.\""
     },
     {
       "id": "ev0105.txt:0x0009e",
@@ -696,7 +696,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「左隣の部屋に回してくださいね」",
-      "en": ""
+      "en": "\"Pass it on to the room on your left when you're done, okay?\""
     },
     {
       "id": "ev0105.txt:0x000cf",
@@ -706,7 +706,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「了解」",
-      "en": ""
+      "en": "\"Got it.\""
     },
     {
       "id": "ev0105.txt:0x000ea",
@@ -716,7 +716,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺は貰った回覧板を見た。",
-      "en": ""
+      "en": "I glanced over the bulletin board she handed me."
     },
     {
       "id": "ev0105.txt:0x00108",
@@ -726,7 +726,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "“ゴミの回収日のお知らせ”",
-      "en": ""
+      "en": "\"Garbage Collection Schedule\""
     },
     {
       "id": "ev0105.txt:0x00126",
@@ -736,7 +736,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "“ラキアさんのお店のお薦め商品”",
-      "en": ""
+      "en": "\"Featured Deals at Rakia's Shop\""
     },
     {
       "id": "ev0105.txt:0x0014a",
@@ -746,7 +746,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "“運動週間に関して”",
-      "en": ""
+      "en": "\"Regarding Fitness Week\""
     },
     {
       "id": "ev0105.txt:0x00162",
@@ -756,7 +756,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "“今月の魔王様”",
-      "en": ""
+      "en": "\"Lady Demon Lord Monthly\""
     },
     {
       "id": "ev0105.txt:0x00176",
@@ -766,7 +766,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　……",
-      "en": ""
+      "en": "..."
     },
     {
       "id": "ev0105.txt:0x00180",
@@ -776,7 +776,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　普通だなぁ。",
-      "en": ""
+      "en": "Man, this is aggressively normal."
     },
     {
       "id": "ev0106.txt:0x0006c",
@@ -786,7 +786,7 @@
       "line_count": 1,
       "speaker_jp": "リズ",
       "jp": "「うー」",
-      "en": ""
+      "en": "\"Grrr...\""
     },
     {
       "id": "ev0106.txt:0x00085",
@@ -796,7 +796,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「な、なんだ？」",
-      "en": ""
+      "en": "\"W-Whoa, what's with her?\""
     },
     {
       "id": "ev0106.txt:0x00119",
@@ -806,7 +806,7 @@
       "line_count": 2,
       "speaker_jp": "マキ",
       "jp": "「あ、駄目ですよ。\n　ほらほら、落ちついて……」",
-      "en": ""
+      "en": "\"Ah, no, stop that! Come on, calm down...\""
     },
     {
       "id": "ev0106.txt:0x0015b",
@@ -816,7 +816,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「知り合いか？」",
-      "en": ""
+      "en": "\"Friend of yours?\""
     },
     {
       "id": "ev0106.txt:0x00187",
@@ -826,7 +826,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「ええ、獣人族のリズさんなんですが……」",
-      "en": ""
+      "en": "\"Yes, this is Liz, from the beastkin...\""
     },
     {
       "id": "ev0106.txt:0x001c0",
@@ -836,7 +836,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「獣人族？」",
-      "en": ""
+      "en": "\"Beastkin?\""
     },
     {
       "id": "ev0106.txt:0x001df",
@@ -846,7 +846,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　尻尾や獣耳を持つ一族だ。",
-      "en": ""
+      "en": "The clan with animal ears and tails."
     },
     {
       "id": "ev0106.txt:0x00243",
@@ -856,7 +856,7 @@
       "line_count": 2,
       "speaker_jp": "マキ",
       "jp": "「タイフルと呼ばれる一族で、魔界では有名なんで\n　すが……」",
-      "en": ""
+      "en": "\"She's from the Taiful clan--they're pretty famous back in the Demon Realm...\""
     },
     {
       "id": "ev0106.txt:0x00304",
@@ -866,7 +866,7 @@
       "line_count": 1,
       "speaker_jp": "リズ",
       "jp": "「ううーっ」",
-      "en": ""
+      "en": "\"Grrrrr!\""
     },
     {
       "id": "ev0106.txt:0x0032c",
@@ -876,7 +876,7 @@
       "line_count": 2,
       "speaker_jp": "マキ",
       "jp": "「威嚇しない。\n　お魚、焼いてあげませんよ」",
-      "en": ""
+      "en": "\"No growling, or I won't grill any fish for you.\""
     },
     {
       "id": "ev0106.txt:0x003a3",
@@ -886,7 +886,7 @@
       "line_count": 2,
       "speaker_jp": "リズ",
       "jp": "「……わかった。\n　威嚇はしない」",
-      "en": ""
+      "en": "\"...Fine. I won't growl.\""
     },
     {
       "id": "ev0106.txt:0x003d7",
@@ -896,7 +896,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「おお」",
-      "en": ""
+      "en": "\"Whoa.\""
     },
     {
       "id": "ev0106.txt:0x00429",
@@ -906,7 +906,7 @@
       "line_count": 1,
       "speaker_jp": "リズ",
       "jp": "「でも、人間は嫌いだ」",
-      "en": ""
+      "en": "\"I still hate humans, though.\""
     },
     {
       "id": "ev0106.txt:0x0045b",
@@ -916,7 +916,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「ダークスさんは良い人ですから」",
-      "en": ""
+      "en": "\"Darkus is a good person, honestly!\""
     },
     {
       "id": "ev0106.txt:0x00497",
@@ -926,7 +926,7 @@
       "line_count": 1,
       "speaker_jp": "リズ",
       "jp": "「良い人間なんか居るか」",
-      "en": ""
+      "en": "\"No such thing as a good human!\""
     },
     {
       "id": "ev0106.txt:0x004cb",
@@ -936,7 +936,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「そんな……」",
-      "en": ""
+      "en": "\"Aww, come on...\""
     },
     {
       "id": "ev0106.txt:0x004f5",
@@ -946,7 +946,7 @@
       "line_count": 1,
       "speaker_jp": "リズ",
       "jp": "「人間はすぐに騙すし、暴力的だ」",
-      "en": ""
+      "en": "\"Humans lie through their teeth and pick fights!\""
     },
     {
       "id": "ev0106.txt:0x00528",
@@ -956,7 +956,7 @@
       "line_count": 1,
       "speaker_jp": "リズ",
       "jp": "　ずいぶん、嫌われているようだ。",
-      "en": ""
+      "en": "She really has it out for us, huh."
     },
     {
       "id": "ev0106.txt:0x00592",
@@ -966,7 +966,7 @@
       "line_count": 1,
       "speaker_jp": "リズ",
       "jp": "「人間なんかと仲良くする気はない」",
-      "en": ""
+      "en": "\"I'm not making friends with any human.\""
     },
     {
       "id": "ev0106.txt:0x005c5",
@@ -976,7 +976,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「なるほど。\n　リズの言い分もわかる」",
-      "en": ""
+      "en": "\"Fair enough. I totally see where Liz is coming from.\""
     },
     {
       "id": "ev0106.txt:0x00644",
@@ -986,7 +986,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「ダークスさん」",
-      "en": ""
+      "en": "\"Darkus...\""
     },
     {
       "id": "ev0106.txt:0x00674",
@@ -996,7 +996,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「良い人間なんか居ない。\n　うむ。\n　深い言葉だ」",
-      "en": ""
+      "en": "\"'No such thing as a good human.' Yeah. Words of real wisdom.\""
     },
     {
       "id": "ev0106.txt:0x006b9",
@@ -1006,7 +1006,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「リズみたいに賢いのが居れば、お前の一族は安泰\n　だな」",
-      "en": ""
+      "en": "\"With someone as sharp as you around, Liz, your clan's future is in safe hands.\""
     },
     {
       "id": "ev0106.txt:0x0073c",
@@ -1016,7 +1016,7 @@
       "line_count": 3,
       "speaker_jp": "リズ",
       "jp": "「そうだろう、そうだろう！\n　私の一族は安泰だ！\n　はははは」",
-      "en": ""
+      "en": "\"Right?! Right?! My clan's future is rock solid! Hahaha!\""
     },
     {
       "id": "ev0106.txt:0x0078d",
@@ -1026,7 +1026,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「そんな用心深いリズに、一杯おごろう。\n　飲むだろ？」",
-      "en": ""
+      "en": "\"Let me buy a drink for a sharp gal like you, Liz. You drink, right?\""
     },
     {
       "id": "ev0106.txt:0x007e0",
@@ -1036,7 +1036,7 @@
       "line_count": 1,
       "speaker_jp": "リズ",
       "jp": "「わーい、飲む飲む」",
-      "en": ""
+      "en": "\"Yay! Heck yeah I drink!\""
     },
     {
       "id": "ev0106.txt:0x0084c",
@@ -1046,7 +1046,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「え……えっと……」",
-      "en": ""
+      "en": "\"U-Uh... wait...\""
     },
     {
       "id": "ev0106.txt:0x0087c",
@@ -1056,7 +1056,7 @@
       "line_count": 2,
       "speaker_jp": "マキ",
       "jp": "「人間が騙すのではなく、リズさんが騙されやすい\n　だけじゃ……」",
-      "en": ""
+      "en": "\"It's not that humans are slick--isn't Liz just ridiculously gullible...?\""
     },
     {
       "id": "ev0106.txt:0x008ce",
@@ -1066,7 +1066,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「細かい事は気にするな」",
-      "en": ""
+      "en": "\"Don't sweat the small stuff.\""
     },
     {
       "id": "ev0106.txt:0x0093e",
@@ -1076,7 +1076,7 @@
       "line_count": 2,
       "speaker_jp": "リズ",
       "jp": "「うん！\n　細かい事は気にしない！」",
-      "en": ""
+      "en": "\"Yeah! Don't sweat the small stuff!\""
     },
     {
       "id": "ev0107.txt:0x00034",
@@ -1086,7 +1086,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「そういや……\n　タイフル族が魔界で有名だって前に聞いたけど、\n　どれぐらい有名なんだ？」",
-      "en": ""
+      "en": "\"Say... You mentioned the Taiful clan is famous in the Demon Realm. Just how big a deal are they?\""
     },
     {
       "id": "ev0107.txt:0x000da",
@@ -1096,7 +1096,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「そうですね……」",
-      "en": ""
+      "en": "\"Let's see...\""
     },
     {
       "id": "ev0107.txt:0x000ff",
@@ -1106,7 +1106,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "　少々、マキは考えた。",
-      "en": ""
+      "en": "Maki thought it over for a moment."
     },
     {
       "id": "ev0107.txt:0x0015f",
@@ -1116,7 +1116,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「オオガー族って知っています？」",
-      "en": ""
+      "en": "\"Have you heard of the Ogar clan?\""
     },
     {
       "id": "ev0107.txt:0x00190",
@@ -1126,7 +1126,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ああ、数は少ないが、かなり強いって有名な獣人\n　族だよな」",
-      "en": ""
+      "en": "\"Sure, the beastkin clan with tiny numbers but scary strength, right?\""
     },
     {
       "id": "ev0107.txt:0x001e9",
@@ -1136,7 +1136,7 @@
       "line_count": 2,
       "speaker_jp": "マキ",
       "jp": "「はい。\n　魔界での評価はそれぐらいです」",
-      "en": ""
+      "en": "\"Yep. The Taiful have about the same reputation in the Demon Realm.\""
     },
     {
       "id": "ev0107.txt:0x00225",
@@ -1146,7 +1146,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「へー。\n　そりゃ、かなりのもんだな」",
-      "en": ""
+      "en": "\"Whoa. That's seriously impressive.\""
     },
     {
       "id": "ev0107.txt:0x002a4",
@@ -1156,7 +1156,7 @@
       "line_count": 2,
       "speaker_jp": "リズ",
       "jp": "「お茶、持ってきたよ！\n　これでリズが一番強いって事だよね」",
-      "en": ""
+      "en": "\"Brought the tea! So that means I'm the strongest around, right?!\""
     },
     {
       "id": "ev0107.txt:0x002f2",
@@ -1166,7 +1166,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「騙されやすいけど」",
-      "en": ""
+      "en": "\"Gullible as hell, though.\""
     },
     {
       "id": "ev0107.txt:0x0035e",
@@ -1176,7 +1176,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「か、彼女だけです」",
-      "en": ""
+      "en": "\"I-It's just her, I swear!\""
     },
     {
       "id": "ev0108.txt:0x00034",
@@ -1186,7 +1186,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……」",
-      "en": ""
+      "en": "\"...\""
     },
     {
       "id": "ev0108.txt:0x00040",
@@ -1196,7 +1196,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺は掲示板を見ていた。",
-      "en": ""
+      "en": "I stood staring at the community notice board."
     },
     {
       "id": "ev0108.txt:0x0005c",
@@ -1206,7 +1206,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　ご近所付き合いは大事だ。",
-      "en": ""
+      "en": "Being a good neighbor matters."
     },
     {
       "id": "ev0108.txt:0x0007a",
@@ -1216,7 +1216,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　しかし……",
-      "en": ""
+      "en": "Still..."
     },
     {
       "id": "ev0108.txt:0x00097",
@@ -1226,7 +1226,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「町内対抗……」",
-      "en": ""
+      "en": "\"Inter-Block...\""
     },
     {
       "id": "ev0108.txt:0x000b8",
@@ -1236,7 +1236,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「運動会か……」",
-      "en": ""
+      "en": "\"Sports Day, huh...\""
     },
     {
       "id": "ev0108.txt:0x000cc",
@@ -1246,7 +1246,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　……",
-      "en": ""
+      "en": "..."
     },
     {
       "id": "ev0108.txt:0x000d6",
@@ -1256,7 +1256,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　参加しなきゃいけないのだろうか。",
-      "en": ""
+      "en": "Do I actually have to join this?"
     },
     {
       "id": "ev0108.txt:0x00142",
@@ -1266,7 +1266,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「ダークスさんは我が町内の期待の星です！」",
-      "en": ""
+      "en": "\"Darkus, you're our block's shining star!\""
     },
     {
       "id": "ev0108.txt:0x0017d",
@@ -1276,7 +1276,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……」",
-      "en": ""
+      "en": "\"...\""
     },
     {
       "id": "ev0108.txt:0x00198",
@@ -1286,7 +1286,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　………………",
-      "en": ""
+      "en": "......"
     },
     {
       "id": "ev0108.txt:0x001aa",
@@ -1296,7 +1296,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺は頑張った。",
-      "en": ""
+      "en": "I gave it my all."
     },
     {
       "id": "ev0109.txt:0x0006c",
@@ -1306,7 +1306,7 @@
       "line_count": 2,
       "speaker_jp": "マキ",
       "jp": "「ダークスさん。\n　こんにちは」",
-      "en": ""
+      "en": "\"Hello, Darkus!\""
     },
     {
       "id": "ev0109.txt:0x0009e",
@@ -1316,7 +1316,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ああ、どうした？」",
-      "en": ""
+      "en": "\"Hey. What's up?\""
     },
     {
       "id": "ev0109.txt:0x000ce",
@@ -1326,7 +1326,7 @@
       "line_count": 2,
       "speaker_jp": "マキ",
       "jp": "「いえ、その……\n　見かけたので声を……」",
-      "en": ""
+      "en": "\"Oh, um... I just spotted you and wanted to say hi...\""
     },
     {
       "id": "ev0109.txt:0x00115",
@@ -1336,7 +1336,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「調子はどうですか？」",
-      "en": ""
+      "en": "\"How are you holding up?\""
     },
     {
       "id": "ev0109.txt:0x0013c",
@@ -1346,7 +1346,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「え、ああ、まあまあだな」",
-      "en": ""
+      "en": "\"Oh, uh, doing alright.\""
     },
     {
       "id": "ev0109.txt:0x00172",
@@ -1356,7 +1356,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「頑張ってくださいね」",
-      "en": ""
+      "en": "\"Keep up the good work!\""
     },
     {
       "id": "ev0109.txt:0x0019b",
@@ -1366,7 +1366,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "　マキはそう言って、走っていった。",
-      "en": ""
+      "en": "With that, Maki trotted right back off."
     },
     {
       "id": "ev0109.txt:0x001c1",
@@ -1376,7 +1376,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "　本当に声を掛けただけか。",
-      "en": ""
+      "en": "She really just came over to say hi."
     },
     {
       "id": "ev0109.txt:0x001df",
@@ -1386,7 +1386,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "　最初の頃は怯えられていたから、格段の進歩だな。",
-      "en": ""
+      "en": "Considering how terrified everyone was of me at first, that's huge progress."
     },
     {
       "id": "ev0110.txt:0x00034",
@@ -1396,7 +1396,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「うーむ。\n　なぜだ」",
-      "en": ""
+      "en": "\"Hmm. Why though?\""
     },
     {
       "id": "ev0110.txt:0x00097",
@@ -1406,7 +1406,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「ダークス様。\n　どうしたのです？\n　難しい顔をして」",
-      "en": ""
+      "en": "\"Lord Darkus? What's with the grim face?\""
     },
     {
       "id": "ev0110.txt:0x000e0",
@@ -1416,7 +1416,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「いや、前にも言った周囲の者に怖がられている件\n　なんだが……」",
-      "en": ""
+      "en": "\"Remember how I said the neighbors were scared of me...?\""
     },
     {
       "id": "ev0110.txt:0x0013f",
@@ -1426,7 +1426,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ずいぶんと評判良くなっていますよ」",
-      "en": ""
+      "en": "\"Your reputation has shot way up lately, you know.\""
     },
     {
       "id": "ev0110.txt:0x00174",
@@ -1436,7 +1436,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「そうなんだが……\n　まだ、怯える者が居てな」",
-      "en": ""
+      "en": "\"Yeah, I know, except some folks still flinch when they see me.\""
     },
     {
       "id": "ev0110.txt:0x001a7",
@@ -1446,7 +1446,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　主に、俺の部屋の近くの住人が。",
-      "en": ""
+      "en": "Mostly the residents living right near my door."
     },
     {
       "id": "ev0110.txt:0x001d8",
@@ -1456,7 +1456,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「俺、何かしたかなぁ」",
-      "en": ""
+      "en": "\"Did I do something wrong?\""
     },
     {
       "id": "ev0110.txt:0x0020c",
@@ -1466,7 +1466,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「少々、お待ちください」",
-      "en": ""
+      "en": "\"Give me just a moment.\""
     },
     {
       "id": "ev0110.txt:0x00237",
@@ -1476,7 +1476,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　五分後。",
-      "en": ""
+      "en": "Five minutes later."
     },
     {
       "id": "ev0110.txt:0x0028d",
@@ -1486,7 +1486,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ダークス様。\n　原因がわかりました」",
-      "en": ""
+      "en": "\"Lord Darkus. I found the cause.\""
     },
     {
       "id": "ev0110.txt:0x002c5",
@@ -1496,7 +1496,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なんなんだ？」",
-      "en": ""
+      "en": "\"What is it?\""
     },
     {
       "id": "ev0110.txt:0x002f3",
@@ -1506,7 +1506,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「部屋の防音に関してですが……\n　壁は万全ですが、扉は普通の木の扉ですので……」",
-      "en": ""
+      "en": "\"Regarding your room's soundproofing... the walls are solid, yes, but the door is just plain wood...\""
     },
     {
       "id": "ev0110.txt:0x00355",
@@ -1516,7 +1516,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「？」",
-      "en": ""
+      "en": "\"?\""
     },
     {
       "id": "ev0110.txt:0x00379",
@@ -1526,7 +1526,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ダークス様の部屋の前を通ると、かなりの頻度で\n　女の人の苦悶の声が聞こえるとの事で……」",
-      "en": ""
+      "en": "\"People passing your door report hearing the sounds of a woman in 'agony' quite frequently...\""
     },
     {
       "id": "ev0110.txt:0x003e5",
@@ -1536,7 +1536,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「…………」",
-      "en": ""
+      "en": "\"......\""
     },
     {
       "id": "ev0110.txt:0x0040f",
@@ -1546,7 +1546,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「扉付近での行為は、避けられた方がよろしいかと」",
-      "en": ""
+      "en": "\"You might want to avoid doing the deed right next to the front door.\""
     },
     {
       "id": "ev0110.txt:0x00450",
@@ -1556,7 +1556,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「検討する」",
-      "en": ""
+      "en": "\"I'll look into it.\""
     },
     {
       "id": "ev0111.txt:0x00034",
@@ -1566,7 +1566,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「大食いチャレンジ……」",
-      "en": ""
+      "en": "\"Big Eater Challenge...\""
     },
     {
       "id": "ev0111.txt:0x00098",
@@ -1576,7 +1576,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「参加されますか？」",
-      "en": ""
+      "en": "\"Care to enter?\""
     },
     {
       "id": "ev0111.txt:0x000bd",
@@ -1586,7 +1586,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「いや、食には自信が無いし……」",
-      "en": ""
+      "en": "\"Nah, my stomach isn't up for that...\""
     },
     {
       "id": "ev0111.txt:0x00135",
@@ -1596,7 +1596,7 @@
       "line_count": 1,
       "speaker_jp": "リズ",
       "jp": "「うおおおおおおおっ！」",
-      "en": ""
+      "en": "\"UWOOOOOOOH!!\""
     },
     {
       "id": "ev0111.txt:0x001d1",
@@ -1606,7 +1606,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「リズさん、頑張ってー♪」",
-      "en": ""
+      "en": "\"Go, Liz, you got this!!\""
     },
     {
       "id": "ev0111.txt:0x001fc",
@@ -1616,7 +1616,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あれに勝てるとは思えない」",
-      "en": ""
+      "en": "\"Yeah, no way in hell I'm beating that.\""
     },
     {
       "id": "ev0112.txt:0x00034",
@@ -1626,7 +1626,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「大飲みチャレンジ……」",
-      "en": ""
+      "en": "\"Big Drinker Challenge...\""
     },
     {
       "id": "ev0112.txt:0x00098",
@@ -1636,7 +1636,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「参加されますか？」",
-      "en": ""
+      "en": "\"Care to enter?\""
     },
     {
       "id": "ev0112.txt:0x000bd",
@@ -1646,7 +1646,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「まあ、飲む方ならそれなりにやれるはず」",
-      "en": ""
+      "en": "\"Well, when it comes to booze, I can hold my own.\""
     },
     {
       "id": "ev0112.txt:0x000f6",
@@ -1656,7 +1656,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……そう思っていた時もありました」",
-      "en": ""
+      "en": "\"...Or so I thought.\""
     },
     {
       "id": "ev0112.txt:0x00172",
@@ -1666,7 +1666,7 @@
       "line_count": 1,
       "speaker_jp": "リズ",
       "jp": "「マキ……凄い……」",
-      "en": ""
+      "en": "\"Maki... you're a monster...\""
     },
     {
       "id": "ev0112.txt:0x0020a",
@@ -1676,7 +1676,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「おかわり、お願いします」",
-      "en": ""
+      "en": "\"Another refill, please!\""
     },
     {
       "id": "ev0112.txt:0x00237",
@@ -1686,7 +1686,7 @@
       "line_count": 2,
       "speaker_jp": "マキ",
       "jp": "　タルで飲んでいる者を見て、戦意を持てるヤツが\n　居るなら連れて来い。",
-      "en": ""
+      "en": "Show me one guy who can watch someone chug straight from a keg and still want to compete."
     },
     {
       "id": "ev0113.txt:0x00034",
@@ -1696,7 +1696,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「本も充実しているんだな」",
-      "en": ""
+      "en": "\"Quite the book collection you've got here.\""
     },
     {
       "id": "ev0113.txt:0x00052",
@@ -1706,7 +1706,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　魔界の本ばかりかと思ったら、地上で出版された\n　本なども数多く揃っていた。",
-      "en": ""
+      "en": "I figured it'd be all Demon Realm tomes, yet the shelves were stacked with surface books too."
     },
     {
       "id": "ev0113.txt:0x000eb",
@@ -1716,7 +1716,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「仕入れ先は秘密ですが、地上にもいくつかルート\n　がありますから」",
-      "en": ""
+      "en": "\"My suppliers are a trade secret, but I have several channels up on the surface.\""
     },
     {
       "id": "ev0113.txt:0x0013f",
@@ -1726,7 +1726,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へー」",
-      "en": ""
+      "en": "\"Huh.\""
     },
     {
       "id": "ev0113.txt:0x00165",
@@ -1736,7 +1736,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「読みたい本の希望がありましたら、言ってくださ\n　いね。\n　取り寄せますから」",
-      "en": ""
+      "en": "\"If there's ever a title you want to read, just tell me. I'll order it in for you.\""
     },
     {
       "id": "ev0113.txt:0x001c6",
@@ -1746,7 +1746,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「そうだな。\n　思いついた時に頼むよ」",
-      "en": ""
+      "en": "\"Sure thing. I'll ask if anything comes to mind.\""
     },
     {
       "id": "ev0113.txt:0x0020b",
@@ -1756,7 +1756,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「はい」",
-      "en": ""
+      "en": "\"Anytime.\""
     },
     {
       "id": "ev0113.txt:0x00226",
@@ -1766,7 +1766,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　その後、俺が本を頼む事はなかったが、代わりに\n　シアが頼みまくっていた。",
-      "en": ""
+      "en": "I never ended up ordering a single book myself--Shia, on the other hand, went on a shopping spree."
     },
     {
       "id": "ev0113.txt:0x00275",
@@ -1776,7 +1776,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　読書趣味があるとは知らなかった。",
-      "en": ""
+      "en": "Never knew she was such a bookworm."
     },
     {
       "id": "ev0113.txt:0x002e1",
@@ -1786,7 +1786,7 @@
       "line_count": 1,
       "speaker_jp": "シア",
       "jp": "「貴重な本でも手に入れてくれるからつい……」",
-      "en": ""
+      "en": "\"She can get her hands on even rare volumes, so I couldn't help myself...\""
     },
     {
       "id": "ev0113.txt:0x0031e",
@@ -1796,7 +1796,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「いや、まあ、それは良いんだが……\n　本はタダじゃないからな」",
-      "en": ""
+      "en": "\"Yeah, well, that's great and all... except those books aren't free, you know.\""
     },
     {
       "id": "ev0113.txt:0x003e3",
@@ -1806,7 +1806,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「毎度、ありがとうございます」",
-      "en": ""
+      "en": "\"Thank you for your continued business!\""
     },
     {
       "id": "ev0114.txt:0x00034",
@@ -1816,7 +1816,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「そういえば、ここで出してる食事の材料はどこで\n　作っているんだ？\n　まさか、魔界製か？」",
-      "en": ""
+      "en": "\"Come to think of it, where do you get the ingredients for the food here? Not from the Demon Realm, right?\""
     },
     {
       "id": "ev0114.txt:0x000dc",
@@ -1826,7 +1826,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「地上ですよ」",
-      "en": ""
+      "en": "\"From the surface.\""
     },
     {
       "id": "ev0114.txt:0x000fb",
@@ -1836,7 +1836,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「仕入れているのか？」",
-      "en": ""
+      "en": "\"You import them?\""
     },
     {
       "id": "ev0114.txt:0x0012f",
@@ -1846,7 +1846,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　定期的に。\n　と言っても半分ぐらいですけど」",
-      "en": ""
+      "en": "\"Yes, regularly. Well, about half of it, anyway.\""
     },
     {
       "id": "ev0114.txt:0x0017a",
@@ -1856,7 +1856,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「残り半分は？」",
-      "en": ""
+      "en": "\"And the other half?\""
     },
     {
       "id": "ev0114.txt:0x001a8",
@@ -1866,7 +1866,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「生産してます」",
-      "en": ""
+      "en": "\"We produce it ourselves.\""
     },
     {
       "id": "ev0114.txt:0x001c9",
@@ -1876,7 +1876,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「どこで？」",
-      "en": ""
+      "en": "\"Where?\""
     },
     {
       "id": "ev0114.txt:0x001f3",
@@ -1886,7 +1886,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「秘密です」",
-      "en": ""
+      "en": "\"That's a secret.\""
     },
     {
       "id": "ev0114.txt:0x00210",
@@ -1896,7 +1896,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……き、聞かない方が良いかな」",
-      "en": ""
+      "en": "\"...B-Better if I don't ask, huh?\""
     },
     {
       "id": "ev0114.txt:0x0027c",
@@ -1906,7 +1906,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「ふふ。\n　冗談ですよ。\n　この地下迷宮の各地で作っています」",
-      "en": ""
+      "en": "\"Hehe, just teasing. We grow and farm them in pockets throughout the dungeon.\""
     },
     {
       "id": "ev0114.txt:0x002da",
@@ -1916,7 +1916,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「名産は発酵食品ですね。\n　かなりの量が出来るので、外に売りに出している\n　んですよ」",
-      "en": ""
+      "en": "\"Fermented foods are our specialty. We make so much that we even sell the surplus outside.\""
     },
     {
       "id": "ev0114.txt:0x00343",
@@ -1926,7 +1926,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へ、へー」",
-      "en": ""
+      "en": "\"H-Huh, no kidding.\""
     },
     {
       "id": "ev0115.txt:0x00034",
@@ -1936,7 +1936,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「変わった味だな」",
-      "en": ""
+      "en": "\"Interesting flavor.\""
     },
     {
       "id": "ev0115.txt:0x0004a",
@@ -1946,7 +1946,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　ラキアさんの頼みで味見した酒に対する、俺の正\n　直な感想だ。",
-      "en": ""
+      "en": "My honest verdict on the booze Rakia had asked me to taste-test."
     },
     {
       "id": "ev0115.txt:0x0008d",
@@ -1956,7 +1956,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　これまでに味わった事のない味だが……",
-      "en": ""
+      "en": "I'd never tasted anything quite like it in my life..."
     },
     {
       "id": "ev0115.txt:0x000b7",
@@ -1966,7 +1966,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　嬉しくない。",
-      "en": ""
+      "en": "Not in a good way."
     },
     {
       "id": "ev0115.txt:0x000c9",
@@ -1976,7 +1976,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　出来れば一生、出会いたくなかった味だ。",
-      "en": ""
+      "en": "Honestly, I could've died happy never meeting this flavor."
     },
     {
       "id": "ev0115.txt:0x000f5",
@@ -1986,7 +1986,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　それでも、酒である事がわかるのは奇跡なのだろ\n　うか。",
-      "en": ""
+      "en": "Maybe it's a miracle you can even tell it's alcohol at all."
     },
     {
       "id": "ev0115.txt:0x0017a",
@@ -1996,7 +1996,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「変わった味……ですか」",
-      "en": ""
+      "en": "\"Interesting... you say?\""
     },
     {
       "id": "ev0115.txt:0x001a3",
@@ -2006,7 +2006,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あ、ああ……」",
-      "en": ""
+      "en": "\"Y-Yeah...\""
     },
     {
       "id": "ev0115.txt:0x001c6",
@@ -2016,7 +2016,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　素直に不味いと言うのは気が引けたので、変わっ\n　た味と評した。",
-      "en": ""
+      "en": "I felt too awkward calling it foul to her face, so I went with 'interesting.'"
     },
     {
       "id": "ev0115.txt:0x00253",
@@ -2026,7 +2026,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「“お金を払ってでも何度も飲みたい”を十として、\n　何点ぐらいの味ですか？」",
-      "en": ""
+      "en": "\"If ten means 'I'd pay to drink this again and again,' what score would you give it?\""
     },
     {
       "id": "ev0115.txt:0x002b3",
@@ -2036,7 +2036,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　逃げ道を断たれた。",
-      "en": ""
+      "en": "No escape route left."
     },
     {
       "id": "ev0115.txt:0x002cb",
@@ -2046,7 +2046,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　素直に言おう。",
-      "en": ""
+      "en": "Time for brutal honesty."
     },
     {
       "id": "ev0115.txt:0x002ec",
@@ -2056,7 +2056,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「零点です。\n　不味いです」",
-      "en": ""
+      "en": "\"Zero. It's awful.\""
     },
     {
       "id": "ev0115.txt:0x00355",
@@ -2066,7 +2066,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「やっぱり……」",
-      "en": ""
+      "en": "\"I knew it...\""
     },
     {
       "id": "ev0115.txt:0x00376",
@@ -2076,7 +2076,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさんが仕入れたんじゃないだろ？\n　試飲の段階で駄目だってわかるし」",
-      "en": ""
+      "en": "\"You didn't buy this from a supplier, did you? One taste would've killed the deal.\""
     },
     {
       "id": "ev0115.txt:0x003df",
@@ -2086,7 +2086,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「それが……」",
-      "en": ""
+      "en": "\"Well, about that...\""
     },
     {
       "id": "ev0115.txt:0x003fe",
@@ -2096,7 +2096,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「まさか、仕入れたのか？」",
-      "en": ""
+      "en": "\"Wait, don't tell me you actually bought a batch?!\""
     },
     {
       "id": "ev0115.txt:0x00436",
@@ -2106,7 +2106,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「自作なんです」",
-      "en": ""
+      "en": "\"I brewed it myself.\""
     },
     {
       "id": "ev0115.txt:0x00457",
@@ -2116,7 +2116,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「…………\n　ど、独特の味わいで通好みじゃないでしょうか」",
-      "en": ""
+      "en": "\"......I-It certainly has a unique profile! Real connoisseur stuff, maybe?\""
     },
     {
       "id": "ev0115.txt:0x004b0",
@@ -2126,7 +2126,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「お金を出して、飲みます？」",
-      "en": ""
+      "en": "\"Would you pay money to drink it?\""
     },
     {
       "id": "ev0115.txt:0x004dd",
@@ -2136,7 +2136,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……すみません」",
-      "en": ""
+      "en": "\"...I'm sorry.\""
     },
     {
       "id": "ev0115.txt:0x0050d",
@@ -2146,7 +2146,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「魔族には合わなくても、人間なら大丈夫かと思っ\n　たのに……」",
-      "en": ""
+      "en": "\"Even if demons hated it, I hoped a human palate might take to it...\""
     },
     {
       "id": "ev0115.txt:0x0055d",
@@ -2156,7 +2156,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あ、あはは……」",
-      "en": ""
+      "en": "\"H-Haha...\""
     },
     {
       "id": "ev0115.txt:0x00582",
@@ -2166,7 +2166,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　味覚に関して、人の姿をしている魔族も人間もそ\n　う大差無い。",
-      "en": ""
+      "en": "Humanoid demons and humans basically share the same sense of taste."
     },
     {
       "id": "ev0115.txt:0x005c5",
@@ -2176,7 +2176,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　だから、魔族が無理なら人間にという考えは間違\n　いだ。",
-      "en": ""
+      "en": "So hoping humans would like what demons couldn't stomach was a dead end."
     },
     {
       "id": "ev0115.txt:0x00602",
@@ -2186,7 +2186,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　それがわからないラキアさんじゃないから、よほ\n　ど困っているのだろう。",
-      "en": ""
+      "en": "Rakia's smart enough to know that, which means she's genuinely at her wit's end."
     },
     {
       "id": "ev0115.txt:0x0065c",
@@ -2196,7 +2196,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「人型じゃない魔物にはどうなんだ？」",
-      "en": ""
+      "en": "\"What about non-humanoid monsters?\""
     },
     {
       "id": "ev0115.txt:0x006cc",
@@ -2206,7 +2206,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「お酒を好むのは、基本的に人型ですから……」",
-      "en": ""
+      "en": "\"Pretty much only humanoids care for alcohol...\""
     },
     {
       "id": "ev0115.txt:0x00709",
@@ -2216,7 +2216,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なるほど」",
-      "en": ""
+      "en": "\"Fair point.\""
     },
     {
       "id": "ev0115.txt:0x00733",
@@ -2226,7 +2226,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「お酒は地上からの仕入れがほとんどですので、な\n　んとかできないかと挑戦してみたのですが……」",
-      "en": ""
+      "en": "\"We import almost all our booze from the surface, so I tried brewing our own to cut costs...\""
     },
     {
       "id": "ev0115.txt:0x007b0",
@@ -2236,7 +2236,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「どうやっても美味しくならなくて……」",
-      "en": ""
+      "en": "\"No matter what I try, it just never tastes good...\""
     },
     {
       "id": "ev0115.txt:0x007e7",
@@ -2246,7 +2246,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「まあまあ。\n　簡単に美味い酒を作られたら、酒作りを生業にし\n　ている者が困るだろ」",
-      "en": ""
+      "en": "\"Hey, don't beat yourself up. If great booze were easy to make, professional brewers would be out of a job.\""
     },
     {
       "id": "ev0115.txt:0x0084e",
@@ -2256,7 +2256,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「何事も失敗を繰り返して、上達するんだ」",
-      "en": ""
+      "en": "\"Every craft takes trial and error before you get it right.\""
     },
     {
       "id": "ev0115.txt:0x00894",
@@ -2266,7 +2266,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「そ、そうですよね」",
-      "en": ""
+      "en": "\"Y-You're right!\""
     },
     {
       "id": "ev0115.txt:0x008c6",
@@ -2276,7 +2276,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「酒作りを始めてまだ数百年。\n　努力が足りませんでした！」",
-      "en": ""
+      "en": "\"I've only been brewing for a few centuries. I clearly haven't tried hard enough!\""
     },
     {
       "id": "ev0115.txt:0x00912",
@@ -2286,7 +2286,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「……あの、人間に化けられるヤツを酒作りをやっ\n　ている所に弟子入りさせたらどうだ？\n　十年ぐらいでそこそこの作り手になると思うぞ」",
-      "en": ""
+      "en": "\"...Uh, why not send a shapeshifter to apprentice at a human brewery? Ten years and you'll have a solid brewer.\""
     },
     {
       "id": "ev0115.txt:0x009e4",
@@ -2296,7 +2296,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「はっ！」",
-      "en": ""
+      "en": "\"Gasp!\""
     },
     {
       "id": "ev0115.txt:0x009ff",
@@ -2306,7 +2306,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「その、目からウロコみたいな目で見られても……」",
-      "en": ""
+      "en": "\"Hey, quit staring at me like I just blew your mind...\""
     },
     {
       "id": "ev0115.txt:0x00a4d",
@@ -2316,7 +2316,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ダークス様は天才です！」",
-      "en": ""
+      "en": "\"Lord Darkus, you're a genius!\""
     },
     {
       "id": "ev0115.txt:0x00a7a",
@@ -2326,7 +2326,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさん。",
-      "en": ""
+      "en": "Rakia..."
     },
     {
       "id": "ev0115.txt:0x00a8c",
@@ -2336,7 +2336,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　どこか抜けている人だったのか……",
-      "en": ""
+      "en": "So she actually has an airheaded streak, huh..."
     },
     {
       "id": "ev0116.txt:0x00034",
@@ -2346,7 +2346,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ここでの食料は、迷宮内で作っているか、地上か\n　らの仕入れだって聞いたが……」",
-      "en": ""
+      "en": "\"I heard all the food here is either grown in the dungeon or imported from the surface...\""
     },
     {
       "id": "ev0116.txt:0x00096",
@@ -2356,7 +2356,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「魔界から仕入れたりはしないのか？」",
-      "en": ""
+      "en": "\"You never bring in supplies from the Demon Realm?\""
     },
     {
       "id": "ev0116.txt:0x00106",
@@ -2366,7 +2366,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「コストに合わないんです」",
-      "en": ""
+      "en": "\"Not cost-effective.\""
     },
     {
       "id": "ev0116.txt:0x00131",
@@ -2376,7 +2376,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「……なるほど。\n　説得力のある言葉だ」",
-      "en": ""
+      "en": "\"...Gotcha. Can't argue with the bottom line.\""
     }
   ]
 }

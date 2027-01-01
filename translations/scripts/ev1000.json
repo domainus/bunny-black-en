@@ -10,7 +10,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　俺の部屋は、豪華になった。",
-      "en": ""
+      "en": "My room got a serious upgrade."
     },
     {
       "id": "ev1001.txt:0x0004b",
@@ -20,7 +20,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ふふ……悪くない」",
-      "en": ""
+      "en": "\"Heh... Not bad at all.\""
     },
     {
       "id": "ev1001.txt:0x000a9",
@@ -30,7 +30,7 @@
       "line_count": 1,
       "speaker_jp": "シア",
       "jp": "「むう……」",
-      "en": ""
+      "en": "\"Hmm...\""
     },
     {
       "id": "ev1001.txt:0x000c6",
@@ -40,7 +40,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「どうかしたのか？」",
-      "en": ""
+      "en": "\"Something wrong?\""
     },
     {
       "id": "ev1001.txt:0x000f6",
@@ -50,7 +50,7 @@
       "line_count": 1,
       "speaker_jp": "シア",
       "jp": "「そ、掃除が大変そうだなぁって思って」",
-      "en": ""
+      "en": "\"I-I was just thinking how hard this will be to clean.\""
     },
     {
       "id": "ev1001.txt:0x0012d",
@@ -60,7 +60,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……確かに」",
-      "en": ""
+      "en": "\"...Good point.\""
     },
     {
       "id": "ev1001.txt:0x00157",
@@ -70,7 +70,7 @@
       "line_count": 2,
       "speaker_jp": "シア",
       "jp": "「メ、メイドとか雇わない？\n　ラキアさんが手配してくれると思うけど」",
-      "en": ""
+      "en": "\"S-Should we hire a maid? I bet Rakia could arrange one.\""
     },
     {
       "id": "ev1001.txt:0x001ad",
@@ -80,7 +80,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「お前が居るから良い」",
-      "en": ""
+      "en": "\"I've got you, so we're fine.\""
     },
     {
       "id": "ev1001.txt:0x001df",
@@ -90,7 +90,7 @@
       "line_count": 2,
       "speaker_jp": "シア",
       "jp": "「……そ、そうだな。\n　頑張る」",
-      "en": ""
+      "en": "\"...R-Right. I'll do my best.\""
     },
     {
       "id": "ev1001.txt:0x00211",
@@ -100,7 +100,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「まあ、キツかったら言え。\n　考えてやるから」",
-      "en": ""
+      "en": "\"Well, tell me if it gets too rough. I'll think about it then.\""
     },
     {
       "id": "ev1001.txt:0x0025c",
@@ -110,7 +110,7 @@
       "line_count": 1,
       "speaker_jp": "シア",
       "jp": "「わかった」",
-      "en": ""
+      "en": "\"Got it.\""
     },
     {
       "id": "ev1002.txt:0x00014",
@@ -120,7 +120,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　後日、マキとリズがメイドとして雇われた。",
-      "en": ""
+      "en": "A few days later, Maki and Liz were hired on as maids."
     },
     {
       "id": "ev1002.txt:0x00042",
@@ -130,7 +130,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　……",
-      "en": ""
+      "en": "..."
     },
     {
       "id": "ev1002.txt:0x00092",
@@ -140,7 +140,7 @@
       "line_count": 2,
       "speaker_jp": "シア",
       "jp": "「メイドの選出は私に任せてくれると言ったじゃな\n　いか」",
-      "en": ""
+      "en": "\"You said you'd leave picking the maids up to me, didn't you?\""
     },
     {
       "id": "ev1002.txt:0x000dc",
@@ -150,7 +150,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……選考になにかしらの意図を感じる」",
-      "en": ""
+      "en": "\"...I feel like there was an ulterior motive behind these picks.\""
     },
     {
       "id": "ev1002.txt:0x0011e",
@@ -160,7 +160,7 @@
       "line_count": 1,
       "speaker_jp": "シア",
       "jp": "「気のせいよ」",
-      "en": ""
+      "en": "\"You're imagining things.\""
     },
     {
       "id": "ev1002.txt:0x001b0",
@@ -170,7 +170,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「が、頑張ります！」",
-      "en": ""
+      "en": "\"I-I'll do my best!\""
     },
     {
       "id": "ev1002.txt:0x001e0",
@@ -180,7 +180,7 @@
       "line_count": 1,
       "speaker_jp": "リズ",
       "jp": "「頑張る」",
-      "en": ""
+      "en": "\"I'll try hard.\""
     },
     {
       "id": "ev1002.txt:0x001fb",
@@ -190,7 +190,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……メイド服は着ないのか？」",
-      "en": ""
+      "en": "\"...Aren't you two wearing maid outfits?\""
     },
     {
       "id": "ev1002.txt:0x00271",
@@ -200,7 +200,7 @@
       "line_count": 1,
       "speaker_jp": "シア",
       "jp": "「着せたいの？」",
-      "en": ""
+      "en": "\"Do you want them to?\""
     },
     {
       "id": "ev1002.txt:0x00292",
@@ -210,7 +210,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「い、いや、ちょっと期待しただけ」",
-      "en": ""
+      "en": "\"N-No, I just got my hopes up a little.\""
     },
     {
       "id": "ev1002.txt:0x00338",
@@ -220,7 +220,7 @@
       "line_count": 2,
       "speaker_jp": "マキ",
       "jp": "「す、すみません。\n　服を買ってきます」",
-      "en": ""
+      "en": "\"I-I'm sorry! I'll go buy some right away.\""
     },
     {
       "id": "ev1002.txt:0x0037d",
@@ -230,7 +230,7 @@
       "line_count": 3,
       "speaker_jp": "シア",
       "jp": "「別に良いわよ。\n　住み込みじゃないし、お手伝いみたいなものだか\n　ら」",
-      "en": ""
+      "en": "\"Don't bother. You're not live-in maids anyway, just helping out.\""
     },
     {
       "id": "ev1002.txt:0x003e3",
@@ -240,7 +240,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「そうですか」",
-      "en": ""
+      "en": "\"Oh, I see.\""
     },
     {
       "id": "ev1002.txt:0x00402",
@@ -250,7 +250,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「……は、ははは。\n　気にするな。\n　その格好も素敵だぞ」",
-      "en": ""
+      "en": "\"...H-Hahaha. Don't sweat it. You look great in what you're wearing too.\""
     },
     {
       "id": "ev1002.txt:0x00488",
@@ -260,7 +260,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「ダークスさん」",
-      "en": ""
+      "en": "\"Mr. Darkus...\""
     },
     {
       "id": "ev1002.txt:0x004f0",
@@ -270,7 +270,7 @@
       "line_count": 1,
       "speaker_jp": "リズ",
       "jp": "「私は？」",
-      "en": ""
+      "en": "\"What about me?\""
     },
     {
       "id": "ev1002.txt:0x0050b",
@@ -280,7 +280,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「お前もかわいいぞ」",
-      "en": ""
+      "en": "\"You're cute too.\""
     },
     {
       "id": "ev1002.txt:0x00569",
@@ -290,7 +290,7 @@
       "line_count": 1,
       "speaker_jp": "リズ",
       "jp": "「わーい」",
-      "en": ""
+      "en": "\"Yay!\""
     },
     {
       "id": "ev1002.txt:0x005cb",
@@ -300,7 +300,7 @@
       "line_count": 1,
       "speaker_jp": "シア",
       "jp": "「……」",
-      "en": ""
+      "en": "\"...\""
     },
     {
       "id": "ev1002.txt:0x005e4",
@@ -310,7 +310,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「シアも美人だぞ」",
-      "en": ""
+      "en": "\"And you're gorgeous, Shia.\""
     },
     {
       "id": "ev1002.txt:0x00609",
@@ -320,7 +320,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　……変な苦労をしそうだ。",
-      "en": ""
+      "en": "...I'm in for some weird headaches ahead."
     },
     {
       "id": "ev1002.txt:0x00627",
@@ -330,7 +330,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　おかしい、そんなの俺のキャラじゃないはずなの\n　に。",
-      "en": ""
+      "en": "Wait a second. That's not supposed to be my character at all."
     }
   ]
 }

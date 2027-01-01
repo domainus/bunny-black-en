@@ -10,7 +10,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "「ウォール……」",
-      "en": ""
+      "en": "\"Wall...\""
     },
     {
       "id": "ev0201.txt:0x00091",
@@ -20,7 +20,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「女……じゃないんだよな？」",
-      "en": ""
+      "en": "\"You're not... actually a woman, right?\""
     },
     {
       "id": "ev0201.txt:0x000cd",
@@ -30,7 +30,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "「違う」",
-      "en": ""
+      "en": "\"Nope.\""
     },
     {
       "id": "ev0201.txt:0x000e6",
@@ -40,7 +40,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「じゃあ、その女の部分はなんなんだ？」",
-      "en": ""
+      "en": "\"Then what's the deal with the woman part?\""
     },
     {
       "id": "ev0201.txt:0x0012c",
@@ -50,7 +50,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "「趣味」",
-      "en": ""
+      "en": "\"Hobby.\""
     },
     {
       "id": "ev0201.txt:0x00145",
@@ -60,7 +60,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「えっとだな……」",
-      "en": ""
+      "en": "\"Uh, wait a sec...\""
     },
     {
       "id": "ev0201.txt:0x0015b",
@@ -70,7 +70,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　ツッコミどころが多過ぎる。",
-      "en": ""
+      "en": "There's way too much to unpack here."
     },
     {
       "id": "ev0201.txt:0x00197",
@@ -80,7 +80,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "「専門の職人が居て、頼めば掘ってくれる」",
-      "en": ""
+      "en": "\"There are specialist sculptors. Ask them, and they'll carve you up.\""
     },
     {
       "id": "ev0201.txt:0x001df",
@@ -90,7 +90,7 @@
       "line_count": 3,
       "speaker_jp": "ウォール",
       "jp": "「堀り過ぎるとダメージを受けてしまうし、脆くな\n　るので職人選びを失敗すると痛い目にあう。\n　信頼のおける職人を選ぶべきだ」",
-      "en": ""
+      "en": "\"Carve too deep and you take damage and turn brittle, so picking the wrong sculptor hurts. Always hire one you trust.\""
     },
     {
       "id": "ev0201.txt:0x0027d",
@@ -100,7 +100,7 @@
       "line_count": 2,
       "speaker_jp": "ウォール",
       "jp": "「モデルが人間の女なのは幸運に恵まれるからで、\n　上級者はもっと下半身まで掘り込むが……」",
-      "en": ""
+      "en": "\"Modeling after human women brings good luck. Veterans even carve all the way down past the waist, though...\""
     },
     {
       "id": "ev0201.txt:0x002f8",
@@ -110,7 +110,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "「まあ、基本は俺ぐらいまでだ」",
-      "en": ""
+      "en": "\"Well, standard is about as far as I went.\""
     },
     {
       "id": "ev0201.txt:0x00327",
@@ -120,7 +120,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へー」",
-      "en": ""
+      "en": "\"Huh...\""
     },
     {
       "id": "ev0201.txt:0x0034f",
@@ -130,7 +130,7 @@
       "line_count": 3,
       "speaker_jp": "ウォール",
       "jp": "「ただ、侵入者達は俺が人間の女を取り込んだと思っ\n　ていて、目の敵のように襲ってくる。\n　ちょっと怖い」",
-      "en": ""
+      "en": "\"Only problem is, intruders think I absorbed a real woman and come at me with pure murder in their eyes. Kinda scary.\""
     },
     {
       "id": "ev0201.txt:0x003ca",
@@ -140,7 +140,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「な、なるほど」",
-      "en": ""
+      "en": "\"I-I see...\""
     },
     {
       "id": "ev0202.txt:0x00070",
@@ -150,7 +150,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "「ボリボリ……」",
-      "en": ""
+      "en": "\"Crunch, crunch...\""
     },
     {
       "id": "ev0202.txt:0x00091",
@@ -160,7 +160,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「美味そうな音を立てているな。\n　何を食べているんだ？」",
-      "en": ""
+      "en": "\"Sure sounds tasty. What're you snacking on?\""
     },
     {
       "id": "ev0202.txt:0x000ea",
@@ -170,7 +170,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "「岩だ」",
-      "en": ""
+      "en": "\"Rocks.\""
     },
     {
       "id": "ev0202.txt:0x00103",
@@ -180,7 +180,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「………………」",
-      "en": ""
+      "en": "\"......\""
     },
     {
       "id": "ev0202.txt:0x00133",
@@ -190,7 +190,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "「食べるか？」",
-      "en": ""
+      "en": "\"Want one?\""
     },
     {
       "id": "ev0202.txt:0x00152",
@@ -200,7 +200,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「い、いや……気持ちだけで十分だ」",
-      "en": ""
+      "en": "\"N-No thanks... It's the thought that counts.\""
     },
     {
       "id": "ev0203.txt:0x00070",
@@ -210,7 +210,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "「もっちもっち……」",
-      "en": ""
+      "en": "\"Squish, chew...\""
     },
     {
       "id": "ev0203.txt:0x00088",
@@ -220,7 +220,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "　……この音は岩じゃない。",
-      "en": ""
+      "en": "...That sound definitely isn't rocks."
     },
     {
       "id": "ev0203.txt:0x000a6",
@@ -230,7 +230,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "　いや、しかし……",
-      "en": ""
+      "en": "Wait, though..."
     },
     {
       "id": "ev0203.txt:0x000bc",
@@ -240,7 +240,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "　……",
-      "en": ""
+      "en": "..."
     },
     {
       "id": "ev0203.txt:0x000c6",
@@ -250,7 +250,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "　臆するな俺！",
-      "en": ""
+      "en": "Don't chicken out now!"
     },
     {
       "id": "ev0203.txt:0x000d8",
@@ -260,7 +260,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "　頑張れ俺！",
-      "en": ""
+      "en": "Come on, you got this!"
     },
     {
       "id": "ev0203.txt:0x000f5",
@@ -270,7 +270,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「お、美味そうな音を立てているな。\n　何を食べているんだ？」",
-      "en": ""
+      "en": "\"Ooh, sure sounds tasty. What're you snacking on?\""
     },
     {
       "id": "ev0203.txt:0x00152",
@@ -280,7 +280,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "「ドロ団子だ」",
-      "en": ""
+      "en": "\"Mud balls.\""
     },
     {
       "id": "ev0203.txt:0x00171",
@@ -290,7 +290,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「………………」",
-      "en": ""
+      "en": "\"......\""
     },
     {
       "id": "ev0203.txt:0x001a1",
@@ -300,7 +300,7 @@
       "line_count": 1,
       "speaker_jp": "ウォール",
       "jp": "「食べるか？」",
-      "en": ""
+      "en": "\"Want one?\""
     },
     {
       "id": "ev0203.txt:0x001c0",
@@ -310,7 +310,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「い、いや……遠慮する」",
-      "en": ""
+      "en": "\"N-No... I'll pass.\""
     }
   ]
 }

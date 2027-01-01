@@ -10,7 +10,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　地上だ！",
-      "en": ""
+      "en": "The surface!"
     },
     {
       "id": "ie0200.txt:0x00258",
@@ -20,7 +20,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　うーん、解放感！",
-      "en": ""
+      "en": "Mmm, what a breath of fresh air!"
     },
     {
       "id": "ie0200.txt:0x0026e",
@@ -30,7 +30,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　ん？",
-      "en": ""
+      "en": "Hm?"
     },
     {
       "id": "ie0200.txt:0x00278",
@@ -40,7 +40,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　……やべっ、兵士だ！",
-      "en": ""
+      "en": "...Crap, soldiers!"
     },
     {
       "id": "ie0200.txt:0x00292",
@@ -50,7 +50,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　逃げろっ！",
-      "en": ""
+      "en": "Run for it!"
     },
     {
       "id": "ie0200.txt:0x002b4",
@@ -60,7 +60,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　太陽が眩しい！",
-      "en": ""
+      "en": "The sun's way too bright!"
     },
     {
       "id": "ie0200.txt:0x002c8",
@@ -70,7 +70,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　撤収っ！",
-      "en": ""
+      "en": "Retreat!"
     },
     {
       "id": "ie0200.txt:0x002e8",
@@ -80,7 +80,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　うう……暑い。",
-      "en": ""
+      "en": "Ugh... it's hot out here."
     },
     {
       "id": "ie0200.txt:0x002fc",
@@ -90,7 +90,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　迷宮の中の方が涼しいんだな。",
-      "en": ""
+      "en": "Guess it really is cooler inside the labyrinth."
     },
     {
       "id": "ie0200.txt:0x00330",
@@ -100,7 +100,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　地上……",
-      "en": ""
+      "en": "The surface..."
     },
     {
       "id": "ie0200.txt:0x0033e",
@@ -110,7 +110,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　俺の指名手配の張り紙がある。",
-      "en": ""
+      "en": "There's a wanted poster with my face on it."
     },
     {
       "id": "ie0200.txt:0x00360",
@@ -120,7 +120,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　……逃げよう。",
-      "en": ""
+      "en": "...Time to bolt."
     },
     {
       "id": "ie0200.txt:0x00386",
@@ -130,7 +130,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　まさか、この俺が地上に居るとは思うまい。",
-      "en": ""
+      "en": "Nobody would ever guess I'm casually strolling around on the surface."
     },
     {
       "id": "ie0200.txt:0x003b4",
@@ -140,7 +140,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　ふふふ……",
-      "en": ""
+      "en": "Heh heh heh..."
     },
     {
       "id": "ie0200.txt:0x003c4",
@@ -150,7 +150,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　……",
-      "en": ""
+      "en": "..."
     },
     {
       "id": "ie0200.txt:0x003ce",
@@ -160,7 +160,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　寂しい。",
-      "en": ""
+      "en": "Man, this is lonely."
     },
     {
       "id": "ie0200.txt:0x003ee",
@@ -170,7 +170,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　ええっと、ラキアさんに頼まれた買い物はどこで\n　やれば良いのかな。",
-      "en": ""
+      "en": "Let's see... Where am I supposed to do the shopping Rakia asked for?"
     },
     {
       "id": "ie0200.txt:0x00449",
@@ -180,7 +180,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　昔の仲間が居た。",
-      "en": ""
+      "en": "I spotted an old comrade."
     },
     {
       "id": "ie0200.txt:0x0045f",
@@ -190,7 +190,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　迷惑が掛るだろうから、声は掛けないでおいた。",
-      "en": ""
+      "en": "I'd only bring them trouble, so I kept quiet and slipped past."
     },
     {
       "id": "ie0200.txt:0x004be",
@@ -200,7 +200,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　日が暮れているな。",
-      "en": ""
+      "en": "Sun's already going down, huh."
     },
     {
       "id": "ie0200.txt:0x004d6",
@@ -210,7 +210,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　帰ろう。",
-      "en": ""
+      "en": "Time to head back."
     }
   ]
 }

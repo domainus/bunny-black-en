@@ -10,7 +10,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　さて、仕事を引き受けたは良いが……",
-      "en": ""
+      "en": "Well, I went and took the job, except..."
     },
     {
       "id": "ev0001.txt:0x0004f",
@@ -20,7 +20,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　考えてみれば俺、道を知らないんだよな。",
-      "en": ""
+      "en": "Come to think of it, I don't even know my way around."
     },
     {
       "id": "ev0001.txt:0x000c3",
@@ -30,7 +30,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「お困りですか？」",
-      "en": ""
+      "en": "\"Having a little trouble?\""
     },
     {
       "id": "ev0001.txt:0x000e6",
@@ -40,7 +40,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「え？\n　あ、ああ。\n　よくわかったな」",
-      "en": ""
+      "en": "\"Huh? Oh, yeah. How could you tell?\""
     },
     {
       "id": "ev0001.txt:0x0012e",
@@ -50,7 +50,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「長くやっていますとね。\n　こちらです」",
-      "en": ""
+      "en": "\"You pick up a feel for it after doing this long enough. Right this way.\""
     },
     {
       "id": "ev0001.txt:0x0015b",
@@ -60,7 +60,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　？",
-      "en": ""
+      "en": "?"
     },
     {
       "id": "ev0001.txt:0x0019f",
@@ -70,7 +70,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　俺はラキアさんに案内され、奇妙な場所へ連れて\n　来られた。",
-      "en": ""
+      "en": "Following Rakia's lead, I found myself brought into a bizarre place."
     },
     {
       "id": "ev0001.txt:0x001ed",
@@ -80,7 +80,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ここは？」",
-      "en": ""
+      "en": "\"Where are we?\""
     },
     {
       "id": "ev0001.txt:0x001fd",
@@ -90,7 +90,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　扉だらけの部屋……部屋というには広すぎる。",
-      "en": ""
+      "en": "A room crammed with doors... No, it was way too vast to call a room."
     },
     {
       "id": "ev0001.txt:0x0022d",
@@ -100,7 +100,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　扉だらけの空間だな。",
-      "en": ""
+      "en": "More like an entire expanse lined with doors."
     },
     {
       "id": "ev0001.txt:0x0028f",
@@ -110,7 +110,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「この場所は“移動の間”と呼ばれています。\n　そして、たくさんある扉は“移動の扉”。\n　そのままの名前ですね」",
-      "en": ""
+      "en": "\"This place is called the 'Warp Hall.' And all these doors are 'Warp Doors.' Pretty straightforward names, aren't they?\""
     },
     {
       "id": "ev0001.txt:0x00310",
@@ -120,7 +120,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「その名前から察するに……」",
-      "en": ""
+      "en": "\"Judging by the name...\""
     },
     {
       "id": "ev0001.txt:0x0034a",
@@ -130,7 +130,7 @@
       "line_count": 4,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　フォーゼロッテ宮……ダークス様達が“魔王の森”\n　と呼んでいる地下迷宮群の各地に移動できる扉で\n　す」",
-      "en": ""
+      "en": "\"Yes. These doors connect to spots all across Fourzelotte Palace--the dungeons you humans call the 'Demon Lord's Forest.'\""
     },
     {
       "id": "ev0001.txt:0x003d0",
@@ -140,7 +140,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「おおっ！\n　便利なものがあるな！」",
-      "en": ""
+      "en": "\"Whoa! Now that's handy!\""
     },
     {
       "id": "ev0001.txt:0x00413",
@@ -150,7 +150,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「いえ、実はそれほど便利じゃないんですよ」",
-      "en": ""
+      "en": "\"Actually, they aren't quite as convenient as they sound.\""
     },
     {
       "id": "ev0001.txt:0x0044e",
@@ -160,7 +160,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "ev0001.txt:0x00474",
@@ -170,7 +170,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「基本的に、ほとんどの扉が一方通行なんです」",
-      "en": ""
+      "en": "\"For the most part, nearly all of these doors are one-way.\""
     },
     {
       "id": "ev0001.txt:0x004b1",
@@ -180,7 +180,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「一方通行？」",
-      "en": ""
+      "en": "\"One-way?\""
     },
     {
       "id": "ev0001.txt:0x004dd",
@@ -190,7 +190,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　向こうからこちらに来る事が出来てしまうと、簡\n　単に侵入者を許してしまいますから」",
-      "en": ""
+      "en": "\"Yes. If anyone could step back through from the other side, intruders would waltz right in.\""
     },
     {
       "id": "ev0001.txt:0x0054e",
@@ -200,7 +200,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「そうだな。\n　なるほど」",
-      "en": ""
+      "en": "\"Fair point. Makes sense.\""
     },
     {
       "id": "ev0001.txt:0x00587",
@@ -210,7 +210,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ですので、一方通行に調整されています」",
-      "en": ""
+      "en": "\"Which is why they're calibrated to work in one direction only.\""
     },
     {
       "id": "ev0001.txt:0x005c0",
@@ -220,7 +220,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「じゃあ、行きは良いけど、帰りは自力で帰って来\n　いという事だな」",
-      "en": ""
+      "en": "\"So getting there is a breeze, and getting back is on my own two feet, huh?\""
     },
     {
       "id": "ev0001.txt:0x00621",
@@ -230,7 +230,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「そうなのですが……\n　そうならないように、各地に帰還専用の扉が用意\n　されています」",
-      "en": ""
+      "en": "\"Normally, yes... To prevent that, dedicated Return Doors have been set up across each area.\""
     },
     {
       "id": "ev0001.txt:0x0068a",
@@ -240,7 +240,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「帰還専用の扉？」",
-      "en": ""
+      "en": "\"Return Doors?\""
     },
     {
       "id": "ev0001.txt:0x006ba",
@@ -250,7 +250,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　専用のアイテムを所持し、特定の呪文を唱える事\n　で解放される扉です」",
-      "en": ""
+      "en": "\"Indeed. Hold the right key item and speak a set incantation, and the door opens for you.\""
     },
     {
       "id": "ev0001.txt:0x0071d",
@@ -260,7 +260,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へー」",
-      "en": ""
+      "en": "\"Huh, neat.\""
     },
     {
       "id": "ev0001.txt:0x00743",
@@ -270,7 +270,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「帰還専用の扉は各地にありますが、出てくる先は\n　一箇所で……」",
-      "en": ""
+      "en": "\"There are Return Doors all over, but every single one leads back to the same place...\""
     },
     {
       "id": "ev0001.txt:0x007a2",
@@ -280,7 +280,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「あちらの部屋になります」",
-      "en": ""
+      "en": "\"That room right over there.\""
     },
     {
       "id": "ev0001.txt:0x007c0",
@@ -290,7 +290,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんが、一際大きな扉を指差した。",
-      "en": ""
+      "en": "Rakia pointed toward one conspicuously huge door."
     },
     {
       "id": "ev0001.txt:0x00806",
@@ -300,7 +300,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「あの扉は“移動の扉”ではなく、普通の扉です。\n　向こう側に大きな部屋があります」",
-      "en": ""
+      "en": "\"That one isn't a Warp Door--just an ordinary door. Beyond it lies a large chamber.\""
     },
     {
       "id": "ev0001.txt:0x0086a",
@@ -310,7 +310,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「大きな部屋？」",
-      "en": ""
+      "en": "\"A large chamber?\""
     },
     {
       "id": "ev0001.txt:0x00898",
@@ -320,7 +320,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　選び抜かれた精鋭によって守られた部屋です」",
-      "en": ""
+      "en": "\"Yes. A chamber guarded by hand-picked elites.\""
     },
     {
       "id": "ev0001.txt:0x008e0",
@@ -330,7 +330,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……万が一の侵入者に対してだな？」",
-      "en": ""
+      "en": "\"...Just in case an intruder slips through, right?\""
     },
     {
       "id": "ev0001.txt:0x00922",
@@ -340,7 +340,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　部屋にも仕掛けが多数ありますので、通行の際は\n　注意してくださいね」",
-      "en": ""
+      "en": "\"Correct. The room is packed with traps and mechanisms too, so do be careful when passing through.\""
     },
     {
       "id": "ev0001.txt:0x00985",
@@ -350,7 +350,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「注意と言われても……」",
-      "en": ""
+      "en": "\"Easy to say 'be careful,' but...\""
     },
     {
       "id": "ev0001.txt:0x009bb",
@@ -360,7 +360,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「変な事さえしなければ、大丈夫です」",
-      "en": ""
+      "en": "\"As long as you don't pull anything funny, you'll be fine.\""
     },
     {
       "id": "ev0001.txt:0x009f0",
@@ -370,7 +370,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あはは」",
-      "en": ""
+      "en": "\"Haha.\""
     },
     {
       "id": "ev0001.txt:0x00a18",
@@ -380,7 +380,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「どの扉がどこに行くかは、案内看板や案内人を頼っ\n　てください」",
-      "en": ""
+      "en": "\"Check the signposts or ask the guides to see which door leads where.\""
     },
     {
       "id": "ev0001.txt:0x00a77",
@@ -390,7 +390,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「初めて行く場所には注意ですよ」",
-      "en": ""
+      "en": "\"Be extra cautious when heading somewhere new.\""
     },
     {
       "id": "ev0001.txt:0x00ab5",
@@ -400,7 +400,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「大抵の場合、こちらの扉から行った場所と、帰還\n　専用の扉は近い場所にありますが、場所によって\n　は離れている場合もありますから」",
-      "en": ""
+      "en": "\"Usually the Return Door is close to where you arrive, though in some areas it can be quite a hike away.\""
     },
     {
       "id": "ev0001.txt:0x00b57",
@@ -410,7 +410,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「仕事も大事ですけど、慣れるまでは帰還ルートを\n　確認しておくのを忘れないようにしてくださいね」",
-      "en": ""
+      "en": "\"Your job matters, of course, but until you're used to an area, make sure to locate your way back first.\""
     },
     {
       "id": "ev0001.txt:0x00bc9",
@@ -420,7 +420,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「そうだな。\n　わかった。\n　ありがとう」",
-      "en": ""
+      "en": "\"Good call. Got it. Thanks.\""
     },
     {
       "id": "ev0001.txt:0x00c13",
@@ -430,7 +430,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「いえいえ。\n　あ、あと……これをどうぞ」",
-      "en": ""
+      "en": "\"Don't mention it. Oh, and take this too.\""
     },
     {
       "id": "ev0001.txt:0x00c51",
@@ -440,7 +440,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんは、小さな護符らしき物を差し出した。",
-      "en": ""
+      "en": "Rakia held out what looked like a small talisman."
     },
     {
       "id": "ev0001.txt:0x00c92",
@@ -450,7 +450,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「お守り？」",
-      "en": ""
+      "en": "\"A lucky charm?\""
     },
     {
       "id": "ev0001.txt:0x00cea",
@@ -460,7 +460,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「いえ。\n　通信装置です」",
-      "en": ""
+      "en": "\"No. It's a communication device.\""
     },
     {
       "id": "ev0001.txt:0x00d23",
@@ -470,7 +470,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「これで、迷宮内のどこに居ても私に連絡が出来ま\n　す」",
-      "en": ""
+      "en": "\"With this, you can reach me from anywhere inside the dungeons.\""
     },
     {
       "id": "ev0001.txt:0x00d6b",
@@ -480,7 +480,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「おおっ！\n　これも便利だな」",
-      "en": ""
+      "en": "\"Whoa! That's handy too.\""
     },
     {
       "id": "ev0001.txt:0x00d9d",
@@ -490,7 +490,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　魔物側は、こんな物まで持っているのか。",
-      "en": ""
+      "en": "The monster side even has gear like this, huh."
     },
     {
       "id": "ev0001.txt:0x00dc9",
@@ -500,7 +500,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　……素直に感心する。",
-      "en": ""
+      "en": "...Gotta admit, I'm genuinely impressed."
     },
     {
       "id": "ev0001.txt:0x00df0",
@@ -510,7 +510,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「危ない時は、これで助けを呼べって事だな」",
-      "en": ""
+      "en": "\"So if things get dicey, I use this to call for backup, right?\""
     },
     {
       "id": "ev0001.txt:0x00e66",
@@ -520,7 +520,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「いえ、違います」",
-      "en": ""
+      "en": "\"No, not quite.\""
     },
     {
       "id": "ev0001.txt:0x00e89",
@@ -530,7 +530,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "ev0001.txt:0x00eaf",
@@ -540,7 +540,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「地下迷宮内で、私に依頼がある際、ご使用くださ\n　い」",
-      "en": ""
+      "en": "\"Please use it when you have a service request for me inside a dungeon.\""
     },
     {
       "id": "ev0001.txt:0x00ef7",
@@ -550,7 +550,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「だから、危ない時に……」",
-      "en": ""
+      "en": "\"Right, like when I'm in trouble...\""
     },
     {
       "id": "ev0001.txt:0x00f2f",
@@ -560,7 +560,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「残念ながら、我がギュンギュスカー商会はあらゆ\n　る戦闘行為には加われません」",
-      "en": ""
+      "en": "\"Regrettably, the Gyungyuscar Trading Co. is forbidden from engaging in combat of any kind.\""
     },
     {
       "id": "ev0001.txt:0x00f9c",
@@ -570,7 +570,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「これは我が商会のルールでして、破れません」",
-      "en": ""
+      "en": "\"That is company policy, and we cannot break it.\""
     },
     {
       "id": "ev0001.txt:0x00fd9",
@@ -580,7 +580,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なるほど」",
-      "en": ""
+      "en": "\"Gotcha.\""
     },
     {
       "id": "ev0001.txt:0x01003",
@@ -590,7 +590,7 @@
       "line_count": 4,
       "speaker_jp": "ラキア",
       "jp": "「もちろん、自身が襲われた時などはその範囲外で\n　すが……\n　我々は戦うよりも逃げる事を優先しますので、ど\n　うかご理解ください」",
-      "en": ""
+      "en": "\"Self-defense if we're attacked is another matter, of course... Though we prioritize running over fighting. I hope you understand.\""
     },
     {
       "id": "ev0001.txt:0x01099",
@@ -600,7 +600,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「じゃあ、依頼って何を依頼するんだ？」",
-      "en": ""
+      "en": "\"Then what kind of requests am I supposed to make?\""
     },
     {
       "id": "ev0001.txt:0x010c3",
@@ -610,7 +610,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　地下迷宮内で救援以外に頼む事ってなんだ？",
-      "en": ""
+      "en": "What else would you ask for mid-dungeon besides rescue?"
     },
     {
       "id": "ev0001.txt:0x0110b",
@@ -620,7 +620,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「主に荷物の配達、回収なのですが……」",
-      "en": ""
+      "en": "\"Primarily item delivery and retrieval, though...\""
     },
     {
       "id": "ev0001.txt:0x01142",
@@ -630,7 +630,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ああ、なるほど！」",
-      "en": ""
+      "en": "\"Oh, I get it!\""
     },
     {
       "id": "ev0001.txt:0x01169",
@@ -640,7 +640,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　アイテムなどを配達してくれるなら、地下迷宮内\n　での活動もグンと楽になる。",
-      "en": ""
+      "en": "Having supplies delivered right into a dungeon would make runs way easier."
     },
     {
       "id": "ev0001.txt:0x01202",
@@ -650,7 +650,7 @@
       "line_count": 4,
       "speaker_jp": "ラキア",
       "jp": "「残念ながら、非常に高額な金額設定となっており\n　まして……\n　申し訳ありませんが、今のダークス様ではお支払\n　いは不可能です」",
-      "en": ""
+      "en": "\"Unfortunately, the fees are rather steep... Apologies, Lord Darkus, but you can't afford them as you are now.\""
     },
     {
       "id": "ev0001.txt:0x01296",
@@ -660,7 +660,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……え？」",
-      "en": ""
+      "en": "\"...Wait, what?\""
     },
     {
       "id": "ev0001.txt:0x012c0",
@@ -670,7 +670,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「命の危険がある場所に出向くワケですので」",
-      "en": ""
+      "en": "\"We are sending staff into life-threatening territory, after all.\""
     },
     {
       "id": "ev0001.txt:0x012fb",
@@ -680,7 +680,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「む、むう……確かに」",
-      "en": ""
+      "en": "\"G-Grr... Fair enough.\""
     },
     {
       "id": "ev0001.txt:0x01315",
@@ -690,7 +690,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　冒険者をアイテムの配達に使うと考えても、高額\n　を要求される。",
-      "en": ""
+      "en": "Even hiring adventurers to haul supplies costs a small fortune."
     },
     {
       "id": "ev0001.txt:0x01367",
@@ -700,7 +700,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「じゃあ、何を頼むんだ？」",
-      "en": ""
+      "en": "\"So what CAN I use it for?\""
     },
     {
       "id": "ev0001.txt:0x0139f",
@@ -710,7 +710,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「特別に、ダークス様に限って、とあるモノの運搬\n　に関しては魔王様が肩代わりしても良いとのお言\n　葉がありまして」",
-      "en": ""
+      "en": "\"Lady Demon Lord made a special exception for you, agreeing to cover the transport cost for one specific type of cargo.\""
     },
     {
       "id": "ev0001.txt:0x01424",
@@ -720,7 +720,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「とあるモノの運搬？」",
-      "en": ""
+      "en": "\"One specific type of cargo?\""
     },
     {
       "id": "ev0001.txt:0x01458",
@@ -730,7 +730,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「女性です」",
-      "en": ""
+      "en": "\"Women.\""
     },
     {
       "id": "ev0001.txt:0x01475",
@@ -740,7 +740,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……」",
-      "en": ""
+      "en": "\"...\""
     },
     {
       "id": "ev0001.txt:0x01490",
@@ -750,7 +750,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　魔王は俺の身体に叩き込まれた魔力を吐き出す為\n　にシアをくれたが、足りないという事か？",
-      "en": ""
+      "en": "The Demon Lord gave me Shia to bleed off the mana crammed into me, so one girl isn't enough?"
     },
     {
       "id": "ev0001.txt:0x014ed",
@@ -760,7 +760,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　確かに、シアを抱いただけで大丈夫だと言われた\n　覚えは無い。",
-      "en": ""
+      "en": "Come to think of it, nobody ever said bedding Shia once would be the end of it."
     },
     {
       "id": "ev0001.txt:0x01530",
@@ -770,7 +770,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　これからも女を定期的に抱く必要があるのか……",
-      "en": ""
+      "en": "So I have to keep bedding women regularly from here on out..."
     },
     {
       "id": "ev0001.txt:0x01562",
@@ -780,7 +780,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　まあ、そんな理由が無くても抱くけど。",
-      "en": ""
+      "en": "Well, I'd be doing that anyway even without the excuse."
     },
     {
       "id": "ev0001.txt:0x015d4",
@@ -790,7 +790,7 @@
       "line_count": 4,
       "speaker_jp": "ラキア",
       "jp": "「倒した侵入者で、気に入った方が居ましたらご連\n　絡ください。\n　私の手の者が丁重に保護し、地下牢に収容致しま\n　す」",
-      "en": ""
+      "en": "\"If any defeated intruder catches your eye, just call me. My people will politely collect her and house her in a dungeon cell.\""
     },
     {
       "id": "ev0001.txt:0x0166b",
@@ -800,7 +800,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「収容中のお世話はお任せください。\n　負傷しているでしょうから、治療も行います」",
-      "en": ""
+      "en": "\"Leave her care during confinement to us. She'll likely be wounded, so we'll patch her up too.\""
     },
     {
       "id": "ev0001.txt:0x016da",
@@ -810,7 +810,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ダークス様には、気が向いた時にでもお越し頂き、\n　お相手して頂ければと思います」",
-      "en": ""
+      "en": "\"Whenever the mood strikes, Lord Darkus, simply stop by and have your way with her.\""
     },
     {
       "id": "ev0001.txt:0x0173e",
@@ -820,7 +820,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ありがたい事だ」",
-      "en": ""
+      "en": "\"Much appreciated.\""
     },
     {
       "id": "ev0001.txt:0x0176e",
@@ -830,7 +830,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「ただし、ダークス様が倒した方のみです。\n　倒す前や、他の魔物が倒した場合は取り扱いませ\n　んので、ご注意ください」",
-      "en": ""
+      "en": "\"Only intruders YOU defeat qualify, mind you. We won't touch anyone still standing or downed by other monsters.\""
     },
     {
       "id": "ev0001.txt:0x017f5",
@@ -840,7 +840,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「厳しいな」",
-      "en": ""
+      "en": "\"Strict, huh.\""
     },
     {
       "id": "ev0001.txt:0x0181f",
@@ -850,7 +850,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ふふ。\n　魔王様は、甘やかすなとも仰せられましたので」",
-      "en": ""
+      "en": "\"Hehe. Lady Demon Lord specifically instructed us not to spoil you.\""
     },
     {
       "id": "ev0001.txt:0x01869",
@@ -860,7 +860,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「むう……\n　俺が止めを刺さなくても、俺のチームが倒した場\n　合はＯＫだよな」",
-      "en": ""
+      "en": "\"Hmph... Even if I don't land the final blow, it still counts if my squad takes her down, right?\""
     },
     {
       "id": "ev0001.txt:0x018d7",
@@ -870,7 +870,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「そうですね……構いません」",
-      "en": ""
+      "en": "\"Hmm... Yes, that's fine.\""
     },
     {
       "id": "ev0001.txt:0x01904",
@@ -880,7 +880,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「了解した」",
-      "en": ""
+      "en": "\"Roger that.\""
     },
     {
       "id": "ev0001.txt:0x0192e",
@@ -890,7 +890,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「っと、先に申しておかなければルール違反ですね」",
-      "en": ""
+      "en": "\"Oh, and it would break the rules if I didn't mention this upfront...\""
     },
     {
       "id": "ev0001.txt:0x0196f",
@@ -900,7 +900,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ん？」",
-      "en": ""
+      "en": "\"Hm?\""
     },
     {
       "id": "ev0001.txt:0x01995",
@@ -910,7 +910,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「収容先の使用料は別料金になりますので、ご用意\n　ください」",
-      "en": ""
+      "en": "\"Cell rental fees are billed separately, so please have the funds ready.\""
     },
     {
       "id": "ev0001.txt:0x019e3",
@@ -920,7 +920,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……」",
-      "en": ""
+      "en": "\"...\""
     },
     {
       "id": "ev0001.txt:0x01a09",
@@ -930,7 +930,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「魔王様は、甘やかすなとも仰せられましたので」",
-      "en": ""
+      "en": "\"Lady Demon Lord specifically instructed us not to spoil you.\""
     },
     {
       "id": "ev0001.txt:0x01a48",
@@ -940,7 +940,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ぬう」",
-      "en": ""
+      "en": "\"Grr.\""
     },
     {
       "id": "ev0001.txt:0x01a6e",
@@ -950,7 +950,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「では、頑張ってください。\n　これからもギュンギュスカー商会をよろしくお願\n　いします」",
-      "en": ""
+      "en": "\"Now then, do your best. And thank you for your continued patronage of Gyungyuscar Trading Co.\""
     },
     {
       "id": "ev0002.txt:0x00027",
@@ -960,7 +960,7 @@
       "line_count": 3,
       "speaker_jp": "",
       "jp": "　この魔王の森は、地下深くにある魔王様が居る迷\n　宮、通称“魔王の城”の上に、多数の迷宮が乗っ\n　ている形で構成されている。",
-      "en": ""
+      "en": "The Demon Lord's Forest is built with dozens of dungeons stacked atop Lady Demon Lord's deep lair--known as the 'Demon Lord's Castle.'"
     },
     {
       "id": "ev0002.txt:0x000a9",
@@ -970,7 +970,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　地上から、“魔王の城”へ向かうには、幾つかの\n　迷宮を越えなければならない。",
-      "en": ""
+      "en": "To reach the Demon Lord's Castle from the surface, you have to fight through multiple dungeons."
     },
     {
       "id": "ev0002.txt:0x000fc",
@@ -980,7 +980,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　そのルートは複雑怪奇で、正しく覚えている者は\n　ほとんど存在しないだろう。",
-      "en": ""
+      "en": "The routes are a twisting labyrinth; almost nobody knows the whole layout by heart."
     },
     {
       "id": "ev0002.txt:0x0014d",
@@ -990,7 +990,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　俺が以前、魔王様の前に行けたのはかなり幸運に\n　助けられたようだ。",
-      "en": ""
+      "en": "Reaching Lady Demon Lord's throne room before must've taken a ridiculous amount of dumb luck."
     },
     {
       "id": "ev0002.txt:0x001a3",
@@ -1000,7 +1000,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「しかし……\n　なんの為に存在するのかな。\n　この場所？」",
-      "en": ""
+      "en": "\"Still... what's the point of a place like this even existing?\""
     },
     {
       "id": "ev0003.txt:0x0002d",
@@ -1010,7 +1010,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　ふう……",
-      "en": ""
+      "en": "Phew..."
     },
     {
       "id": "ev0003.txt:0x0003b",
@@ -1020,7 +1020,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　今日もよく働いた。",
-      "en": ""
+      "en": "Another hard day's work done."
     },
     {
       "id": "ev0003.txt:0x0009b",
@@ -1030,7 +1030,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ご苦労様です」",
-      "en": ""
+      "en": "\"Good work today.\""
     },
     {
       "id": "ev0003.txt:0x000be",
@@ -1040,7 +1040,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　俺はラキアさんが出してくれた酒を飲みながら少\n　し考える。",
-      "en": ""
+      "en": "Sipping the drink Rakia poured me, I mulled things over for a bit."
     },
     {
       "id": "ev0003.txt:0x000ff",
@@ -1050,7 +1050,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　広大な“魔王の森”には、多数の魔物が存在する。",
-      "en": ""
+      "en": "Countless monsters roam the vast expanse of the Demon Lord's Forest."
     },
     {
       "id": "ev0003.txt:0x00133",
@@ -1060,7 +1060,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　それらの全てが魔王様の配下かと言えば、違うら\n　しい。",
-      "en": ""
+      "en": "Yet apparently, not all of them actually serve under Lady Demon Lord."
     },
     {
       "id": "ev0003.txt:0x00170",
@@ -1070,7 +1070,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "　流れ者のような魔物も居れば、誰かの部下的な立\n　場で魔王様の命令を直接受け付けない者、露骨に\n　魔王様に対抗する者も居るらしい。",
-      "en": ""
+      "en": "There are drifters, subordinates who don't answer directly to her, and even some who openly oppose her."
     },
     {
       "id": "ev0003.txt:0x001f8",
@@ -1080,7 +1080,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　と言っても、魔王様の力は圧倒的で、直接対峙す\n　るとなれば逆らう者は居ないとの事だ。",
-      "en": ""
+      "en": "That said, Lady Demon Lord's might is so absolute that nobody dares defy her face-to-face."
     },
     {
       "id": "ev0003.txt:0x00253",
@@ -1090,7 +1090,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　つまり、この地の支配者は魔王様で間違いは無い。",
-      "en": ""
+      "en": "So without a doubt, she's the true ruler of this domain."
     },
     {
       "id": "ev0003.txt:0x00287",
@@ -1100,7 +1100,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　間違いは無いが、魔王様は積極的に支配をしよう\n　とはしていない。",
-      "en": ""
+      "en": "True as that is, she doesn't bother micromanaging the whole place."
     },
     {
       "id": "ev0003.txt:0x002ce",
@@ -1110,7 +1110,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　重要な場所にのみ配下を送り込み、後は各地の自\n　治に任せているらしい。",
-      "en": ""
+      "en": "She only stations her forces at key points and leaves the rest to govern themselves."
     },
     {
       "id": "ev0003.txt:0x0031b",
@@ -1120,7 +1120,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　だから、“魔王の森”とはいえ場所によっては敵\n　対する魔物も存在する。",
-      "en": ""
+      "en": "That's why, even inside the Demon Lord's Forest, plenty of monsters will still attack on sight."
     },
     {
       "id": "ev0003.txt:0x00368",
@@ -1130,7 +1130,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　……ややこしいな。",
-      "en": ""
+      "en": "...What a headache."
     },
     {
       "id": "ev0003.txt:0x00380",
@@ -1140,7 +1140,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　侵入者だけを敵視すれば良いわけじゃないのか。",
-      "en": ""
+      "en": "So intruders aren't the only ones I have to treat as enemies, huh."
     },
     {
       "id": "ev0004.txt:0x00034",
@@ -1150,7 +1150,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさん。\n　魔王様の配下の組織図って、どうなっているのか\n　な？」",
-      "en": ""
+      "en": "\"Hey Rakia, how's the org chart for Lady Demon Lord's forces actually laid out?\""
     },
     {
       "id": "ev0004.txt:0x000ca",
@@ -1160,7 +1160,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「え？\n　あ、はい」",
-      "en": ""
+      "en": "\"Huh? Oh, certainly.\""
     },
     {
       "id": "ev0004.txt:0x000fd",
@@ -1170,7 +1170,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「ちょっと待ってくださいね。\n　そんな事を聞く人って居ませんでしたから、用意\n　が……はい、出来ました」",
-      "en": ""
+      "en": "\"One moment, please. Nobody's ever asked that before, so I wasn't ready... There, all set.\""
     },
     {
       "id": "ev0004.txt:0x0017a",
@@ -1180,7 +1180,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんは、黒板を持ってきた。",
-      "en": ""
+      "en": "Rakia wheeled out a chalkboard."
     },
     {
       "id": "ev0004.txt:0x001da",
@@ -1190,7 +1190,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「まず、魔王様が頂点です」",
-      "en": ""
+      "en": "\"First, Lady Demon Lord sits at the very top.\""
     },
     {
       "id": "ev0004.txt:0x00232",
@@ -1200,7 +1200,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「その下に幹部が並びます」",
-      "en": ""
+      "en": "\"Directly beneath her are the Executives.\""
     },
     {
       "id": "ev0004.txt:0x00250",
@@ -1210,7 +1210,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんは、魔王様と書いた文字の下に幹部と\n　書いた。",
-      "en": ""
+      "en": "Rakia wrote 'Executives' right under 'Lady Demon Lord.'"
     },
     {
       "id": "ev0004.txt:0x0029c",
@@ -1220,7 +1220,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「幹部？」",
-      "en": ""
+      "en": "\"Executives?\""
     },
     {
       "id": "ev0004.txt:0x002c4",
@@ -1230,7 +1230,7 @@
       "line_count": 4,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　大勢の魔物を従え、各地……“魔王の森”の要所\n　ですね。\n　それを支配している部下です」",
-      "en": ""
+      "en": "\"Yes. Subordinates who command armies of monsters and rule key strongholds across the Demon Lord's Forest.\""
     },
     {
       "id": "ev0004.txt:0x00349",
@@ -1240,7 +1240,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「人間で言うなら、将軍と呼ばれるポジションでしょ\n　うか」",
-      "en": ""
+      "en": "\"In human terms, I suppose you'd call them generals.\""
     },
     {
       "id": "ev0004.txt:0x003c2",
@@ -1250,7 +1250,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ですので、この下に大勢の魔物がつきます」",
-      "en": ""
+      "en": "\"Naturally, vast numbers of monsters serve beneath them.\""
     },
     {
       "id": "ev0004.txt:0x0040a",
@@ -1260,7 +1260,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「この大勢の魔物の中でも、色々と階級や分類があ\n　りますが、大きく分けてこんな感じになります」",
-      "en": ""
+      "en": "\"There are all sorts of ranks and divisions within those ranks, too, but that's the broad picture.\""
     },
     {
       "id": "ev0004.txt:0x0047a",
@@ -1270,7 +1270,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へー」",
-      "en": ""
+      "en": "\"Huh.\""
     },
     {
       "id": "ev0004.txt:0x004c0",
@@ -1280,7 +1280,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「そして、忘れてはいけないのが、魔王様直参の配\n　下です」",
-      "en": ""
+      "en": "\"And we mustn't forget Lady Demon Lord's direct retainers.\""
     },
     {
       "id": "ev0004.txt:0x004ff",
@@ -1290,7 +1290,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんは、魔王様の斜め下に線を延ばす。",
-      "en": ""
+      "en": "Rakia drew a diagonal branch down from Lady Demon Lord."
     },
     {
       "id": "ev0004.txt:0x00569",
@@ -1300,7 +1300,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「これは、魔王様の直接的な部下ですね。\n　ダークス様やメリル様もここに所属しています」",
-      "en": ""
+      "en": "\"These report straight to Lady Demon Lord herself. Both you and Lady Merril belong right here.\""
     },
     {
       "id": "ev0004.txt:0x005d1",
@@ -1310,7 +1310,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なるほど」",
-      "en": ""
+      "en": "\"Got it.\""
     },
     {
       "id": "ev0004.txt:0x005fb",
@@ -1320,7 +1320,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「立場的には、幹部の下、幹部の部下の上のポジショ\n　ンになりますが……」",
-      "en": ""
+      "en": "\"In terms of standing, that puts you below the Executives, yet above the Executives' subordinates...\""
     },
     {
       "id": "ev0004.txt:0x00662",
@@ -1330,7 +1330,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「幹部の部下への命令などはできませんので、ご注\n　意ください」",
-      "en": ""
+      "en": "\"However, you don't have authority to boss around an Executive's underlings, so watch out.\""
     },
     {
       "id": "ev0004.txt:0x006b2",
@@ -1340,7 +1340,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へー」",
-      "en": ""
+      "en": "\"Huh.\""
     },
     {
       "id": "ev0004.txt:0x006f8",
@@ -1350,7 +1350,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「後は……配下外魔物が居ます」",
-      "en": ""
+      "en": "\"Lastly, there are unaffiliated monsters.\""
     },
     {
       "id": "ev0004.txt:0x00727",
@@ -1360,7 +1360,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「配下外？」",
-      "en": ""
+      "en": "\"Unaffiliated?\""
     },
     {
       "id": "ev0004.txt:0x00751",
@@ -1370,7 +1370,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「なんでもかんでも配下にしているワケではありま\n　せんので」",
-      "en": ""
+      "en": "\"We don't just recruit every monster under the sun, after all.\""
     },
     {
       "id": "ev0004.txt:0x007ac",
@@ -1380,7 +1380,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「魔王様やその幹部の配下ではない者達は、全てこ\n　こに所属します」",
-      "en": ""
+      "en": "\"Anyone not serving Lady Demon Lord or her Executives falls into this bucket.\""
     },
     {
       "id": "ev0004.txt:0x0080d",
@@ -1390,7 +1390,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ダークス様が雇っている魔物達も、ここの所属に\n　なりますね」",
-      "en": ""
+      "en": "\"The monsters you hire for your own squad belong here as well.\""
     },
     {
       "id": "ev0004.txt:0x0085d",
@@ -1400,7 +1400,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そうなのか」",
-      "en": ""
+      "en": "\"Is that right?\""
     },
     {
       "id": "ev0004.txt:0x00889",
@@ -1410,7 +1410,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　お金で契約し、部下になり、運良くその雇い主が\n　偉くなれば直参の配下になる希望がでますので」",
-      "en": ""
+      "en": "\"Yes. They sign on for coin, hoping that if their employer climbs the ladder, they might become direct retainers too.\""
     },
     {
       "id": "ev0004.txt:0x00904",
@@ -1420,7 +1420,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あー……なるほど」",
-      "en": ""
+      "en": "\"Ahh... I see.\""
     },
     {
       "id": "ev0004.txt:0x00929",
@@ -1430,7 +1430,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「て事は、魔王様の配下になりたがる魔物って多い\n　のか」",
-      "en": ""
+      "en": "\"So plenty of monsters are itching to serve under Lady Demon Lord, huh?\""
     },
     {
       "id": "ev0004.txt:0x00980",
@@ -1440,7 +1440,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「そうですね」",
-      "en": ""
+      "en": "\"Quite so.\""
     },
     {
       "id": "ev0004.txt:0x009b2",
@@ -1450,7 +1450,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　そうか……",
-      "en": ""
+      "en": "I see..."
     },
     {
       "id": "ev0004.txt:0x009c2",
@@ -1460,7 +1460,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　そう考えると、配下にスカウトされた俺って、そ\n　れなりに幸運なポジションなのだろうか？",
-      "en": ""
+      "en": "Put it that way, getting scouted straight into her ranks makes me pretty damn lucky, doesn't it?"
     },
     {
       "id": "ev0004.txt:0x00a67",
@@ -1470,7 +1470,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「幸運ですよ」",
-      "en": ""
+      "en": "\"Very lucky indeed.\""
     },
     {
       "id": "ev0004.txt:0x00a86",
@@ -1480,7 +1480,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……」",
-      "en": ""
+      "en": "\"...\""
     },
     {
       "id": "ev0004.txt:0x00aac",
@@ -1490,7 +1490,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「心が読めるワケではありません。\n　経験からの推測です」",
-      "en": ""
+      "en": "\"I can't read minds, you know. Just an educated guess from experience.\""
     },
     {
       "id": "ev0004.txt:0x00af6",
@@ -1500,7 +1500,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あ、あはは」",
-      "en": ""
+      "en": "\"H-Haha.\""
     },
     {
       "id": "ev0004.txt:0x00b22",
@@ -1510,7 +1510,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ともかく、偉くなりたいダークス様が目指すのは\n　この幹部です」",
-      "en": ""
+      "en": "\"In any case, if you want to climb to the top, Lord Darkus, Executive is your goal.\""
     },
     {
       "id": "ev0004.txt:0x00b81",
@@ -1520,7 +1520,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「その為には、この直参配下の中での地位を高める\n　事が大事です」",
-      "en": ""
+      "en": "\"To get there, you'll need to raise your rank among the direct retainers first.\""
     },
     {
       "id": "ev0004.txt:0x00be0",
@@ -1530,7 +1530,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「道は険しいですが、頑張ってくださいね」",
-      "en": ""
+      "en": "\"It's a steep road ahead, so give it your best.\""
     },
     {
       "id": "ev0004.txt:0x00c19",
@@ -1540,7 +1540,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「え？\n　あ、そ、そうだな」",
-      "en": ""
+      "en": "\"Huh? Oh, r-right.\""
     },
     {
       "id": "ev0004.txt:0x00c82",
@@ -1550,7 +1550,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「そして、偉くなったとしても、ダークス様はギュ\n　ンギュスカー商会と末永くお付き合いしてくれる\n　と信じております」",
-      "en": ""
+      "en": "\"And even after you make it big, I trust you'll remain a lifelong patron of Gyungyuscar Trading Co.\""
     },
     {
       "id": "ev0004.txt:0x00d09",
@@ -1560,7 +1560,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あはは」",
-      "en": ""
+      "en": "\"Haha.\""
     },
     {
       "id": "ev0005.txt:0x0006e",
@@ -1570,7 +1570,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ダークス様。\n　こちら、恋人さんにどうぞ」",
-      "en": ""
+      "en": "\"Lord Darkus. Please, take this for your sweetheart.\""
     },
     {
       "id": "ev0005.txt:0x000ae",
@@ -1580,7 +1580,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんが、俺にお菓子の入ったカゴを渡して\n　くれた。",
-      "en": ""
+      "en": "Rakia handed me a basket packed with sweets."
     },
     {
       "id": "ev0005.txt:0x000ed",
@@ -1590,7 +1590,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　美味そうだ。",
-      "en": ""
+      "en": "Looks delicious."
     },
     {
       "id": "ev0005.txt:0x000ff",
@@ -1600,7 +1600,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　美味そうだが……",
-      "en": ""
+      "en": "Looks delicious, sure, except..."
     },
     {
       "id": "ev0005.txt:0x00122",
@@ -1610,7 +1610,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「恋人さん？」",
-      "en": ""
+      "en": "\"My sweetheart?\""
     },
     {
       "id": "ev0005.txt:0x0017c",
@@ -1620,7 +1620,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ダークス様が一緒に住まわれている方です」",
-      "en": ""
+      "en": "\"The lovely lady you're living with, of course.\""
     },
     {
       "id": "ev0005.txt:0x001b7",
@@ -1630,7 +1630,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ああ、シアか」",
-      "en": ""
+      "en": "\"Oh, Shia.\""
     },
     {
       "id": "ev0005.txt:0x001da",
@@ -1640,7 +1640,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　アレを恋人呼ばわりすると、睨まれそうだが……",
-      "en": ""
+      "en": "Calling her my 'sweetheart' would probably earn me a death glare..."
     },
     {
       "id": "ev0005.txt:0x0020c",
@@ -1650,7 +1650,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　まあ、別に誤解を解く必要は無いか。",
-      "en": ""
+      "en": "Eh, no real reason to clear up the misunderstanding."
     },
     {
       "id": "ev0005.txt:0x00241",
@@ -1660,7 +1660,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「悪いな。\n　……あれ？\n　でも、よく知っていたな」",
-      "en": ""
+      "en": "\"Appreciate it. ...Wait, how'd you even know about her?\""
     },
     {
       "id": "ev0005.txt:0x002c3",
@@ -1670,7 +1670,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「商売人は、情報が命ですから」",
-      "en": ""
+      "en": "\"Information is a merchant's lifeblood.\""
     },
     {
       "id": "ev0005.txt:0x002ff",
@@ -1680,7 +1680,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「でも、会った事はありませんから、今度、紹介し\n　てくださいね」",
-      "en": ""
+      "en": "\"I haven't actually met her yet, though, so do introduce us sometime.\""
     },
     {
       "id": "ev0005.txt:0x00351",
@@ -1690,7 +1690,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「わかった」",
-      "en": ""
+      "en": "\"Sure thing.\""
     },
     {
       "id": "ev0006.txt:0x0006e",
@@ -1700,7 +1700,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「調子はどう？」",
-      "en": ""
+      "en": "\"How's it going?\""
     },
     {
       "id": "ev0006.txt:0x0008f",
@@ -1710,7 +1710,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「適当にやってるよ」",
-      "en": ""
+      "en": "\"Getting by well enough.\""
     },
     {
       "id": "ev0006.txt:0x000c1",
@@ -1720,7 +1720,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「適当じゃなくて、必死にやりなさいよ。\n　どこも人手が足りないんだから」",
-      "en": ""
+      "en": "\"Don't just 'get by,' bust your ass! Every floor is short-handed right now!\""
     },
     {
       "id": "ev0006.txt:0x0011b",
@@ -1730,7 +1730,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そう言われてもな……」",
-      "en": ""
+      "en": "\"Yeah, yeah, easy for you to say...\""
     },
     {
       "id": "ev0006.txt:0x001b9",
@@ -1740,7 +1740,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ダークス様は、頑張ってますよ」",
-      "en": ""
+      "en": "\"Lord Darkus is working quite hard, you know.\""
     },
     {
       "id": "ev0006.txt:0x001f7",
@@ -1750,7 +1750,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「ラキアさん。\n　あまり甘やかさないでください。\n　確実に調子に乗りますよ」",
-      "en": ""
+      "en": "\"Miss Rakia, please don't coddle him. It'll go straight to his head.\""
     },
     {
       "id": "ev0006.txt:0x00263",
@@ -1760,7 +1760,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「ふふ。\n　でも、無理して倒れられても困るでしょ。\n　出来る事をコツコツとね」",
-      "en": ""
+      "en": "\"Hehe. We can't have him collapsing from overwork either. Steady progress is best.\""
     },
     {
       "id": "ev0006.txt:0x002d1",
@@ -1770,7 +1770,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「そうですけど」",
-      "en": ""
+      "en": "\"Well, I suppose...\""
     },
     {
       "id": "ev0006.txt:0x002f2",
@@ -1780,7 +1780,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「まあまあ。\n　適当にやってるけど、サボってるワケじゃないか\n　ら怒るな」",
-      "en": ""
+      "en": "\"Easy there. I might sound casual, but I'm not slacking off, so simmer down.\""
     },
     {
       "id": "ev0006.txt:0x0035c",
@@ -1790,7 +1790,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「……そうなのですか？」",
-      "en": ""
+      "en": "\"...Is that true?\""
     },
     {
       "id": "ev0006.txt:0x00387",
@@ -1800,7 +1800,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　メリルは俺にではなく、ラキアさんに聞きやがっ\n　た。",
-      "en": ""
+      "en": "Merril didn't even ask me--she turned straight to Rakia."
     },
     {
       "id": "ev0006.txt:0x0040a",
@@ -1810,7 +1810,7 @@
       "line_count": 4,
       "speaker_jp": "ラキア",
       "jp": "「ふふ。\n　そうですね……\n　仕事はほどほどですけど、友人をたくさん作って\n　いるみたいですね」",
-      "en": ""
+      "en": "\"Hehe. Let's see... His work pace is moderate, yes, but he's been making tons of friends.\""
     },
     {
       "id": "ev0006.txt:0x004f3",
@@ -1820,7 +1820,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「友人？\n　遊んでるの？」",
-      "en": ""
+      "en": "\"Friends? You've been out playing around?!\""
     },
     {
       "id": "ev0006.txt:0x0051f",
@@ -1830,7 +1830,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「違うって。\n　ここだと俺は新参者になるんだから、必要に迫ら\n　れてだ」",
-      "en": ""
+      "en": "\"No, listen. I'm the total new guy here, so I'm doing it out of necessity.\""
     },
     {
       "id": "ev0006.txt:0x0057c",
@@ -1840,7 +1840,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　まるっきりゼロからやっていかなければならない\n　のだ。",
-      "en": ""
+      "en": "I have to build everything up from absolute scratch."
     },
     {
       "id": "ev0006.txt:0x005b9",
@@ -1850,7 +1850,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　いざと言う時に頼りに出来る者は多く欲しい。",
-      "en": ""
+      "en": "When things go sideways, you want as many people in your corner as you can get."
     },
     {
       "id": "ev0006.txt:0x00631",
@@ -1860,7 +1860,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「私やラキアさんが居るでしょ」",
-      "en": ""
+      "en": "\"You already have me and Miss Rakia, don't you?\""
     },
     {
       "id": "ev0006.txt:0x00660",
@@ -1870,7 +1870,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「お前やラキアさんに、生活関係の細々した事を聞\n　いても良いのか？\n　二人共、それなりに忙しいんだろ？」",
-      "en": ""
+      "en": "\"You really want me bugging you two over every tiny daily-life detail? You're both busy enough.\""
     },
     {
       "id": "ev0006.txt:0x006e8",
@@ -1880,7 +1880,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "ev0006.txt:0x00701",
@@ -1890,7 +1890,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「俺は職場の新参者なだけじゃなくて、生活コミュ\n　ニティでも新参者になるからな。\n　微妙に常識とか違うから、修正しているんだ」",
-      "en": ""
+      "en": "\"I'm not just new on the job--I'm new to the whole neighborhood. Common sense works differently here, so I'm adjusting.\""
     },
     {
       "id": "ev0006.txt:0x0079f",
@@ -1900,7 +1900,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「へー……雑そうに見えて、色々と考えているのね」",
-      "en": ""
+      "en": "\"Huh... For someone who looks so sloppy, you actually think things through.\""
     },
     {
       "id": "ev0006.txt:0x007e0",
@@ -1910,7 +1910,7 @@
       "line_count": 4,
       "speaker_jp": "ダークス",
       "jp": "「これぐらいできないと世の中、渡っていけないだ\n　ろ。\n　ともかく、仕事も大事だが、生きていくには生活\n　コミュニティへの溶け込みも欠かせない」",
-      "en": ""
+      "en": "\"You won't survive in this world without at least that much. Work matters, sure, but fitting into the community matters just as much.\""
     },
     {
       "id": "ev0006.txt:0x008f9",
@@ -1920,7 +1920,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「それで、仕事は適当に……と言う事です」",
-      "en": ""
+      "en": "\"And that is why his work pace has been 'moderate.'\""
     },
     {
       "id": "ev0006.txt:0x0096d",
@@ -1930,7 +1930,7 @@
       "line_count": 4,
       "speaker_jp": "メリル",
       "jp": "「なるほど。\n　わかりました。\n　とりあえず、サボっているわけではないという事\n　ですね」",
-      "en": ""
+      "en": "\"I see. Fair enough. At least you aren't just goofing off, then.\""
     },
     {
       "id": "ev0006.txt:0x009e8",
@@ -1940,7 +1940,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「はい」",
-      "en": ""
+      "en": "\"Indeed.\""
     },
     {
       "id": "ev0006.txt:0x00a10",
@@ -1950,7 +1950,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ま、いつまでも下っ端でいるつもりは無いから、\n　時期を見て励むよ」",
-      "en": ""
+      "en": "\"Hey, I don't plan on staying a grunt forever. Once I'm settled in, I'll kick it into high gear.\""
     },
     {
       "id": "ev0006.txt:0x00aa1",
@@ -1960,7 +1960,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「はいはい。\n　わかったわ」",
-      "en": ""
+      "en": "\"Yeah, yeah. Whatever you say.\""
     },
     {
       "id": "ev0006.txt:0x00acf",
@@ -1970,7 +1970,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……俺に対する扱いがぞんざいだな」",
-      "en": ""
+      "en": "\"...You really treat me like dirt, don't you?\""
     },
     {
       "id": "ev0006.txt:0x00b11",
@@ -1980,7 +1980,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「丁寧にする理由が無いからね」",
-      "en": ""
+      "en": "\"You haven't given me a reason to be polite.\""
     },
     {
       "id": "ev0006.txt:0x00b40",
@@ -1990,7 +1990,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……さっさと追い抜いてやる」",
-      "en": ""
+      "en": "\"...I'm gonna blow right past your rank.\""
     },
     {
       "id": "ev0006.txt:0x00b7c",
@@ -2000,7 +2000,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「やれるもんならやってみなさい」",
-      "en": ""
+      "en": "\"Try it if you think you can.\""
     },
     {
       "id": "ev0006.txt:0x00baf",
@@ -2010,7 +2010,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルはそう言って、席を離れた。",
-      "en": ""
+      "en": "With that parting shot, Merril got up and left."
     },
     {
       "id": "ev0006.txt:0x00be2",
@@ -2020,7 +2020,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「ちなみにですが……\n　最初にラキアさんを紹介されたのには感謝してい\n　るんですよ」",
-      "en": ""
+      "en": "\"For the record, though... I really am grateful she introduced me to you first, Rakia.\""
     },
     {
       "id": "ev0006.txt:0x00c84",
@@ -2030,7 +2030,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「あら」",
-      "en": ""
+      "en": "\"Oh my.\""
     },
     {
       "id": "ev0006.txt:0x00c90",
@@ -2040,7 +2040,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　地域のボスや、コミュニティの頂点に顔が利くの\n　は非常にありがたい。",
-      "en": ""
+      "en": "Being on good terms with the local boss at the top of the community is worth its weight in gold."
     },
     {
       "id": "ev0006.txt:0x00cf5",
@@ -2050,7 +2050,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ふふ。\n　では、私の方からも一言」",
-      "en": ""
+      "en": "\"Hehe. Then allow me to offer one piece of advice in return.\""
     },
     {
       "id": "ev0006.txt:0x00d2b",
@@ -2060,7 +2060,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ん？」",
-      "en": ""
+      "en": "\"Hm?\""
     },
     {
       "id": "ev0006.txt:0x00d51",
@@ -2070,7 +2070,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「恋人さんとイチャイチャするのは良いですけど、\n　部屋以外の場所では考えてください。\n　ご近所さんから相談されてますよ」",
-      "en": ""
+      "en": "\"Getting frisky with your sweetheart is fine, but please keep it inside your room. The neighbors have been coming to me about it.\""
     },
     {
       "id": "ev0006.txt:0x00ddc",
@@ -2080,7 +2080,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ははは」",
-      "en": ""
+      "en": "\"Hahaha.\""
     },
     {
       "id": "ev0006.txt:0x00dea",
@@ -2090,7 +2090,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　心当たりがある。",
-      "en": ""
+      "en": "Yeah, I definitely know what she's talking about."
     },
     {
       "id": "ev0006.txt:0x00e0d",
@@ -2100,7 +2100,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「気をつける」",
-      "en": ""
+      "en": "\"I'll be careful.\""
     },
     {
       "id": "ev0006.txt:0x00e39",
@@ -2110,7 +2110,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「その手の施設が必要でしたら格安で貸し出します\n　ので、おっしゃってくださいね。\n　色々とできますよ」",
-      "en": ""
+      "en": "\"If you ever need a private venue for that sort of thing, I rent them out cheap. You can get quite creative in them.\""
     },
     {
       "id": "ev0006.txt:0x00eb2",
@@ -2120,7 +2120,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ははは。\n　パンフレット、あるだけ貰おう」",
-      "en": ""
+      "en": "\"Hahaha. Give me every brochure you've got.\""
     },
     {
       "id": "ev0007.txt:0x0004e",
@@ -2130,7 +2130,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「メリルか。\n　どうしたんだ？」",
-      "en": ""
+      "en": "\"Oh, Merril. What's up?\""
     },
     {
       "id": "ev0007.txt:0x0008d",
@@ -2140,7 +2140,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「階級に関して、教えに来たのよ」",
-      "en": ""
+      "en": "\"I came to teach you how our ranks work.\""
     },
     {
       "id": "ev0007.txt:0x000be",
@@ -2150,7 +2150,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「階級？」",
-      "en": ""
+      "en": "\"Ranks?\""
     },
     {
       "id": "ev0007.txt:0x000e6",
@@ -2160,7 +2160,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「人間の世界にもあるでしょう。\n　そんな不思議な顔をしないでよ」",
-      "en": ""
+      "en": "\"Humans have military ranks too, don't they? Quit giving me that blank look.\""
     },
     {
       "id": "ev0007.txt:0x00138",
@@ -2170,7 +2170,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「いやいや……\n　階級ぐらいは知ってるけどな。\n　俺は魔王様の命令を聞けば良いんじゃないのか？」",
-      "en": ""
+      "en": "\"No, no, I know what ranks are. Don't I just have to follow Lady Demon Lord's orders, though?\""
     },
     {
       "id": "ev0007.txt:0x001b8",
@@ -2180,7 +2180,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「確かに、私や貴方は魔王様直参の配下だから、魔\n　王様の命令だけを聞けば良いんだけどね。\n　世の中はそれだけじゃいかないでしょ」",
-      "en": ""
+      "en": "\"Sure, as direct retainers we only answer to Lady Demon Lord, but the real world isn't that simple.\""
     },
     {
       "id": "ev0007.txt:0x0024b",
@@ -2190,7 +2190,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「面倒だなぁ」",
-      "en": ""
+      "en": "\"Sounds like a pain.\""
     },
     {
       "id": "ev0007.txt:0x00277",
@@ -2200,7 +2200,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「私もよ。\n　ほら、聞きなさい」",
-      "en": ""
+      "en": "\"Tell me about it. Now shut up and listen.\""
     },
     {
       "id": "ev0007.txt:0x002a9",
@@ -2210,7 +2210,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へいへい」",
-      "en": ""
+      "en": "\"Yes, ma'am.\""
     },
     {
       "id": "ev0007.txt:0x002d3",
@@ -2220,7 +2220,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「ごほん。\n　まず、最初に注意」",
-      "en": ""
+      "en": "\"Ahem. First, one big caveat.\""
     },
     {
       "id": "ev0007.txt:0x00312",
@@ -2230,7 +2230,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「階級と言っても、色々な人が勝手に作ったりして\n　いるので、他の場所でも通用するとは思わないよ\n　うに」",
-      "en": ""
+      "en": "\"All sorts of demons make up their own rank titles, so don't assume ours carry weight anywhere else.\""
     },
     {
       "id": "ev0007.txt:0x0038d",
@@ -2240,7 +2240,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「え？\n　そうなのか？」",
-      "en": ""
+      "en": "\"Wait, seriously?\""
     },
     {
       "id": "ev0007.txt:0x003c4",
@@ -2250,7 +2250,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「魔界では、部下が一人も居ない最高司令官が数千\n　を越えて存在するわ」",
-      "en": ""
+      "en": "\"In the Demon Realm, there are thousands of 'Supreme Commanders' with zero subordinates.\""
     },
     {
       "id": "ev0007.txt:0x0041c",
@@ -2260,7 +2260,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……」",
-      "en": ""
+      "en": "\"...\""
     },
     {
       "id": "ev0007.txt:0x00428",
@@ -2270,7 +2270,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　箔を欲しがるのは、人も魔族も同じか。",
-      "en": ""
+      "en": "Humans or demons, everybody loves a fancy title, huh."
     },
     {
       "id": "ev0007.txt:0x0046c",
@@ -2280,7 +2280,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「魔界全てで通用するのは、大魔王様が与えてくれ\n　る階級だけど……こっちの話をすると長くなるか\n　ら割愛するわ」",
-      "en": ""
+      "en": "\"The only ranks recognized across the whole Demon Realm are granted by the Great Demon Lord, though that's a whole other lecture.\""
     },
     {
       "id": "ev0007.txt:0x004fc",
@@ -2290,7 +2290,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「とりあえず。\n　これから説明するのはこのフォーゼロッテ宮で通\n　用する階級の話ね」",
-      "en": ""
+      "en": "\"Anyway, what I'm explaining today is the rank system used right here in Fourzelotte Palace.\""
     },
     {
       "id": "ev0007.txt:0x00563",
@@ -2300,7 +2300,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「了解」",
-      "en": ""
+      "en": "\"Got it.\""
     },
     {
       "id": "ev0007.txt:0x005b7",
@@ -2310,7 +2310,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「ここでは、魔王様を頂点として、ピラミッド状の\n　構成がなされているわ」",
-      "en": ""
+      "en": "\"Here, everything is structured as a pyramid with Lady Demon Lord at the peak.\""
     },
     {
       "id": "ev0007.txt:0x00604",
@@ -2320,7 +2320,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　まあ、大体はそうだな。",
-      "en": ""
+      "en": "Yeah, that's usually how it goes."
     },
     {
       "id": "ev0007.txt:0x0063a",
@@ -2330,7 +2330,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「上から……王、迷宮総長、迷宮長、迷宮長補佐、\n　階層長、階層長補佐、小隊長、兵になるわ」",
-      "en": ""
+      "en": "\"From top to bottom: King, Grand Dungeon Master, Dungeon Master, Deputy Dungeon Master, Floor Chief, Deputy Floor Chief, Squad Leader, Soldier.\""
     },
     {
       "id": "ev0007.txt:0x006d3",
@@ -2340,7 +2340,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「階層長は大隊長、階層長補佐は中隊長と呼ばれる\n　事もあるわ」",
-      "en": ""
+      "en": "\"Floor Chief is sometimes called Battalion Commander, and Deputy Floor Chief is Company Commander.\""
     },
     {
       "id": "ev0007.txt:0x00723",
@@ -2350,7 +2350,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「なるほど。\n　しかし……階級と言うより、役職な気がするが？」",
-      "en": ""
+      "en": "\"I see. Still... those sound more like job titles than ranks, don't they?\""
     },
     {
       "id": "ev0007.txt:0x00780",
@@ -2360,7 +2360,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「そうなんだけどね。\n　ほとんどがその役職に当てられているから、間違\n　いじゃないわよ」",
-      "en": ""
+      "en": "\"True, but almost everyone actually holds the post matching their rank, so it works out the same.\""
     },
     {
       "id": "ev0007.txt:0x007eb",
@@ -2370,7 +2370,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へー」",
-      "en": ""
+      "en": "\"Huh.\""
     },
     {
       "id": "ev0007.txt:0x00811",
@@ -2380,7 +2380,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「でも、私や貴方は、魔王様直参だから、中隊長、\n　小隊長になっても、実際に中隊や小隊を率いるわ\n　けじゃないから注意ね」",
-      "en": ""
+      "en": "\"Since we're direct retainers, though, reaching Company Commander or Squad Leader doesn't mean you actually lead one. Remember that.\""
     },
     {
       "id": "ev0007.txt:0x0089c",
@@ -2390,7 +2390,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そうなのか？」",
-      "en": ""
+      "en": "\"Oh, really?\""
     },
     {
       "id": "ev0007.txt:0x008ea",
@@ -2400,7 +2400,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「ええ。\n　ちなみに、私は階層長補佐。\n　貴方は、兵よ」",
-      "en": ""
+      "en": "\"Yep. For the record, I'm a Deputy Floor Chief. And you're a Soldier.\""
     },
     {
       "id": "ev0007.txt:0x00935",
@@ -2410,7 +2410,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「うーむ」",
-      "en": ""
+      "en": "\"Hmm...\""
     },
     {
       "id": "ev0007.txt:0x0095d",
@@ -2420,7 +2420,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「なに？」",
-      "en": ""
+      "en": "\"What?\""
     },
     {
       "id": "ev0007.txt:0x00978",
@@ -2430,7 +2430,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「いまいち、お前が凄いのか凄くないのかわからな\n　い」",
-      "en": ""
+      "en": "\"Hard to tell whether that makes you a big deal or not.\""
     },
     {
       "id": "ev0007.txt:0x009ed",
@@ -2440,7 +2440,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「私と貴方の間にある小隊長だけど、ここを詳しく\n　言うと、優小隊長、上小隊長、小隊長、の三つに\n　分けられるわ」",
-      "en": ""
+      "en": "\"Squad Leader sits between us, and it splits into three tiers: Elite, Senior, and regular Squad Leader.\""
     },
     {
       "id": "ev0007.txt:0x00a7d",
@@ -2450,7 +2450,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「あと、貴方の居る兵も三つ。\n　優兵、上兵、兵ね」",
-      "en": ""
+      "en": "\"Your Soldier rank has three tiers too: Elite Soldier, Senior Soldier, and Soldier.\""
     },
     {
       "id": "ev0007.txt:0x00ace",
@@ -2460,7 +2460,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「貴方は一番下の兵」",
-      "en": ""
+      "en": "\"You're at the dead bottom: plain Soldier.\""
     },
     {
       "id": "ev0007.txt:0x00b00",
@@ -2470,7 +2470,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「だから、貴方が私に並びたかったら、六つ階級を\n　上げる必要があるの」",
-      "en": ""
+      "en": "\"So just to catch up to me, you have to climb six whole ranks.\""
     },
     {
       "id": "ev0007.txt:0x00b58",
@@ -2480,7 +2480,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「おおっ、そう聞くとなんだか凄くみえるな」",
-      "en": ""
+      "en": "\"Whoa, put it that way and you actually sound impressive.\""
     },
     {
       "id": "ev0007.txt:0x00ba0",
@@ -2490,7 +2490,7 @@
       "line_count": 4,
       "speaker_jp": "メリル",
       "jp": "「みえるんじゃなくて、実際に凄いのよ。\n　本当なら、貴方の世話なんかもっと下の連中がす\n　る事なのに、私が指名されたから仕方なくやって\n　いるのよ！」",
-      "en": ""
+      "en": "\"I don't just SOUND impressive, I AM! Normally some low-ranker would babysit you, I'm only stuck doing it because I was picked!\""
     },
     {
       "id": "ev0007.txt:0x00c4a",
@@ -2500,7 +2500,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ははは。\n　文句は魔王様に言ってくれ」",
-      "en": ""
+      "en": "\"Hahaha. Take it up with Lady Demon Lord.\""
     },
     {
       "id": "ev0007.txt:0x00c91",
@@ -2510,7 +2510,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ううう……」",
-      "en": ""
+      "en": "\"Grrr...\""
     },
     {
       "id": "ev0007.txt:0x00ceb",
@@ -2520,7 +2520,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「とりあえず、覚えたわね」",
-      "en": ""
+      "en": "\"Anyway, you got all that memorized?\""
     },
     {
       "id": "ev0007.txt:0x00d16",
@@ -2530,7 +2530,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「な、なんとか……」",
-      "en": ""
+      "en": "\"M-More or less...\""
     },
     {
       "id": "ev0007.txt:0x00d48",
@@ -2540,7 +2540,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「ちなみに、前にラキアさんが説明したと思うけど、\n　幹部って呼ばれる方達は、迷宮長補佐以上の階級\n　を持つ方達の事だからね」",
-      "en": ""
+      "en": "\"Oh, and remember the Executives Miss Rakia mentioned? That means anyone ranked Deputy Dungeon Master or higher.\""
     },
     {
       "id": "ev0007.txt:0x00dd7",
@@ -2550,7 +2550,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「迷宮長補佐以上。\n　じゃあ、お前は……」",
-      "en": ""
+      "en": "\"Deputy Dungeon Master and up. So you're...\""
     },
     {
       "id": "ev0007.txt:0x00e20",
@@ -2560,7 +2560,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「幹部だったら、貴方の相手なんかしてないわよ」",
-      "en": ""
+      "en": "\"If I were an Executive, I sure wouldn't be stuck dealing with you.\""
     },
     {
       "id": "ev0007.txt:0x00e5f",
@@ -2570,7 +2570,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あはは」",
-      "en": ""
+      "en": "\"Haha.\""
     },
     {
       "id": "ev0007.txt:0x00e87",
@@ -2580,7 +2580,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「わからなかったら、また説明するけど……\n　できるだけちゃんと覚えなさい」",
-      "en": ""
+      "en": "\"Ask if you forget, I'll explain again... Just try to actually remember it.\""
     },
     {
       "id": "ev0007.txt:0x00ee3",
@@ -2590,7 +2590,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「わかった」",
-      "en": ""
+      "en": "\"Will do.\""
     },
     {
       "id": "ev0008.txt:0x00061",
@@ -2600,7 +2600,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「メリル」",
-      "en": ""
+      "en": "\"Hey, Merril.\""
     },
     {
       "id": "ev0008.txt:0x00089",
@@ -2610,7 +2610,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「なに？」",
-      "en": ""
+      "en": "\"What?\""
     },
     {
       "id": "ev0008.txt:0x000a4",
@@ -2620,7 +2620,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「前に聞いた階級の話だけどな」",
-      "en": ""
+      "en": "\"About that rank ladder you explained earlier...\""
     },
     {
       "id": "ev0008.txt:0x000e0",
@@ -2630,7 +2630,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「何かあったの？」",
-      "en": ""
+      "en": "\"Something on your mind?\""
     },
     {
       "id": "ev0008.txt:0x00103",
@@ -2640,7 +2640,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「いや、一番上の王は、魔王様だろ？」",
-      "en": ""
+      "en": "\"Well, the King at the very top is Lady Demon Lord, right?\""
     },
     {
       "id": "ev0008.txt:0x00145",
@@ -2650,7 +2650,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「そうよ」",
-      "en": ""
+      "en": "\"Right.\""
     },
     {
       "id": "ev0008.txt:0x00160",
@@ -2660,7 +2660,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「その次の迷宮総長ってのは、魔王様の次に偉いん\n　じゃないのか？」",
-      "en": ""
+      "en": "\"So the Grand Dungeon Master right below her is the second-highest brass, yeah?\""
     },
     {
       "id": "ev0008.txt:0x001c1",
@@ -2670,7 +2670,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「当たり前でしょ」",
-      "en": ""
+      "en": "\"Obviously.\""
     },
     {
       "id": "ev0008.txt:0x001e4",
@@ -2680,7 +2680,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「俺、会った事が無いけど、どこに居るんだ？」",
-      "en": ""
+      "en": "\"I've never met whoever holds that seat. Where are they?\""
     },
     {
       "id": "ev0008.txt:0x0022e",
@@ -2690,7 +2690,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「迷宮総長は、今は空席なのよ」",
-      "en": ""
+      "en": "\"Grand Dungeon Master is vacant right now.\""
     },
     {
       "id": "ev0008.txt:0x0025d",
@@ -2700,7 +2700,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「空席？」",
-      "en": ""
+      "en": "\"Vacant?\""
     },
     {
       "id": "ev0008.txt:0x002b3",
@@ -2710,7 +2710,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「ええ。\n　前はクヴァル様が居たんだけど……」",
-      "en": ""
+      "en": "\"Yeah. Lord Kval used to hold the post, but...\""
     },
     {
       "id": "ev0008.txt:0x002f3",
@@ -2720,7 +2720,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「死んだのか？」",
-      "en": ""
+      "en": "\"Did he die?\""
     },
     {
       "id": "ev0008.txt:0x00321",
@@ -2730,7 +2730,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「出世したのよ」",
-      "en": ""
+      "en": "\"He got promoted.\""
     },
     {
       "id": "ev0008.txt:0x00342",
@@ -2740,7 +2740,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「出世？」",
-      "en": ""
+      "en": "\"Promoted?\""
     },
     {
       "id": "ev0008.txt:0x0035f",
@@ -2750,7 +2750,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　しかし、その上は王だが……？",
-      "en": ""
+      "en": "Wait, isn't King the only thing above that...?"
     },
     {
       "id": "ev0008.txt:0x003c9",
@@ -2760,7 +2760,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「クヴァル様は魔王の一人に列せられ、私達の魔王\n　様の元を離れたの」",
-      "en": ""
+      "en": "\"Lord Kval ascended to become a Demon Lord himself, so he left our Lady Demon Lord's service.\""
     },
     {
       "id": "ev0008.txt:0x0041f",
@@ -2770,7 +2770,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なるほど」",
-      "en": ""
+      "en": "\"Ahhh, gotcha.\""
     },
     {
       "id": "ev0008.txt:0x00449",
@@ -2780,7 +2780,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「で、本来なら迷宮長の誰かが迷宮総長になる筈な\n　んだけど、魔王様が特に指名しなかったので空席\n　のままなの」",
-      "en": ""
+      "en": "\"Normally one of the Dungeon Masters would step up, but Lady Demon Lord never named a successor, so it's still empty.\""
     },
     {
       "id": "ev0008.txt:0x004d7",
@@ -2790,7 +2790,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「迷宮総長の仕事は、迷宮長達が分担して担当して\n　いるわ」",
-      "en": ""
+      "en": "\"The Dungeon Masters split up the Grand Dungeon Master's duties among themselves.\""
     },
     {
       "id": "ev0008.txt:0x00523",
@@ -2800,7 +2800,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へー」",
-      "en": ""
+      "en": "\"Huh.\""
     },
     {
       "id": "ev0008.txt:0x00549",
@@ -2810,7 +2810,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「その迷宮長も、ここしばらくの人間の侵攻で、数\n　を減らしちゃって、残った迷宮長が四苦八苦して\n　いるのよ」",
-      "en": ""
+      "en": "\"And with all the human raids lately, we've lost several Dungeon Masters too. The ones left are stretched thin.\""
     },
     {
       "id": "ev0008.txt:0x005c8",
@@ -2820,7 +2820,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「大変だな」",
-      "en": ""
+      "en": "\"Rough gig.\""
     },
     {
       "id": "ev0008.txt:0x005f2",
@@ -2830,7 +2830,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「大変なのよ」",
-      "en": ""
+      "en": "\"Damn right it's rough.\""
     },
     {
       "id": "ev0008.txt:0x00611",
@@ -2840,7 +2840,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「俺を睨むな。\n　今は仲間だろ」",
-      "en": ""
+      "en": "\"Hey, quit glaring at me. I'm on your side now, remember?\""
     },
     {
       "id": "ev0008.txt:0x00650",
@@ -2850,7 +2850,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「うう……」",
-      "en": ""
+      "en": "\"Grr...\""
     },
     {
       "id": "ev0008.txt:0x0066d",
@@ -2860,7 +2860,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ははは」",
-      "en": ""
+      "en": "\"Hahaha.\""
     },
     {
       "id": "ev0008.txt:0x0068a",
@@ -2870,7 +2870,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　噛み付かれる前に退散した。",
-      "en": ""
+      "en": "I beat a hasty retreat before she could bite my head off."
     },
     {
       "id": "ev0009.txt:0x00034",
@@ -2880,7 +2880,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「メリルから階級の説明を受けたんだけど、ラキア\n　さんは階級を持ってないのか？」",
-      "en": ""
+      "en": "\"Merril just gave me the rundown on ranks. Don't you have one, Rakia?\""
     },
     {
       "id": "ev0009.txt:0x000d1",
@@ -2890,7 +2890,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ええ、私は一般扱いですから」",
-      "en": ""
+      "en": "\"No, I'm treated as a civilian here.\""
     },
     {
       "id": "ev0009.txt:0x0010d",
@@ -2900,7 +2900,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ですが、ギュンギュスカー商会から、階級は中佐。\n　役職は連隊長補佐と特別大隊長を頂いています」",
-      "en": ""
+      "en": "\"From Gyungyuscar Trading Co., though, I hold the rank of Lieutenant Colonel, plus Deputy Regimental and Special Battalion Commander.\""
     },
     {
       "id": "ev0009.txt:0x0017f",
@@ -2910,7 +2910,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「へー……\n　それって、ここでの階級だと……」",
-      "en": ""
+      "en": "\"Whoa... What would that translate to in ranks around here?\""
     },
     {
       "id": "ev0009.txt:0x001cc",
@@ -2920,7 +2920,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「迷宮長補佐、相当になりますね」",
-      "en": ""
+      "en": "\"Roughly equivalent to Deputy Dungeon Master.\""
     },
     {
       "id": "ev0009.txt:0x001fd",
@@ -2930,7 +2930,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「迷宮長補佐……\n　って事は、ラキアさんよりも上の人が他にもたく\n　さん居るって事だよな」",
-      "en": ""
+      "en": "\"Deputy Dungeon Master... Wait, that means there are tons of people even higher up than you, huh?\""
     },
     {
       "id": "ev0009.txt:0x00277",
@@ -2940,7 +2940,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「もちろんです」",
-      "en": ""
+      "en": "\"Of course.\""
     },
     {
       "id": "ev0009.txt:0x00298",
@@ -2950,7 +2950,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……魔界って、広いなぁ」",
-      "en": ""
+      "en": "\"...Man, the Demon Realm is huge.\""
     },
     {
       "id": "ev0010.txt:0x00034",
@@ -2960,7 +2960,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そういや……この宝箱ってさ」",
-      "en": ""
+      "en": "\"Say... about these treasure chests...\""
     },
     {
       "id": "ev0010.txt:0x00056",
@@ -2970,7 +2970,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　片手で抱えられるサイズの宝箱。",
-      "en": ""
+      "en": "A treasure chest small enough to tuck under one arm."
     },
     {
       "id": "ev0010.txt:0x0007a",
@@ -2980,7 +2980,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　開け方を自由に設定できる鍵があり、罠も仕掛け\n　られる。",
-      "en": ""
+      "en": "You can customize the lock mechanism however you like, and rig traps on it too."
     },
     {
       "id": "ev0010.txt:0x000b9",
@@ -2990,7 +2990,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　箱よりも大きな物品を納められ、納めた物品の重\n　さを感じさせない。",
-      "en": ""
+      "en": "It fits items way bigger than the box itself and completely negates their weight."
     },
     {
       "id": "ev0010.txt:0x00102",
@@ -3000,7 +3000,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "　三つまでしか入らないと言う事と、箱自体がそれ\n　なりに重いという欠点はあるが、なかなか便利な\n　代物だ。",
-      "en": ""
+      "en": "Sure, it only holds three items and the box itself has some heft, but it's still a killer piece of gear."
     },
     {
       "id": "ev0010.txt:0x00172",
@@ -3010,7 +3010,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　冒険者なら、一つは持ち歩いている。",
-      "en": ""
+      "en": "Practically every adventurer carries at least one."
     },
     {
       "id": "ev0010.txt:0x0019a",
@@ -3020,7 +3020,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　この宝箱は魔法の品で、生産されているワケじゃ\n　ない。",
-      "en": ""
+      "en": "They're magic artifacts, not something human craftsmen can manufacture."
     },
     {
       "id": "ev0010.txt:0x001d7",
@@ -3030,7 +3030,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　地下迷宮から魔物が持っているのを分捕った物だ。",
-      "en": ""
+      "en": "Adventurers just loot them off monsters down in the dungeons."
     },
     {
       "id": "ev0010.txt:0x00218",
@@ -3040,7 +3040,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさんが、関わってたりするのか？」",
-      "en": ""
+      "en": "\"Did you have a hand in making these, Rakia?\""
     },
     {
       "id": "ev0010.txt:0x0028c",
@@ -3050,7 +3050,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「どうしてそう思うんですか？」",
-      "en": ""
+      "en": "\"What makes you think that?\""
     },
     {
       "id": "ev0010.txt:0x002bb",
@@ -3060,7 +3060,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「いや……なんとなく」",
-      "en": ""
+      "en": "\"Eh... just a hunch.\""
     },
     {
       "id": "ev0010.txt:0x002ef",
@@ -3070,7 +3070,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「正解です」",
-      "en": ""
+      "en": "\"Bullseye.\""
     },
     {
       "id": "ev0010.txt:0x0030c",
@@ -3080,7 +3080,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Wait, really?\""
     },
     {
       "id": "ev0010.txt:0x00332",
@@ -3090,7 +3090,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「関わってますよ」",
-      "en": ""
+      "en": "\"I did indeed.\""
     },
     {
       "id": "ev0010.txt:0x00355",
@@ -3100,7 +3100,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そうなのか？」",
-      "en": ""
+      "en": "\"No kidding?\""
     },
     {
       "id": "ev0010.txt:0x00383",
@@ -3110,7 +3110,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　昔、魔物間でアイテムを輸送する為にと用意した\n　ものです」",
-      "en": ""
+      "en": "\"Yes. Long ago, we created them so monsters could haul supplies between each other.\""
     },
     {
       "id": "ev0010.txt:0x003e9",
@@ -3120,7 +3120,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「まさか、侵入者に奪われ、活用されるとは思いま\n　せんでしたが……」",
-      "en": ""
+      "en": "\"I never imagined intruders would steal them and put them to such good use, though...\""
     },
     {
       "id": "ev0010.txt:0x0043f",
@@ -3130,7 +3130,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へー」",
-      "en": ""
+      "en": "\"Huh.\""
     },
     {
       "id": "ev0010.txt:0x0045a",
@@ -3140,7 +3140,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　なんとなく思っただけだが、本当に関わっていた\n　のか。",
-      "en": ""
+      "en": "I was only guessing on a whim, and she really WAS behind them."
     },
     {
       "id": "ev0010.txt:0x004a4",
@@ -3150,7 +3150,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「じゃあ、この宝箱の開錠って……」",
-      "en": ""
+      "en": "\"Wait, then your lockpicking service for these chests...\""
     },
     {
       "id": "ev0010.txt:0x00512",
@@ -3160,7 +3160,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「流石に私でも簡単には開けられません」",
-      "en": ""
+      "en": "\"Even I can't pop them open effortlessly, you know.\""
     },
     {
       "id": "ev0010.txt:0x00556",
@@ -3170,7 +3170,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「ですが、開け方の全てのパターンを知っています\n　ので、時間を頂ければいつかは開ける事が可能で\n　す」",
-      "en": ""
+      "en": "\"Still, I do know every possible locking pattern, so given enough time I can crack any of them eventually.\""
     },
     {
       "id": "ev0010.txt:0x005cf",
@@ -3180,7 +3180,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「総当りしているって事か」",
-      "en": ""
+      "en": "\"So you're brute-forcing them?\""
     },
     {
       "id": "ev0010.txt:0x00607",
@@ -3190,7 +3190,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　当然、手間が掛っていますので、それなりのお値\n　段を頂いているわけです」",
-      "en": ""
+      "en": "\"Precisely. It takes real labor, which is why I charge a fair fee for the service.\""
     },
     {
       "id": "ev0010.txt:0x0066e",
@@ -3200,7 +3200,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「なるほど。\n　疑って悪かった」",
-      "en": ""
+      "en": "\"Makes sense. Sorry for doubting you.\""
     },
     {
       "id": "ev0010.txt:0x006a2",
@@ -3210,7 +3210,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　てっきり、楽して儲けているのかと思ってしまっ\n　た。",
-      "en": ""
+      "en": "I'd assumed she had a master key and was just raking in easy money."
     },
     {
       "id": "ev0010.txt:0x00725",
@@ -3220,7 +3220,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「いえいえ。\n　ちなみに、この開錠サービス」",
-      "en": ""
+      "en": "\"Not at all. By the way, that unlocking service...\""
     },
     {
       "id": "ev0010.txt:0x00770",
@@ -3230,7 +3230,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「開け方を忘れた方用でして……\n　ダークス様のように、他者から奪った物を開ける\n　事は想定していませんでした」",
-      "en": ""
+      "en": "\"It was meant for folks who forgot their own combinations. I never expected someone like you to bring in looted ones.\""
     },
     {
       "id": "ev0010.txt:0x007f1",
@@ -3240,7 +3240,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ははは」",
-      "en": ""
+      "en": "\"Hahaha.\""
     },
     {
       "id": "ev0010.txt:0x00819",
@@ -3250,7 +3250,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「世の中、どうなるかわかりませんね」",
-      "en": ""
+      "en": "\"Funny how the world turns out, isn't it?\""
     },
     {
       "id": "ev0011.txt:0x00028",
@@ -3260,7 +3260,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　うん。",
-      "en": ""
+      "en": "Yeah."
     },
     {
       "id": "ev0011.txt:0x00034",
@@ -3270,7 +3270,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　妙な感じだ。",
-      "en": ""
+      "en": "Sure feels weird."
     },
     {
       "id": "ev0011.txt:0x00046",
@@ -3280,7 +3280,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　前は魔物を倒す為にここに来ていたのに、今は魔\n　物を守る為にここに来ている。",
-      "en": ""
+      "en": "Used to come down here to slaughter monsters, and now I'm here to protect them."
     },
     {
       "id": "ev0011.txt:0x00099",
@@ -3290,7 +3290,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　……",
-      "en": ""
+      "en": "..."
     },
     {
       "id": "ev0011.txt:0x000a3",
@@ -3300,7 +3300,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　まあ、なるようになるか。",
-      "en": ""
+      "en": "Eh, whatever happens, happens."
     },
     {
       "id": "ev0011.txt:0x000c1",
@@ -3310,7 +3310,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　さて……",
-      "en": ""
+      "en": "Now then..."
     },
     {
       "id": "ev0011.txt:0x000cf",
@@ -3320,7 +3320,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　迷宮を歩く際に大事な事はいくつかある。",
-      "en": ""
+      "en": "There are a few essentials to keep in mind when crawling a dungeon."
     },
     {
       "id": "ev0011.txt:0x000fb",
@@ -3330,7 +3330,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　体力、帰り道、装備の確認。",
-      "en": ""
+      "en": "Stamina, your way back, and your gear."
     },
     {
       "id": "ev0011.txt:0x0011b",
@@ -3340,7 +3340,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　油断すれば死ぬ場所だと言う事を忘れてはいけな\n　い。",
-      "en": ""
+      "en": "Never forget: let your guard down in here, and you're dead."
     },
     {
       "id": "ev0011.txt:0x00156",
@@ -3350,7 +3350,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　だから、迷宮内で休憩する時も油断はしない。",
-      "en": ""
+      "en": "So even when taking a breather mid-dungeon, you stay sharp."
     },
     {
       "id": "ev0011.txt:0x00186",
@@ -3360,7 +3360,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　……あれ？",
-      "en": ""
+      "en": "...Hold on."
     },
     {
       "id": "ev0011.txt:0x00196",
@@ -3370,7 +3370,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　冒険者が迷宮内での休憩をする場合、安全を確保\n　する為に様々な手段を講じる。",
-      "en": ""
+      "en": "When adventurers camp inside a dungeon, they use all kinds of tricks to stay safe."
     },
     {
       "id": "ev0011.txt:0x001e9",
@@ -3380,7 +3380,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　もっともポピュラーなのは、魔物避けの結界だ。",
-      "en": ""
+      "en": "The most popular one is a Monster-Ward Barrier."
     },
     {
       "id": "ev0011.txt:0x0021b",
@@ -3390,7 +3390,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　魔物を寄せ付けず、大きく動かなければ気配すら\n　消してくれる優れものだ。",
-      "en": ""
+      "en": "Keeps monsters away and even masks your presence if you stay still. Top-notch stuff."
     },
     {
       "id": "ev0011.txt:0x0026a",
@@ -3400,7 +3400,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　が……",
-      "en": ""
+      "en": "Except..."
     },
     {
       "id": "ev0011.txt:0x00276",
@@ -3410,7 +3410,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　魔王の手先となった俺が、魔物避けを使うわけに\n　もいかない。",
-      "en": ""
+      "en": "Now that I'm the Demon Lord's lackey, I can't exactly pop a monster-repelling ward."
     },
     {
       "id": "ev0011.txt:0x002b9",
@@ -3420,7 +3420,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　ちなみに、ある程度の知力のある魔物が使う、人\n　間避けの結界も存在するが……",
-      "en": ""
+      "en": "Sure, smarter monsters have Human-Ward Barriers, too, except..."
     },
     {
       "id": "ev0011.txt:0x0030c",
@@ -3430,7 +3430,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　使った俺が避けられてしまう。",
-      "en": ""
+      "en": "That would repel ME right out of my own camp."
     },
     {
       "id": "ev0011.txt:0x0032e",
@@ -3440,7 +3440,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　どうしたものか……",
-      "en": ""
+      "en": "What the hell do I do here..."
     },
     {
       "id": "ev0011.txt:0x0038e",
@@ -3450,7 +3450,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「はい。\n　新型結界」",
-      "en": ""
+      "en": "\"Here. New-model barrier.\""
     },
     {
       "id": "ev0011.txt:0x003b6",
@@ -3460,7 +3460,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "ev0011.txt:0x0040a",
@@ -3470,7 +3470,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「多分、困るだろうと思って」",
-      "en": ""
+      "en": "\"Figured you'd run into trouble with that.\""
     },
     {
       "id": "ev0011.txt:0x00437",
@@ -3480,7 +3480,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そ、そうか、悪いな」",
-      "en": ""
+      "en": "\"O-Oh, thanks. Appreciate it.\""
     },
     {
       "id": "ev0011.txt:0x0046b",
@@ -3490,7 +3490,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「この新型は、結界を張った時に中に居ないと役に\n　立たないから注意してね」",
-      "en": ""
+      "en": "\"Just make sure you're already inside when you activate this model, or it won't work.\""
     },
     {
       "id": "ev0011.txt:0x004c7",
@@ -3500,7 +3500,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「おう」",
-      "en": ""
+      "en": "\"Got it.\""
     },
     {
       "id": "ev0011.txt:0x004e2",
@@ -3510,7 +3510,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　これを渡す為に、わざわざ来てくれたのか？",
-      "en": ""
+      "en": "Did she really come all the way out here just to drop this off?"
     },
     {
       "id": "ev0011.txt:0x00510",
@@ -3520,7 +3520,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　……",
-      "en": ""
+      "en": "..."
     },
     {
       "id": "ev0011.txt:0x0051a",
@@ -3530,7 +3530,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　感謝しておこう。",
-      "en": ""
+      "en": "Guess I owe her one."
     },
     {
       "id": "ev0011.txt:0x00530",
@@ -3540,7 +3540,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　これで、休憩が出来るか。",
-      "en": ""
+      "en": "Now I can actually rest down here."
     },
     {
       "id": "ev0011.txt:0x0054e",
@@ -3550,7 +3550,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　よし、仕事を頑張ろう。",
-      "en": ""
+      "en": "Alright, time to get to work."
     },
     {
       "id": "ev0012.txt:0x00061",
@@ -3560,7 +3560,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「そういや、俺。\n　別に地上に行っても良いんだよな？」",
-      "en": ""
+      "en": "\"Oh, by the way... I'm still allowed to head up to the surface, right?\""
     },
     {
       "id": "ev0012.txt:0x000b6",
@@ -3570,7 +3570,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ええ、構わないって聞いてるわ」",
-      "en": ""
+      "en": "\"Yeah, I heard that's fine.\""
     },
     {
       "id": "ev0012.txt:0x000e7",
@@ -3580,7 +3580,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そうか」",
-      "en": ""
+      "en": "\"Good to know.\""
     },
     {
       "id": "ev0012.txt:0x0010f",
@@ -3590,7 +3590,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「だけど、あまりこの迷宮から離れない方が良いっ\n　て言ってたわ」",
-      "en": ""
+      "en": "\"She did say you shouldn't wander too far from the dungeon, though.\""
     },
     {
       "id": "ev0012.txt:0x00161",
@@ -3600,7 +3600,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なんでだ？」",
-      "en": ""
+      "en": "\"Why's that?\""
     },
     {
       "id": "ev0012.txt:0x0018d",
@@ -3610,7 +3610,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「さあ？\n　私はそう言われただけだから」",
-      "en": ""
+      "en": "\"Beats me. I'm just passing along what I was told.\""
     },
     {
       "id": "ev0012.txt:0x001c9",
@@ -3620,7 +3620,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　よくわからないが……",
-      "en": ""
+      "en": "No idea why, but..."
     },
     {
       "id": "ev0012.txt:0x001e3",
@@ -3630,7 +3630,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　従った方が良いよな。",
-      "en": ""
+      "en": "Probably smarter to play along."
     },
     {
       "id": "ev0013.txt:0x00027",
@@ -3640,7 +3640,7 @@
       "line_count": 3,
       "speaker_jp": "",
       "jp": "　さて……\n　俺はここで仕事を貰い、装備や仲間を揃えるんだっ\n　たよな。",
-      "en": ""
+      "en": "Alright... This is where I take on jobs and stock up on gear and squadmates, right?"
     },
     {
       "id": "ev0014.txt:0x00014",
@@ -3650,7 +3650,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　ん……",
-      "en": ""
+      "en": "Hm..."
     },
     {
       "id": "ev0014.txt:0x0006a",
@@ -3660,7 +3660,7 @@
       "line_count": 2,
       "speaker_jp": "タツマキ",
       "jp": "「おや……貴方は……\n　ダークスさん……ですか？」",
-      "en": ""
+      "en": "\"Oh my... Could you be... Darkus?\""
     },
     {
       "id": "ev0014.txt:0x000ae",
@@ -3670,7 +3670,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ああ、そうだ。\n　久しぶりだな」",
-      "en": ""
+      "en": "\"Yeah, that's me. Long time no see.\""
     },
     {
       "id": "ev0014.txt:0x000f1",
@@ -3680,7 +3680,7 @@
       "line_count": 1,
       "speaker_jp": "タツマキ",
       "jp": "「雰囲気が変わりましたね」",
-      "en": ""
+      "en": "\"Your whole aura has changed.\""
     },
     {
       "id": "ev0014.txt:0x0011c",
@@ -3690,7 +3690,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ちょっとあってな」",
-      "en": ""
+      "en": "\"Bit of a long story.\""
     },
     {
       "id": "ev0014.txt:0x00150",
@@ -3700,7 +3700,7 @@
       "line_count": 2,
       "speaker_jp": "タツマキ",
       "jp": "「ははは。\n　男子、何日か会わなければですか」",
-      "en": ""
+      "en": "\"Hahaha. Give a man a few days apart and he's a whole new person, eh?\""
     },
     {
       "id": "ev0014.txt:0x00190",
@@ -3710,7 +3710,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そんなところだ」",
-      "en": ""
+      "en": "\"Something like that.\""
     },
     {
       "id": "ev0014.txt:0x001c2",
@@ -3720,7 +3720,7 @@
       "line_count": 2,
       "speaker_jp": "タツマキ",
       "jp": "「ん？\n　そういえば……」",
-      "en": ""
+      "en": "\"Hm? Come to think of it...\""
     },
     {
       "id": "ev0014.txt:0x001fd",
@@ -3730,7 +3730,7 @@
       "line_count": 2,
       "speaker_jp": "タツマキ",
       "jp": "「ダークスさんは死んだと聞きましたが……\n　それに、その周りの魔物は……」",
-      "en": ""
+      "en": "\"Word was that you'd died, Darkus... And what's with all the monsters behind you?\""
     },
     {
       "id": "ev0014.txt:0x00259",
@@ -3740,7 +3740,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「いやー……魔王の前まで行ったんだけど、ボコボ\n　コにされてな。\n　なんやかんやで、今じゃ魔王様の手先だ」",
-      "en": ""
+      "en": "\"Heh... Made it all the way to the Demon Lord, got beaten senseless, and long story short, now I'm Lady Demon Lord's lackey.\""
     },
     {
       "id": "ev0014.txt:0x002e5",
@@ -3750,7 +3750,7 @@
       "line_count": 1,
       "speaker_jp": "タツマキ",
       "jp": "「それはまた……面白い事になってますねぇ」",
-      "en": ""
+      "en": "\"Well now... Things just got very interesting.\""
     },
     {
       "id": "ev0014.txt:0x00320",
@@ -3760,7 +3760,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「だろ？」",
-      "en": ""
+      "en": "\"Right?\""
     },
     {
       "id": "ev0014.txt:0x0034a",
@@ -3770,7 +3770,7 @@
       "line_count": 1,
       "speaker_jp": "タツマキ",
       "jp": "「そして、魔王は女ですか」",
-      "en": ""
+      "en": "\"And the Demon Lord is a woman, I take it?\""
     },
     {
       "id": "ev0014.txt:0x00375",
@@ -3780,7 +3780,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ん？\n　どうしてだ？」",
-      "en": ""
+      "en": "\"Hm? How'd you guess?\""
     },
     {
       "id": "ev0014.txt:0x003ae",
@@ -3790,7 +3790,7 @@
       "line_count": 3,
       "speaker_jp": "タツマキ",
       "jp": "「貴方が素直に手先になっているんだから、そうに\n　違いない。\n　間違ってましたか？」",
-      "en": ""
+      "en": "\"For you to play obedient lackey, there's no other explanation. Am I wrong?\""
     },
     {
       "id": "ev0014.txt:0x00415",
@@ -3800,7 +3800,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「間違ってない」",
-      "en": ""
+      "en": "\"Spot on.\""
     },
     {
       "id": "ev0014.txt:0x00445",
@@ -3810,7 +3810,7 @@
       "line_count": 2,
       "speaker_jp": "タツマキ",
       "jp": "「ふふ。\n　斬るのが楽しみですね」",
-      "en": ""
+      "en": "\"Hehe. I can't wait to cut her down.\""
     },
     {
       "id": "ev0014.txt:0x00479",
@@ -3820,7 +3820,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「怖いなぁ」",
-      "en": ""
+      "en": "\"Yikes, scary guy.\""
     },
     {
       "id": "ev0014.txt:0x004d3",
@@ -3830,7 +3830,7 @@
       "line_count": 2,
       "speaker_jp": "タツマキ",
       "jp": "「いえいえ……\n　怖い思いをするのはこれからですよ」",
-      "en": ""
+      "en": "\"Oh no, the scary part is just getting started.\""
     },
     {
       "id": "ev0014.txt:0x0051b",
@@ -3840,7 +3840,7 @@
       "line_count": 1,
       "speaker_jp": "タツマキ",
       "jp": "　……構えやがった。",
-      "en": ""
+      "en": "...Damn, he's drawing his blade."
     },
     {
       "id": "ev0014.txt:0x00540",
@@ -3850,7 +3850,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あー……悪い」",
-      "en": ""
+      "en": "\"Uh... sorry, pal.\""
     },
     {
       "id": "ev0014.txt:0x00554",
@@ -3860,7 +3860,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　昔の俺ならともかく、今の俺では勝ち目が無い。",
-      "en": ""
+      "en": "Maybe back in my prime, but as I am now, I don't stand a prayer."
     },
     {
       "id": "ev0014.txt:0x00586",
@@ -3870,7 +3870,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　俺の周囲に居る連中では、一蹴されてしまうだろ\n　うし……",
-      "en": ""
+      "en": "My current crew would get sliced to ribbons in a heartbeat..."
     },
     {
       "id": "ev0014.txt:0x005d2",
@@ -3880,7 +3880,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「今は逃げる！」",
-      "en": ""
+      "en": "\"Tactical retreat!\""
     },
     {
       "id": "ev0014.txt:0x005e6",
@@ -3890,7 +3890,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺は恥も外聞もなく、全力で逃げた。",
-      "en": ""
+      "en": "With zero shame or dignity, I bolted at full sprint."
     }
   ]
 }

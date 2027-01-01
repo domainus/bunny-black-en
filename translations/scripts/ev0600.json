@@ -10,7 +10,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なかなか立派だな」",
-      "en": ""
+      "en": "\"Pretty nice place you got here.\""
     },
     {
       "id": "ev0601.txt:0x00091",
@@ -20,7 +20,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「うう……」",
-      "en": ""
+      "en": "\"Urgh...\""
     },
     {
       "id": "ev0601.txt:0x000b0",
@@ -30,7 +30,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルが渋い顔をする。",
-      "en": ""
+      "en": "Merril pulls a sour face."
     },
     {
       "id": "ev0601.txt:0x000cc",
@@ -40,7 +40,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　それもその筈、ここはメリルの家だった。",
-      "en": ""
+      "en": "No wonder -- this used to be Merril's house."
     },
     {
       "id": "ev0601.txt:0x00105",
@@ -50,7 +50,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「今日から、俺の家だがな」",
-      "en": ""
+      "en": "\"Though starting today, it's mine.\""
     },
     {
       "id": "ev0601.txt:0x00123",
@@ -60,7 +60,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　部下の方が俺よりも良い家に住んでいるのはおか\n　しい。",
-      "en": ""
+      "en": "It's wrong for a subordinate to live in a nicer house than her superior."
     },
     {
       "id": "ev0601.txt:0x00160",
@@ -70,7 +70,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　魔王様の意見だ。",
-      "en": ""
+      "en": "Lady Demon Lord's words, not mine."
     },
     {
       "id": "ev0601.txt:0x001be",
@@ -80,7 +80,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「わ、わかっているわよ」",
-      "en": ""
+      "en": "\"I-I know that already!\""
     },
     {
       "id": "ev0601.txt:0x001e7",
@@ -90,7 +90,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「で、お前は前の俺の家に住むのか？」",
-      "en": ""
+      "en": "\"So you're moving into my old place?\""
     },
     {
       "id": "ev0601.txt:0x00229",
@@ -100,7 +100,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「そうよ」",
-      "en": ""
+      "en": "\"That's right.\""
     },
     {
       "id": "ev0601.txt:0x00244",
@@ -110,7 +110,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「部屋数はあるみたいだから、なんだったら使って\n　も良いぞ」",
-      "en": ""
+      "en": "\"Looks like there are plenty of rooms here. You're welcome to stay if you want.\""
     },
     {
       "id": "ev0601.txt:0x00294",
@@ -120,7 +120,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　流石に生活環境が悪くなるのは嫌だろう。",
-      "en": ""
+      "en": "Nobody likes taking a downgrade in living conditions, after all."
     },
     {
       "id": "ev0601.txt:0x00308",
@@ -130,7 +130,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「遠慮するわ」",
-      "en": ""
+      "en": "\"No thank you.\""
     },
     {
       "id": "ev0601.txt:0x00327",
@@ -140,7 +140,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「いいのか？」",
-      "en": ""
+      "en": "\"You sure?\""
     },
     {
       "id": "ev0601.txt:0x00353",
@@ -150,7 +150,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「自分に対してのペナルティよ」",
-      "en": ""
+      "en": "\"Consider it a penalty I'm imposing on myself.\""
     },
     {
       "id": "ev0601.txt:0x00382",
@@ -160,7 +160,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なるほど」",
-      "en": ""
+      "en": "\"Fair enough.\""
     },
     {
       "id": "ev0601.txt:0x003ac",
@@ -170,7 +170,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「それに、この部屋に愛着が沸くほど使ってないし\n　ね」",
-      "en": ""
+      "en": "\"Besides, I barely spent enough time here to get attached to it.\""
     },
     {
       "id": "ev0601.txt:0x003e7",
@@ -180,7 +180,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　確かに綺麗だし、荷物も少ない。",
-      "en": ""
+      "en": "True enough -- it's spotless, and she barely has any belongings."
     },
     {
       "id": "ev0601.txt:0x00425",
@@ -190,7 +190,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「貴方に取られたって事が悔しいだけで」",
-      "en": ""
+      "en": "\"It just ticks me off that YOU'RE the one taking it.\""
     },
     {
       "id": "ev0601.txt:0x0045c",
@@ -200,7 +200,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ははは」",
-      "en": ""
+      "en": "\"Hahaha.\""
     },
     {
       "id": "ev0601.txt:0x00484",
@@ -210,7 +210,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ま、呼ばれたらすぐに来るから」",
-      "en": ""
+      "en": "\"Well, call if you need me. I'll come right over.\""
     },
     {
       "id": "ev0601.txt:0x004b5",
@@ -220,7 +220,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「了解した」",
-      "en": ""
+      "en": "\"Roger that.\""
     },
     {
       "id": "ev0601.txt:0x004d4",
@@ -230,7 +230,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　メリルはそう言って、荷物を持って出て行った。",
-      "en": ""
+      "en": "With that, Merril grabs her bags and heads out."
     },
     {
       "id": "ev0601.txt:0x00506",
@@ -240,7 +240,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　さてと……",
-      "en": ""
+      "en": "Now then..."
     },
     {
       "id": "ev0601.txt:0x0056e",
@@ -250,7 +250,7 @@
       "line_count": 1,
       "speaker_jp": "シア",
       "jp": "「ここは……」",
-      "en": ""
+      "en": "\"This place is...\""
     },
     {
       "id": "ev0601.txt:0x0058d",
@@ -260,7 +260,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「新しい部屋だ。\n　今日からここに住むぞ」",
-      "en": ""
+      "en": "\"Our new home. We're living here starting today.\""
     },
     {
       "id": "ev0601.txt:0x005d4",
@@ -270,7 +270,7 @@
       "line_count": 1,
       "speaker_jp": "シア",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "ev0601.txt:0x005ed",
@@ -280,7 +280,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「引越しだ」",
-      "en": ""
+      "en": "\"We're moving in.\""
     },
     {
       "id": "ev0601.txt:0x00615",
@@ -290,7 +290,7 @@
       "line_count": 1,
       "speaker_jp": "シア",
       "jp": "「前の部屋は？」",
-      "en": ""
+      "en": "\"What about our old place?\""
     },
     {
       "id": "ev0601.txt:0x00636",
@@ -300,7 +300,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「残念ながら、住めない」",
-      "en": ""
+      "en": "\"Afraid we can't keep it.\""
     },
     {
       "id": "ev0601.txt:0x00661",
@@ -310,7 +310,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　空間が限られているこの生活区で、部屋を二つも\n　三つも持つのはかなり難しいらしい。",
-      "en": ""
+      "en": "Space is tight in the Living Quarters, so holding two or three houses is pretty much impossible."
     },
     {
       "id": "ev0601.txt:0x00700",
@@ -320,7 +320,7 @@
       "line_count": 2,
       "speaker_jp": "シア",
       "jp": "「そ、そうか……\n　慣れてきた所だったから、少し寂しいわね」",
-      "en": ""
+      "en": "\"Oh, I see... I was just getting used to that room, so it feels a little sad.\""
     },
     {
       "id": "ev0601.txt:0x0074e",
@@ -330,7 +330,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「確かにな」",
-      "en": ""
+      "en": "\"Yeah, I get that.\""
     },
     {
       "id": "ev0601.txt:0x0076d",
@@ -340,7 +340,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　しかし、同じ町内だ。\n　あまり変化は無い。",
-      "en": ""
+      "en": "Still, it's in the same neighborhood. Not much has really changed."
     },
     {
       "id": "ev0601.txt:0x007ab",
@@ -350,7 +350,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「だが、引越しは決まりだ。\n　手伝ってくれ。\n　前の家から荷物を運ぶぞ」",
-      "en": ""
+      "en": "\"Anyway, the move is settled. Give me a hand hauling our stuff from the old place.\""
     },
     {
       "id": "ev0601.txt:0x0083f",
@@ -360,7 +360,7 @@
       "line_count": 1,
       "speaker_jp": "シア",
       "jp": "「……わかったわ」",
-      "en": ""
+      "en": "\"...Alright.\""
     },
     {
       "id": "ev0601.txt:0x00864",
@@ -370,7 +370,7 @@
       "line_count": 2,
       "speaker_jp": "シア",
       "jp": "　俺はシアと、そして近所の連中に協力して貰って\n　引越した。",
-      "en": ""
+      "en": "With help from Shia and some of the neighbors, we finished moving in."
     },
     {
       "id": "ev0601.txt:0x008a5",
@@ -380,7 +380,7 @@
       "line_count": 2,
       "speaker_jp": "シア",
       "jp": "　ラキアさんの店がちょっとだけ近くなったので、\n　嬉しいが、マキの家が遠くなったのは少し寂しい。",
-      "en": ""
+      "en": "Being a bit closer to Miss Rakia's shop is nice, though moving farther from Maki's place is a little sad."
     },
     {
       "id": "ev0601.txt:0x0091d",
@@ -390,7 +390,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「今日からここに住むぞ」",
-      "en": ""
+      "en": "\"We're living here starting today.\""
     },
     {
       "id": "ev0601.txt:0x0097f",
@@ -400,7 +400,7 @@
       "line_count": 1,
       "speaker_jp": "シア",
       "jp": "「ふんっ……どうせ、やる事は一緒だろ」",
-      "en": ""
+      "en": "\"Hmph... Not like what we do is gonna change anyway.\""
     },
     {
       "id": "ev0601.txt:0x009b6",
@@ -410,7 +410,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「まあな。\n　引越し祝いだ。\n　やるぞ」",
-      "en": ""
+      "en": "\"Fair enough. Time for a housewarming celebration. Strip.\""
     },
     {
       "id": "ev0601.txt:0x009fc",
@@ -420,7 +420,7 @@
       "line_count": 1,
       "speaker_jp": "シア",
       "jp": "「くっ……」",
-      "en": ""
+      "en": "\"Ngh...\""
     },
     {
       "id": "ev0601.txt:0x00a1b",
@@ -430,7 +430,7 @@
       "line_count": 1,
       "speaker_jp": "シア",
       "jp": "　俺は新しい部屋での一歩を踏み出した。",
-      "en": ""
+      "en": "And so I took my first step into life in the new house."
     },
     {
       "id": "ev0601.txt:0x00a45",
@@ -440,7 +440,7 @@
       "line_count": 2,
       "speaker_jp": "シア",
       "jp": "　ちなみに、町内の変化は無い。\n　ラキアさんの店にちょっと近くなったぐらいかな。",
-      "en": ""
+      "en": "Neighborhood's pretty much the same. Just a little closer to Miss Rakia's shop, I guess."
     },
     {
       "id": "ev0602.txt:0x00034",
@@ -450,7 +450,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさん」",
-      "en": ""
+      "en": "\"Miss Rakia.\""
     },
     {
       "id": "ev0602.txt:0x0008e",
@@ -460,7 +460,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「なんですか？」",
-      "en": ""
+      "en": "\"Yes, what is it?\""
     },
     {
       "id": "ev0602.txt:0x000af",
@@ -470,7 +470,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「今、俺は仕事を引き受けた時だけ、迷宮に入って\n　いる」",
-      "en": ""
+      "en": "\"Right now, I only ever enter the dungeons when I take on a job.\""
     },
     {
       "id": "ev0602.txt:0x000f9",
@@ -480,7 +480,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「迷宮には他にも仕事をしているヤツが居るから、\n　勝手に動き回れない」",
-      "en": ""
+      "en": "\"Since other guys are working in there too, I can't just roam around as I please.\""
     },
     {
       "id": "ev0602.txt:0x00151",
@@ -490,7 +490,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「これ、なんとかならないか」",
-      "en": ""
+      "en": "\"Any way we can do something about that?\""
     },
     {
       "id": "ev0602.txt:0x0018b",
@@ -500,7 +500,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「なんとかと言いますと？」",
-      "en": ""
+      "en": "\"Something like what, exactly?\""
     },
     {
       "id": "ev0602.txt:0x001b6",
@@ -510,7 +510,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「仕事を引き受けなくても迷宮内で自由に行動した\n　い」",
-      "en": ""
+      "en": "\"I want to explore a dungeon freely without having to take a job first.\""
     },
     {
       "id": "ev0602.txt:0x00200",
@@ -520,7 +520,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "　仕事を引き受けていると、そちらが優先になって\n　しまい、実力を付ける事や仲間を鍛える事が疎か\n　になってしまう。",
-      "en": ""
+      "en": "When I'm on a job, the objective comes first, so I don't get much chance to train myself or level up my party."
     },
     {
       "id": "ev0602.txt:0x00278",
@@ -530,7 +530,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　そういった事がしやすい仕事もあるが、常にある\n　わけじゃないからな。",
-      "en": ""
+      "en": "Some jobs are decent for grinding, sure, but those aren't always on the board."
     },
     {
       "id": "ev0602.txt:0x0030b",
@@ -540,7 +540,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ああ、なるほど。\n　可能ですよ」",
-      "en": ""
+      "en": "\"Ah, I understand. That can certainly be arranged.\""
     },
     {
       "id": "ev0602.txt:0x0033f",
@@ -550,7 +550,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「本当か？」",
-      "en": ""
+      "en": "\"Really?\""
     },
     {
       "id": "ev0602.txt:0x00369",
@@ -560,7 +560,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　ですが……そこは、魔物の敵も居ますよ」",
-      "en": ""
+      "en": "\"Yes. However... there are hostile monsters inside that dungeon as well.\""
     },
     {
       "id": "ev0602.txt:0x003ad",
@@ -570,7 +570,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "ev0602.txt:0x003d3",
@@ -580,7 +580,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「このフォーゼロッテ宮……“魔王の森”には複数\n　の地下迷宮があり、その中には魔王様に従わない\n　魔物が住み着いた場所もあるのです」",
-      "en": ""
+      "en": "\"Fourzelotte Palace -- the 'Demon Lord's Forest' -- contains many dungeons, some inhabited by monsters who don't obey Lady Demon Lord.\""
     },
     {
       "id": "ev0602.txt:0x0046a",
@@ -590,7 +590,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……？」",
-      "en": ""
+      "en": "\"...?\""
     },
     {
       "id": "ev0602.txt:0x00492",
@@ -600,7 +600,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「不思議な顔をされますね」",
-      "en": ""
+      "en": "\"You look puzzled.\""
     },
     {
       "id": "ev0602.txt:0x004bd",
@@ -610,7 +610,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「いや、ここに居るくせに魔王様に従わないっての\n　は、おかしいだろ？」",
-      "en": ""
+      "en": "\"Well, isn't it weird for them to live in her turf and not serve her?\""
     },
     {
       "id": "ev0602.txt:0x00515",
@@ -620,7 +620,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「従わないなら、さっさと出て行けば良い。\n　いや、放置しているのも変だ。\n　殲滅すれば良いだろ？」",
-      "en": ""
+      "en": "\"If they won't obey, they should leave. Stranger yet, why leave 'em alone instead of wiping them out?\""
     },
     {
       "id": "ev0602.txt:0x00597",
@@ -630,7 +630,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「魔王様は……魔王様に従う者達が管理する場所に\n　迷惑を掛けなければ、特に何かする事はありませ\n　んね」",
-      "en": ""
+      "en": "\"Lady Demon Lord doesn't bother with them so long as they don't cause trouble in areas her loyalists manage.\""
     },
     {
       "id": "ev0602.txt:0x00612",
@@ -640,7 +640,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へー」",
-      "en": ""
+      "en": "\"Huh.\""
     },
     {
       "id": "ev0602.txt:0x00638",
@@ -650,7 +650,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「ですので、従わない魔物達も出て行こうとはしま\n　せんね。\n　ここは住み心地が良いですから」",
-      "en": ""
+      "en": "\"So the unaffiliated monsters never bother leaving either. It's quite comfortable living here, after all.\""
     },
     {
       "id": "ev0602.txt:0x006a7",
@@ -660,7 +660,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なるほど」",
-      "en": ""
+      "en": "\"Makes sense.\""
     },
     {
       "id": "ev0602.txt:0x006c4",
@@ -670,7 +670,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「で、その魔物達が居る迷宮になら、仕事を引き受\n　けなくても入れると」",
-      "en": ""
+      "en": "\"So I can head into the dungeon where those monsters live without taking a job?\""
     },
     {
       "id": "ev0602.txt:0x00729",
@@ -680,7 +680,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　自由に動いて貰って、構いません」",
-      "en": ""
+      "en": "\"Yes. You're free to roam around as much as you like.\""
     },
     {
       "id": "ev0602.txt:0x00767",
@@ -690,7 +690,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「しかし、それって問題にならないのか？」",
-      "en": ""
+      "en": "\"Wait -- won't that stir up trouble?\""
     },
     {
       "id": "ev0602.txt:0x00793",
@@ -700,7 +700,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　後々、その従わない魔物達と全面戦争とかになら\n　ないか？",
-      "en": ""
+      "en": "Isn't that going to spark an all-out war with the rogue monsters later?"
     },
     {
       "id": "ev0602.txt:0x007ec",
@@ -710,7 +710,7 @@
       "line_count": 4,
       "speaker_jp": "ラキア",
       "jp": "「ふふ。\n　暴れん坊はどこにだって居ます。\n　向こうからも時々、こちらに攻め込んでくる者も\n　居ますから、気にしないでください」",
-      "en": ""
+      "en": "\"Heehee. Rowdy types exist everywhere. They raid our territory from time to time anyway, so don't worry about it.\""
     },
     {
       "id": "ev0602.txt:0x00880",
@@ -720,7 +720,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……」",
-      "en": ""
+      "en": "\"...\""
     },
     {
       "id": "ev0602.txt:0x008a6",
@@ -730,7 +730,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「それに、こちらから攻め込まないのは魔王様の慈\n　悲なだけで、力関係なら魔王様の方が遥かに上で\n　すから」",
-      "en": ""
+      "en": "\"Besides, we only hold back out of Lady Demon Lord's mercy. In sheer strength, she outclasses them by miles.\""
     },
     {
       "id": "ev0602.txt:0x00923",
@@ -740,7 +740,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「承知した。\n　その迷宮の名は？」",
-      "en": ""
+      "en": "\"Got it. What's this dungeon called?\""
     },
     {
       "id": "ev0602.txt:0x00964",
@@ -750,7 +750,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「“魔界門”と呼ばれています。\n　頑張ってください」",
-      "en": ""
+      "en": "\"It's called the 'Demon Realm Gate.' Good luck in there.\""
     },
     {
       "id": "ev0603.txt:0x00034",
@@ -760,7 +760,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさん」",
-      "en": ""
+      "en": "\"Miss Rakia.\""
     },
     {
       "id": "ev0603.txt:0x0008e",
@@ -770,7 +770,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「なんですか？」",
-      "en": ""
+      "en": "\"Yes?\""
     },
     {
       "id": "ev0603.txt:0x000af",
@@ -780,7 +780,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「前から気になっていたんだが……\n　扉の間で、ちょっと別格な感じの扉が一つあるだ\n　ろ」",
-      "en": ""
+      "en": "\"Something's been bugging me... In the Hall of Doors, there's one door that looks a cut above the rest.\""
     },
     {
       "id": "ev0603.txt:0x0011a",
@@ -790,7 +790,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あれって、どこに繋がっているんだ？」",
-      "en": ""
+      "en": "\"Where does that one lead?\""
     },
     {
       "id": "ev0603.txt:0x0015e",
@@ -800,7 +800,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ええと……それは……」",
-      "en": ""
+      "en": "\"Umm... Well, that door...\""
     },
     {
       "id": "ev0603.txt:0x00187",
@@ -810,7 +810,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「言い難い場所なのか？」",
-      "en": ""
+      "en": "\"Hard to talk about?\""
     },
     {
       "id": "ev0603.txt:0x001bd",
@@ -820,7 +820,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「いえ……\n　今のダークス様なら大丈夫でしょう」",
-      "en": ""
+      "en": "\"No... Actually, as strong as you are now, Lord Darkus, you should be fine.\""
     },
     {
       "id": "ev0603.txt:0x001ff",
@@ -830,7 +830,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「？」",
-      "en": ""
+      "en": "\"?\""
     },
     {
       "id": "ev0603.txt:0x00223",
@@ -840,7 +840,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「あの扉は、竜の巣の入り口に繋がっています」",
-      "en": ""
+      "en": "\"That door leads straight to the entrance of the Dragon's Nest.\""
     },
     {
       "id": "ev0603.txt:0x00260",
@@ -850,7 +850,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……竜の巣？」",
-      "en": ""
+      "en": "\"...The Dragon's Nest?\""
     },
     {
       "id": "ev0603.txt:0x0028e",
@@ -860,7 +860,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　ああ、お考え違いなさらないように」",
-      "en": ""
+      "en": "\"Yes. Oh, please don't misunderstand me.\""
     },
     {
       "id": "ev0603.txt:0x002db",
@@ -870,7 +870,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「地上の冒険者達が狩っている劣化した竜の巣では\n　ありません」",
-      "en": ""
+      "en": "\"I don't mean the watered-down dragons that surface adventurers hunt.\""
     },
     {
       "id": "ev0603.txt:0x00338",
@@ -880,7 +880,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「遥かな昔、魔界と天界を相手に戦争を仕掛けた竜\n　の末裔が住む竜の巣です」",
-      "en": ""
+      "en": "\"It's the nest of true dragons -- descendants of the ones who waged war against both Heaven and the Demon Realm long ago.\""
     },
     {
       "id": "ev0603.txt:0x00394",
@@ -890,7 +890,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……」",
-      "en": ""
+      "en": "\"...\""
     },
     {
       "id": "ev0603.txt:0x003af",
@@ -900,7 +900,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　ラキアさんが劣化した竜と言っているが、その竜\n　を退治できる冒険者など一握りも良い所だ。",
-      "en": ""
+      "en": "Miss Rakia calls surface dragons 'watered-down,' yet only a tiny handful of adventurers can even slay one."
     },
     {
       "id": "ev0603.txt:0x0040e",
@@ -910,7 +910,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　それよりも優れた竜。",
-      "en": ""
+      "en": "And these are even stronger."
     },
     {
       "id": "ev0603.txt:0x00428",
@@ -920,7 +920,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　エルダードラゴンと言われたりする伝説級の魔物\n　の巣か……",
-      "en": ""
+      "en": "A nest of legendary beasts -- the kind people call Elder Dragons..."
     },
     {
       "id": "ev0603.txt:0x004b1",
@@ -930,7 +930,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「しかも、結婚していてメスも一緒です」",
-      "en": ""
+      "en": "\"What's more, he's married, so his female mate is in there too.\""
     },
     {
       "id": "ev0603.txt:0x004e8",
@@ -940,7 +940,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「…………封印確定でお願いします」",
-      "en": ""
+      "en": "\".........Please seal that door immediately.\""
     },
     {
       "id": "ev0603.txt:0x0051d",
@@ -950,7 +950,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　竜のメスは、オスの十倍以上に強いとされる。",
-      "en": ""
+      "en": "A female dragon is said to be over ten times stronger than a male."
     },
     {
       "id": "ev0603.txt:0x0054d",
@@ -960,7 +960,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　メスは滅多に人間の住む場所には来ないのだが、\n　オスとの子作りの際はオスの作った巣に入る。",
-      "en": ""
+      "en": "Females rarely show up near human lands, but when it's time to raise young, they move into the male's nest."
     },
     {
       "id": "ev0603.txt:0x005ae",
@@ -970,7 +970,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　巣に入ったメスは人間を襲ったりはしないが、例\n　外はある。",
-      "en": ""
+      "en": "A nesting female won't go out of her way to attack humans, with one exception."
     },
     {
       "id": "ev0603.txt:0x005ef",
@@ -980,7 +980,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　巣に侵入してきた者に対してだ。",
-      "en": ""
+      "en": "Anyone dumb enough to trespass in her nest."
     },
     {
       "id": "ev0603.txt:0x00613",
@@ -990,7 +990,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　特に、オスを傷つけるようものなら烈火の如く、\n　暴れるらしい。",
-      "en": ""
+      "en": "Hurt her mate, and she supposedly goes on an apocalyptic rampage."
     },
     {
       "id": "ev0603.txt:0x006a0",
@@ -1000,7 +1000,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「大丈夫ですよ。\n　ダークス様なら」",
-      "en": ""
+      "en": "\"You'll be fine, Lord Darkus.\""
     },
     {
       "id": "ev0603.txt:0x006d6",
@@ -1010,7 +1010,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「何を根拠に？」",
-      "en": ""
+      "en": "\"Based on what?!\""
     },
     {
       "id": "ev0603.txt:0x00704",
@@ -1020,7 +1020,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「カンです」",
-      "en": ""
+      "en": "\"A hunch.\""
     },
     {
       "id": "ev0603.txt:0x00721",
@@ -1030,7 +1030,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「封印だ！\n　てか、なんでそんな危険な場所に繋がっている扉\n　があるんだ？」",
-      "en": ""
+      "en": "\"Seal it! Wait, why the hell do we even have a door linked to somewhere that lethal?!\""
     },
     {
       "id": "ev0603.txt:0x00782",
@@ -1040,7 +1040,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　危険度は、この地下迷宮よりも遥かに上だ。",
-      "en": ""
+      "en": "That place is leagues more dangerous than this entire labyrinth."
     },
     {
       "id": "ev0603.txt:0x007f8",
@@ -1050,7 +1050,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「それは先輩が……」",
-      "en": ""
+      "en": "\"Well, my senior set it up...\""
     },
     {
       "id": "ev0603.txt:0x0081d",
@@ -1060,7 +1060,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「先輩？」",
-      "en": ""
+      "en": "\"Your senior?\""
     },
     {
       "id": "ev0603.txt:0x00845",
@@ -1070,7 +1070,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ギュンギュスカー商会の先輩が担当している巣な\n　んですが、時々、遊びに来てねって……」",
-      "en": ""
+      "en": "\"A senior at Gyungyuscar Trading Co. manages that nest, and told us to 'drop by and play sometime'...\""
     },
     {
       "id": "ev0603.txt:0x008bc",
@@ -1080,7 +1080,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「そう言いながら、私達から金品をむしりとる気な\n　んですよ。\n　悪魔みたいな先輩なんです」",
-      "en": ""
+      "en": "\"She acts friendly, but she's really trying to fleece us blind. She's like a total devil.\""
     },
     {
       "id": "ev0603.txt:0x00936",
@@ -1090,7 +1090,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ああ、悪魔族ですけど」",
-      "en": ""
+      "en": "\"Well, she IS a demon, technically.\""
     },
     {
       "id": "ev0603.txt:0x0095f",
@@ -1100,7 +1100,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「でも、遊びに来てねって事は……」",
-      "en": ""
+      "en": "\"Wait, if she said 'drop by and play'...\""
     },
     {
       "id": "ev0603.txt:0x00985",
@@ -1110,7 +1110,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　別段、戦うワケじゃないんじゃ……",
-      "en": ""
+      "en": "Does that mean we wouldn't actually have to fight?"
     },
     {
       "id": "ev0603.txt:0x009c5",
@@ -1120,7 +1120,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「それなら、扉を巣の入り口に設置する事は無いと\n　思います」",
-      "en": ""
+      "en": "\"If that were true, she wouldn't have put the door right at the nest's front entrance.\""
     },
     {
       "id": "ev0603.txt:0x00a13",
@@ -1130,7 +1130,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……なるほど」",
-      "en": ""
+      "en": "\"...Got it.\""
     },
     {
       "id": "ev0603.txt:0x00a27",
@@ -1140,7 +1140,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　竜の巣には罠や魔物が待ち構える部屋は付き物だ。",
-      "en": ""
+      "en": "Every dragon's nest comes packed with trap rooms and monsters waiting to ambush visitors."
     },
     {
       "id": "ev0603.txt:0x00a75",
@@ -1150,7 +1150,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「ですが、ダークス様が行って、巣を攻略なんかし\n　ちゃったりすれば、先輩を悔しがらせる事が出来\n　るんじゃないかと」",
-      "en": ""
+      "en": "\"Still, if you marched in and conquered the nest, Lord Darkus, it'd wipe that smug grin right off her face.\""
     },
     {
       "id": "ev0603.txt:0x00afc",
@@ -1160,7 +1160,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「その為に、俺に行けと」",
-      "en": ""
+      "en": "\"And THAT'S why you want me to go?!\""
     },
     {
       "id": "ev0603.txt:0x00b32",
@@ -1170,7 +1170,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「はい」",
-      "en": ""
+      "en": "\"Yes.\""
     },
     {
       "id": "ev0603.txt:0x00b4b",
@@ -1180,7 +1180,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……断る！」",
-      "en": ""
+      "en": "\"...Hard pass!\""
     },
     {
       "id": "ev0603.txt:0x00b77",
@@ -1190,7 +1190,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「鍵は常に開けてありますから、気分が乗った時に\n　でもどうぞ」",
-      "en": ""
+      "en": "\"I'll leave it unlocked at all times, so feel free to pop in whenever the mood strikes.\""
     },
     {
       "id": "ev0603.txt:0x00bc7",
@@ -1200,7 +1200,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「封印しておけ！」",
-      "en": ""
+      "en": "\"Lock it and seal it shut!\""
     },
     {
       "id": "ev0604.txt:0x00034",
@@ -1210,7 +1210,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ここが竜の巣か」",
-      "en": ""
+      "en": "\"So this is the Dragon's Nest.\""
     },
     {
       "id": "ev0604.txt:0x0004a",
@@ -1220,7 +1220,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　興味本位で来てみたが……",
-      "en": ""
+      "en": "I came down here out of curiosity, but..."
     },
     {
       "id": "ev0604.txt:0x00068",
@@ -1230,7 +1230,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　ん？",
-      "en": ""
+      "en": "Hm?"
     },
     {
       "id": "ev0604.txt:0x00072",
@@ -1240,7 +1240,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　看板？",
-      "en": ""
+      "en": "A sign?"
     },
     {
       "id": "ev0604.txt:0x0009e",
@@ -1250,7 +1250,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "“ようこそ竜の巣へ”",
-      "en": ""
+      "en": "\"Welcome to the Dragon's Nest\""
     },
     {
       "id": "ev0604.txt:0x000b6",
@@ -1260,7 +1260,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　ピカピカの看板にはそう書かれていた。",
-      "en": ""
+      "en": "That's what's written on a shiny, polished signboard."
     },
     {
       "id": "ev0604.txt:0x000e0",
@@ -1270,7 +1270,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　……",
-      "en": ""
+      "en": "..."
     },
     {
       "id": "ev0604.txt:0x000ea",
@@ -1280,7 +1280,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　挑発だろうか？",
-      "en": ""
+      "en": "Is this supposed to be a taunt?"
     },
     {
       "id": "ev0604.txt:0x000fe",
@@ -1290,7 +1290,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　とりあえず、進む事にした。",
-      "en": ""
+      "en": "Either way, I decided to press on."
     },
     {
       "id": "ev0605.txt:0x00027",
@@ -1300,7 +1300,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　俺は竜を倒した！",
-      "en": ""
+      "en": "I defeated the dragon!"
     },
     {
       "id": "ev0605.txt:0x0003d",
@@ -1310,7 +1310,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　やったぞ！",
-      "en": ""
+      "en": "I did it!"
     },
     {
       "id": "ev0605.txt:0x0004d",
@@ -1320,7 +1320,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　やったぁっ！",
-      "en": ""
+      "en": "Hell yeah!!"
     },
     {
       "id": "ev0605.txt:0x0005f",
@@ -1330,7 +1330,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　そして、巣の奥にある財宝を手に入れた！",
-      "en": ""
+      "en": "And now the treasure deep inside the nest is all mine!"
     },
     {
       "id": "ev0605.txt:0x0008b",
@@ -1340,7 +1340,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　と、なる筈だったのだが……",
-      "en": ""
+      "en": "Or at least, that's how it was supposed to go..."
     },
     {
       "id": "ev0605.txt:0x000b8",
@@ -1350,7 +1350,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「えっと……」",
-      "en": ""
+      "en": "\"Uhh...\""
     },
     {
       "id": "ev0605.txt:0x0011f",
@@ -1360,7 +1360,7 @@
       "line_count": 2,
       "speaker_jp": "竜",
       "jp": "「うわーん。\n　お父様、ユメ母様、苛められましたー」",
-      "en": ""
+      "en": "\"Waaah! Father, Mama Yume, he bullied meee!\""
     },
     {
       "id": "ev0605.txt:0x00158",
@@ -1370,7 +1370,7 @@
       "line_count": 2,
       "speaker_jp": "竜",
       "jp": "　倒した竜が子供の姿になり、どこに居たのか二人\n　の夫婦に駆け寄って行った。",
-      "en": ""
+      "en": "The dragon I just beat shifts into a little girl and runs over to a couple who appeared out of nowhere."
     },
     {
       "id": "ev0605.txt:0x001b6",
@@ -1380,7 +1380,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……あれで、子供だったのか」",
-      "en": ""
+      "en": "\"...Wait, THAT thing was just a kid?!\""
     },
     {
       "id": "ev0605.txt:0x001f0",
@@ -1390,7 +1390,7 @@
       "line_count": 2,
       "speaker_jp": "執事",
       "jp": "「あはは。\n　リューネ様、残念でしたね」",
-      "en": ""
+      "en": "\"Ahaha. Better luck next time, Lady Lune.\""
     },
     {
       "id": "ev0605.txt:0x00239",
@@ -1400,7 +1400,7 @@
       "line_count": 1,
       "speaker_jp": "リューネ",
       "jp": "「あーん、悔しいですー」",
-      "en": ""
+      "en": "\"Waaah, it's not faaair!\""
     },
     {
       "id": "ev0605.txt:0x00255",
@@ -1410,7 +1410,7 @@
       "line_count": 2,
       "speaker_jp": "リューネ",
       "jp": "　リューネと呼ばれた竜は、母親らしき女性に抱き\n　ついている。",
-      "en": ""
+      "en": "The dragon called Lune clings to the woman who looks like her mother."
     },
     {
       "id": "ev0605.txt:0x00298",
@@ -1420,7 +1420,7 @@
       "line_count": 1,
       "speaker_jp": "リューネ",
       "jp": "　って事は、あの母親らしき女がメスドラゴン……",
-      "en": ""
+      "en": "Wait, so that motherly woman is the female dragon..."
     },
     {
       "id": "ev0605.txt:0x002ca",
@@ -1430,7 +1430,7 @@
       "line_count": 2,
       "speaker_jp": "リューネ",
       "jp": "　まあ、竜は魔力の塊みたいなものだから、人間に\n　化けても不思議じゃない。",
-      "en": ""
+      "en": "Dragons are practically walking masses of magic, so taking human form isn't surprising."
     },
     {
       "id": "ev0605.txt:0x00319",
@@ -1440,7 +1440,7 @@
       "line_count": 1,
       "speaker_jp": "リューネ",
       "jp": "　しかし、まだ小さな娘で今の強さ。",
-      "en": ""
+      "en": "Still, if a little girl is THAT strong..."
     },
     {
       "id": "ev0605.txt:0x0033f",
@@ -1450,7 +1450,7 @@
       "line_count": 1,
       "speaker_jp": "リューネ",
       "jp": "　……",
-      "en": ""
+      "en": "..."
     },
     {
       "id": "ev0605.txt:0x00376",
@@ -1460,7 +1460,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「いや、やれる！」",
-      "en": ""
+      "en": "\"No, I can take 'em!\""
     },
     {
       "id": "ev0605.txt:0x0038c",
@@ -1470,7 +1470,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　と気合を入れている俺に、男の方が拍手しながら\n　寄ってきた。",
-      "en": ""
+      "en": "As I psych myself up, the man strolls over applauding."
     },
     {
       "id": "ev0605.txt:0x003e5",
@@ -1480,7 +1480,7 @@
       "line_count": 1,
       "speaker_jp": "男",
       "jp": "「おめでとうございます」",
-      "en": ""
+      "en": "\"Congratulations!\""
     },
     {
       "id": "ev0605.txt:0x00419",
@@ -1490,7 +1490,7 @@
       "line_count": 1,
       "speaker_jp": "執事",
       "jp": "「記念のメダルと賞状です」",
-      "en": ""
+      "en": "\"Here is your commemorative medal and certificate.\""
     },
     {
       "id": "ev0605.txt:0x00444",
@@ -1500,7 +1500,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "ev0605.txt:0x00450",
@@ -1510,7 +1510,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　執事らしき女が、メダルと賞状を差し出して来た。",
-      "en": ""
+      "en": "A woman dressed like a butler holds out a medal and a certificate."
     },
     {
       "id": "ev0605.txt:0x0049c",
@@ -1520,7 +1520,7 @@
       "line_count": 2,
       "speaker_jp": "執事",
       "jp": "「こちらは、竜の巣を制覇した証明書も兼ねていま\n　す」",
-      "en": ""
+      "en": "\"This also serves as official proof that you conquered the Dragon's Nest.\""
     },
     {
       "id": "ev0605.txt:0x004e4",
@@ -1530,7 +1530,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「え？\n　え？」",
-      "en": ""
+      "en": "\"Huh? Wait, what?\""
     },
     {
       "id": "ev0605.txt:0x00511",
@@ -1540,7 +1540,7 @@
       "line_count": 3,
       "speaker_jp": "執事",
       "jp": "「制覇の副賞として……\n　こちらのリストより、欲しい賞品をお選びくださ\n　い」",
-      "en": ""
+      "en": "\"As a bonus prize for clearing it, please pick any reward you'd like from this catalog.\""
     },
     {
       "id": "ev0605.txt:0x0057d",
@@ -1550,7 +1550,7 @@
       "line_count": 1,
       "speaker_jp": "執事",
       "jp": "「近日中に、ご自宅にお送りします」",
-      "en": ""
+      "en": "\"We'll have it delivered to your home within a few days.\""
     },
     {
       "id": "ev0605.txt:0x005bb",
@@ -1560,7 +1560,7 @@
       "line_count": 2,
       "speaker_jp": "執事",
       "jp": "「では、ご苦労様でした。\n　またのお越しをお待ちしております」",
-      "en": ""
+      "en": "\"Thank you for your hard work. We look forward to your next visit!\""
     },
     {
       "id": "ev0605.txt:0x0060b",
@@ -1570,7 +1570,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ま、待て！」",
-      "en": ""
+      "en": "\"H-Hold on!\""
     },
     {
       "id": "ev0605.txt:0x00635",
@@ -1580,7 +1580,7 @@
       "line_count": 1,
       "speaker_jp": "執事",
       "jp": "「なにか？」",
-      "en": ""
+      "en": "\"Is something the matter?\""
     },
     {
       "id": "ev0605.txt:0x00652",
@@ -1590,7 +1590,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「このままじゃ、子供を苛めて帰った事になる。\n　母親と勝負させろ」",
-      "en": ""
+      "en": "\"If I leave now, it'll look like I just beat up a kid and bolted! Let me fight the mother!\""
     },
     {
       "id": "ev0605.txt:0x006b1",
@@ -1600,7 +1600,7 @@
       "line_count": 2,
       "speaker_jp": "執事",
       "jp": "「いえいえいえいえいえ。\n　リューネ様を倒しただけでも十分凄いです！」",
-      "en": ""
+      "en": "\"No, no, no, no, no! Beating Lady Lune alone is already plenty impressive!\""
     },
     {
       "id": "ev0605.txt:0x00712",
@@ -1610,7 +1610,7 @@
       "line_count": 1,
       "speaker_jp": "男",
       "jp": "「そうその通り」",
-      "en": ""
+      "en": "\"Yeah, she's right.\""
     },
     {
       "id": "ev0605.txt:0x00726",
@@ -1620,7 +1620,7 @@
       "line_count": 1,
       "speaker_jp": "男",
       "jp": "　男はそう言うと、俺に顔を近づけて囁いた。",
-      "en": ""
+      "en": "Saying that, the man leans in close and whispers in my ear."
     },
     {
       "id": "ev0605.txt:0x0076a",
@@ -1630,7 +1630,7 @@
       "line_count": 1,
       "speaker_jp": "男",
       "jp": "「急いで、逃げろ」",
-      "en": ""
+      "en": "\"Hurry up and run.\""
     },
     {
       "id": "ev0605.txt:0x0078d",
@@ -1640,7 +1640,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "ev0605.txt:0x007af",
@@ -1650,7 +1650,7 @@
       "line_count": 1,
       "speaker_jp": "男",
       "jp": "「ウチの最強はアレじゃない」",
-      "en": ""
+      "en": "\"She's nowhere near our strongest.\""
     },
     {
       "id": "ev0605.txt:0x007dc",
@@ -1660,7 +1660,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「だから、母親の方だろ」",
-      "en": ""
+      "en": "\"That's why I asked to fight the mother.\""
     },
     {
       "id": "ev0605.txt:0x007f8",
@@ -1670,7 +1670,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　俺はリューネと呼ばれている女の子を慰める女に\n　剣を向けた。",
-      "en": ""
+      "en": "I point my sword at the woman comforting little Lune."
     },
     {
       "id": "ev0605.txt:0x00851",
@@ -1680,7 +1680,7 @@
       "line_count": 1,
       "speaker_jp": "男",
       "jp": "「あれも嫁だが、竜族じゃない」",
-      "en": ""
+      "en": "\"She's my wife too, sure, but she's not a dragon.\""
     },
     {
       "id": "ev0605.txt:0x00880",
@@ -1690,7 +1690,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"What?\""
     },
     {
       "id": "ev0605.txt:0x008a2",
@@ -1700,7 +1700,7 @@
       "line_count": 2,
       "speaker_jp": "男",
       "jp": "「リューネの母親は別の部屋で昼寝中だ。\n　わざわざ子供の喧嘩に出て来たりはしない」",
-      "en": ""
+      "en": "\"Lune's real mom is taking a nap in another room. She doesn't bother stepping into kids' squabbles.\""
     },
     {
       "id": "ev0605.txt:0x00906",
@@ -1710,7 +1710,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「子供の喧嘩って……」",
-      "en": ""
+      "en": "\"A kids' squabble...?\""
     },
     {
       "id": "ev0605.txt:0x00920",
@@ -1720,7 +1720,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　死闘だったと思うが……",
-      "en": ""
+      "en": "Pretty sure I just fought for my life there..."
     },
     {
       "id": "ev0605.txt:0x0093c",
@@ -1730,7 +1730,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　ってか、この男は何を恐れているんだ？",
-      "en": ""
+      "en": "Wait, then what's this guy so scared of?"
     },
     {
       "id": "ev0605.txt:0x0097c",
@@ -1740,7 +1740,7 @@
       "line_count": 2,
       "speaker_jp": "男",
       "jp": "「恥ずかしい話だが、リューネには異母姉妹が結構\n　居てな……」",
-      "en": ""
+      "en": "\"Bit embarrassing to admit, but Lune has quite a few half-sisters...\""
     },
     {
       "id": "ev0605.txt:0x009d5",
@@ -1750,7 +1750,7 @@
       "line_count": 3,
       "speaker_jp": "男",
       "jp": "「リューネをやっつけるぐらいなら私が全力でやっ\n　ても大丈夫よねーとか言うだろう危険なのがあと\n　何人か居る」",
-      "en": ""
+      "en": "\"And several of the dangerous ones will go 'If he beat Lune, I can go all-out!' and come rushing in.\""
     },
     {
       "id": "ev0605.txt:0x00a56",
@@ -1760,7 +1760,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「な、何人か……」",
-      "en": ""
+      "en": "\"S-Several...?\""
     },
     {
       "id": "ev0605.txt:0x00a82",
@@ -1770,7 +1770,7 @@
       "line_count": 3,
       "speaker_jp": "男",
       "jp": "「娘達が全力で暴れたら、巣が壊れる。\n　そうなると、昼寝中の嫁の機嫌が悪くなる。\n　大人しく、引き上げてくれないか」",
-      "en": ""
+      "en": "\"If my daughters go wild, they'll wreck the nest, and that'll put my napping wife in a foul mood. Please just leave quietly.\""
     },
     {
       "id": "ev0605.txt:0x00b09",
@@ -1780,7 +1780,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「巣が壊れるって……」",
-      "en": ""
+      "en": "\"Wreck the nest...?\""
     },
     {
       "id": "ev0605.txt:0x00b23",
@@ -1790,7 +1790,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　冗談か？",
-      "en": ""
+      "en": "Is he joking?"
     },
     {
       "id": "ev0605.txt:0x00b31",
@@ -1800,7 +1800,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　いや、この男は本気で恐れている。",
-      "en": ""
+      "en": "No, this guy is dead serious."
     },
     {
       "id": "ev0605.txt:0x00b57",
@@ -1810,7 +1810,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　それも、巣が壊れる事にではなく、嫁の機嫌が悪\n　くなる事をだ。",
-      "en": ""
+      "en": "And he's way more terrified of his wife's bad mood than the nest collapsing."
     },
     {
       "id": "ev0605.txt:0x00ba9",
@@ -1820,7 +1820,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ち、ちなみに……」",
-      "en": ""
+      "en": "\"J-Just out of curiosity...\""
     },
     {
       "id": "ev0605.txt:0x00bce",
@@ -1830,7 +1830,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「今のリューネって娘で、何番目ぐらいの強さだ？」",
-      "en": ""
+      "en": "\"Where does Lune rank in strength around here?\""
     },
     {
       "id": "ev0605.txt:0x00c18",
@@ -1840,7 +1840,7 @@
       "line_count": 2,
       "speaker_jp": "男",
       "jp": "「五～六番目かな。\n　ああ、母親は抜いてな」",
-      "en": ""
+      "en": "\"Fifth or sixth, maybe? Oh, not counting the mothers, of course.\""
     },
     {
       "id": "ev0605.txt:0x00c56",
@@ -1850,7 +1850,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「…………失礼しました。\n　帰らせて頂きます」",
-      "en": ""
+      "en": "\".........My apologies. I'll see myself out.\""
     },
     {
       "id": "ev0605.txt:0x00c89",
@@ -1860,7 +1860,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　後日。",
-      "en": ""
+      "en": "A few days later."
     },
     {
       "id": "ev0605.txt:0x00c95",
@@ -1870,7 +1870,7 @@
       "line_count": 4,
       "speaker_jp": "ダークス",
       "jp": "　俺を目当てに竜の子らが訪問するとかしないとか、\n　だったら侵入者としてなら良いのかと揉めたらし\n　いが、ラキアさんが顔を引きつらせながらも頑張っ\n　て防いだ。",
-      "en": ""
+      "en": "Apparently the dragon kids argued over visiting -- or invading -- just to see me, and Miss Rakia barely fended them off with a strained smile."
     },
     {
       "id": "ev0605.txt:0x00d3c",
@@ -1880,7 +1880,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　ありがとう、ラキアさん。",
-      "en": ""
+      "en": "Thank you, Miss Rakia."
     }
   ]
 }

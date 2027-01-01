@@ -10,7 +10,7 @@
       "line_count": 1,
       "speaker_jp": "アリトン",
       "jp": "「ん……お前が噂の新入りか」",
-      "en": ""
+      "en": "\"Hm... So you're the rookie I've been hearing about.\""
     },
     {
       "id": "ev0501.txt:0x0009d",
@@ -20,7 +20,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「誰だ？」",
-      "en": ""
+      "en": "\"Who're you?\""
     },
     {
       "id": "ev0501.txt:0x000c3",
@@ -30,7 +30,7 @@
       "line_count": 2,
       "speaker_jp": "ドゴ",
       "jp": "「俺はアリトンのドゴ。\n　門番をやっている」",
-      "en": ""
+      "en": "\"I'm Dogo the Ariton. I'm the gatekeeper around here.\""
     },
     {
       "id": "ev0501.txt:0x00101",
@@ -40,7 +40,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「へぇ。\n　じゃあ、強いのか」",
-      "en": ""
+      "en": "\"Oh yeah? That mean you're tough?\""
     },
     {
       "id": "ev0501.txt:0x0013c",
@@ -50,7 +50,7 @@
       "line_count": 3,
       "speaker_jp": "ドゴ",
       "jp": "「ははは。\n　強いのは他に居る。\n　俺は下っ端だ」",
-      "en": ""
+      "en": "\"Hahaha. The strong ones are elsewhere. I'm just a grunt.\""
     },
     {
       "id": "ev0501.txt:0x00181",
@@ -60,7 +60,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「正直だな」",
-      "en": ""
+      "en": "\"Points for honesty.\""
     },
     {
       "id": "ev0501.txt:0x001a9",
@@ -70,7 +70,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「見栄を張って、危険な目に合わされても困るしな」",
-      "en": ""
+      "en": "\"Acting tough just gets you thrown into danger. No thanks.\""
     },
     {
       "id": "ev0501.txt:0x001f5",
@@ -80,7 +80,7 @@
       "line_count": 3,
       "speaker_jp": "ドゴ",
       "jp": "「ま。\n　無事に戻って良かった。\n　が、家に帰るまでは油断するなよ」",
-      "en": ""
+      "en": "\"Well, glad you made it back in one piece. Don't let your guard down till you're home, though.\""
     },
     {
       "id": "ev0501.txt:0x0024c",
@@ -90,7 +90,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「わかった」",
-      "en": ""
+      "en": "\"Got it.\""
     },
     {
       "id": "ev0502.txt:0x0006c",
@@ -100,7 +100,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「仕事か？」",
-      "en": ""
+      "en": "\"Off to work?\""
     },
     {
       "id": "ev0502.txt:0x00089",
@@ -110,7 +110,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ああ」",
-      "en": ""
+      "en": "\"Yeah.\""
     },
     {
       "id": "ev0502.txt:0x000ad",
@@ -120,7 +120,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「気をつけろよ」",
-      "en": ""
+      "en": "\"Watch yourself out there.\""
     },
     {
       "id": "ev0503.txt:0x0006c",
@@ -130,7 +130,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「生きて戻ってきたな」",
-      "en": ""
+      "en": "\"Made it back alive, huh.\""
     },
     {
       "id": "ev0503.txt:0x00093",
@@ -140,7 +140,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そうそう死んだりはしないさ」",
-      "en": ""
+      "en": "\"I don't go down that easy.\""
     },
     {
       "id": "ev0503.txt:0x000cd",
@@ -150,7 +150,7 @@
       "line_count": 3,
       "speaker_jp": "ドゴ",
       "jp": "「そうか？\n　お前みたいに弱そうなのは、すぐに死ぬと思って\n　いたんだがな」",
-      "en": ""
+      "en": "\"Really? Figured a scrawny guy like you would buy it in no time.\""
     },
     {
       "id": "ev0503.txt:0x0012c",
@@ -160,7 +160,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「弱そうか……\n　確かに俺は力は失ったが、経験はある。\n　なに、もう少ししたらわかるさ」",
-      "en": ""
+      "en": "\"Scrawny, huh... Sure, I lost my strength, but I've still got experience. Give me a little time and you'll see.\""
     },
     {
       "id": "ev0503.txt:0x001a2",
@@ -170,7 +170,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「ははは、期待しているよ」",
-      "en": ""
+      "en": "\"Hahaha, I'm looking forward to it.\""
     },
     {
       "id": "ev0504.txt:0x0006c",
@@ -180,7 +180,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「掃除、好きだな」",
-      "en": ""
+      "en": "\"You sure love cleaning jobs.\""
     },
     {
       "id": "ev0504.txt:0x0008f",
@@ -190,7 +190,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「危険が少ない上に金になるからな」",
-      "en": ""
+      "en": "\"Low risk and pays decent. What's not to love?\""
     },
     {
       "id": "ev0504.txt:0x000cd",
@@ -200,7 +200,7 @@
       "line_count": 2,
       "speaker_jp": "ドゴ",
       "jp": "「なるほど。\n　頑張ってくれ」",
-      "en": ""
+      "en": "\"Fair enough. Keep at it.\""
     },
     {
       "id": "ev0505.txt:0x0006c",
@@ -210,7 +210,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「ラキアさんに会いたい……」",
-      "en": ""
+      "en": "\"I wanna see Miss Rakia...\""
     },
     {
       "id": "ev0505.txt:0x00099",
@@ -220,7 +220,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「店に行けば良いだろう？」",
-      "en": ""
+      "en": "\"Then just head over to her shop?\""
     },
     {
       "id": "ev0505.txt:0x000cf",
@@ -230,7 +230,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「俺、ここから離れられないんだ」",
-      "en": ""
+      "en": "\"I can't leave my post.\""
     },
     {
       "id": "ev0505.txt:0x00100",
@@ -240,7 +240,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ああ、門番か」",
-      "en": ""
+      "en": "\"Oh right, gatekeeper duty.\""
     },
     {
       "id": "ev0505.txt:0x0012c",
@@ -250,7 +250,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「ラキアさん、迷宮に入らないからなぁ」",
-      "en": ""
+      "en": "\"Miss Rakia never comes into the dungeons, either...\""
     },
     {
       "id": "ev0505.txt:0x0016e",
@@ -260,7 +260,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「ああ、ラキアさんに会いたい……」",
-      "en": ""
+      "en": "\"Sigh, I wanna see Miss Rakia...\""
     },
     {
       "id": "ev0505.txt:0x001a1",
@@ -270,7 +270,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……」",
-      "en": ""
+      "en": "\"...\""
     },
     {
       "id": "ev0505.txt:0x001ad",
@@ -280,7 +280,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　多分、金を払うと言えば来てくれると思うが……",
-      "en": ""
+      "en": "Pretty sure she'd show up if you offered to pay her, though..."
     },
     {
       "id": "ev0505.txt:0x001df",
@@ -290,7 +290,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　言わないでおいた。",
-      "en": ""
+      "en": "I decided to keep that to myself."
     },
     {
       "id": "ev0506.txt:0x0006c",
@@ -300,7 +300,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「もうベテランだな」",
-      "en": ""
+      "en": "\"Look at you, practically a veteran now.\""
     },
     {
       "id": "ev0506.txt:0x00091",
@@ -310,7 +310,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「まだまだだ。\n　が、まあ……ここに戻ってくる事にも慣れた」",
-      "en": ""
+      "en": "\"Not even close. Still... I guess I've gotten used to coming back here.\""
     },
     {
       "id": "ev0506.txt:0x000d2",
@@ -320,7 +320,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　最初の頃は、時々、地上に帰ろうとしてしまった\n　からな。",
-      "en": ""
+      "en": "Early on, I kept almost heading back to the surface out of habit."
     },
     {
       "id": "ev0506.txt:0x0011e",
@@ -330,7 +330,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「門番、ごくろう。\n　じゃあな」",
-      "en": ""
+      "en": "\"Keep up the watch. Catch you later.\""
     },
     {
       "id": "ev0506.txt:0x0015b",
@@ -340,7 +340,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「おう」",
-      "en": ""
+      "en": "\"Yeah, see ya.\""
     },
     {
       "id": "ev0507.txt:0x0006c",
@@ -350,7 +350,7 @@
       "line_count": 2,
       "speaker_jp": "ドゴ",
       "jp": "「地下迷宮の説明をしてやるぞ。\n　聞くか？」",
-      "en": ""
+      "en": "\"I can give you a rundown on the dungeons. Wanna hear it?\""
     },
     {
       "id": "ev0507.txt:0x000aa",
@@ -360,7 +360,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「ん？\n　どうしたんだ？\n　急に？」",
-      "en": ""
+      "en": "\"Hm? What's gotten into you all of a sudden?\""
     },
     {
       "id": "ev0507.txt:0x000ec",
@@ -370,7 +370,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「サービスの一環で、新しく始めたんだ」",
-      "en": ""
+      "en": "\"New customer service thing we just started.\""
     },
     {
       "id": "ev0507.txt:0x00123",
@@ -380,7 +380,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へー」",
-      "en": ""
+      "en": "\"Huh.\""
     },
     {
       "id": "ev0507.txt:0x00147",
@@ -390,7 +390,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「で、聞くか？」",
-      "en": ""
+      "en": "\"So, wanna hear it?\""
     },
     {
       "id": "ev0507.txt:0x00168",
@@ -400,7 +400,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そうだな」",
-      "en": ""
+      "en": "\"Let's see...\""
     },
     {
       "id": "ev0507.txt:0x00178",
@@ -409,7 +409,7 @@
       "op": "0x3d",
       "speaker_jp": "",
       "jp": "聞く",
-      "en": ""
+      "en": "Listen?"
     },
     {
       "id": "ev0507.txt:0x001ac",
@@ -419,7 +419,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「これでも、そこそこの冒険者だったんだ。\n　大丈夫だよ」",
-      "en": ""
+      "en": "\"I used to be a decent adventurer myself, you know. I'll manage.\""
     },
     {
       "id": "ev0507.txt:0x00201",
@@ -429,7 +429,7 @@
       "line_count": 2,
       "speaker_jp": "ドゴ",
       "jp": "「そう言うと思っていた。\n　ま、こっちは楽だから構わないぞ」",
-      "en": ""
+      "en": "\"Figured you'd say that. Saves me the trouble anyway, so no skin off my back.\""
     },
     {
       "id": "ev0507.txt:0x00264",
@@ -439,7 +439,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「聞かせて貰おう」",
-      "en": ""
+      "en": "\"Sure, let's hear it.\""
     },
     {
       "id": "ev0507.txt:0x00292",
@@ -449,7 +449,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「うむ」",
-      "en": ""
+      "en": "\"Right.\""
     },
     {
       "id": "ev0507.txt:0x002b6",
@@ -459,7 +459,7 @@
       "line_count": 2,
       "speaker_jp": "ドゴ",
       "jp": "「まず、迷宮は色々とあるが……\n　主な迷宮は八つ」",
-      "en": ""
+      "en": "\"First off, there are tons of dungeons down here, but eight main ones.\""
     },
     {
       "id": "ev0507.txt:0x00305",
@@ -469,7 +469,7 @@
       "line_count": 3,
       "speaker_jp": "ドゴ",
       "jp": "「銅魔の穴。\n　魔窟園。\n　禍根の地下迷宮」",
-      "en": ""
+      "en": "\"Copper Demon Cavern.\nDemon Den Garden.\nLabyrinth of Calamity.\""
     },
     {
       "id": "ev0507.txt:0x0034f",
@@ -479,7 +479,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「この三つは中心部に近く、巨大な迷宮だ」",
-      "en": ""
+      "en": "\"Those three are huge dungeons near the center.\""
     },
     {
       "id": "ev0507.txt:0x00393",
@@ -489,7 +489,7 @@
       "line_count": 2,
       "speaker_jp": "ドゴ",
       "jp": "「当然、侵入者の数も多いが……\n　その力は様々だ」",
-      "en": ""
+      "en": "\"Naturally they get tons of intruders, and their strength is all over the place.\""
     },
     {
       "id": "ev0507.txt:0x003e2",
@@ -499,7 +499,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「銅魔の穴が比較的、弱いかな」",
-      "en": ""
+      "en": "\"Copper Demon Cavern is on the weaker side, I'd say.\""
     },
     {
       "id": "ev0507.txt:0x0041c",
@@ -509,7 +509,7 @@
       "line_count": 3,
       "speaker_jp": "ドゴ",
       "jp": "「嵐の塔は……\n　ああ、塔って名前だけど、地上には出ていない。\n　地下に埋まった塔だ」",
-      "en": ""
+      "en": "\"Then there's Storm Tower... Oh, despite the name, it doesn't stick above ground. It's a tower buried underground.\""
     },
     {
       "id": "ev0507.txt:0x00490",
@@ -519,7 +519,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「重要施設が多いから、良く掃除の仕事が発生する」",
-      "en": ""
+      "en": "\"It's packed with key facilities, so cleaning jobs pop up there a lot.\""
     },
     {
       "id": "ev0507.txt:0x004dc",
@@ -529,7 +529,7 @@
       "line_count": 2,
       "speaker_jp": "ドゴ",
       "jp": "「魔王の宮。\n　これはその名の通り、魔王様の居る宮殿だ」",
-      "en": ""
+      "en": "\"Demon Lord's Palace. Just like it sounds, that's where Lady Demon Lord resides.\""
     },
     {
       "id": "ev0507.txt:0x00531",
@@ -539,7 +539,7 @@
       "line_count": 2,
       "speaker_jp": "ドゴ",
       "jp": "「ここにまで到達する侵入者は猛者だから、注意し\n　ろよ」",
-      "en": ""
+      "en": "\"Any intruder who makes it that far is a real heavyweight, so watch yourself.\""
     },
     {
       "id": "ev0507.txt:0x00586",
@@ -549,7 +549,7 @@
       "line_count": 3,
       "speaker_jp": "ドゴ",
       "jp": "「氷林窟。\n　炎山洞。\n　千樹庭」",
-      "en": ""
+      "en": "\"Frostwood Grotto.\nFlame Peak Cavern.\nThousand-Tree Courtyard.\""
     },
     {
       "id": "ev0507.txt:0x005c6",
@@ -559,7 +559,7 @@
       "line_count": 2,
       "speaker_jp": "ドゴ",
       "jp": "「この三つは、それぞれ氷、火、樹木と迷宮に特徴\n　があるから入ったらすぐに判ると思う」",
-      "en": ""
+      "en": "\"Those three are themed around ice, fire, and trees. You'll tell which is which the second you step inside.\""
     },
     {
       "id": "ev0507.txt:0x00639",
@@ -569,7 +569,7 @@
       "line_count": 3,
       "speaker_jp": "ドゴ",
       "jp": "「配下外魔物と呼ばれる連中が多く居るから、敵対\n　する魔物が居るかもしれない。\n　注意しろ」",
-      "en": ""
+      "en": "\"They're full of unaffiliated monsters, so you might run into hostile ones. Stay sharp.\""
     },
     {
       "id": "ev0507.txt:0x006b3",
@@ -579,7 +579,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「とまあ、こんな感じだ」",
-      "en": ""
+      "en": "\"And that's the gist of it.\""
     },
     {
       "id": "ev0507.txt:0x006dc",
@@ -589,7 +589,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ずいぶん、ざっくりした説明だな」",
-      "en": ""
+      "en": "\"Pretty bare-bones rundown, huh.\""
     },
     {
       "id": "ev0507.txt:0x0071a",
@@ -599,7 +599,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「細かく聞きたかったのか？」",
-      "en": ""
+      "en": "\"Wait, did you want the full details?\""
     },
     {
       "id": "ev0507.txt:0x00747",
@@ -609,7 +609,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あー、いや、別にそうじゃないけど」",
-      "en": ""
+      "en": "\"Uh, no, not really.\""
     },
     {
       "id": "ev0507.txt:0x00787",
@@ -619,7 +619,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「なら問題無し」",
-      "en": ""
+      "en": "\"Then we're all good.\""
     },
     {
       "id": "ev0507.txt:0x007b3",
@@ -629,7 +629,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「仕事、頑張れよ」",
-      "en": ""
+      "en": "\"Good luck with work.\""
     },
     {
       "id": "ev0507.txt:0x007d6",
@@ -639,7 +639,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「お、おう」",
-      "en": ""
+      "en": "\"Y-Yeah, thanks.\""
     },
     {
       "id": "ev0508.txt:0x0006c",
@@ -649,7 +649,7 @@
       "line_count": 4,
       "speaker_jp": "ドゴ",
       "jp": "「ゴラン様が銅魔の穴。\n　トージョ様が魔窟園。\n　エカテー様が禍根の地下迷宮を主に管理している\n　んだぜ」",
-      "en": ""
+      "en": "\"Lord Goran runs Copper Demon Cavern, Lord Toujou handles Demon Den Garden, and Lady Hecate oversees Labyrinth of Calamity.\""
     },
     {
       "id": "ev0508.txt:0x000ea",
@@ -659,7 +659,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へー」",
-      "en": ""
+      "en": "\"Huh.\""
     },
     {
       "id": "ev0509.txt:0x0006c",
@@ -669,7 +669,7 @@
       "line_count": 2,
       "speaker_jp": "ドゴ",
       "jp": "「銅魔の穴だが……\n　どうして銅魔の穴って言うか知ってるか？」",
-      "en": ""
+      "en": "\"Say, about Copper Demon Cavern... You know why it's called that?\""
     },
     {
       "id": "ev0509.txt:0x000bc",
@@ -679,7 +679,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「いや、知らないな」",
-      "en": ""
+      "en": "\"Nope, no clue.\""
     },
     {
       "id": "ev0509.txt:0x000ec",
@@ -689,7 +689,7 @@
       "line_count": 2,
       "speaker_jp": "ドゴ",
       "jp": "「ふふふ。\n　実は俺も知らない」",
-      "en": ""
+      "en": "\"Heh heh. Actually, I don't know either.\""
     },
     {
       "id": "ev0509.txt:0x0011e",
@@ -699,7 +699,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「じゃあ、振るなよ」",
-      "en": ""
+      "en": "\"Then why bring it up?\""
     },
     {
       "id": "ev0509.txt:0x0014e",
@@ -709,7 +709,7 @@
       "line_count": 2,
       "speaker_jp": "ドゴ",
       "jp": "「いや、門番連中で話題になっててな。\n　知ってるかなぁと」",
-      "en": ""
+      "en": "\"Came up among us gatekeepers earlier. Figured maybe you'd know.\""
     },
     {
       "id": "ev0510.txt:0x0006c",
@@ -719,7 +719,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「銅魔の穴の由来がわかったぜ」",
-      "en": ""
+      "en": "\"Hey, I found out where Copper Demon Cavern got its name!\""
     },
     {
       "id": "ev0510.txt:0x0009b",
@@ -729,7 +729,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なんだったんだ？」",
-      "en": ""
+      "en": "\"Oh yeah? What is it?\""
     },
     {
       "id": "ev0510.txt:0x000cb",
@@ -739,7 +739,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「銅魔って種族が掘った場所に出来たかららしい」",
-      "en": ""
+      "en": "\"Apparently a race called Copper Demons dug the place out.\""
     },
     {
       "id": "ev0510.txt:0x0010a",
@@ -749,7 +749,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「素直な理由だな」",
-      "en": ""
+      "en": "\"Straightforward enough.\""
     },
     {
       "id": "ev0510.txt:0x00138",
@@ -759,7 +759,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「まあ、ヒネる必要も無いからな」",
-      "en": ""
+      "en": "\"Well, no need to get fancy with it.\""
     },
     {
       "id": "ev0510.txt:0x00169",
@@ -769,7 +769,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「確かに」",
-      "en": ""
+      "en": "\"Fair point.\""
     },
     {
       "id": "ev0511.txt:0x0006c",
@@ -779,7 +779,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「よっ」",
-      "en": ""
+      "en": "\"Yo!\""
     },
     {
       "id": "ev0511.txt:0x00085",
@@ -789,7 +789,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「ん？\n　元気だな。\n　何か良い事でもあったか？」",
-      "en": ""
+      "en": "\"Hm? You're awfully chipper. Something good happen?\""
     },
     {
       "id": "ev0511.txt:0x000d5",
@@ -799,7 +799,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「ああ、ちょっと実家に帰っていてな」",
-      "en": ""
+      "en": "\"Yeah, I went back home to visit for a bit.\""
     },
     {
       "id": "ev0511.txt:0x0010a",
@@ -809,7 +809,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「それが元気の源か？」",
-      "en": ""
+      "en": "\"And that's got you beaming?\""
     },
     {
       "id": "ev0511.txt:0x0013c",
@@ -819,7 +819,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「幼馴染が美人になっていた」",
-      "en": ""
+      "en": "\"My childhood friend grew up into a real knockout.\""
     },
     {
       "id": "ev0511.txt:0x00169",
@@ -829,7 +829,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なるほど」",
-      "en": ""
+      "en": "\"I see.\""
     },
     {
       "id": "ev0511.txt:0x00191",
@@ -839,7 +839,7 @@
       "line_count": 2,
       "speaker_jp": "ドゴ",
       "jp": "「その幼馴染……\n　昔、俺の嫁になるって言ってたんだ」",
-      "en": ""
+      "en": "\"And get this... Back when we were kids, she promised she'd be my bride.\""
     },
     {
       "id": "ev0511.txt:0x001d9",
@@ -849,7 +849,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そ、そりゃ、良かったな」",
-      "en": ""
+      "en": "\"W-Well, good for you, pal.\""
     },
     {
       "id": "ev0512.txt:0x0006c",
@@ -859,7 +859,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「よー……」",
-      "en": ""
+      "en": "\"Yooo...\""
     },
     {
       "id": "ev0512.txt:0x00089",
@@ -869,7 +869,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ん？\n　元気無いな？」",
-      "en": ""
+      "en": "\"Hm? Looking pretty down today.\""
     },
     {
       "id": "ev0512.txt:0x000be",
@@ -879,7 +879,7 @@
       "line_count": 1,
       "speaker_jp": "ドゴ",
       "jp": "「そーかー」",
-      "en": ""
+      "en": "\"You think so...\""
     },
     {
       "id": "ev0512.txt:0x000db",
@@ -889,7 +889,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「見るからに元気が無いぞ。\n　何かあったのか？」",
-      "en": ""
+      "en": "\"Anyone with eyes can tell. What happened?\""
     },
     {
       "id": "ev0512.txt:0x00128",
@@ -899,7 +899,7 @@
       "line_count": 2,
       "speaker_jp": "ドゴ",
       "jp": "「前に言ってた幼馴染……\n　今度、結婚するって」",
-      "en": ""
+      "en": "\"Remember that childhood friend I told you about? She's getting married soon.\""
     },
     {
       "id": "ev0512.txt:0x0016a",
@@ -909,7 +909,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「……………………すまん。\n　力になれそうに無い」",
-      "en": ""
+      "en": "\"......Sorry, man. Nothing I can do to help you there.\""
     }
   ]
 }

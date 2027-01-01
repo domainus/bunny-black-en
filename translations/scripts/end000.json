@@ -10,7 +10,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　まさか、こんな所で終わるとは……",
-      "en": ""
+      "en": "Never thought I'd bite the dust in a place like this..."
     },
     {
       "id": "end000.txt:0x00030",
@@ -20,7 +20,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　ゲームオーバー",
-      "en": ""
+      "en": "Game Over"
     },
     {
       "id": "end001.txt:0x0000a",
@@ -30,7 +30,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　しまった……",
-      "en": ""
+      "en": "Damn it..."
     },
     {
       "id": "end001.txt:0x0001c",
@@ -40,7 +40,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　ゲームオーバー",
-      "en": ""
+      "en": "Game Over"
     }
   ]
 }
