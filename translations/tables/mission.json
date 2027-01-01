@@ -520,7 +520,7 @@
       ],
       "count": 2,
       "jp": "北西にある記号「Ａ」が書かれた部屋の中央に敵の侵入を許さないでください。|仕事の終了タイミングは、敵の殲滅か、一定時間の経過です。",
-      "en": "Don't let enemies reach the center of the|northwest room marked \"A\".|Ends when foes fall or time runs out.",
+      "en": "Don't let enemies reach the center of the northwest room marked \"A\".|Ends when foes fall or time runs out.",
       "context": "銅魔の穴で守備"
     },
     {
@@ -565,7 +565,7 @@
       ],
       "count": 4,
       "jp": "記号「Ａ」で囲まれた部屋の中央に敵の侵入を許さないでください。|仕事の終了タイミングは、敵の殲滅か、一定時間の経過です。",
-      "en": "Don't let enemies reach the center of the|room surrounded by \"A\" marks.|Ends when foes fall or time runs out.",
+      "en": "Don't let enemies reach the center of the room surrounded by \"A\" marks.|Ends when foes fall or time runs out.",
       "context": "銅魔の穴で守備"
     },
     {
@@ -594,7 +594,7 @@
       ],
       "count": 4,
       "jp": "記号「Ａ」が書かれた部屋の中央に敵の侵入を許さないでください。|仕事の終了タイミングは、敵の殲滅か、一定時間の経過です。",
-      "en": "Don't let enemies reach the center of the|room marked \"A\".|Ends when foes fall or time runs out.",
+      "en": "Don't let enemies reach the center of the room marked \"A\".|Ends when foes fall or time runs out.",
       "context": "魔窟園で守備"
     },
     {
@@ -609,7 +609,7 @@
       ],
       "count": 2,
       "jp": "記号「星」が書かれた部屋の中央に敵の侵入を許さないでください。|仕事の終了タイミングは、敵の殲滅か、一定時間の経過です。",
-      "en": "Don't let enemies reach the center of the|room marked with a star.|Ends when foes fall or time runs out.",
+      "en": "Don't let enemies reach the center of the room marked with a star.|Ends when foes fall or time runs out.",
       "context": "魔窟園で守備"
     },
     {
@@ -740,7 +740,7 @@
       ],
       "count": 4,
       "jp": "指定の階で、女盗賊を十人以上倒してください。|侵入者の中ではポピュラーな職業なので、すぐに見つけられるでしょう。",
-      "en": "Defeat at least 10 Female Thieves|on the assigned floor.|A common intruder class, so easy to find.",
+      "en": "Defeat at least 10 Female Thieves on the assigned floor.|A common intruder class, so easy to find.",
       "context": "銅魔の穴で討伐"
     },
     {
@@ -770,7 +770,7 @@
       ],
       "count": 4,
       "jp": "指定の階で、女魔法使いを五人以上倒してください。|魔法使いは後方に居る事が多いので、後ろを攻撃できるようにしましょう。",
-      "en": "Defeat at least 5 Female Mages|on the assigned floor.|They stay in back, so bring rear-row attacks.",
+      "en": "Defeat at least 5 Female Mages on the assigned floor.|They stay in back, so bring rear-row attacks.",
       "context": "銅魔の穴で討伐"
     },
     {
@@ -785,7 +785,7 @@
       ],
       "count": 2,
       "jp": "指定の階で、女騎士を十人以上倒してください。|騎士は戦士よりも攻撃力、防御力に優れています。|速度は遅いですが、注意してください。",
-      "en": "Defeat at least 10 Female Knights|on the assigned floor.|Tougher and stronger than Warriors.|Slow, but stay sharp.",
+      "en": "Defeat at least 10 Female Knights on the assigned floor.|Tougher and stronger than Warriors.|Slow, but stay sharp.",
       "context": "銅魔の穴で討伐"
     },
     {
@@ -800,7 +800,7 @@
       ],
       "count": 6,
       "jp": "指定の階で、女神官を十人以上倒してください。|神官は回復魔法の使い手です。|神官自身はそれほど強くありませんが、周囲を助けるので厄介です。",
-      "en": "Defeat at least 10 Female Clerics|on the assigned floor.|Clerics cast healing magic.|Weak alone, but a nuisance supporting allies.",
+      "en": "Defeat at least 10 Female Clerics on the assigned floor.|Clerics cast healing magic.|Weak alone, but a nuisance supporting allies.",
       "context": "銅魔の穴で討伐"
     },
     {
@@ -815,7 +815,7 @@
       ],
       "count": 6,
       "jp": "指定の階で、女忍者を五人以上倒してください。|忍者は戦闘に特化した盗賊です。|盗賊と同じくどこに居ても変わらない戦闘力を有しますので、注意です。",
-      "en": "Defeat at least 5 Female Ninjas|on the assigned floor.|Ninjas are combat-focused thieves.|They fight at full power from any row.",
+      "en": "Defeat at least 5 Female Ninjas on the assigned floor.|Ninjas are combat-focused thieves.|They fight at full power from any row.",
       "context": "銅魔の穴で討伐"
     },
     {
@@ -829,7 +829,7 @@
       ],
       "count": 2,
       "jp": "指定の階で、女神官を五人以上倒してください。|神官は回復魔法の使い手です。|神官自身はそれほど強くありませんが、周囲を助けるので厄介です。",
-      "en": "Defeat at least 5 Female Clerics|on the assigned floor.|Clerics cast healing magic.|Weak alone, but a nuisance supporting allies.",
+      "en": "Defeat at least 5 Female Clerics on the assigned floor.|Clerics cast healing magic.|Weak alone, but a nuisance supporting allies.",
       "context": "銅魔の穴で討伐"
     },
     {
@@ -888,7 +888,7 @@
       ],
       "count": 2,
       "jp": "指定の階で、女学者を五人以上倒してください。|学者は弱そうですが、魔法を使います。|油断してはいけません。",
-      "en": "Defeat at least 5 Female Scholars|on the assigned floor.|They look weak, but they cast magic.|Don't underestimate them.",
+      "en": "Defeat at least 5 Female Scholars on the assigned floor.|They look weak, but they cast magic.|Don't underestimate them.",
       "context": "魔窟園で討伐"
     },
     {
@@ -918,7 +918,7 @@
       ],
       "count": 4,
       "jp": "指定の階で、戦闘メイドを五人以上倒してください。|戦闘メイドは戦闘に特化したメイドです。|どうして戦士ではなくメイドなんでしょう。",
-      "en": "Defeat at least 5 Battle Maids|on the assigned floor.|Combat-trained maids.|Why be a maid instead of a warrior?",
+      "en": "Defeat at least 5 Battle Maids on the assigned floor.|Combat-trained maids.|Why be a maid instead of a warrior?",
       "context": "魔窟園で討伐"
     },
     {
@@ -947,7 +947,7 @@
       ],
       "count": 2,
       "jp": "指定の階で、女魔法戦士を五人以上倒してください。|魔法戦士はその名の通り、魔法を使える戦士です。|隊列のどこに居ても油断しないように。",
-      "en": "Defeat at least 5 Female Spellblades|on the assigned floor.|Warriors who can cast magic.|Stay alert no matter which row they're in.",
+      "en": "Defeat at least 5 Female Spellblades on the assigned floor.|Warriors who can cast magic.|Stay alert no matter which row they're in.",
       "context": "禍根の地下迷宮で討伐"
     },
     {
@@ -962,7 +962,7 @@
       ],
       "count": 2,
       "jp": "指定の階で、女神官戦士を五人以上倒してください。|回復魔法を使う戦士です。|倒す時は一気にやっちゃいましょう。",
-      "en": "Defeat at least 5 Female Paladins|on the assigned floor.|Warriors who cast healing magic.|Take them down in one push.",
+      "en": "Defeat at least 5 Female Paladins on the assigned floor.|Warriors who cast healing magic.|Take them down in one push.",
       "context": "禍根の地下迷宮で討伐"
     },
     {
@@ -1313,7 +1313,7 @@
       ],
       "count": 66,
       "jp": "配達をお願いします。|相手は、色が違うのですぐにわかると思います。",
-      "en": "Please make a delivery.|The recipient has a different color,|so you'll spot them right away.",
+      "en": "Please make a delivery.|The recipient has a different color, so you'll spot them right away.",
       "context": "銅魔の穴で配達"
     },
     {
@@ -1715,7 +1715,7 @@
       ],
       "count": 2,
       "jp": "設置されている機械を動かし、宝箱を得てください。|操作方法は良くわかっていません。",
-      "en": "Operate the installed machine|and claim the treasure chest.|We aren't quite sure how it works.",
+      "en": "Operate the installed machine and claim the treasure chest.|We aren't quite sure how it works.",
       "context": "謎解き"
     },
     {
@@ -2020,7 +2020,7 @@
       ],
       "count": 2,
       "jp": "地上の姫が浚われ、侵入者が押し寄せてくる状況をなんとかしてください。",
-      "en": "A surface princess was kidnapped, and intruders|are flooding in. Please handle the situation.",
+      "en": "A surface princess was kidnapped, and intruders are flooding in. Please handle the situation.",
       "context": "姫はどこ？"
     },
     {
@@ -2108,7 +2108,7 @@
       ],
       "count": 2,
       "jp": "迷宮にて抵抗活動を続けるメリルを捕まえてください。|生死は問いません。",
-      "en": "Capture Merril, who continues her resistance|in the dungeon.|Dead or alive.",
+      "en": "Capture Merril, who continues her resistance in the dungeon.|Dead or alive.",
       "context": "メリルを捕まえろ"
     },
     {
@@ -2152,7 +2152,7 @@
       ],
       "count": 2,
       "jp": "迷宮にて抵抗活動を続けるゴラン、トージョの両名を撃破してください。",
-      "en": "Defeat Goran and Toujou, who continue|their resistance in the dungeon.",
+      "en": "Defeat Goran and Toujou, who continue their resistance in the dungeon.",
       "context": "ゴランとトージョ"
     },
     {
@@ -2342,7 +2342,7 @@
       ],
       "count": 2,
       "jp": "ハメを外している方を、丁寧に注意する仕事です。|ええ、ダークス様がいつも通りにやって頂ければなんの問題もありません。",
-      "en": "Politely reprimand someone getting carried away.|Just handle it your usual way, Lord Darkus,|and there'll be no problem.",
+      "en": "Politely reprimand someone getting carried away.|Just handle it your usual way, Lord Darkus, and there'll be no problem.",
       "context": "注意してきてください"
     },
     {
@@ -2474,7 +2474,7 @@
       ],
       "count": 2,
       "jp": "迷宮内でメチャクチャに暴れる者が居るらしいのですが……それが魔物か人間かよくわからないみたいなのですが、女性だという事は判明しています。",
-      "en": "Someone's tearing through the dungeon wildly.|We can't tell if she's monster or human,|only that she's female.",
+      "en": "Someone's tearing through the dungeon wildly. We can't tell if she's monster or human, only that she's female.",
       "context": "暴れる闇"
     },
     {
@@ -2518,7 +2518,7 @@
       ],
       "count": 2,
       "jp": "なんでも、転移魔法を使って逃げる魔法使いが居るらしく、手を焼いているそうです。|ダークス様、よろしくお願いします。",
-      "en": "A mage keeps escaping with teleport magic,|and she's proving a real headache.|We're counting on you, Lord Darkus.",
+      "en": "A mage keeps escaping with teleport magic, and she's proving a real headache.|We're counting on you, Lord Darkus.",
       "context": "逃げる魔法使い"
     },
     {

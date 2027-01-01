@@ -62,11 +62,17 @@ EXE_DEBUG_RE = re.compile(
 )
 
 # Whitelisted pointer-table UI ranges in BunnyDRM.exe (pure display strings, NOT .obj parser enum tables)
-# 0x475d3c..0x475e50 = trap labels '[b+]転移[b-]'..'[b+]爆破[b-]' + intuition phrases 'の[e0c8]思い込み'..'の[c3]能力'
-# 0x476d98 = fullscreen driver warning dialog
+# 0x475d3c..0x475e58 = trap labels '[b+]転移[b-]'..'[b+]爆破[b-]' + intuition phrases 'の[e0c8]思い込み'..'の[c3]能力'
+# 0x476d98           = fullscreen driver warning dialog
+# 0x4792f8..0x479364 = 12 player rank display titles ('王'..'兵', .rdata table 0x472ed4..0x472f00)
+# 0x47b614..0x47b630 = message/backlog auto & skip hover tooltips
+# 0x47c2e8..0x47c410 = message window button hover tooltips
 EXE_WHITELIST_PTR_TABLES = (
     (0x475D3C, 0x475E58),
     (0x476D98, 0x476D9C),
+    (0x4792F8, 0x479364),
+    (0x47B614, 0x47B630),
+    (0x47C2E8, 0x47C410),
 )
 
 
@@ -339,7 +345,7 @@ def extract_exe_strings(game_dir: Path, exe_path: Path, up110_path: Path) -> Non
                 end += 2
             if ok and end > pos:
                 s = rdata_b[pos:end].decode("utf-16le", "ignore")
-                if JP_RE.search(s) and s not in internal_vals and not EXE_DEBUG_RE.search(s):
+                if JP_RE.search(s) and (whitelisted_tbl or s not in internal_vals) and not EXE_DEBUG_RE.search(s):
                     va_hex = f"0x{va:06x}"
                     entries.append({
                         "va": va_hex,

@@ -242,9 +242,21 @@ def build_patched_boxes(
 
 def build_patched_exe(orig_exe_path: Path, out_exe_path: Path) -> None:
     exe_json = TRANSLATIONS_DIR / "exe_strings.json"
-    orig_bytes = orig_exe_path.read_bytes()
-    replacements: dict[int, str] = {}
-    ptr_table_vas: set[int] = set()
+    orig_bytes = bytearray(orig_exe_path.read_bytes())
+
+    # Fix 32-bit _AoiDiskFreeSpace overflow warning on >2TB drives / Wine / SteamOS:
+    # 0x4152a7: cmp eax, 2; 0x4152aa: jae 0x4152b9 (73 0d) -> jmp 0x4152b9 (eb 0d)
+    hdd_chk_off = 0x400 + (0x4152AA - 0x401000)
+    if orig_bytes[hdd_chk_off : hdd_chk_off + 2] == b"\x73\x0d":
+        orig_bytes[hdd_chk_off] = 0xEB
+
+    replacements: dict[int, str] = {
+        # Disable PgsvTd [u] auto-fullwidth conversion so English dialogue/backlog/popups
+        # render in crisp halfwidth characters instead of double-wide fullwidth spacing.
+        0x47B604: "[s6e0]",  # was "[s6e0u]" (dialogue box, backlog, message tooltips)
+        0x47BCC0: "",        # was "[u]"     (dungeon popups & notifications)
+    }
+    ptr_table_vas: set[int] = {0x47B604}
     if exe_json.exists():
         doc = json.loads(exe_json.read_text(encoding="utf-8"))
         for e in doc.get("entries", []):
@@ -254,7 +266,7 @@ def build_patched_exe(orig_exe_path: Path, out_exe_path: Path) -> None:
                 replacements[va] = raw_en
                 if e.get("ptr_table"):
                     ptr_table_vas.add(va)
-    patched_bytes, reloc_count = ac.patch_exe_strings(orig_bytes, replacements, ptr_table_vas)
+    patched_bytes, reloc_count = ac.patch_exe_strings(bytes(orig_bytes), replacements, ptr_table_vas)
     out_exe_path.parent.mkdir(parents=True, exist_ok=True)
     out_exe_path.write_bytes(patched_bytes)
     print(f"Built {out_exe_path} ({len(replacements)} EXE strings patched, {reloc_count} pointer refs retargeted)")

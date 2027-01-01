@@ -1,6 +1,6 @@
 {
   "source": "BunnyDRM.exe",
-  "count": 369,
+  "count": 388,
   "entries": [
     {
       "va": "0x473c1c",
@@ -245,7 +245,7 @@
       "refs_text": 1,
       "ptr_table": false,
       "jp": "倉庫へ↓",
-      "en": "To Storage ↓"
+      "en": "To Storage ->"
     },
     {
       "va": "0x4761b4",
@@ -259,7 +259,7 @@
       "refs_text": 1,
       "ptr_table": false,
       "jp": "持ち物へ↓",
-      "en": "To Bag ↓"
+      "en": "To Bag ->"
     },
     {
       "va": "0x4761d0",
@@ -301,7 +301,7 @@
       "refs_text": 1,
       "ptr_table": false,
       "jp": "開ける↓",
-      "en": "Open ↓"
+      "en": "Open ->"
     },
     {
       "va": "0x476254",
@@ -1193,6 +1193,90 @@
       "en": "This job cannot be abandoned."
     },
     {
+      "va": "0x4792f8",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "王",
+      "en": "King"
+    },
+    {
+      "va": "0x4792fc",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "迷宮総長",
+      "en": "Grand Dungeon Master"
+    },
+    {
+      "va": "0x479308",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "迷宮長",
+      "en": "Dungeon Master"
+    },
+    {
+      "va": "0x479310",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "迷宮長補佐",
+      "en": "Deputy Dungeon Master"
+    },
+    {
+      "va": "0x47931c",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "階層長",
+      "en": "Floor Chief"
+    },
+    {
+      "va": "0x479324",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "階層長補佐",
+      "en": "Deputy Floor Chief"
+    },
+    {
+      "va": "0x479330",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "優小隊長",
+      "en": "Elite Squad Leader"
+    },
+    {
+      "va": "0x47933c",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "上小隊長",
+      "en": "Senior Squad Leader"
+    },
+    {
+      "va": "0x479348",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "小隊長",
+      "en": "Squad Leader"
+    },
+    {
+      "va": "0x479350",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "優兵",
+      "en": "Elite Soldier"
+    },
+    {
+      "va": "0x479358",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "上兵",
+      "en": "Senior Soldier"
+    },
+    {
+      "va": "0x479360",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "兵",
+      "en": "Soldier"
+    },
+    {
       "va": "0x4793e0",
       "refs_text": 1,
       "ptr_table": false,
@@ -1760,6 +1844,20 @@
       "en": "Monitored memory size %dByte"
     },
     {
+      "va": "0x47b614",
+      "refs_text": 5,
+      "ptr_table": true,
+      "jp": "自動再生スイッチです。",
+      "en": "Auto-advance switch."
+    },
+    {
+      "va": "0x47b62c",
+      "refs_text": 5,
+      "ptr_table": true,
+      "jp": "既読スキップスイッチです。",
+      "en": "Skip read text switch."
+    },
+    {
       "va": "0x47b788",
       "refs_text": 2,
       "ptr_table": false,
@@ -2094,6 +2192,41 @@
       "ptr_table": false,
       "jp": "[l5k0s3]テスト再生",
       "en": "[l5k0s3]Test Play"
+    },
+    {
+      "va": "0x47c2e8",
+      "refs_text": 3,
+      "ptr_table": true,
+      "jp": "既読マークです。|色が赤色の場合は|そのメッセージを読んだことがあります。",
+      "en": "Read indicator.|When red, you have|already read this line."
+    },
+    {
+      "va": "0x47c334",
+      "refs_text": 3,
+      "ptr_table": true,
+      "jp": "オプション画面です。|ゲームの色々な設定を変更できます。",
+      "en": "Options menu.|Change various game settings."
+    },
+    {
+      "va": "0x47c370",
+      "refs_text": 3,
+      "ptr_table": true,
+      "jp": "音声をはじめから再生します。|音声が無い場面では押すことができません。",
+      "en": "Replay the current voice line.|Disabled if no voice plays."
+    },
+    {
+      "va": "0x47c3b8",
+      "refs_text": 3,
+      "ptr_table": true,
+      "jp": "ログ画面です。|会話などのメッセージログを|見ることができます。",
+      "en": "Backlog screen.|View previous dialogue|and narration."
+    },
+    {
+      "va": "0x47c3fc",
+      "refs_text": 3,
+      "ptr_table": true,
+      "jp": "メッセージ画面の表示を|ＯＦＦにします。",
+      "en": "Hide the message window."
     },
     {
       "va": "0x47c63c",
@@ -2450,49 +2583,49 @@
       "refs_text": 1,
       "ptr_table": false,
       "jp": "[u]爆破の罠で、近隣に迷惑を掛けた。|[c4]%dＢ[c7]の損害を出した。",
-      "en": "[u]A Blast trap disturbed the neighbors.|Incurred [c4]%dB[c7] in damages."
+      "en": "A Blast trap disturbed the neighbors.|Incurred [c4]%dB[c7] in damages."
     },
     {
       "va": "0x47eba8",
       "refs_text": 1,
       "ptr_table": false,
       "jp": "[u]電撃の罠で、近隣に迷惑を掛けた。|[c4]%dＢ[c7]の損害を出した。",
-      "en": "[u]A Shock trap disturbed the neighbors.|Incurred [c4]%dB[c7] in damages."
+      "en": "A Shock trap disturbed the neighbors.|Incurred [c4]%dB[c7] in damages."
     },
     {
       "va": "0x47ebf8",
       "refs_text": 1,
       "ptr_table": false,
       "jp": "[u]闇の罠で、近隣に迷惑を掛けた。|[c4]%dＢ[c7]の損害を出した。",
-      "en": "[u]A Dark trap disturbed the neighbors.|Incurred [c4]%dB[c7] in damages."
+      "en": "A Dark trap disturbed the neighbors.|Incurred [c4]%dB[c7] in damages."
     },
     {
       "va": "0x47ec48",
       "refs_text": 1,
       "ptr_table": false,
       "jp": "[u]硫酸の罠で、近隣に迷惑を掛けた。|[c4]%dＢ[c7]の損害を出した。",
-      "en": "[u]An Acid trap disturbed the neighbors.|Incurred [c4]%dB[c7] in damages."
+      "en": "An Acid trap disturbed the neighbors.|Incurred [c4]%dB[c7] in damages."
     },
     {
       "va": "0x47ec98",
       "refs_text": 1,
       "ptr_table": false,
       "jp": "[u]霧の罠で、近隣に迷惑を掛けた。|[c4]%dＢ[c7]の損害を出した。",
-      "en": "[u]A Mist trap disturbed the neighbors.|Incurred [c4]%dB[c7] in damages."
+      "en": "A Mist trap disturbed the neighbors.|Incurred [c4]%dB[c7] in damages."
     },
     {
       "va": "0x47ece8",
       "refs_text": 1,
       "ptr_table": false,
       "jp": "[u]火炎の罠で、ボヤ騒ぎを起こした。|[c4]%dＢ[c7]の損害を出した。",
-      "en": "[u]A Fire trap caused a minor blaze.|Incurred [c4]%dB[c7] in damages."
+      "en": "A Fire trap caused a minor blaze.|Incurred [c4]%dB[c7] in damages."
     },
     {
       "va": "0x47ed38",
       "refs_text": 1,
       "ptr_table": false,
       "jp": "[u]警報の騒音被害で、|[c4]%dＢ[c7]の損害を出した。",
-      "en": "[u]An Alarm trap caused a noise complaint.|Incurred [c4]%dB[c7] in damages."
+      "en": "An Alarm trap caused a noise complaint.|Incurred [c4]%dB[c7] in damages."
     },
     {
       "va": "0x47ed7c",
@@ -2513,49 +2646,49 @@
       "refs_text": 1,
       "ptr_table": false,
       "jp": "[u]爆破の罠が作動した。",
-      "en": "[u]A Blast trap triggered!"
+      "en": "A Blast trap triggered!"
     },
     {
       "va": "0x47edd4",
       "refs_text": 1,
       "ptr_table": false,
       "jp": "[u]電撃の罠が作動した。",
-      "en": "[u]A Shock trap triggered!"
+      "en": "A Shock trap triggered!"
     },
     {
       "va": "0x47edf0",
       "refs_text": 1,
       "ptr_table": false,
       "jp": "[u]闇の罠が作動した。",
-      "en": "[u]A Dark trap triggered!"
+      "en": "A Dark trap triggered!"
     },
     {
       "va": "0x47ee0c",
       "refs_text": 1,
       "ptr_table": false,
       "jp": "[u]硫酸の罠が作動した。",
-      "en": "[u]An Acid trap triggered!"
+      "en": "An Acid trap triggered!"
     },
     {
       "va": "0x47ee28",
       "refs_text": 1,
       "ptr_table": false,
       "jp": "[u]霧の罠が作動した。",
-      "en": "[u]A Mist trap triggered!"
+      "en": "A Mist trap triggered!"
     },
     {
       "va": "0x47ee44",
       "refs_text": 1,
       "ptr_table": false,
       "jp": "[u]火炎の罠が作動した。",
-      "en": "[u]A Fire trap triggered!"
+      "en": "A Fire trap triggered!"
     },
     {
       "va": "0x47ee60",
       "refs_text": 1,
       "ptr_table": false,
       "jp": "[u]警報の罠が作動した。",
-      "en": "[u]An Alarm trap triggered!"
+      "en": "An Alarm trap triggered!"
     },
     {
       "va": "0x47ee7c",

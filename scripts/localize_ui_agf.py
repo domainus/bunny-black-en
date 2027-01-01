@@ -1141,15 +1141,16 @@ def localize_opt_a00(img: Image.Image) -> Image.Image:
         "Auto-Save",
         "Post-Battle Party",
     ]
-    # Grab a clean parchment reference strip from row 0 (y=46..74, x=145..245) BEFORE modifying anything
-    clean_parch = out.crop((145, 46, 245, 74))
+    # Grab a 100% spotless pure-parchment strip from row 2 (Draw Speed, y=119..145, x=145..205)
+    # BEFORE modifying anything, keeping top/bottom row borders completely untouched.
+    clean_parch = out.crop((145, 119, 205, 145))
 
     for r, label in enumerate(row_labels):
         y0 = 45 + r * 36
-        # Paste clean parchment smoothly across x=4..250 (tiled seamlessly)
-        for bx in range(4, 250, clean_parch.size[0]):
-            w_copy = min(clean_parch.size[0], 250 - bx)
-            out.paste(clean_parch.crop((0, 0, w_copy, 28)), (bx, y0 + 1))
+        # Tile spotless parchment across x=4..252 (wiping all JP labels including '設定' with zero smudges)
+        for bx in range(4, 252, clean_parch.size[0]):
+            w_copy = min(clean_parch.size[0], 252 - bx)
+            out.paste(clean_parch.crop((0, 0, w_copy, 26)), (bx, y0 + 2))
 
         draw_text_overlay(
             out, (8, y0 + 1, 248, y0 + 29), label,

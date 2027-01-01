@@ -2090,7 +2090,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「お前の“悪魔の書”少しだけ貸してくれ」",
-      "en": "\"Lend me your 'Book of Demons' for a little while.\""
+      "en": "\"Lend me your 'Book of the Demon' for a little while.\""
     },
     {
       "id": "zz3002.txt:0x01dfe",
@@ -2640,7 +2640,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさん個人は手強いかもしれないが、ギュン\n　ギュスカー商会は扱い易い」",
-      "en": "\"Rakia herself might be tough, but the Gyungyuskar Company is easy to handle.\""
+      "en": "\"Rakia herself might be tough, but the Gyungyuscar Trading Co. is easy to handle.\""
     },
     {
       "id": "zz3002.txt:0x02f23",
@@ -6080,7 +6080,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　エカテーの“悪魔の書”がロジャーの手に渡り、\n　エカテーは操られた。",
-      "en": "Hecate's 'Book of Demons' fell into Roger's hands, and he used it to control her."
+      "en": "Hecate's 'Book of the Demon' fell into Roger's hands, and he used it to control her."
     },
     {
       "id": "zz3009.txt:0x0064d",
@@ -6100,7 +6100,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　ロジャーに“悪魔の書”を渡したのは、クヴァル\n　だ。",
-      "en": "Kval was the one who gave Roger the 'Book of Demons'."
+      "en": "Kval was the one who gave Roger the 'Book of the Demon.'"
     },
     {
       "id": "zz3009.txt:0x00746",
@@ -13810,7 +13810,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺が魔王になった際、メリルは迷宮総長に就任し\n　た。",
-      "en": "When I became Demon Lord, Merril took over as Dungeon Chief."
+      "en": "When I became Demon Lord, Merril took over as Grand Dungeon Master."
     },
     {
       "id": "zz3031.txt:0x00473",
@@ -13850,7 +13850,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　エカテーに関しては、迷宮総長は忙しくて遊ぶ暇\n　が無くなるから嫌だそうだ。",
-      "en": "As for Hecate, she refused because being Dungeon Chief would leave her no time to play."
+      "en": "As for Hecate, she refused because being Grand Dungeon Master would leave her no time to play."
     },
     {
       "id": "zz3031.txt:0x00536",
@@ -13940,7 +13940,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　メリルの迷宮総長は、予想以上にハマった。",
-      "en": "Merril fit the Dungeon Chief role even better than I expected."
+      "en": "Merril fit the Grand Dungeon Master role even better than I expected."
     },
     {
       "id": "zz3031.txt:0x00792",
@@ -14560,7 +14560,7 @@
       "line_count": 2,
       "speaker_jp": "カテリア",
       "jp": "「私としては、タイフルのリズはともかく、マキが\n　常連に居るのが驚きだわ」",
-      "en": "\"Liz being a Taifle is one thing, but I'm honestly shocked Maki is a regular here.\""
+      "en": "\"Liz being a Taiful is one thing, but I'm honestly shocked Maki is a regular here.\""
     },
     {
       "id": "zz3031.txt:0x015b9",

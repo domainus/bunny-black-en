@@ -72,8 +72,8 @@ def validate_all(strict: bool = False, max_line_chars: int = MAX_LINE_CHARS) -> 
             en_fmts = FMT_RE.findall(en)
             if jp_fmts != en_fmts:
                 errors.append(f"exe_strings {va}: format mismatch jp={jp_fmts} en={en_fmts} ({en!r})")
-            jp_tags = TAG_RE.findall(jp)
-            en_tags = TAG_RE.findall(en)
+            jp_tags = [t for t in TAG_RE.findall(jp) if t != "[u]"]
+            en_tags = [t for t in TAG_RE.findall(en) if t != "[u]"]
             if jp_tags != en_tags:
                 errors.append(f"exe_strings {va}: tag mismatch jp={jp_tags} en={en_tags} ({en!r})")
 

@@ -14,12 +14,12 @@ To uninstall, restore your backed-up `up110.vfs` and `BunnyDRM.exe`.
 
 - `BunnyDRM.exe` mounts `up110.vfs` first ahead of all other `.vfs` archives (`box.vfs`, `obj.vfs`, `chip.vfs`, `etc.vfs`, etc.).
 - `dist/up110.vfs` preserves all 72 stock v1.10 unit `.agf` sprites and overlays 100% translated `.box` scripts, `.obj` RPG tables, and LZ77-compressed localized UI `.agf` graphics — leaving the remaining ~2.4 GB of stock archives untouched.
-- `dist/BunnyDRM.exe` (~772 KB) appends a read-only `.en` PE32 section with UTF-16LE English UI strings and retargets `.text` and safe display-table pointers while leaving all internal engine enum lookup tables intact.
+- `dist/BunnyDRM.exe` (~772 KB) appends a read-only `.en` PE32 section with UTF-16LE English UI strings, disables `PgsvTd.dll`'s `[u]` fullwidth-conversion flag so English dialogue/backlog/popups render in crisp halfwidth characters, fixes the 32-bit `_AoiDiskFreeSpace` >2 TB/Wine false disk-space popup, and leaves all internal engine enum lookup tables intact.
 
 ## Coverage (100% Complete)
 
 - **Speakers (`glossary.json`):** 100 / 100
-- **Hardcoded EXE UI strings (`BunnyDRM.exe`):** 369 / 369 (battle, loot, inventory, traps, HUD, saves)
+- **Hardcoded EXE UI strings (`BunnyDRM.exe`):** 388 / 388 (battle, loot, inventory, traps, HUD, saves, all 12 rank titles, all 7 message/backlog hover tooltips)
 - **RPG `.obj` tables (all 12 display tables):** 2,702 / 2,702 unique entries (8,280 table cells across 23 `.obj` files)
 - **Story, Tutorials, Missions, Endings, & H-Scenes (all 56 `.box` script files):** 19,901 / 19,901 entries (`pro`, `ini*`, `ev*`, `ie*`, `ys*`, `mis*`, `end*`, `hh*`, `zz*`, dungeon popups)
 - **Localized UI `.agf` graphics (`chip.vfs` + `etc.vfs`):** 354 / 354 buttons, headers, banners, options, key config, shop/storage/skills/party screens, status icons, trap disarm UI, and Extra/BGM gallery labels
