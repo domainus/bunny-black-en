@@ -10,7 +10,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさん。\n　メリルを知らないか？」",
-      "en": ""
+      "en": "\"Hey Rakia, have you seen Merril?\""
     },
     {
       "id": "hh0201.txt:0x000a9",
@@ -20,7 +20,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「仕事で忙しそうにしていましたよ。\n　しばらく、戻って来ないと思いますので……」",
-      "en": ""
+      "en": "\"She seemed quite busy with work. I doubt she'll be back for a while...\""
     },
     {
       "id": "hh0201.txt:0x0010b",
@@ -30,7 +30,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そうなのか？」",
-      "en": ""
+      "en": "\"Really?\""
     },
     {
       "id": "hh0201.txt:0x0012e",
@@ -40,7 +40,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺の指導役じゃないのか？",
-      "en": ""
+      "en": "Isn't she supposed to be my supervisor?"
     },
     {
       "id": "hh0201.txt:0x0014c",
@@ -50,7 +50,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　ほぼ、完全に放置状態だが……",
-      "en": ""
+      "en": "She's basically left me completely on my own here..."
     },
     {
       "id": "hh0201.txt:0x001b6",
@@ -60,7 +60,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「伝言なら受け付けますよ」",
-      "en": ""
+      "en": "\"I can take a message for her if you like.\""
     },
     {
       "id": "hh0201.txt:0x001e1",
@@ -70,7 +70,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「いや良いよ。\n　大した用事じゃないから……」",
-      "en": ""
+      "en": "\"Nah, it's fine. Nothing important...\""
     },
     {
       "id": "hh0201.txt:0x00223",
@@ -80,7 +80,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　まあ、しばらくは勝手にやっていて良いって事だ\n　な。",
-      "en": ""
+      "en": "Guess that means I've got free rein for a while."
     },
     {
       "id": "hh0202.txt:0x00034",
@@ -90,7 +90,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「確か、メリルや魔王様は悪魔族だよな」",
-      "en": ""
+      "en": "\"Say, Merril and Lady Demon Lord are demons, right?\""
     },
     {
       "id": "hh0202.txt:0x000a6",
@@ -100,7 +100,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ええ、そうですよ。\n　それがどうかしましたか？」",
-      "en": ""
+      "en": "\"Yes, that's right. Is something on your mind?\""
     },
     {
       "id": "hh0202.txt:0x000ea",
@@ -110,7 +110,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「同じ悪魔族でも、力の違いが大きいんだなと思っ\n　てな」",
-      "en": ""
+      "en": "\"Just struck me how huge the power gap can be even among demons.\""
     },
     {
       "id": "hh0202.txt:0x00141",
@@ -120,7 +120,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「悪魔族と言っても、実は同一種族ではありません\n　ので」",
-      "en": ""
+      "en": "\"Well, 'demonkind' isn't actually a single uniform race.\""
     },
     {
       "id": "hh0202.txt:0x0018b",
@@ -130,7 +130,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そうなのか？」",
-      "en": ""
+      "en": "\"Wait, really?\""
     },
     {
       "id": "hh0202.txt:0x001b9",
@@ -140,7 +140,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　角の有無や数、羽の色、質、形状……多種多様で\n　す」",
-      "en": ""
+      "en": "\"Yes. Whether they have horns, how many, wing color, texture, shape... there's vast variety.\""
     },
     {
       "id": "hh0202.txt:0x00219",
@@ -150,7 +150,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「それが悪魔族とまとめられるのは、“契約”が出\n　来るかどうかです」",
-      "en": ""
+      "en": "\"What groups them all together as demons is whether they can form a 'contract.'\""
     },
     {
       "id": "hh0202.txt:0x0026f",
@@ -160,7 +160,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「契約？」",
-      "en": ""
+      "en": "\"A contract?\""
     },
     {
       "id": "hh0202.txt:0x00297",
@@ -170,7 +170,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　悪魔契約とも言われますが、自身を契約によって\n　縛る事で力を得る事です」",
-      "en": ""
+      "en": "\"Yes. Also called a Demon Contract--binding yourself by a vow to gain power in return.\""
     },
     {
       "id": "hh0202.txt:0x0030b",
@@ -180,7 +180,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「縛り方は自由ですが、不自由であればあるほど、\n　限定的であればあるほど、大きな力を得る事がで\n　きます」",
-      "en": ""
+      "en": "\"You can choose any restriction, and the tighter and more limiting it is, the greater the power you receive.\""
     },
     {
       "id": "hh0202.txt:0x00388",
@@ -190,7 +190,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へー……」",
-      "en": ""
+      "en": "\"Huh...\""
     },
     {
       "id": "hh0202.txt:0x003b2",
@@ -200,7 +200,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「有名な契約だと、“名前を知った相手に従う”や、\n“出会った人間の願いを一つ、叶える”などですね」",
-      "en": ""
+      "en": "\"Famous ones include 'obey anyone who learns your name' or 'grant one wish to a human you meet.'\""
     },
     {
       "id": "hh0202.txt:0x00426",
@@ -210,7 +210,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「あ、なるほど。\n　聞いた事があるな」",
-      "en": ""
+      "en": "\"Oh, right. I've definitely heard stories like that.\""
     },
     {
       "id": "hh0202.txt:0x0046b",
@@ -220,7 +220,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「悪魔の代名詞的な契約です」",
-      "en": ""
+      "en": "\"Those are the classic demon contracts.\""
     },
     {
       "id": "hh0202.txt:0x00498",
@@ -230,7 +230,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「じゃあ、メリルや魔王様もその契約をやっている\n　のか？」",
-      "en": ""
+      "en": "\"So Merril and Lady Demon Lord have contracts like that too?\""
     },
     {
       "id": "hh0202.txt:0x004f1",
@@ -240,7 +240,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「さあ、どうでしょう？\n　普通は、自分が契約しているかどうかを公言した\n　りはしませんから」",
-      "en": ""
+      "en": "\"Who can say? Most demons don't go around announcing whether they hold a contract.\""
     },
     {
       "id": "hh0202.txt:0x00560",
@@ -250,7 +250,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「普通はって事は……\n　契約内容に、公言する事が入っている場合とかだ\n　な」",
-      "en": ""
+      "en": "\"'Most' meaning... unless announcing it is part of the contract itself?\""
     },
     {
       "id": "hh0202.txt:0x005cc",
@@ -260,7 +260,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「はい」",
-      "en": ""
+      "en": "\"Precisely.\""
     },
     {
       "id": "hh0202.txt:0x005e5",
@@ -270,7 +270,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「なるほどな。\n　そういった特殊な力があるのか……便利だが……\n　なんでそんな事ができるんだ？」",
-      "en": ""
+      "en": "\"I see... Handy power to have, I guess, but how does that even work?\""
     },
     {
       "id": "hh0202.txt:0x00665",
@@ -280,7 +280,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「さあ？\n　わかりかねますが……」",
-      "en": ""
+      "en": "\"Who knows? I couldn't tell you...\""
     },
     {
       "id": "hh0202.txt:0x006a6",
@@ -290,7 +290,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「それができるから悪魔族なのです」",
-      "en": ""
+      "en": "\"Being able to do it is simply what makes a demon a demon.\""
     },
     {
       "id": "hh0202.txt:0x006d9",
@@ -300,7 +300,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「よくわかった。\n　悪かったな。\n　くだらない話につき合わせて」",
-      "en": ""
+      "en": "\"Got it. Sorry for dragging you into a pointless tangent.\""
     },
     {
       "id": "hh0202.txt:0x00739",
@@ -310,7 +310,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「いえいえ。\n　これから、一杯買い物をしてくれると信じていま\n　すので」",
-      "en": ""
+      "en": "\"Not at all. I'm counting on you to spend plenty of gold here from now on.\""
     },
     {
       "id": "hh0202.txt:0x00794",
@@ -320,7 +320,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「う……」",
-      "en": ""
+      "en": "\"Urk...\""
     },
     {
       "id": "hh0203.txt:0x00034",
@@ -330,7 +330,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさん。\n　前に話してくれた悪魔契約だけど……」",
-      "en": ""
+      "en": "\"Hey Rakia, about those Demon Contracts you mentioned before...\""
     },
     {
       "id": "hh0203.txt:0x000b7",
@@ -340,7 +340,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「なにか疑問でもありましたか？」",
-      "en": ""
+      "en": "\"Did you have another question?\""
     },
     {
       "id": "hh0203.txt:0x000e8",
@@ -350,7 +350,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「契約って、複数可能なのか？」",
-      "en": ""
+      "en": "\"Can a demon make more than one contract?\""
     },
     {
       "id": "hh0203.txt:0x00124",
@@ -360,7 +360,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ええ、いくつでも出来ますよ」",
-      "en": ""
+      "en": "\"Yes, as many as they like.\""
     },
     {
       "id": "hh0203.txt:0x00160",
@@ -370,7 +370,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ですが……契約に反した時、その悪魔は消滅して\n　しまいますので、滅多に行われません」",
-      "en": ""
+      "en": "\"However, breaking a contract annihilates the demon on the spot, so almost nobody does it.\""
     },
     {
       "id": "hh0203.txt:0x001c8",
@@ -380,7 +380,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「どういう事だ？」",
-      "en": ""
+      "en": "\"How does that work?\""
     },
     {
       "id": "hh0203.txt:0x001f8",
@@ -390,7 +390,7 @@
       "line_count": 4,
       "speaker_jp": "ラキア",
       "jp": "「例えば……“Ａに従う”と言う契約と“Ａに従わ\n　ない”と言う契約をした場合、その悪魔は片方の\n　契約を実行する事で、もう片方の契約を反故する\n　事になります」",
-      "en": ""
+      "en": "\"Say you make contracts to 'obey A' and 'never obey A.' Fulfilling either one immediately breaks the other.\""
     },
     {
       "id": "hh0203.txt:0x002b9",
@@ -400,7 +400,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「悪魔契約は、可能な限り実行しなければならず、\n　故意に反故する事はできません」",
-      "en": ""
+      "en": "\"A Demon Contract must be upheld whenever possible, and you cannot intentionally void it.\""
     },
     {
       "id": "hh0203.txt:0x0031b",
@@ -410,7 +410,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ん？」",
-      "en": ""
+      "en": "\"Hm?\""
     },
     {
       "id": "hh0203.txt:0x00341",
@@ -420,7 +420,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「先ほどの“Ａに従う”の場合ですと、“Ａ”が命\n　令できる状態を維持しなければならないのです」",
-      "en": ""
+      "en": "\"With 'obey A,' for instance, you also have to keep A in a state where they can issue orders.\""
     },
     {
       "id": "hh0203.txt:0x003b1",
@@ -430,7 +430,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「“Ａ”が命令できる状態？」",
-      "en": ""
+      "en": "\"Keep A able to give orders?\""
     },
     {
       "id": "hh0203.txt:0x003eb",
@@ -440,7 +440,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「“従う”ですので、自然とＡが命令できる状態を\n　維持すると言った内容が含まれるのです」",
-      "en": ""
+      "en": "\"Because 'obeying' naturally implies preserving A's ability to command you.\""
     },
     {
       "id": "hh0203.txt:0x00455",
@@ -450,7 +450,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へー、なかなか便利だな」",
-      "en": ""
+      "en": "\"Huh, that's pretty neat.\""
     },
     {
       "id": "hh0203.txt:0x0048d",
@@ -460,7 +460,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「まあ、悪魔も馬鹿ではありませんし、契約内容は\n　絶対に忘れられないと言われていますので」",
-      "en": ""
+      "en": "\"Well, demons aren't fools, and they say you can never forget the terms of your own contract.\""
     },
     {
       "id": "hh0203.txt:0x004ec",
@@ -470,7 +470,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　そうそう被ったりはしないって事か。",
-      "en": ""
+      "en": "So they rarely trip over conflicting vows, huh."
     },
     {
       "id": "hh0203.txt:0x00521",
@@ -480,7 +480,7 @@
       "line_count": 4,
       "speaker_jp": "ダークス",
       "jp": "「なるほど。\n　ん……じゃあ、例えばその“Ａに従う”と言う契\n　約をした悪魔が、そのＡから“Ｂを守れ”と“Ｂ\n　を殺せ”と命じられた場合はどうなるんだ？」",
-      "en": ""
+      "en": "\"Gotcha. Wait--what if a demon bound to 'obey A' gets ordered by A to both 'protect B' and 'kill B'?\""
     },
     {
       "id": "hh0203.txt:0x005cf",
@@ -490,7 +490,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「その場合も、“Ａに従う”の契約に反するだろ？」",
-      "en": ""
+      "en": "\"Wouldn't that still clash with 'obey A'?\""
     },
     {
       "id": "hh0203.txt:0x0061d",
@@ -500,7 +500,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「この場合は、後から出された命令が優先です」",
-      "en": ""
+      "en": "\"In that case, the newer order takes precedence.\""
     },
     {
       "id": "hh0203.txt:0x0065a",
@@ -510,7 +510,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そうなのか？」",
-      "en": ""
+      "en": "\"Really?\""
     },
     {
       "id": "hh0203.txt:0x00688",
@@ -520,7 +520,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　でなければ、命令の撤回ができませんから」",
-      "en": ""
+      "en": "\"Yes. Otherwise there would be no way to rescind an order.\""
     },
     {
       "id": "hh0203.txt:0x006ce",
@@ -530,7 +530,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そうだな」",
-      "en": ""
+      "en": "\"Fair point.\""
     },
     {
       "id": "hh0203.txt:0x006f8",
@@ -540,7 +540,7 @@
       "line_count": 4,
       "speaker_jp": "ラキア",
       "jp": "「ですが、“Ａに従う”と“Ｂに従う”の契約をし\n　た者から、“Ｃを守れ”と“Ｃを殺せ”の命令を\n　それぞれに受けた場合、契約がぶつかりますので、\n　契約した悪魔は消滅してしまいます」",
-      "en": ""
+      "en": "\"If you had 'obey A' and 'obey B,' though, and one ordered 'protect C' while the other ordered 'kill C,' the clash would destroy you.\""
     },
     {
       "id": "hh0203.txt:0x007c2",
@@ -550,7 +550,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……なかなか、怖いな」",
-      "en": ""
+      "en": "\"...That's pretty terrifying.\""
     },
     {
       "id": "hh0203.txt:0x007f8",
@@ -560,7 +560,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ですから、複数契約する悪魔は滅多にいません。\n　急にどうしたのですか？」",
-      "en": ""
+      "en": "\"Which is why few demons ever take multiple contracts. Why the sudden curiosity?\""
     },
     {
       "id": "hh0203.txt:0x00854",
@@ -570,7 +570,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「いや……話の中で否定されたんだが……」",
-      "en": ""
+      "en": "\"Oh, nothing... Your explanation already shot my idea down...\""
     },
     {
       "id": "hh0203.txt:0x0088d",
@@ -580,7 +580,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「例えで出た“Ａに従う”って契約をした後、Ａを\n　殺して力だけを得る事が出来るんじゃないかと思っ\n　て」",
-      "en": ""
+      "en": "\"I was wondering if you could vow to 'obey A,' then kill A and keep the power scot-free.\""
     },
     {
       "id": "hh0203.txt:0x00908",
@@ -590,7 +590,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「そして、複数契約が可能なら“Ｂ”“Ｃ”と次々\n　に契約をして殺せば、どんどんと力を得る事がで\n　きるんじゃないかと思ったんだ」",
-      "en": ""
+      "en": "\"And if you could stack contracts, just contract B, C, and so on, kill them all, and farm endless power.\""
     },
     {
       "id": "hh0203.txt:0x0098e",
@@ -600,7 +600,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "　が、話の中で、契約は可能な限り実行しなければ\n　ならず、故意に反故できないと言われたので仮説\n　は瓦解した。",
-      "en": ""
+      "en": "Since you have to uphold contracts as much as possible and can't sabotage them on purpose, that theory's dead."
     },
     {
       "id": "hh0203.txt:0x00a1c",
@@ -610,7 +610,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「あはは……なるほど」",
-      "en": ""
+      "en": "\"Aha ha... I see what you were thinking.\""
     },
     {
       "id": "hh0203.txt:0x00a50",
@@ -620,7 +620,7 @@
       "line_count": 4,
       "speaker_jp": "ラキア",
       "jp": "「その案ですが……例え、Ａを殺す事が出来たとし\n　ても、Ａが死んでしまう事で契約は実行できなく\n　なってしまいますので、得られる力がなくなって\n　しまいます」",
-      "en": ""
+      "en": "\"Even if you did manage to kill A, A's death would make the contract impossible to fulfill, so the power vanishes too.\""
     },
     {
       "id": "hh0203.txt:0x00b02",
@@ -630,7 +630,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そうなのか？」",
-      "en": ""
+      "en": "\"Is that how it works?\""
     },
     {
       "id": "hh0203.txt:0x00b30",
@@ -640,7 +640,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　契約は不自由なほど大きな力を得られますが、死\n　んだ人に従うなんて、何も不自由しないでしょ」",
-      "en": ""
+      "en": "\"Yes. Contracts grant power proportional to their burden, and obeying a dead person is no burden at all.\""
     },
     {
       "id": "hh0203.txt:0x00bab",
@@ -650,7 +650,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ああ、そうだな……って事は契約中に得られる力\n　は変化するのか？」",
-      "en": ""
+      "en": "\"Ah, right... Wait, does that mean a contract's power can change over time?\""
     },
     {
       "id": "hh0203.txt:0x00c0e",
@@ -660,7 +660,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「ええ、そうですよ。\n　昔なら１００の力を得られた契約も、今なら１０\n　の力しか得られないとか」",
-      "en": ""
+      "en": "\"Indeed it can. A contract worth 100 power in the old days might only yield 10 today.\""
     },
     {
       "id": "hh0203.txt:0x00c81",
@@ -670,7 +670,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なかなか時代の流れを汲み取るんだな」",
-      "en": ""
+      "en": "\"Pretty sensitive to the times, huh?\""
     },
     {
       "id": "hh0203.txt:0x00cc5",
@@ -680,7 +680,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　そしてダークス様は、私の気持ちを汲み取ってく\n　れます」",
-      "en": ""
+      "en": "\"Yes. Just like how you're so sensitive to my feelings, Lord Darkus.\""
     },
     {
       "id": "hh0203.txt:0x00d1c",
@@ -690,7 +690,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ははは。\n　注文させて貰います」",
-      "en": ""
+      "en": "\"Hahaha. Alright, let me place an order.\""
     },
     {
       "id": "hh0204.txt:0x00034",
@@ -700,7 +700,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさん。\n　前に言っていた悪魔族の契約に関してだが」",
-      "en": ""
+      "en": "\"Hey Rakia, about those Demon Contracts you explained earlier...\""
     },
     {
       "id": "hh0204.txt:0x000bb",
@@ -710,7 +710,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「なにか？」",
-      "en": ""
+      "en": "\"Yes?\""
     },
     {
       "id": "hh0204.txt:0x000d8",
@@ -720,7 +720,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさんが戦闘に出れないとか言っていたのと\n　関係あるのか？」",
-      "en": ""
+      "en": "\"Is that why you said you can't join combat?\""
     },
     {
       "id": "hh0204.txt:0x00139",
@@ -730,7 +730,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "hh0204.txt:0x00152",
@@ -740,7 +740,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「いや、ほら……前に……」",
-      "en": ""
+      "en": "\"You know, how you mentioned before...\""
     },
     {
       "id": "hh0204.txt:0x00170",
@@ -750,7 +750,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　ラキアさんが直接戦えないとか言っていた。",
-      "en": ""
+      "en": "Rakia once said she couldn't fight directly."
     },
     {
       "id": "hh0204.txt:0x001b8",
@@ -760,7 +760,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「あ、ああ。\n　あれはまた違います」",
-      "en": ""
+      "en": "\"Oh, right. No, that's a separate matter.\""
     },
     {
       "id": "hh0204.txt:0x001ee",
@@ -770,7 +770,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「違うのか？」",
-      "en": ""
+      "en": "\"It is?\""
     },
     {
       "id": "hh0204.txt:0x0021a",
@@ -780,7 +780,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　あれは、我がギュンギュスカー商会の決まりです。\n　悪魔契約は関係ありません」",
-      "en": ""
+      "en": "\"Yes. That's a rule of our Gyungyuscar Trading Co., nothing to do with a Demon Contract.\""
     },
     {
       "id": "hh0204.txt:0x00285",
@@ -790,7 +790,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ああ、そうなんだ」",
-      "en": ""
+      "en": "\"Oh, gotcha.\""
     },
     {
       "id": "hh0204.txt:0x002b7",
@@ -800,7 +800,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　ギュンギュスカー商会に所属する者は、一切の戦\n　闘に参加しないのがルールなんです」",
-      "en": ""
+      "en": "\"Anyone belonging to Gyungyuscar Trading Co. is strictly forbidden from joining any battle.\""
     },
     {
       "id": "hh0204.txt:0x00328",
@@ -810,7 +810,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「へー、そりゃまたどうして？」",
-      "en": ""
+      "en": "\"Huh, why's that?\""
     },
     {
       "id": "hh0204.txt:0x00364",
@@ -820,7 +820,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「戦闘に参加すれば、私情が入ってしまいますから」",
-      "en": ""
+      "en": "\"Because stepping into combat invites personal feelings.\""
     },
     {
       "id": "hh0204.txt:0x003a5",
@@ -830,7 +830,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……時には裏切るって事か？」",
-      "en": ""
+      "en": "\"...So you'll betray allies if it comes to it?\""
     },
     {
       "id": "hh0204.txt:0x003e1",
@@ -840,7 +840,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「いえ、見捨てるんです。\n　ギュンギュスカー商会は、お金にならない場所に\n　常駐しませんので」",
-      "en": ""
+      "en": "\"No, we simply abandon them. Gyungyuscar Trading Co. doesn't stay stationed where there's no profit.\""
     },
     {
       "id": "hh0204.txt:0x00452",
@@ -850,7 +850,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「な、なかなかクールだな」",
-      "en": ""
+      "en": "\"Th-That's pretty cold.\""
     },
     {
       "id": "hh0204.txt:0x0048a",
@@ -860,7 +860,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　そう思います」",
-      "en": ""
+      "en": "\"Yes, I'd agree.\""
     },
     {
       "id": "hh0204.txt:0x004c3",
@@ -870,7 +870,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「ですが……\n　それがギュンギュスカー商会の信用であり、誇り\n　です」",
-      "en": ""
+      "en": "\"Even so... that neutrality is Gyungyuscar Trading Co.'s reputation and pride.\""
     },
     {
       "id": "hh0204.txt:0x0051c",
@@ -880,7 +880,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なるほど」",
-      "en": ""
+      "en": "\"Makes sense.\""
     },
     {
       "id": "hh0204.txt:0x00546",
@@ -890,7 +890,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「ふふ。\n　私は、ダークス様とは、末永くお付き合いしたい\n　と考えていますよ」",
-      "en": ""
+      "en": "\"Hee hee. For my part, I hope to enjoy a very long relationship with you, Lord Darkus.\""
     },
     {
       "id": "hh0204.txt:0x005a7",
@@ -900,7 +900,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「頑張って、金を稼ぐとしよう」",
-      "en": ""
+      "en": "\"Guess I'd better work hard and earn plenty of gold.\""
     },
     {
       "id": "hh0205.txt:0x00034",
@@ -910,7 +910,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「おっ。\n　久しぶりだな」",
-      "en": ""
+      "en": "\"Oh! Been a while.\""
     },
     {
       "id": "hh0205.txt:0x0009b",
@@ -920,7 +920,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「そうね」",
-      "en": ""
+      "en": "\"So it has.\""
     },
     {
       "id": "hh0205.txt:0x000b6",
@@ -930,7 +930,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「今日は俺の面倒を見てくれるのか？」",
-      "en": ""
+      "en": "\"Got time to look after me today?\""
     },
     {
       "id": "hh0205.txt:0x000f8",
@@ -940,7 +940,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「ふん。\n　今日も忙しいの。\n　じゃあね」",
-      "en": ""
+      "en": "\"Hmph. Busy again today. Bye.\""
     },
     {
       "id": "hh0205.txt:0x00137",
@@ -950,7 +950,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルは行ってしまった。",
-      "en": ""
+      "en": "Merril walked right off."
     },
     {
       "id": "hh0205.txt:0x00155",
@@ -960,7 +960,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　寂しい。",
-      "en": ""
+      "en": "Cold."
     },
     {
       "id": "hh0205.txt:0x00163",
@@ -970,7 +970,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　が……",
-      "en": ""
+      "en": "Still..."
     },
     {
       "id": "hh0205.txt:0x0017c",
@@ -980,7 +980,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なにがそんなに忙しいのだろう？」",
-      "en": ""
+      "en": "\"What's got her so busy all of a sudden?\""
     },
     {
       "id": "hh0206.txt:0x00059",
@@ -990,7 +990,7 @@
       "line_count": 2,
       "speaker_jp": "マキ",
       "jp": "「ダークスさん！\n　大変です」",
-      "en": ""
+      "en": "\"Darkus! We've got a huge problem!\""
     },
     {
       "id": "hh0206.txt:0x00089",
@@ -1000,7 +1000,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ん？\n　どうしたんだ？」",
-      "en": ""
+      "en": "\"Hm? What happened?\""
     },
     {
       "id": "hh0206.txt:0x000b7",
@@ -1010,7 +1010,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　珍しく、部屋にマキが飛び込んで来た。",
-      "en": ""
+      "en": "Uncharacteristically, Maki came bursting straight into my room."
     },
     {
       "id": "hh0206.txt:0x00127",
@@ -1020,7 +1020,7 @@
       "line_count": 1,
       "speaker_jp": "マキ",
       "jp": "「メリルさんが処刑されるかもしれません」",
-      "en": ""
+      "en": "\"Merril might be executed!\""
     },
     {
       "id": "hh0206.txt:0x00160",
@@ -1030,7 +1030,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……は？」",
-      "en": ""
+      "en": "\"...Huh?\""
     },
     {
       "id": "hh0206.txt:0x00188",
@@ -1040,7 +1040,7 @@
       "line_count": 4,
       "speaker_jp": "マキ",
       "jp": "「詳しい話はラキアさんからお願いします。\n　私もラキアさんにそう言われて、ダークスさんを\n　呼んで来るように言われて……ああ、とにかく急\n　いでください」",
-      "en": ""
+      "en": "\"Ask Rakia for the details! She told me to come fetch you right away--just hurry, please!\""
     },
     {
       "id": "hh0206.txt:0x00236",
@@ -1050,7 +1050,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「わ、わかった」",
-      "en": ""
+      "en": "\"A-Alright!\""
     },
     {
       "id": "hh0206.txt:0x00259",
@@ -1060,7 +1060,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺はマキに急かされ、ラキアさんの店に行った。",
-      "en": ""
+      "en": "Hurried along by Maki, I rushed over to Rakia's shop."
     },
     {
       "id": "hh0206.txt:0x002ff",
@@ -1070,7 +1070,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「メリル様が失敗をしました」",
-      "en": ""
+      "en": "\"Lady Merril made a serious blunder.\""
     },
     {
       "id": "hh0206.txt:0x0032e",
@@ -1080,7 +1080,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんはそう切り出した。",
-      "en": ""
+      "en": "Rakia got straight to the point."
     },
     {
       "id": "hh0206.txt:0x00398",
@@ -1090,7 +1090,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「このフォーゼロッテ宮には、魔王様が大事にして\n　いるいくつかの宝玉が設置されています」",
-      "en": ""
+      "en": "\"Several gems precious to Lady Demon Lord are housed here in Fourzelotte Palace.\""
     },
     {
       "id": "hh0206.txt:0x0040f",
@@ -1100,7 +1100,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「その宝玉の清掃作業中、冒険者に襲撃され、宝玉\n　を奪われてしまいました」",
-      "en": ""
+      "en": "\"While Lady Merril was cleaning one of them, adventurers ambushed her and stole the gem.\""
     },
     {
       "id": "hh0206.txt:0x00478",
@@ -1110,7 +1110,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「魔王様はかなりお怒りです」",
-      "en": ""
+      "en": "\"Lady Demon Lord is furious.\""
     },
     {
       "id": "hh0206.txt:0x004a5",
@@ -1120,7 +1120,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「メリルはどうしているんだ？」",
-      "en": ""
+      "en": "\"Where's Merril right now?\""
     },
     {
       "id": "hh0206.txt:0x004e1",
@@ -1130,7 +1130,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「宝玉を奪った冒険者を追撃中ですが……\n　かなり負傷しているようですので」",
-      "en": ""
+      "en": "\"Chasing the adventurers who took it, though she's apparently badly injured...\""
     },
     {
       "id": "hh0206.txt:0x0053d",
@@ -1140,7 +1140,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「無理か。\n　しかし、冒険者が来るのは想定内だろう。\n　奪われたからって、処刑って事になるのか？」",
-      "en": ""
+      "en": "\"No chance, then. Still, adventurers showing up is expected, right? Does losing it really mean execution?\""
     },
     {
       "id": "hh0206.txt:0x005bf",
@@ -1150,7 +1150,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「清掃作業が、魔王様の許可を得ていればそのよう\n　な事も無いのでしょうけど……」",
-      "en": ""
+      "en": "\"Had she received Lady Demon Lord's permission to clean it, perhaps not...\""
     },
     {
       "id": "hh0206.txt:0x00621",
@@ -1160,7 +1160,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「勝手にやっていたのか？」",
-      "en": ""
+      "en": "\"She did it on her own?\""
     },
     {
       "id": "hh0206.txt:0x00659",
@@ -1170,7 +1170,7 @@
       "line_count": 4,
       "speaker_jp": "ラキア",
       "jp": "「そのようです。\n　そして、本来はそう簡単に持ち出せないように幾\n　重もの仕掛けがあるのですが、清掃作業の為に止\n　めていたようで……」",
-      "en": ""
+      "en": "\"So it seems. Worse, the gem is normally protected by layers of traps, which she disabled in order to clean it...\""
     },
     {
       "id": "hh0206.txt:0x006f5",
@@ -1180,7 +1180,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そりゃ、死刑だな」",
-      "en": ""
+      "en": "\"Yeah, that's a death sentence.\""
     },
     {
       "id": "hh0206.txt:0x00727",
@@ -1190,7 +1190,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「ええ。\n　ですが……ここで恩を売っておくのも悪くは無い\n　と思いますが？」",
-      "en": ""
+      "en": "\"Indeed. Still... wouldn't this be a good chance to make her owe you a favor?\""
     },
     {
       "id": "hh0206.txt:0x00786",
@@ -1200,7 +1200,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「ふんっ。\n　魔王様に睨まれたヤツに恩を売っても仕方が無い\n　だろう」",
-      "en": ""
+      "en": "\"Hmph. What's the point of doing favors for someone on Lady Demon Lord's shit list?\""
     },
     {
       "id": "hh0206.txt:0x007d2",
@@ -1210,7 +1210,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　恩は、今後が有望なヤツに売るものだ。",
-      "en": ""
+      "en": "You do favors for people with a future."
     },
     {
       "id": "hh0206.txt:0x00816",
@@ -1220,7 +1220,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「では言い方を変えましょう」",
-      "en": ""
+      "en": "\"Let me phrase it another way, then.\""
     },
     {
       "id": "hh0206.txt:0x00843",
@@ -1230,7 +1230,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ん？」",
-      "en": ""
+      "en": "\"Hm?\""
     },
     {
       "id": "hh0206.txt:0x00869",
@@ -1240,7 +1240,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「このままでは、メリル様の部下であるダークス様\n　にも罪が及ぶかもしれません」",
-      "en": ""
+      "en": "\"As things stand, the blame could easily spill over onto you as Lady Merril's subordinate.\""
     },
     {
       "id": "hh0206.txt:0x008bc",
@@ -1250,7 +1250,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　それは困る！",
-      "en": ""
+      "en": "Okay, THAT is a problem!"
     },
     {
       "id": "hh0206.txt:0x008db",
@@ -1260,7 +1260,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……俺になにをしろと？」",
-      "en": ""
+      "en": "\"...So what do you want me to do?\""
     },
     {
       "id": "hh0206.txt:0x00913",
@@ -1270,7 +1270,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「とりあえず、宝玉の奪還が最優先ですね。\n　アレを取り返さない事には、魔王様に何を言って\n　も無駄でしょうから」",
-      "en": ""
+      "en": "\"Recovering the gem is top priority. Without it, nothing anyone says will sway Lady Demon Lord.\""
     },
     {
       "id": "hh0206.txt:0x00996",
@@ -1280,7 +1280,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「わかったが……\n　ラキアさんがメリルを助けようとする理由は？」",
-      "en": ""
+      "en": "\"Got it... Wait, why are you going out of your way to help Merril?\""
     },
     {
       "id": "hh0206.txt:0x009f5",
@@ -1290,7 +1290,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「確かに不注意はありますけど、清掃作業は魔王様\n　の為にやっていた事ですから」",
-      "en": ""
+      "en": "\"Careless as she was, she only cleaned that gem out of devotion to Lady Demon Lord.\""
     },
     {
       "id": "hh0206.txt:0x00a55",
@@ -1300,7 +1300,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「なるほど。\n　……しかし、宝玉を奪った冒険者がまだ迷宮に居\n　るのか？」",
-      "en": ""
+      "en": "\"Fair enough... Hold on, are the adventurers who stole it still in the dungeon?\""
     },
     {
       "id": "hh0206.txt:0x00abf",
@@ -1310,7 +1310,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「その点はご安心を。\n　どうやら、道に迷っているようですので」",
-      "en": ""
+      "en": "\"Rest assured. It appears they've gotten themselves lost.\""
     },
     {
       "id": "hh0206.txt:0x00b11",
@@ -1320,7 +1320,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　マヌケな連中だ。",
-      "en": ""
+      "en": "What a bunch of idiots."
     },
     {
       "id": "hh0206.txt:0x00b27",
@@ -1330,7 +1330,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　が、いつ抜け出されるかわからない。",
-      "en": ""
+      "en": "Still, no telling when they might find the exit."
     },
     {
       "id": "hh0206.txt:0x00b4f",
@@ -1340,7 +1340,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　急いだ方が良いか。",
-      "en": ""
+      "en": "Better move fast."
     },
     {
       "id": "hh0207.txt:0x00035",
@@ -1350,7 +1350,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あいつらか」",
-      "en": ""
+      "en": "\"That them?\""
     },
     {
       "id": "hh0207.txt:0x00047",
@@ -1360,7 +1360,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　宝玉を奪い、道に迷っている冒険者達。",
-      "en": ""
+      "en": "The adventurers who stole the gem and got lost."
     },
     {
       "id": "hh0207.txt:0x00071",
@@ -1370,7 +1370,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　ラキアさんの部下が監視しているので間違いない。",
-      "en": ""
+      "en": "Rakia's underlings are keeping tabs on them, so there's no mistake."
     },
     {
       "id": "hh0207.txt:0x000a5",
@@ -1380,7 +1380,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　ひょっとして、ラキアさんの部下が道に迷わせて\n　いたりするのだろうか？",
-      "en": ""
+      "en": "Wait, did Rakia's underlings purposely lead them in circles?"
     },
     {
       "id": "hh0207.txt:0x000f2",
@@ -1390,7 +1390,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　聞いても答えてくれないだろうな。",
-      "en": ""
+      "en": "Even if I asked, she'd never tell me."
     },
     {
       "id": "hh0207.txt:0x00118",
@@ -1400,7 +1400,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　とりあえず、宝玉を奪い返すか。",
-      "en": ""
+      "en": "Anyway, time to take that gem back."
     },
     {
       "id": "hh0208.txt:0x00035",
@@ -1410,7 +1410,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「宝玉はどこだ……」",
-      "en": ""
+      "en": "\"Now where's that gem...\""
     },
     {
       "id": "hh0208.txt:0x0004d",
@@ -1420,7 +1420,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺は気絶している冒険者達の持ち物を物色する。",
-      "en": ""
+      "en": "I rummaged through the unconscious adventurers' gear."
     },
     {
       "id": "hh0208.txt:0x0008c",
@@ -1430,7 +1430,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「これか？」",
-      "en": ""
+      "en": "\"This it?\""
     },
     {
       "id": "hh0208.txt:0x0009c",
@@ -1440,7 +1440,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　冒険者達には不似合いな拳ぐらいの大きさの珠が\n　一つ、見つかる。",
-      "en": ""
+      "en": "I found a single fist-sized orb that looked wildly out of place on these guys."
     },
     {
       "id": "hh0208.txt:0x000e3",
@@ -1450,7 +1450,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　他にそれらしいものが無いし、この珠が発する異\n　質な気配から察するに、これで間違いないだろう。",
-      "en": ""
+      "en": "Nothing else fits the bill, and judging by the eerie aura coming off it, this has to be the one."
     },
     {
       "id": "hh0208.txt:0x00155",
@@ -1460,7 +1460,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「しかし……」",
-      "en": ""
+      "en": "\"Still...\""
     },
     {
       "id": "hh0208.txt:0x00174",
@@ -1470,7 +1470,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「メリルはこの程度の連中に宝玉を奪われたのか？」",
-      "en": ""
+      "en": "\"Merril seriously let lightweight chumps like these steal the gem?\""
     },
     {
       "id": "hh0208.txt:0x001a8",
@@ -1480,7 +1480,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　妙な違和感を持ちつつも、俺は宝玉を持って帰還\n　する事にした。",
-      "en": ""
+      "en": "Nagging doubts aside, I took the gem and headed back."
     },
     {
       "id": "hh0209.txt:0x0008d",
@@ -1490,7 +1490,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ひっ……ぁ、……ぅぁ……」",
-      "en": ""
+      "en": "\"Eek... ah... uah...\""
     },
     {
       "id": "hh0209.txt:0x000ad",
@@ -1500,7 +1500,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルは魔王様の前で、震えていた。",
-      "en": ""
+      "en": "Merril was kneeling before Lady Demon Lord, trembling."
     },
     {
       "id": "hh0209.txt:0x000e2",
@@ -1510,7 +1510,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「お邪魔します」",
-      "en": ""
+      "en": "\"Pardon the intrusion.\""
     },
     {
       "id": "hh0209.txt:0x00154",
@@ -1520,7 +1520,7 @@
       "line_count": 2,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「……我は少々不機嫌だ。\n　くだらない用事なら、お主とて容赦はせんぞ」",
-      "en": ""
+      "en": "\"...I am in a foul mood. If your business is trivial, I shall not spare even you.\""
     },
     {
       "id": "hh0209.txt:0x001ac",
@@ -1530,7 +1530,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「怒るなよ。\n　ほら、これだろ」",
-      "en": ""
+      "en": "\"Easy now. Look, this what you're missing?\""
     },
     {
       "id": "hh0209.txt:0x001e0",
@@ -1540,7 +1540,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺は取り返した宝玉を取り出した。",
-      "en": ""
+      "en": "I pulled out the recovered gem."
     },
     {
       "id": "hh0209.txt:0x0024e",
@@ -1550,7 +1550,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「それは！」",
-      "en": ""
+      "en": "\"Th-That's--!\""
     },
     {
       "id": "hh0209.txt:0x0026d",
@@ -1560,7 +1560,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルは驚く。",
-      "en": ""
+      "en": "Merril gasped in shock."
     },
     {
       "id": "hh0209.txt:0x002d1",
@@ -1570,7 +1570,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「……お主が取り戻したのか？」",
-      "en": ""
+      "en": "\"...You retrieved it?\""
     },
     {
       "id": "hh0209.txt:0x00300",
@@ -1580,7 +1580,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ああ」",
-      "en": ""
+      "en": "\"Yep.\""
     },
     {
       "id": "hh0209.txt:0x0032e",
@@ -1590,7 +1590,7 @@
       "line_count": 2,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「ご苦労であった。\n　褒めてつかわす」",
-      "en": ""
+      "en": "\"Well done. You have my praise.\""
     },
     {
       "id": "hh0209.txt:0x00366",
@@ -1600,7 +1600,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ありがたき幸せ……でだな」",
-      "en": ""
+      "en": "\"Much obliged... So, uh...\""
     },
     {
       "id": "hh0209.txt:0x003a8",
@@ -1610,7 +1610,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「メリルの極刑は免れん」",
-      "en": ""
+      "en": "\"Merril shall not escape execution.\""
     },
     {
       "id": "hh0209.txt:0x0041a",
@@ -1620,7 +1620,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ひっ……」",
-      "en": ""
+      "en": "\"Eek...\""
     },
     {
       "id": "hh0209.txt:0x00439",
@@ -1630,7 +1630,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　極刑って死刑だよな。",
-      "en": ""
+      "en": "Execution means dead-dead, right?"
     },
     {
       "id": "hh0209.txt:0x00460",
@@ -1640,7 +1640,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「そう言わずに。\n　俺、色々と世話になっているから……」",
-      "en": ""
+      "en": "\"Aw, come on. She's looked after me plenty...\""
     },
     {
       "id": "hh0209.txt:0x004ed",
@@ -1650,7 +1650,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「駄目だ」",
-      "en": ""
+      "en": "\"Denied.\""
     },
     {
       "id": "hh0209.txt:0x004fb",
@@ -1660,7 +1660,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　かなり怒っている。",
-      "en": ""
+      "en": "She's seriously pissed."
     },
     {
       "id": "hh0209.txt:0x00520",
@@ -1670,7 +1670,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……どうあっても極刑？」",
-      "en": ""
+      "en": "\"...Execution no matter what?\""
     },
     {
       "id": "hh0209.txt:0x00560",
@@ -1680,7 +1680,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「当然だ」",
-      "en": ""
+      "en": "\"Naturally.\""
     },
     {
       "id": "hh0209.txt:0x0057b",
@@ -1690,7 +1690,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……じゃあ、ちょっと待ってくれ」",
-      "en": ""
+      "en": "\"...Then hold on a second.\""
     },
     {
       "id": "hh0209.txt:0x005c3",
@@ -1700,7 +1700,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「ん？」",
-      "en": ""
+      "en": "\"Hm?\""
     },
     {
       "id": "hh0209.txt:0x005dc",
@@ -1710,7 +1710,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「まだ抱いてない」",
-      "en": ""
+      "en": "\"I haven't fucked her yet.\""
     },
     {
       "id": "hh0209.txt:0x00614",
@@ -1720,7 +1720,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「……は？」",
-      "en": ""
+      "en": "\"...What?\""
     },
     {
       "id": "hh0209.txt:0x0067a",
@@ -1730,7 +1730,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「……あ、貴方……なにを……」",
-      "en": ""
+      "en": "\"...Y-You... what are you saying...\""
     },
     {
       "id": "hh0209.txt:0x006b8",
@@ -1740,7 +1740,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「どうせ殺すなら、構わないだろ」",
-      "en": ""
+      "en": "\"If you're killing her anyway, you don't mind, right?\""
     },
     {
       "id": "hh0209.txt:0x0072c",
@@ -1750,7 +1750,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「…………」",
-      "en": ""
+      "en": "\"............\""
     },
     {
       "id": "hh0209.txt:0x00792",
@@ -1760,7 +1760,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ま、魔王様」",
-      "en": ""
+      "en": "\"L-Lady Demon Lord!\""
     },
     {
       "id": "hh0209.txt:0x00802",
@@ -1770,7 +1770,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「よかろう」",
-      "en": ""
+      "en": "\"Very well.\""
     },
     {
       "id": "hh0209.txt:0x0081f",
@@ -1780,7 +1780,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ありがたき幸せ」",
-      "en": ""
+      "en": "\"Much obliged.\""
     },
     {
       "id": "hh0209.txt:0x00886",
@@ -1790,7 +1790,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「うぐぅぅっっ！」",
-      "en": ""
+      "en": "\"Urghhhk!\""
     },
     {
       "id": "hh0209.txt:0x0089c",
@@ -1800,7 +1800,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺のモノがメリルの口内にモノを突き入れた。",
-      "en": ""
+      "en": "I shoved my cock straight into Merril's mouth."
     },
     {
       "id": "hh0209.txt:0x008d9",
@@ -1810,7 +1810,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「噛むなよ」",
-      "en": ""
+      "en": "\"Don't bite.\""
     },
     {
       "id": "hh0209.txt:0x008e9",
@@ -1820,7 +1820,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　俺はそう言った後、メリルの頭を両手で固定し腰\n　を振った。",
-      "en": ""
+      "en": "Warning her, I clamped both hands on Merril's head and started pumping my hips."
     },
     {
       "id": "hh0209.txt:0x00966",
@@ -1830,7 +1830,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「むううっ！」",
-      "en": ""
+      "en": "\"Mmmgh!\""
     },
     {
       "id": "hh0209.txt:0x00978",
@@ -1840,7 +1840,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺のモノが、メリルの口内で激しく前後に動く。",
-      "en": ""
+      "en": "My shaft drove roughly back and forth inside Merril's mouth."
     },
     {
       "id": "hh0209.txt:0x009c4",
@@ -1850,7 +1850,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「むうっ、むうううっ！」",
-      "en": ""
+      "en": "\"Mgh, mmmgh!\""
     },
     {
       "id": "hh0209.txt:0x009e0",
@@ -1860,7 +1860,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　モノ先が喉の奥を突いてメリルを苦しめるが、俺\n　の腰の動きは止まらない。",
-      "en": ""
+      "en": "My tip jabbed the back of her throat, making her gag, yet I didn't slow my hips for a second."
     },
     {
       "id": "hh0209.txt:0x00a49",
@@ -1870,7 +1870,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「むぅっ、ぅぅっ、ううううっ！」",
-      "en": ""
+      "en": "\"Mgh, ugh, uuuugh!\""
     },
     {
       "id": "hh0209.txt:0x00a6d",
@@ -1880,7 +1880,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　メリルは苦しいのか、舌で俺のモノを押し返そう\n　とする。",
-      "en": ""
+      "en": "Struggling to breathe, Merril tried pushing my cock back with her tongue."
     },
     {
       "id": "hh0209.txt:0x00ae8",
@@ -1890,7 +1890,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぬぬぅっ……むぁ、ぁ、うぁ……げほっ……」",
-      "en": ""
+      "en": "\"Nngh... mwah, ah, uah... *cough*...\""
     },
     {
       "id": "hh0209.txt:0x00b18",
@@ -1900,7 +1900,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　しかし、それは俺のモノを喜ばすだけの行為に終\n　わる。",
-      "en": ""
+      "en": "All that did was make my cock feel even better."
     },
     {
       "id": "hh0209.txt:0x00b6f",
@@ -1910,7 +1910,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「むぅぁっ、むうっ、むうっ、ふぅぅぅっ！」",
-      "en": ""
+      "en": "\"Mwah, mgh, mgh, fuuuugh!\""
     },
     {
       "id": "hh0209.txt:0x00baa",
@@ -1920,7 +1920,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なかなか気持ち良いぞ」",
-      "en": ""
+      "en": "\"Feels pretty damn good.\""
     },
     {
       "id": "hh0209.txt:0x00be0",
@@ -1930,7 +1930,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ううっ！」",
-      "en": ""
+      "en": "\"Uuugh!\""
     },
     {
       "id": "hh0209.txt:0x00bf0",
@@ -1940,7 +1940,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルが俺を睨む。",
-      "en": ""
+      "en": "Merril glared up at me."
     },
     {
       "id": "hh0209.txt:0x00c15",
@@ -1950,7 +1950,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「お前と初めて会ったのも、この場所だったな」",
-      "en": ""
+      "en": "\"First time we met was right in this room, wasn't it?\""
     },
     {
       "id": "hh0209.txt:0x00c5f",
@@ -1960,7 +1960,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「むうっ、むうぅっ、うぅぁっ、ぬぁっ……」",
-      "en": ""
+      "en": "\"Mgh, mgh, uah, ngah...\""
     },
     {
       "id": "hh0209.txt:0x00c8d",
@@ -1970,7 +1970,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　シアを連れてきたのが、このメリルだった。",
-      "en": ""
+      "en": "Merril was the one who dragged Shia in here."
     },
     {
       "id": "hh0209.txt:0x00cbb",
@@ -1980,7 +1980,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　その後、部下になったんだよな。",
-      "en": ""
+      "en": "And then I ended up working under her."
     },
     {
       "id": "hh0209.txt:0x00cec",
@@ -1990,7 +1990,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ああ、そうだ。\n　魔王様」",
-      "en": ""
+      "en": "\"Oh, right. Lady Demon Lord?\""
     },
     {
       "id": "hh0209.txt:0x00d0d",
@@ -2000,7 +2000,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺は玉座に座る魔王様に聞いた。",
-      "en": ""
+      "en": "I looked up at Lady Demon Lord sitting on her throne."
     },
     {
       "id": "hh0209.txt:0x00d53",
@@ -2010,7 +2010,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「なんだ？」",
-      "en": ""
+      "en": "\"What?\""
     },
     {
       "id": "hh0209.txt:0x00d70",
@@ -2020,7 +2020,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「メリルの失敗だけど、俺にも罪が来るのか？」",
-      "en": ""
+      "en": "\"About Merril's screw-up--am I on the hook for it too?\""
     },
     {
       "id": "hh0209.txt:0x00dc2",
@@ -2030,7 +2030,7 @@
       "line_count": 2,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「お主は宝玉を取り戻した。\n　許してやろう」",
-      "en": ""
+      "en": "\"You recovered the gem. I shall pardon you.\""
     },
     {
       "id": "hh0209.txt:0x00e00",
@@ -2040,7 +2040,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「できれば、メリルの他の部下も。\n　罪はこのメリルが一身に背負う形で」",
-      "en": ""
+      "en": "\"How about Merril's other subordinates, too? Let Merril shoulder the whole blame.\""
     },
     {
       "id": "hh0209.txt:0x00e6d",
@@ -2050,7 +2050,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「……よかろう」",
-      "en": ""
+      "en": "\"...Very well.\""
     },
     {
       "id": "hh0209.txt:0x00e8e",
@@ -2060,7 +2060,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「良かったな。\n　これで部下の心配をせずに死ねるぞ」",
-      "en": ""
+      "en": "\"Good news, Merril. Now you can die without worrying about your underlings.\""
     },
     {
       "id": "hh0209.txt:0x00ee1",
@@ -2070,7 +2070,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「うううっ！」",
-      "en": ""
+      "en": "\"Uuuugh!\""
     },
     {
       "id": "hh0209.txt:0x00ef3",
@@ -2080,7 +2080,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺はそんな会話をしながらも、腰の動きは緩めな\n　い。",
-      "en": ""
+      "en": "Even while chatting, I didn't ease up my thrusts for a second."
     },
     {
       "id": "hh0209.txt:0x00f48",
@@ -2090,7 +2090,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「むうぅ、むぅっ、ぅぅぅっ！！」",
-      "en": ""
+      "en": "\"Mgh, mgh, uuuugh!!\""
     },
     {
       "id": "hh0209.txt:0x00f6c",
@@ -2100,7 +2100,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　確実にメリルの口内で俺のモノを刺激し続けた。",
-      "en": ""
+      "en": "I kept ruthlessly working my cock inside Merril's mouth."
     },
     {
       "id": "hh0209.txt:0x00f9e",
@@ -2110,7 +2110,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　そして、一回目の射精。",
-      "en": ""
+      "en": "Then came my first climax."
     },
     {
       "id": "hh0209.txt:0x00fba",
@@ -2120,7 +2120,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　遠慮なく、メリルの口の奥で吐き出した。",
-      "en": ""
+      "en": "Without holding back, I unloaded straight into the back of Merril's mouth."
     },
     {
       "id": "hh0209.txt:0x01041",
@@ -2130,7 +2130,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぬぅぅぅぅっ！！」",
-      "en": ""
+      "en": "\"Nnghhhh!!\""
     },
     {
       "id": "hh0209.txt:0x01059",
@@ -2140,7 +2140,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺のモノ先から飛び出した精液が、メリルの喉奥\n　にぶつけられる。",
-      "en": ""
+      "en": "Hot semen blasted from my tip right against the back of her throat."
     },
     {
       "id": "hh0209.txt:0x010ba",
@@ -2150,7 +2150,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「ぅぁ、げ、げぁっ、むぁ、ぬぁっ……\n　むぁぁぁぁっ！」",
-      "en": ""
+      "en": "\"Uah, g-gah, mwah, ngah... mwaaaah!\""
     },
     {
       "id": "hh0209.txt:0x010f7",
@@ -2160,7 +2160,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルは苦痛に悶えたが俺は顔を離さない。",
-      "en": ""
+      "en": "Merril writhed and gagged in misery, but I didn't let go of her head."
     },
     {
       "id": "hh0209.txt:0x01161",
@@ -2170,7 +2170,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「むぁっ、げっ、うぁ、ぁ、うぁっ、ぬぁぅっ」",
-      "en": ""
+      "en": "\"Mwah, gah, uah, ah, uah, ngauh!\""
     },
     {
       "id": "hh0209.txt:0x01191",
@@ -2180,7 +2180,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺は射精を終えるまで、メリルの顔を固定し続け\n　た。",
-      "en": ""
+      "en": "I kept her face pinned right there until I finished cumming."
     },
     {
       "id": "hh0209.txt:0x011e6",
@@ -2190,7 +2190,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「げっ……げぁ……うぁ……」",
-      "en": ""
+      "en": "\"Gah... gah... uah...\""
     },
     {
       "id": "hh0209.txt:0x01206",
@@ -2200,7 +2200,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　そして、メリルの口内に精液を全て吐き出した俺\n　は、また腰を動かす。",
-      "en": ""
+      "en": "Having emptied every drop into her mouth, I started pumping my hips again."
     },
     {
       "id": "hh0209.txt:0x0126b",
@@ -2210,7 +2210,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぐぁっ、ぃっ、ぅぁっ！」",
-      "en": ""
+      "en": "\"Gwah, ih, uah!\""
     },
     {
       "id": "hh0209.txt:0x01296",
@@ -2220,7 +2220,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「次は顔にかけてやる」",
-      "en": ""
+      "en": "\"Next load goes on your face.\""
     },
     {
       "id": "hh0209.txt:0x012b0",
@@ -2230,7 +2230,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　俺はそう宣言し、モノをメリルの口内で動かし続\n　けた。",
-      "en": ""
+      "en": "Declaring that, I kept thrusting my cock in and out of Merril's mouth."
     },
     {
       "id": "hh0209.txt:0x01307",
@@ -2240,7 +2240,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「うぐぐぐぁぁぁっ……」",
-      "en": ""
+      "en": "\"Urghhgaaah...\""
     },
     {
       "id": "hh0209.txt:0x01323",
@@ -2250,7 +2250,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　悪魔族のメリルがその気になれば、俺の行為から\n　逃れる事は容易だろう。",
-      "en": ""
+      "en": "As a demon, Merril could easily throw me off if she actually wanted to."
     },
     {
       "id": "hh0209.txt:0x01370",
@@ -2260,7 +2260,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　だが、メリルは抵抗しながらも逃げずに、俺の行\n　為を受け続けた。",
-      "en": ""
+      "en": "Yet even as she resisted, she never fled and kept enduring everything I did."
     },
     {
       "id": "hh0209.txt:0x013b7",
@@ -2270,7 +2270,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　行為に及ぶ前に魔王様が命じたからだ。",
-      "en": ""
+      "en": "All because of the order Lady Demon Lord gave before I started."
     },
     {
       "id": "hh0209.txt:0x01403",
@@ -2280,7 +2280,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「ダークスに従え」",
-      "en": ""
+      "en": "\"Obey Darkus.\""
     },
     {
       "id": "hh0209.txt:0x01419",
@@ -2290,7 +2290,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　魔族側に立って知ったのだが……",
-      "en": ""
+      "en": "Something I learned after joining the demons' side..."
     },
     {
       "id": "hh0209.txt:0x0143d",
@@ -2300,7 +2300,7 @@
       "line_count": 2,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　魔族は、後でどうせ殺されるなら、屈辱を受ける\n　前に死ぬという考えはしないらしい。",
-      "en": ""
+      "en": "Demons don't believe in choosing death over humiliation just because they're going to die anyway."
     },
     {
       "id": "hh0209.txt:0x01496",
@@ -2310,7 +2310,7 @@
       "line_count": 2,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　中には変わり者も居るみたいだが、典型的な魔族\n　はそうだ。",
-      "en": ""
+      "en": "A few oddballs might, sure, but typical demons don't think like that."
     },
     {
       "id": "hh0209.txt:0x014d7",
@@ -2320,7 +2320,7 @@
       "line_count": 2,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　屈辱を受ける事や封じられる事よりも、死ぬ事、\n　滅ぼされる事を恐れる。",
-      "en": ""
+      "en": "More than disgrace or bondage, they fear death and annihilation."
     },
     {
       "id": "hh0209.txt:0x01524",
@@ -2330,7 +2330,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　人間のようにプライドに準じて死ぬ事はしない。",
-      "en": ""
+      "en": "They won't throw their lives away for pride the way humans do."
     },
     {
       "id": "hh0209.txt:0x01556",
@@ -2340,7 +2340,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　生き延びられるなら、可能な限り生き延びる。",
-      "en": ""
+      "en": "If there's any chance to keep living, they cling to it as long as they can."
     },
     {
       "id": "hh0209.txt:0x01586",
@@ -2350,7 +2350,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　自決はしないのだ。",
-      "en": ""
+      "en": "They don't commit suicide."
     },
     {
       "id": "hh0209.txt:0x0159e",
@@ -2360,7 +2360,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　そして、メリルはその典型的な魔族だ。",
-      "en": ""
+      "en": "And Merril is a textbook demon."
     },
     {
       "id": "hh0209.txt:0x015e2",
@@ -2370,7 +2370,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ううっ、うぁ、うぁっ、くぁ……」",
-      "en": ""
+      "en": "\"Ugh, uah, uah, kwah...\""
     },
     {
       "id": "hh0209.txt:0x01608",
@@ -2380,7 +2380,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　だから、俺からの凌辱を受け入れている。",
-      "en": ""
+      "en": "That's why she's submitting to my violation."
     },
     {
       "id": "hh0209.txt:0x0164e",
@@ -2390,7 +2390,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「むぁ、うっ、うぁ……」",
-      "en": ""
+      "en": "\"Mwah, ugh, uah...\""
     },
     {
       "id": "hh0209.txt:0x0166a",
@@ -2400,7 +2400,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　そんなメリルを哀れに思う事なく、俺は宣言通り\n　にメリルの顔面に大量の精液をぶっかけてやった。",
-      "en": ""
+      "en": "Feeling zero pity for her, I pulled out and painted Merril's face with a huge load of cum, just as promised."
     },
     {
       "id": "hh0209.txt:0x0172a",
@@ -2410,7 +2410,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぁ、ぁ……ぁぁぁぅっ」",
-      "en": ""
+      "en": "\"Uah, ah... aaauh!\""
     },
     {
       "id": "hh0209.txt:0x0178b",
@@ -2420,7 +2420,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぁ、うぁ……」",
-      "en": ""
+      "en": "\"Ah, uah...\""
     },
     {
       "id": "hh0209.txt:0x0179f",
@@ -2430,7 +2430,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺はメリルの顔面に精液を放った後、そのメリル\n　を床に倒した。",
-      "en": ""
+      "en": "After plastering her face in semen, I shoved Merril down onto the floor."
     },
     {
       "id": "hh0209.txt:0x017e4",
@@ -2440,7 +2440,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　そして衣服を剥ぎ取り、胸を露出させる。",
-      "en": ""
+      "en": "Then I tore her clothes open, baring her chest."
     },
     {
       "id": "hh0209.txt:0x0181d",
@@ -2450,7 +2450,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「小さいな」",
-      "en": ""
+      "en": "\"Pretty small.\""
     },
     {
       "id": "hh0209.txt:0x01847",
@@ -2460,7 +2460,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「う、煩いっ」",
-      "en": ""
+      "en": "\"Sh-Shut up!\""
     },
     {
       "id": "hh0209.txt:0x01866",
@@ -2470,7 +2470,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「だが、気にするな。\n　ちゃんと弄ってやる」",
-      "en": ""
+      "en": "\"Hey, don't sweat it. I'll still give 'em plenty of attention.\""
     },
     {
       "id": "hh0209.txt:0x018b1",
@@ -2480,7 +2480,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ひっ」",
-      "en": ""
+      "en": "\"Eek!\""
     },
     {
       "id": "hh0209.txt:0x018bd",
@@ -2490,7 +2490,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺はメリルの小さな胸に舌を這わせる。",
-      "en": ""
+      "en": "I dragged my tongue across Merril's modest breasts."
     },
     {
       "id": "hh0209.txt:0x01901",
@@ -2500,7 +2500,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぅっ」",
-      "en": ""
+      "en": "\"Uuugh!\""
     },
     {
       "id": "hh0209.txt:0x0190f",
@@ -2510,7 +2510,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　そして、乱暴にその胸に噛み付いた。",
-      "en": ""
+      "en": "Then I roughly bit down on her soft flesh."
     },
     {
       "id": "hh0209.txt:0x01951",
@@ -2520,7 +2520,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ひぃっ、い、痛い……なにを……」",
-      "en": ""
+      "en": "\"Eek! Th-That hurts... What are you--\""
     },
     {
       "id": "hh0209.txt:0x01984",
@@ -2530,7 +2530,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あまりの小ささに、つい……」",
-      "en": ""
+      "en": "\"They're just so small, I couldn't help myself...\""
     },
     {
       "id": "hh0209.txt:0x019c0",
@@ -2540,7 +2540,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「あ、貴方ね……」",
-      "en": ""
+      "en": "\"Y-You bastard...\""
     },
     {
       "id": "hh0209.txt:0x019d6",
@@ -2550,7 +2550,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルの目に殺気が宿る。",
-      "en": ""
+      "en": "Pure murder flared in Merril's eyes."
     },
     {
       "id": "hh0209.txt:0x01a01",
@@ -2560,7 +2560,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「怒るな」",
-      "en": ""
+      "en": "\"Don't get mad.\""
     },
     {
       "id": "hh0209.txt:0x01a0f",
@@ -2570,7 +2570,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺はメリルの胸についた歯型を舐めてやる。",
-      "en": ""
+      "en": "I licked gently over the teeth marks I'd left on her breast."
     },
     {
       "id": "hh0209.txt:0x01a57",
@@ -2580,7 +2580,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぁっ……くっ、ぅぅ……」",
-      "en": ""
+      "en": "\"Uah... kuh, uuu...\""
     },
     {
       "id": "hh0209.txt:0x01a77",
@@ -2590,7 +2590,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺の舌の動きに、メリルは口を閉じて耐えた。",
-      "en": ""
+      "en": "Merril clamped her lips shut, enduring the glide of my tongue."
     },
     {
       "id": "hh0209.txt:0x01ab4",
@@ -2600,7 +2600,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そう硬くなるな」",
-      "en": ""
+      "en": "\"Don't tense up like that.\""
     },
     {
       "id": "hh0209.txt:0x01ae4",
@@ -2610,7 +2610,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぁ、し、しかし……」",
-      "en": ""
+      "en": "\"Uah, b-but...\""
     },
     {
       "id": "hh0209.txt:0x01b00",
@@ -2620,7 +2620,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺はメリルの乳首を舌で刺激し、無理矢理に大き\n　くして指で摘んだ。",
-      "en": ""
+      "en": "I flicked her nipple with my tongue until it stiffened, then pinched it between my fingers."
     },
     {
       "id": "hh0209.txt:0x01b63",
@@ -2630,7 +2630,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ひぅっ！」",
-      "en": ""
+      "en": "\"Hiuh!\""
     },
     {
       "id": "hh0209.txt:0x01b73",
@@ -2640,7 +2640,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　そして、引っ張る。",
-      "en": ""
+      "en": "And tugged."
     },
     {
       "id": "hh0209.txt:0x01ba5",
@@ -2650,7 +2650,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「ぁぁっ！\n　ひ、引っ張るな……」",
-      "en": ""
+      "en": "\"Aaah! D-Don't pull on it...\""
     },
     {
       "id": "hh0209.txt:0x01bcc",
@@ -2660,7 +2660,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　乳首を引っ張られ、胸が持ち上がるが……小さい\n　胸はすぐに抵抗する。",
-      "en": ""
+      "en": "Tugging her nipple lifted her breast a little, though her small chest quickly tugged back."
     },
     {
       "id": "hh0209.txt:0x01c17",
@@ -2670,7 +2670,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺は指を放した。",
-      "en": ""
+      "en": "I let go."
     },
     {
       "id": "hh0209.txt:0x01c47",
@@ -2680,7 +2680,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぁ……」",
-      "en": ""
+      "en": "\"Uah...\""
     },
     {
       "id": "hh0209.txt:0x01c57",
@@ -2690,7 +2690,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　逆の胸にも同じ事をしてやる。",
-      "en": ""
+      "en": "Then I gave her other breast the exact same treatment."
     },
     {
       "id": "hh0209.txt:0x01c93",
@@ -2700,7 +2700,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぅっ……」",
-      "en": ""
+      "en": "\"Uuugh...\""
     },
     {
       "id": "hh0209.txt:0x01ca5",
@@ -2710,7 +2710,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　このまま甚振るのも悪くないが……魔王様の前だ。",
-      "en": ""
+      "en": "Tormenting her like this was fun, sure... but we were right in front of Lady Demon Lord."
     },
     {
       "id": "hh0209.txt:0x01cd9",
@@ -2720,7 +2720,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　魔王様がくだらぬと気を変えられては困る。",
-      "en": ""
+      "en": "Can't risk her getting bored and changing her mind."
     },
     {
       "id": "hh0209.txt:0x01d21",
@@ -2730,7 +2730,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぁ……ぅ……」",
-      "en": ""
+      "en": "\"Ah... ugh...\""
     },
     {
       "id": "hh0209.txt:0x01d35",
@@ -2740,7 +2740,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺は急ぎメリルの下着を剥いだ。",
-      "en": ""
+      "en": "Hurrying things along, I stripped off Merril's panties."
     },
     {
       "id": "hh0209.txt:0x01d95",
@@ -2750,7 +2750,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ひっ、ぁ……ぅぁ……」",
-      "en": ""
+      "en": "\"Eek, ah... uah...\""
     },
     {
       "id": "hh0209.txt:0x01dbe",
@@ -2760,7 +2760,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「足を広げろ」",
-      "en": ""
+      "en": "\"Spread your legs.\""
     },
     {
       "id": "hh0209.txt:0x01dea",
@@ -2770,7 +2770,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「で、でも……」",
-      "en": ""
+      "en": "\"B-But...\""
     },
     {
       "id": "hh0209.txt:0x01e0b",
@@ -2780,7 +2780,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「俺に従うんだろ」",
-      "en": ""
+      "en": "\"You're supposed to obey me, remember?\""
     },
     {
       "id": "hh0209.txt:0x01e3b",
@@ -2790,7 +2790,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぁ……」",
-      "en": ""
+      "en": "\"Ah...\""
     },
     {
       "id": "hh0209.txt:0x01e6b",
@@ -2800,7 +2800,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルはゆっくりと足を広げた。",
-      "en": ""
+      "en": "Merril slowly parted her thighs."
     },
     {
       "id": "hh0209.txt:0x01e8f",
@@ -2810,7 +2810,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　大事な部分が俺の前に差し出される。",
-      "en": ""
+      "en": "Her most intimate spot lay exposed right before me."
     },
     {
       "id": "hh0209.txt:0x01ec4",
@@ -2820,7 +2820,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なかなか綺麗だぞ」",
-      "en": ""
+      "en": "\"Pretty nice down here.\""
     },
     {
       "id": "hh0209.txt:0x01edc",
@@ -2830,7 +2830,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　うっすらと生えた陰毛、その間に隠されたスジ。",
-      "en": ""
+      "en": "A light dusting of pubic hair framed the neat slit tucked between."
     },
     {
       "id": "hh0209.txt:0x01f0e",
@@ -2840,7 +2840,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　指でスジを広げると、綺麗なピンク色の生々しい\n　ヒダがいくつも折り畳まれているのが見える。",
-      "en": ""
+      "en": "Parting her lips with my fingers revealed delicate, vividly pink folds layered inside."
     },
     {
       "id": "hh0209.txt:0x01f89",
@@ -2850,7 +2850,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぁ……」",
-      "en": ""
+      "en": "\"Uah...\""
     },
     {
       "id": "hh0209.txt:0x01f99",
@@ -2860,7 +2860,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺は顔を近づけ、メリルのスジに舌を這わせた。",
-      "en": ""
+      "en": "Lowering my face, I dragged my tongue along Merril's slit."
     },
     {
       "id": "hh0209.txt:0x01fe5",
@@ -2870,7 +2870,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぅぁ……」",
-      "en": ""
+      "en": "\"Uuuah...\""
     },
     {
       "id": "hh0209.txt:0x01ff7",
@@ -2880,7 +2880,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　好きでもない異性に大事な部分を舐められる嫌悪\n　感が、メリルの全身を襲う。",
-      "en": ""
+      "en": "Revulsion at having a man she didn't even like lick her there swept through Merril's entire body."
     },
     {
       "id": "hh0209.txt:0x02062",
@@ -2890,7 +2890,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「くぁ、ぅぁ……ぁ……」",
-      "en": ""
+      "en": "\"Kwah, uah... ah...\""
     },
     {
       "id": "hh0209.txt:0x0207e",
@@ -2900,7 +2900,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　だが、メリルはそれに頑張って耐えた。",
-      "en": ""
+      "en": "Still, Merril gritted her teeth and endured it."
     },
     {
       "id": "hh0209.txt:0x020a8",
@@ -2910,7 +2910,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　それを嘲笑うかのように俺は舌を伸ばし、スジを\n　広げ、ヒダを掻き分けてメリルの膣口に辿りつく。",
-      "en": ""
+      "en": "Mocking her resolve, I pushed my tongue deeper, parting her folds until I reached her entrance."
     },
     {
       "id": "hh0209.txt:0x02127",
@@ -2920,7 +2920,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「くぅぅっ……」",
-      "en": ""
+      "en": "\"Kuuugh...\""
     },
     {
       "id": "hh0209.txt:0x0213b",
@@ -2930,7 +2930,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "　膣口の中に舌を潜り込ませようとしたが、予想以\n　上に硬く閉じられており、舌の侵入は出来なかっ\n　た。",
-      "en": ""
+      "en": "I tried forcing my tongue inside her hole, but she was clenched way tighter than expected and wouldn't let me in."
     },
     {
       "id": "hh0209.txt:0x021a7",
@@ -2940,7 +2940,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　しかし、その侵入を試みる動きにメリルはかなり\n　悶えた。",
-      "en": ""
+      "en": "Even so, my attempts to push inside made Merril squirm wildly."
     },
     {
       "id": "hh0209.txt:0x02222",
@@ -2950,7 +2950,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅ、ぁ、ぁっ、ぁぁっ、うううううっ！」",
-      "en": ""
+      "en": "\"Ugh, ah, ah, aaah, uuuuugh!\""
     },
     {
       "id": "hh0209.txt:0x0224e",
@@ -2960,7 +2960,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　それで十分かと、俺はメリルの膣口付近を重点的\n　に舐めまわした。",
-      "en": ""
+      "en": "Figuring that was plenty, I focused on licking relentlessly around her entrance."
     },
     {
       "id": "hh0209.txt:0x022af",
@@ -2970,7 +2970,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぁ、うぁ、ぁぁぁっ！」",
-      "en": ""
+      "en": "\"Ah, uah, aaaah!\""
     },
     {
       "id": "hh0209.txt:0x022cb",
@@ -2980,7 +2980,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　舌で達しさせてやろう。",
-      "en": ""
+      "en": "I'll make her cum with my tongue."
     },
     {
       "id": "hh0209.txt:0x022e7",
@@ -2990,7 +2990,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　そんな俺の意思だ。",
-      "en": ""
+      "en": "That was my plan."
     },
     {
       "id": "hh0209.txt:0x02319",
@@ -3000,7 +3000,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「くぅぁ、ぅぁ、ぁぁ……ひぁ……ぅぅっ」",
-      "en": ""
+      "en": "\"Kuuah, uah, aah... hiah... uuugh!\""
     },
     {
       "id": "hh0209.txt:0x02345",
@@ -3010,7 +3010,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　だが、メリルは全身を強張らせながらも、俺の舌\n　の動きに耐えた。",
-      "en": ""
+      "en": "Yet Merril kept her whole body locked rigid and toughed out my tongue."
     },
     {
       "id": "hh0209.txt:0x0238c",
@@ -3020,7 +3020,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　頑張る。",
-      "en": ""
+      "en": "Stubborn little thing."
     },
     {
       "id": "hh0209.txt:0x0239a",
@@ -3030,7 +3030,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　根性だろうか。",
-      "en": ""
+      "en": "Pure grit, huh?"
     },
     {
       "id": "hh0209.txt:0x023ae",
@@ -3040,7 +3040,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　だが、俺が勘違いに気付いたのはその直後だった。",
-      "en": ""
+      "en": "Right after thinking that, I realized I'd read it completely wrong."
     },
     {
       "id": "hh0209.txt:0x023e2",
@@ -3050,7 +3050,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺は一本の指をメリルの膣口に捻じ込んだ。",
-      "en": ""
+      "en": "I jammed one finger straight into Merril's tight entrance."
     },
     {
       "id": "hh0209.txt:0x0242a",
@@ -3060,7 +3060,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ひっ」",
-      "en": ""
+      "en": "\"Eek!\""
     },
     {
       "id": "hh0209.txt:0x02436",
@@ -3070,7 +3070,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　キツい。",
-      "en": ""
+      "en": "Tight."
     },
     {
       "id": "hh0209.txt:0x02444",
@@ -3080,7 +3080,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　膣全体が指を拒絶するように締め付けてくる。",
-      "en": ""
+      "en": "Her entire passage squeezed down around my finger as if trying to reject it."
     },
     {
       "id": "hh0209.txt:0x02474",
@@ -3090,7 +3090,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　そして、理解した。",
-      "en": ""
+      "en": "And then it clicked."
     },
     {
       "id": "hh0209.txt:0x0248c",
@@ -3100,7 +3100,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルが男を知らない事に。",
-      "en": ""
+      "en": "Merril had never been with a man."
     },
     {
       "id": "hh0209.txt:0x024ac",
@@ -3110,7 +3110,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　指先がメリルの処女膜に触れている。",
-      "en": ""
+      "en": "My fingertip was pressing right against her hymen."
     },
     {
       "id": "hh0209.txt:0x024d4",
@@ -3120,7 +3120,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺の舌の動きに耐えられたのも、快楽に慣れてい\n　ないだけか。",
-      "en": ""
+      "en": "She only lasted against my tongue because her body wasn't used to pleasure yet."
     },
     {
       "id": "hh0209.txt:0x02517",
@@ -3130,7 +3130,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺が女を抱く所を見ても動揺していなかったが、\n　あれは強がりか？",
-      "en": ""
+      "en": "She never even flinched watching me fuck other girls--was that all just tough talk?"
     },
     {
       "id": "hh0209.txt:0x0255e",
@@ -3140,7 +3140,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　それとも、興味が無かっただけか。",
-      "en": ""
+      "en": "Or had she simply never cared?"
     },
     {
       "id": "hh0209.txt:0x02584",
@@ -3150,7 +3150,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　どちらでも良い。",
-      "en": ""
+      "en": "Doesn't matter either way."
     },
     {
       "id": "hh0209.txt:0x025b4",
@@ -3160,7 +3160,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぁ……ぁ……」",
-      "en": ""
+      "en": "\"Uah... ah...\""
     },
     {
       "id": "hh0209.txt:0x025ca",
@@ -3170,7 +3170,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　今、俺の目の前で怯えているメリルに、俺の股間\n　のモノは爆発しそうなぐらいに興奮していた。",
-      "en": ""
+      "en": "Seeing Merril trembling in fear right in front of me had my cock ready to burst."
     },
     {
       "id": "hh0209.txt:0x02654",
@@ -3180,7 +3180,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺はメリルを四つん這いにし、背後からモノを取\n　り出した。",
-      "en": ""
+      "en": "I pushed Merril onto all fours and pulled my cock out behind her."
     },
     {
       "id": "hh0209.txt:0x02695",
@@ -3190,7 +3190,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　一瞬だけ、メリルの視線が俺のモノに注がれたが、\n　メリルは怯えたように顔を背けた。",
-      "en": ""
+      "en": "Her eyes flicked to my shaft for a split second before she whipped her face away in fright."
     },
     {
       "id": "hh0209.txt:0x026ee",
@@ -3200,7 +3200,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　しかし、俺のモノは容赦無くメリルの陰部に近付\n　き、押し当てられる。",
-      "en": ""
+      "en": "Mercilessly, I pressed my cock straight against her pussy."
     },
     {
       "id": "hh0209.txt:0x02753",
@@ -3210,7 +3210,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ひっ」",
-      "en": ""
+      "en": "\"Eek!\""
     },
     {
       "id": "hh0209.txt:0x0275f",
@@ -3220,7 +3220,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　膣口は硬く小さいが、俺はメリルの腰を掴んで固\n　定し、強引に侵入を試みた。",
-      "en": ""
+      "en": "Her entrance was tiny and tight, so I gripped Merril's hips to hold her still and forced my way in."
     },
     {
       "id": "hh0209.txt:0x027ec",
@@ -3230,7 +3230,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぐぁっ！」",
-      "en": ""
+      "en": "\"Gwah!\""
     },
     {
       "id": "hh0209.txt:0x027fc",
@@ -3240,7 +3240,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺のモノ先が、メリルの膣口を押し広げる。",
-      "en": ""
+      "en": "The head of my cock pried Merril's tight opening apart."
     },
     {
       "id": "hh0209.txt:0x0282a",
@@ -3250,7 +3250,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　グググッとかなり力を入れる。",
-      "en": ""
+      "en": "I bore down hard, pushing steadily."
     },
     {
       "id": "hh0209.txt:0x02866",
@@ -3260,7 +3260,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぐぅぁっ……」",
-      "en": ""
+      "en": "\"Guuah...\""
     },
     {
       "id": "hh0209.txt:0x0287a",
@@ -3270,7 +3270,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　モノが少しづつ、本当に少しづつ潜り込んで行く。",
-      "en": ""
+      "en": "Little by little--inch by painstaking inch--my cock sank in."
     },
     {
       "id": "hh0209.txt:0x028c8",
@@ -3280,7 +3280,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「ぐぁっ！\n　はぁっ……ぁっ！」",
-      "en": ""
+      "en": "\"Gwah! Hah... ah!\""
     },
     {
       "id": "hh0209.txt:0x028ed",
@@ -3290,7 +3290,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　色気の無い耐えるメリルの声が耳に届く。",
-      "en": ""
+      "en": "Raw, graceless grunts of pain spilled from Merril's lips."
     },
     {
       "id": "hh0209.txt:0x02933",
@@ -3300,7 +3300,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「あっ、ああっ！」",
-      "en": ""
+      "en": "\"Ah, aaah!\""
     },
     {
       "id": "hh0209.txt:0x02949",
@@ -3310,7 +3310,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　だが、俺のモノは確実に侵入していた。",
-      "en": ""
+      "en": "Still, my shaft was unmistakably pushing inside."
     },
     {
       "id": "hh0209.txt:0x0298d",
@@ -3320,7 +3320,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ひあうっ！」",
-      "en": ""
+      "en": "\"Hiauh!\""
     },
     {
       "id": "hh0209.txt:0x0299f",
@@ -3330,7 +3330,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺のモノのもっとも大きな部分がメリルの膣口に\n　もう少しで侵入する。",
-      "en": ""
+      "en": "The thickest part of my cock was almost past her tight rim."
     },
     {
       "id": "hh0209.txt:0x02a04",
@@ -3340,7 +3340,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「ふぁっ！\n　ぁぁっ！」",
-      "en": ""
+      "en": "\"Fwah! Aaah!\""
     },
     {
       "id": "hh0209.txt:0x02a21",
@@ -3350,7 +3350,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺のモノのもっとも大きな部分が膣口を突破した。",
-      "en": ""
+      "en": "My widest ridge popped right through her entrance."
     },
     {
       "id": "hh0209.txt:0x02a55",
@@ -3360,7 +3360,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　よし。",
-      "en": ""
+      "en": "Nice."
     },
     {
       "id": "hh0209.txt:0x02a61",
@@ -3370,7 +3370,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺がそう思うと同時に、俺のモノが遠慮無しにメ\n　リルの膣奥に向かって突っ走った。",
-      "en": ""
+      "en": "The instant I thought that, my cock surged recklessly toward Merril's depths."
     },
     {
       "id": "hh0209.txt:0x02ad2",
@@ -3380,7 +3380,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「っ！！！」",
-      "en": ""
+      "en": "\"Ngh!!!\""
     },
     {
       "id": "hh0209.txt:0x02ae2",
@@ -3390,7 +3390,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　膣口を突破する為に、力を入れ過ぎていたようだ。",
-      "en": ""
+      "en": "I'd put way too much force into breaching her entrance."
     },
     {
       "id": "hh0209.txt:0x02b16",
@@ -3400,7 +3400,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　かなりキツいメリルの膣壁を強引に押し広げ、処\n　女膜を破って、膣奥の壁をモノ先が突いていた。",
-      "en": ""
+      "en": "Forcing open her impossibly tight walls, I tore right through her hymen and rammed all the way to the back."
     },
     {
       "id": "hh0209.txt:0x02bb5",
@@ -3410,7 +3410,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「！！！」",
-      "en": ""
+      "en": "\"!!!\""
     },
     {
       "id": "hh0209.txt:0x02bc3",
@@ -3420,7 +3420,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺のモノがメリルの膣内に潜り込んでいる。",
-      "en": ""
+      "en": "My cock was buried deep inside Merril's pussy."
     },
     {
       "id": "hh0209.txt:0x02bf1",
@@ -3430,7 +3430,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　締め付けが痛いが、俺にはある種の達成感があっ\n　た。",
-      "en": ""
+      "en": "Her grip squeezed so hard it actually hurt, yet a rush of triumph hit me all the same."
     },
     {
       "id": "hh0209.txt:0x02c2c",
@@ -3440,7 +3440,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　そんな俺とは反対に、望んでもいない侵入を許し\n　た屈辱と苦痛に、メリルは悶えていた。",
-      "en": ""
+      "en": "In stark contrast, Merril writhed in agony and humiliation at being invaded against her will."
     },
     {
       "id": "hh0209.txt:0x02ca1",
@@ -3450,7 +3450,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「かっ……あっ！！\n　っ！！」",
-      "en": ""
+      "en": "\"Kah... ah!! Ngh!!\""
     },
     {
       "id": "hh0209.txt:0x02cc4",
@@ -3460,7 +3460,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　どちらかと言えば、苦痛の方が比率が大きいよう\n　だ。",
-      "en": ""
+      "en": "Judging by her face, the pain was winning out by a wide margin."
     },
     {
       "id": "hh0209.txt:0x02d0c",
@@ -3470,7 +3470,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「大丈夫か？」",
-      "en": ""
+      "en": "\"You alright?\""
     },
     {
       "id": "hh0209.txt:0x02d1e",
@@ -3480,7 +3480,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺はそう聞きながら、メリルの尻を撫でた。",
-      "en": ""
+      "en": "Asking her that, I stroked Merril's ass."
     },
     {
       "id": "hh0209.txt:0x02d88",
@@ -3490,7 +3490,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅ……」",
-      "en": ""
+      "en": "\"Ugh...\""
     },
     {
       "id": "hh0209.txt:0x02da3",
@@ -3500,7 +3500,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「う？」",
-      "en": ""
+      "en": "\"Hm?\""
     },
     {
       "id": "hh0209.txt:0x02dc9",
@@ -3510,7 +3510,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅごか……ないで……」",
-      "en": ""
+      "en": "\"D-Don't... move...\""
     },
     {
       "id": "hh0209.txt:0x02de5",
@@ -3520,7 +3520,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルの懇願する声。",
-      "en": ""
+      "en": "Merril's voice came out as a desperate plea."
     },
     {
       "id": "hh0209.txt:0x02dff",
@@ -3530,7 +3530,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　かなり痛いのだろう。",
-      "en": ""
+      "en": "Must hurt like hell."
     },
     {
       "id": "hh0209.txt:0x02e19",
@@ -3540,7 +3540,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　しかし、動かないで居ると、俺のモノも痛い。",
-      "en": ""
+      "en": "Problem is, staying still hurts my cock too."
     },
     {
       "id": "hh0209.txt:0x02e56",
@@ -3550,7 +3550,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「一度、抜くぞ」",
-      "en": ""
+      "en": "\"I'll pull out for a second.\""
     },
     {
       "id": "hh0209.txt:0x02e84",
@@ -3560,7 +3560,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「だ、駄目……動かないで……」",
-      "en": ""
+      "en": "\"N-No, don't... Don't move...\""
     },
     {
       "id": "hh0209.txt:0x02ea6",
@@ -3570,7 +3570,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　そう言われても……",
-      "en": ""
+      "en": "Easy for her to say..."
     },
     {
       "id": "hh0209.txt:0x02ebe",
@@ -3580,7 +3580,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺がどうしようか悩んでいると、横から声が掛っ\n　た。",
-      "en": ""
+      "en": "While I was mulling over what to do, a voice cut in from the side."
     },
     {
       "id": "hh0209.txt:0x02f1b",
@@ -3590,7 +3590,7 @@
       "line_count": 2,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「ダークス。\n　好きに蹂躙しろ」",
-      "en": ""
+      "en": "\"Darkus. Ravage her however you please.\""
     },
     {
       "id": "hh0209.txt:0x02f5a",
@@ -3600,7 +3600,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「……ぁ、ま、魔王様……そ、そんな……」",
-      "en": ""
+      "en": "\"...Ah, L-Lady Demon Lord... N-No...\""
     },
     {
       "id": "hh0209.txt:0x02f86",
@@ -3610,7 +3610,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　存在を忘れていた。",
-      "en": ""
+      "en": "Completely forgot she was sitting right there."
     },
     {
       "id": "hh0209.txt:0x02f9e",
@@ -3620,7 +3620,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　かなり集中していたようだ。",
-      "en": ""
+      "en": "Guess I was pretty locked in."
     },
     {
       "id": "hh0209.txt:0x02fcb",
@@ -3630,7 +3630,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「前にも言ったが、女は俺の意思で抱く。\n　口出しするな」",
-      "en": ""
+      "en": "\"Like I told you before, I fuck women on my own terms. Stay out of it.\""
     },
     {
       "id": "hh0209.txt:0x03008",
@@ -3640,7 +3640,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　だから、かなり激しい口調で言ってしまった。",
-      "en": ""
+      "en": "The words snapped out way harsher than I meant."
     },
     {
       "id": "hh0209.txt:0x03045",
@@ -3650,7 +3650,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……でお願いします」",
-      "en": ""
+      "en": "\"...If you please.\""
     },
     {
       "id": "hh0209.txt:0x0305f",
@@ -3660,7 +3660,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　取り繕ってみた。",
-      "en": ""
+      "en": "Tried smoothing it over."
     },
     {
       "id": "hh0209.txt:0x03097",
@@ -3670,7 +3670,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「ふんっ」",
-      "en": ""
+      "en": "\"Hmph.\""
     },
     {
       "id": "hh0209.txt:0x030a5",
@@ -3680,7 +3680,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　助かったようだ。",
-      "en": ""
+      "en": "Looks like I'm off the hook."
     },
     {
       "id": "hh0209.txt:0x030c8",
@@ -3690,7 +3690,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「だから、メリル」",
-      "en": ""
+      "en": "\"So listen up, Merril.\""
     },
     {
       "id": "hh0209.txt:0x030f8",
@@ -3700,7 +3700,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぁ……」",
-      "en": ""
+      "en": "\"Ah...\""
     },
     {
       "id": "hh0209.txt:0x03106",
@@ -3710,7 +3710,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルの感謝の瞳を見ながら、俺は言った。",
-      "en": ""
+      "en": "Looking straight into Merril's grateful eyes, I told her:"
     },
     {
       "id": "hh0209.txt:0x03141",
@@ -3720,7 +3720,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「これは俺の意思だ」",
-      "en": ""
+      "en": "\"This is on my own terms.\""
     },
     {
       "id": "hh0209.txt:0x03159",
@@ -3730,7 +3730,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　俺はメリルの腰を掴み、激しくモノを動かし始め\n　た。",
-      "en": ""
+      "en": "I gripped Merril's hips and started hammering my cock inside her."
     },
     {
       "id": "hh0209.txt:0x031ae",
@@ -3740,7 +3740,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「っ！！\n　っっ！！\n　っっっっっ！！」",
-      "en": ""
+      "en": "\"Ngh!! Nghh!! Nghhhhh!!\""
     },
     {
       "id": "hh0209.txt:0x031dc",
@@ -3750,7 +3750,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルの声にならない悲鳴が響く。",
-      "en": ""
+      "en": "Merril's voiceless shrieks echoed through the hall."
     },
     {
       "id": "hh0209.txt:0x0321c",
@@ -3760,7 +3760,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぐぁっ、あっ、あああああっ！」",
-      "en": ""
+      "en": "\"Gwah, ah, aaaaah!\""
     },
     {
       "id": "hh0209.txt:0x03240",
@@ -3770,7 +3770,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺のモノがメリルの膣内で動く度、処女膜を破っ\n　た時に出た鮮血が飛び散る。",
-      "en": ""
+      "en": "With every thrust inside her, fresh crimson from her torn maidenhead splattered out."
     },
     {
       "id": "hh0209.txt:0x032ab",
@@ -3780,7 +3780,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぁ、ぅぁ、うぁぁぁぁっ！」",
-      "en": ""
+      "en": "\"Uah, uah, uaaaah!\""
     },
     {
       "id": "hh0209.txt:0x032cd",
@@ -3790,7 +3790,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　濡音を立てながら、俺のモノはリズム良く前後に\n　動く。",
-      "en": ""
+      "en": "Wet squelches rang out as my cock pumped back and forth in a steady rhythm."
     },
     {
       "id": "hh0209.txt:0x0330a",
@@ -3800,7 +3800,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　挿入角度を変えたりするとメリルが持たないだろ\n　うと思い、行わない。",
-      "en": ""
+      "en": "Changing angles would probably break her right now, so I kept it straight."
     },
     {
       "id": "hh0209.txt:0x03355",
@@ -3810,7 +3810,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　それに、単純な前後運動だけで十分だ。",
-      "en": ""
+      "en": "Besides, simple back-and-forth thrusts were more than enough."
     },
     {
       "id": "hh0209.txt:0x0337f",
@@ -3820,7 +3820,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　それほどメリルの膣内は温かく、柔らかく、そし\n　て締め付けている。",
-      "en": ""
+      "en": "Merril's pussy was just that hot, soft, and insanely tight."
     },
     {
       "id": "hh0209.txt:0x033e2",
@@ -3830,7 +3830,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「うぁ、ぁ、ぁ、ぁ、うぁ、くぁぁっ！」",
-      "en": ""
+      "en": "\"Uah, ah, ah, ah, uah, kwaaah!\""
     },
     {
       "id": "hh0209.txt:0x0340c",
@@ -3840,7 +3840,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺は腰の動きをさらに速め、欲望を高めていった。",
-      "en": ""
+      "en": "I pumped my hips even faster, stoking my own lust higher."
     },
     {
       "id": "hh0209.txt:0x0345a",
@@ -3850,7 +3850,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ひぁっ、ひぁっ、ひぁぁぁぁっ！」",
-      "en": ""
+      "en": "\"Hiah, hiah, hiaaaah!\""
     },
     {
       "id": "hh0209.txt:0x03480",
@@ -3860,7 +3860,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　そして、俺はメリルの膣内にモノを深く潜り込ま\n　せ、腰を掴んで動きを止めた。",
-      "en": ""
+      "en": "Then I drove my cock as deep into Merril as I could, locked onto her hips, and stopped."
     },
     {
       "id": "hh0209.txt:0x034ed",
@@ -3870,7 +3870,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ひぁっ！」",
-      "en": ""
+      "en": "\"Hiah!\""
     },
     {
       "id": "hh0209.txt:0x034fd",
@@ -3880,7 +3880,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　メリルが何と困惑するが、気にせずに一気に精液\n　を解き放った。",
-      "en": ""
+      "en": "Merril looked confused, not that I cared--I unleashed my load all at once."
     },
     {
       "id": "hh0209.txt:0x0359d",
@@ -3890,7 +3890,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぁ……ぅぁ……ぁ……？」",
-      "en": ""
+      "en": "\"Ah... uah... ah...?\""
     },
     {
       "id": "hh0209.txt:0x035bb",
@@ -3900,7 +3900,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　ドクドクドクドクドクとモノ先から精液が飛び出\n　し、メリルの膣内と子宮を満たしていく。",
-      "en": ""
+      "en": "Thick spurts of cum blasted from my tip, flooding Merril's pussy and womb."
     },
     {
       "id": "hh0209.txt:0x03632",
@@ -3910,7 +3910,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「な、なに……？\n　え……」",
-      "en": ""
+      "en": "\"Wh-What...? Huh...\""
     },
     {
       "id": "hh0209.txt:0x03653",
@@ -3920,7 +3920,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　メリルは自分が何をされたか一瞬だけ理解できな\n　かった。",
-      "en": ""
+      "en": "For a split second, Merril didn't grasp what I'd just done."
     },
     {
       "id": "hh0209.txt:0x03692",
@@ -3930,7 +3930,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　だが、すぐに理解した。",
-      "en": ""
+      "en": "Then it hit her."
     },
     {
       "id": "hh0209.txt:0x036ea",
@@ -3940,7 +3940,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぇ……ぁ……ぁぁ……」",
-      "en": ""
+      "en": "\"Eh... ah... aah...\""
     },
     {
       "id": "hh0209.txt:0x03706",
@@ -3950,7 +3950,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルの身体が震えた。",
-      "en": ""
+      "en": "Merril's whole body shuddered."
     },
     {
       "id": "hh0209.txt:0x0373c",
@@ -3960,7 +3960,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぁぁぁぁぁぁぁぁぁぁぁぁっ！」",
-      "en": ""
+      "en": "\"Aaaaaaaaaaaah!\""
     },
     {
       "id": "hh0209.txt:0x03760",
@@ -3970,7 +3970,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　自分の初めてを奪われた事を実感したメリルは大\n　きな声を上げた。",
-      "en": ""
+      "en": "Realizing her virginity had just been taken like that, Merril let out a loud cry."
     },
     {
       "id": "hh0209.txt:0x037e8",
@@ -3980,7 +3980,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　そんなメリルに、俺は容赦無い、二度目の膣内射\n　精に向けて腰を動かした。",
-      "en": ""
+      "en": "Ignoring her cries, I started moving my hips again, aiming straight for a second creampie."
     },
     {
       "id": "hh0209.txt:0x038cc",
@@ -3990,7 +3990,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「なかなか容赦が無いな」",
-      "en": ""
+      "en": "\"Quite merciless, aren't you?\""
     },
     {
       "id": "hh0209.txt:0x038f7",
@@ -4000,7 +4000,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　俺はメリルの膣内に数回の精液を流し込んでいた。",
-      "en": ""
+      "en": "I'd pumped several loads deep into Merril's pussy by now."
     },
     {
       "id": "hh0209.txt:0x0392b",
@@ -4010,7 +4010,7 @@
       "line_count": 2,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　モノを抜いた瞬間、大量の精液がメリルの膣口か\n　ら零れ、床を汚している。",
-      "en": ""
+      "en": "The moment I pulled out, a thick spill of semen oozed from her entrance onto the floor."
     },
     {
       "id": "hh0209.txt:0x03994",
@@ -4020,7 +4020,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぅ……」",
-      "en": ""
+      "en": "\"Uuugh...\""
     },
     {
       "id": "hh0209.txt:0x039a4",
@@ -4030,7 +4030,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　そして、俺に蹂躙されたメリルは床に伏せていた。",
-      "en": ""
+      "en": "Thoroughly ravaged, Merril lay collapsed face-down on the stone."
     },
     {
       "id": "hh0209.txt:0x039d8",
@@ -4040,7 +4040,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　気は保っている。",
-      "en": ""
+      "en": "Still conscious, though."
     },
     {
       "id": "hh0209.txt:0x039ee",
@@ -4050,7 +4050,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　なかなか頑丈だ。",
-      "en": ""
+      "en": "Pretty tough."
     },
     {
       "id": "hh0209.txt:0x03a11",
@@ -4060,7 +4060,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「魔王様」",
-      "en": ""
+      "en": "\"Lady Demon Lord.\""
     },
     {
       "id": "hh0209.txt:0x03a6f",
@@ -4070,7 +4070,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「なんだ？」",
-      "en": ""
+      "en": "\"What?\""
     },
     {
       "id": "hh0209.txt:0x03a8c",
@@ -4080,7 +4080,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「殺すなんて勿体無い事をするな。\n　こうやって俺が楽しめる」",
-      "en": ""
+      "en": "\"Killing her would be a waste. Look how much fun I'm getting out of her.\""
     },
     {
       "id": "hh0209.txt:0x03aef",
@@ -4090,7 +4090,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「お主……」",
-      "en": ""
+      "en": "\"You...\""
     },
     {
       "id": "hh0209.txt:0x03b0c",
@@ -4100,7 +4100,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「いらないなら、俺が貰う」",
-      "en": ""
+      "en": "\"If you don't want her, give her to me.\""
     },
     {
       "id": "hh0209.txt:0x03b2a",
@@ -4110,7 +4110,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺の言葉に、メリルは目を開いた。",
-      "en": ""
+      "en": "At my words, Merril's eyes fluttered open."
     },
     {
       "id": "hh0209.txt:0x03b6a",
@@ -4120,7 +4120,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぁ……」",
-      "en": ""
+      "en": "\"Ah...\""
     },
     {
       "id": "hh0209.txt:0x03b85",
@@ -4130,7 +4130,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「こいつの分まで、俺が働く。\n　それで良いだろ」",
-      "en": ""
+      "en": "\"I'll pull double duty to cover her share of the work. Fair trade, right?\""
     },
     {
       "id": "hh0209.txt:0x03bdc",
@@ -4140,7 +4140,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「…………ふう」",
-      "en": ""
+      "en": "\"............Hmph.\""
     },
     {
       "id": "hh0209.txt:0x03bff",
@@ -4150,7 +4150,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　魔王様は大きなため息を吐いた。",
-      "en": ""
+      "en": "Lady Demon Lord let out a long sigh."
     },
     {
       "id": "hh0209.txt:0x03c73",
@@ -4160,7 +4160,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「メリルを凌辱したのは、それが狙いか？」",
-      "en": ""
+      "en": "\"Was violating Merril just a ploy to ask for this?\""
     },
     {
       "id": "hh0209.txt:0x03cac",
@@ -4170,7 +4170,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「……考えすぎだ。\n　抱ける女が居たから、抱いただけだ」",
-      "en": ""
+      "en": "\"...You're overthinking it. Saw a fuckable woman, so I fucked her.\""
     },
     {
       "id": "hh0209.txt:0x03d0b",
@@ -4180,7 +4180,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「女なら、誰でも良いのか？」",
-      "en": ""
+      "en": "\"Will any woman at all do for you?\""
     },
     {
       "id": "hh0209.txt:0x03d38",
@@ -4190,7 +4190,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「多少、好みはある。\n　……魔王様なら、歓迎するぞ」",
-      "en": ""
+      "en": "\"I have some standards. ...If it's you, Lady Demon Lord, you're welcome anytime.\""
     },
     {
       "id": "hh0209.txt:0x03d93",
@@ -4200,7 +4200,7 @@
       "line_count": 2,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「……ふふ。\n　面白い事を……」",
-      "en": ""
+      "en": "\"...Heh heh. How amusing...\""
     },
     {
       "id": "hh0209.txt:0x03dc7",
@@ -4210,7 +4210,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　魔王様はそう言って、少し考えた。",
-      "en": ""
+      "en": "Saying that, Lady Demon Lord paused to think."
     },
     {
       "id": "hh0209.txt:0x03e3d",
@@ -4220,7 +4220,7 @@
       "line_count": 2,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「よかろう。\n　メリルの極刑は止めてやる」",
-      "en": ""
+      "en": "\"Very well. I shall stay Merril's execution.\""
     },
     {
       "id": "hh0209.txt:0x03e79",
@@ -4230,7 +4230,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「本当か？」",
-      "en": ""
+      "en": "\"Seriously?\""
     },
     {
       "id": "hh0209.txt:0x03edf",
@@ -4240,7 +4240,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「ぁ……ぅぁ……魔王様。\n　ありがとう……ございます」",
-      "en": ""
+      "en": "\"Ah... uah... Lady Demon Lord. Thank... you...\""
     },
     {
       "id": "hh0209.txt:0x03f1a",
@@ -4250,7 +4250,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルが魔王様の言葉で、起き上がる。",
-      "en": ""
+      "en": "Hearing Lady Demon Lord's verdict, Merril pushed herself up."
     },
     {
       "id": "hh0209.txt:0x03fa2",
@@ -4260,7 +4260,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「礼を言うのは早い」",
-      "en": ""
+      "en": "\"You thank me too soon.\""
     },
     {
       "id": "hh0209.txt:0x03fd4",
@@ -4270,7 +4270,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "hh0209.txt:0x04002",
@@ -4280,7 +4280,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「契約せよ」",
-      "en": ""
+      "en": "\"Swear a contract.\""
     },
     {
       "id": "hh0209.txt:0x0402c",
@@ -4290,7 +4290,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「契約……」",
-      "en": ""
+      "en": "\"A contract...\""
     },
     {
       "id": "hh0209.txt:0x0405e",
@@ -4300,7 +4300,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「ダークスに従うと」",
-      "en": ""
+      "en": "\"To obey Darkus.\""
     },
     {
       "id": "hh0209.txt:0x04090",
@@ -4310,7 +4310,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「え……」",
-      "en": ""
+      "en": "\"What...\""
     },
     {
       "id": "hh0209.txt:0x040ad",
@@ -4320,7 +4320,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　魔王の言葉に、メリルが困惑した。",
-      "en": ""
+      "en": "Merril froze in shock at the Demon Lord's decree."
     },
     {
       "id": "hh0209.txt:0x040d3",
@@ -4330,7 +4330,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　当然だ。",
-      "en": ""
+      "en": "No surprise there."
     },
     {
       "id": "hh0209.txt:0x040e1",
@@ -4340,7 +4340,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　契約とは悪魔契約の事だろう。",
-      "en": ""
+      "en": "She meant a Demon Contract."
     },
     {
       "id": "hh0209.txt:0x04103",
@@ -4350,7 +4350,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　絶対服従の重い誓約だ。",
-      "en": ""
+      "en": "A heavy vow of absolute obedience."
     },
     {
       "id": "hh0209.txt:0x0411f",
@@ -4360,7 +4360,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　そして、これまで部下として見ていた俺に従う事\n　が内容では、困惑もするだろう。",
-      "en": ""
+      "en": "Having to bind herself to obey me--someone she'd always seen as her underling--had to sting."
     },
     {
       "id": "hh0209.txt:0x041bc",
@@ -4370,7 +4370,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「それで……\n　私の失敗を許してくださるのですか？」",
-      "en": ""
+      "en": "\"And if I do... you'll forgive my failure?\""
     },
     {
       "id": "hh0209.txt:0x04217",
@@ -4380,7 +4380,7 @@
       "line_count": 2,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「うむ。\n　許してやる」",
-      "en": ""
+      "en": "\"Indeed. I shall forgive it.\""
     },
     {
       "id": "hh0209.txt:0x0424e",
@@ -4390,7 +4390,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「……わ、わかりました。\n　契約します」",
-      "en": ""
+      "en": "\"...U-Understood. I'll make the contract.\""
     },
     {
       "id": "hh0209.txt:0x04288",
@@ -4400,7 +4400,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「良いのか？」",
-      "en": ""
+      "en": "\"You sure about this?\""
     },
     {
       "id": "hh0209.txt:0x042b4",
@@ -4410,7 +4410,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「あ、ああ……構わない」",
-      "en": ""
+      "en": "\"Y-Yes... I don't mind.\""
     },
     {
       "id": "hh0209.txt:0x0432e",
@@ -4420,7 +4420,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「では、メリルはダークスの下につける」",
-      "en": ""
+      "en": "\"Then Merril is hereby placed under Darkus's command.\""
     },
     {
       "id": "hh0209.txt:0x04372",
@@ -4430,7 +4430,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「承知しました」",
-      "en": ""
+      "en": "\"Yes, Lady Demon Lord.\""
     },
     {
       "id": "hh0209.txt:0x04393",
@@ -4440,7 +4440,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「わかった」",
-      "en": ""
+      "en": "\"Got it.\""
     },
     {
       "id": "hh0209.txt:0x043c5",
@@ -4450,7 +4450,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「言っておくが……」",
-      "en": ""
+      "en": "\"One condition, however...\""
     },
     {
       "id": "hh0209.txt:0x043ea",
@@ -4460,7 +4460,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ん？」",
-      "en": ""
+      "en": "\"Hm?\""
     },
     {
       "id": "hh0209.txt:0x04418",
@@ -4470,7 +4470,7 @@
       "line_count": 2,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「メリルをお主の戦闘に参加させるのは、しばらく\n　は無しだ」",
-      "en": ""
+      "en": "\"You may not bring Merril into combat for the time being.\""
     },
     {
       "id": "hh0209.txt:0x04466",
@@ -4480,7 +4480,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「どうしてだ？」",
-      "en": ""
+      "en": "\"Why not?\""
     },
     {
       "id": "hh0209.txt:0x0447a",
@@ -4490,7 +4490,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　戦力になると思ったのに。",
-      "en": ""
+      "en": "And here I thought I'd scored a powerhouse."
     },
     {
       "id": "hh0209.txt:0x044ba",
@@ -4500,7 +4500,7 @@
       "line_count": 2,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「お主よりも強い者を使役して戦ったとしてもお主\n　の功績にはならん」",
-      "en": ""
+      "en": "\"Ordering someone stronger than yourself to fight for you will not count toward your Merit.\""
     },
     {
       "id": "hh0209.txt:0x04525",
@@ -4510,7 +4510,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「契約も、我が強要したものであるしな」",
-      "en": ""
+      "en": "\"Besides, I was the one who forced the contract.\""
     },
     {
       "id": "hh0209.txt:0x0455c",
@@ -4520,7 +4520,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……なるほど」",
-      "en": ""
+      "en": "\"...Fair enough.\""
     },
     {
       "id": "hh0209.txt:0x04592",
@@ -4530,7 +4530,7 @@
       "line_count": 2,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「戦闘以外で手伝わせるのは構わん。\n　存分に使え」",
-      "en": ""
+      "en": "\"Putting her to work outside combat is fine. Use her however you wish.\""
     },
     {
       "id": "hh0209.txt:0x045c9",
@@ -4540,7 +4540,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　戦闘以外と言ってもな……",
-      "en": ""
+      "en": "Outside combat, huh..."
     },
     {
       "id": "hh0209.txt:0x04609",
@@ -4550,7 +4550,7 @@
       "line_count": 2,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「手が空いているなら、我の仕事を手伝いに来させ\n　ろ」",
-      "en": ""
+      "en": "\"If she has spare time, send her to assist with my duties.\""
     },
     {
       "id": "hh0209.txt:0x0469a",
@@ -4560,7 +4560,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「魔王様……」",
-      "en": ""
+      "en": "\"Lady Demon Lord...\""
     },
     {
       "id": "hh0209.txt:0x046b9",
@@ -4570,7 +4570,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「残念だが。\n　手が空いていたら、俺のモノを喜ばせる」",
-      "en": ""
+      "en": "\"Sorry, no dice. Any spare time she's got goes straight to pleasing my cock.\""
     },
     {
       "id": "hh0209.txt:0x0470e",
@@ -4580,7 +4580,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「……」",
-      "en": ""
+      "en": "\"...\""
     },
     {
       "id": "hh0209.txt:0x04778",
@@ -4590,7 +4590,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "「ははははは……それもよかろう」",
-      "en": ""
+      "en": "\"Ha ha ha ha... Very well, then.\""
     },
     {
       "id": "hh0209.txt:0x047ab",
@@ -4600,7 +4600,7 @@
       "line_count": 1,
       "speaker_jp": "フォーゼロッテ",
       "jp": "　こうして、メリルは俺の部下になった。",
-      "en": ""
+      "en": "And just like that, Merril became my subordinate."
     },
     {
       "id": "hh0209.txt:0x04879",
@@ -4610,7 +4610,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「……ダークス」",
-      "en": ""
+      "en": "\"...Darkus.\""
     },
     {
       "id": "hh0209.txt:0x0489a",
@@ -4620,7 +4620,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ん？」",
-      "en": ""
+      "en": "\"Hm?\""
     },
     {
       "id": "hh0209.txt:0x048c0",
@@ -4630,7 +4630,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「あ、ありがとう。\n　助かった」",
-      "en": ""
+      "en": "\"Th-Thank you. You saved me.\""
     },
     {
       "id": "hh0209.txt:0x048f4",
@@ -4640,7 +4640,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルがテレながら頭を下げた。",
-      "en": ""
+      "en": "Looking bashful, Merril bowed her head."
     },
     {
       "id": "hh0209.txt:0x04925",
@@ -4650,7 +4650,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「気にするな。\n　楽しませて貰ったしな」",
-      "en": ""
+      "en": "\"Don't mention it. I got a good time out of it.\""
     },
     {
       "id": "hh0209.txt:0x0499a",
@@ -4660,7 +4660,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「あれは……痛かった」",
-      "en": ""
+      "en": "\"That... really hurt.\""
     },
     {
       "id": "hh0209.txt:0x049c1",
@@ -4670,7 +4670,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「ははは。\n　安心しろ。\n　すぐに慣れる」",
-      "en": ""
+      "en": "\"Hahaha. Don't worry, you'll get used to it fast.\""
     },
     {
       "id": "hh0209.txt:0x04a0b",
@@ -4680,7 +4680,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "hh0209.txt:0x04a24",
@@ -4690,7 +4690,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……悪魔契約で、お前は俺の物になるんだろ」",
-      "en": ""
+      "en": "\"...Once you make that Demon Contract, you're all mine, right?\""
     },
     {
       "id": "hh0209.txt:0x04a6e",
@@ -4700,7 +4700,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「そ、そうだけど……」",
-      "en": ""
+      "en": "\"W-Well, yes, but...\""
     },
     {
       "id": "hh0209.txt:0x04a95",
@@ -4710,7 +4710,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「つまり、俺がここでお前に全裸になれと言われれ\n　ば、なるわけだ」",
-      "en": ""
+      "en": "\"Meaning if I tell you to strip naked right here and now, you've gotta do it.\""
     },
     {
       "id": "hh0209.txt:0x04af6",
@@ -4720,7 +4720,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「あ、貴方ね……」",
-      "en": ""
+      "en": "\"Y-You really are...\""
     },
     {
       "id": "hh0209.txt:0x04b19",
@@ -4730,7 +4730,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「契約対象である俺に攻撃できるのかなぁ？」",
-      "en": ""
+      "en": "\"Wait--could you even attack me if I'm the target of your contract?\""
     },
     {
       "id": "hh0209.txt:0x04b56",
@@ -4740,7 +4740,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "　悪魔契約の契約内容は、できる限り実行しなけれ\n　ばいけないし、故意にそれを反故にする事は出来\n　ない。",
-      "en": ""
+      "en": "You have to uphold a Demon Contract as best you can, and you can't intentionally void it."
     },
     {
       "id": "hh0209.txt:0x04bc4",
@@ -4750,7 +4750,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "　だから、俺が死ねば“ダークスに従え”と言う契\n　約が消える事になる為、メリルは俺を殺そうとす\n　る事は出来ない。",
-      "en": ""
+      "en": "So if I died, her contract to 'obey Darkus' would vanish--meaning Merril wouldn't even be allowed to kill me."
     },
     {
       "id": "hh0209.txt:0x04c84",
@@ -4760,7 +4760,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「……みょ、妙に詳しいわね」",
-      "en": ""
+      "en": "\"...Y-You know a weird amount about this.\""
     },
     {
       "id": "hh0209.txt:0x04cb1",
@@ -4770,7 +4770,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「勉強したからな。\n　と言うワケで、ちょっと尻でも撫でさせて貰おう\n　か」",
-      "en": ""
+      "en": "\"Did my homework. So with that in mind, how about letting me feel up your ass?\""
     },
     {
       "id": "hh0209.txt:0x04d1b",
@@ -4780,7 +4780,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ま、まだ契約してないから嫌よ」",
-      "en": ""
+      "en": "\"I-I haven't sworn the contract yet, so no!\""
     },
     {
       "id": "hh0209.txt:0x04d4c",
@@ -4790,7 +4790,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「はははっ。\n　だよな」",
-      "en": ""
+      "en": "\"Hahaha! Thought so.\""
     },
     {
       "id": "hh0209.txt:0x04d83",
@@ -4800,7 +4800,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「な、なによ？」",
-      "en": ""
+      "en": "\"Wh-What's so funny?\""
     },
     {
       "id": "hh0209.txt:0x04da4",
@@ -4810,7 +4810,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「悪魔契約は無しだ」",
-      "en": ""
+      "en": "\"Forget the Demon Contract.\""
     },
     {
       "id": "hh0209.txt:0x04dd6",
@@ -4820,7 +4820,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「はっ？」",
-      "en": ""
+      "en": "\"Huh?!\""
     },
     {
       "id": "hh0209.txt:0x04df1",
@@ -4830,7 +4830,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「言う事を断らない女は、面白くもない」",
-      "en": ""
+      "en": "\"A woman who can never tell me no is boring as hell.\""
     },
     {
       "id": "hh0209.txt:0x04e35",
@@ -4840,7 +4840,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「し、しかし、それでは魔王様に対し……」",
-      "en": ""
+      "en": "\"B-But what about Lady Demon Lord--\""
     },
     {
       "id": "hh0209.txt:0x04e6e",
@@ -4850,7 +4850,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「悪魔契約をしたとか、していないとかって、他の\n　者にわかるのか？」",
-      "en": ""
+      "en": "\"Can anyone else actually tell whether you've sworn a Demon Contract or not?\""
     },
     {
       "id": "hh0209.txt:0x04ed1",
@@ -4860,7 +4860,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「え、あ……」",
-      "en": ""
+      "en": "\"Uh, well...\""
     },
     {
       "id": "hh0209.txt:0x04ef0",
@@ -4870,7 +4870,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「魔王様だってわからないだろ」",
-      "en": ""
+      "en": "\"Not even Lady Demon Lord can tell, right?\""
     },
     {
       "id": "hh0209.txt:0x04f2c",
@@ -4880,7 +4880,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「だけど……」",
-      "en": ""
+      "en": "\"Even so...\""
     },
     {
       "id": "hh0209.txt:0x04f4b",
@@ -4890,7 +4890,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「心の底から、俺の言いなりになりたいのか？\n　悪魔契約ってのは一生もんだろ」",
-      "en": ""
+      "en": "\"Do you actually want to be my total slave? A Demon Contract is for life, isn't it?\""
     },
     {
       "id": "hh0209.txt:0x04fb6",
@@ -4900,7 +4900,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「う……\n　そういうワケではないが……\n　重き契約故に、許されたわけだし」",
-      "en": ""
+      "en": "\"Ugh... Not exactly, but... she only spared me because it's such a heavy vow...\""
     },
     {
       "id": "hh0209.txt:0x05013",
@@ -4910,7 +4910,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「じゃあ、契約するか。\n　すごい事を命令するぞ」",
-      "en": ""
+      "en": "\"Fine, go ahead and swear it then. I'll give you some crazy orders.\""
     },
     {
       "id": "hh0209.txt:0x05062",
@@ -4920,7 +4920,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「うう……」",
-      "en": ""
+      "en": "\"Uuugh...\""
     },
     {
       "id": "hh0209.txt:0x0507f",
@@ -4930,7 +4930,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「俺が死ねと言えば、死ななきゃいけないわけだ」",
-      "en": ""
+      "en": "\"If I tell you to die, you'd have to die, right?\""
     },
     {
       "id": "hh0209.txt:0x050cb",
@@ -4940,7 +4940,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「くう……」",
-      "en": ""
+      "en": "\"Kgh...\""
     },
     {
       "id": "hh0209.txt:0x050e8",
@@ -4950,7 +4950,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「こんな俺に命を握られるって気分は、どんなんだ\n　ろうなぁ」",
-      "en": ""
+      "en": "\"Wonder how it feels handing your life over to a guy like me?\""
     },
     {
       "id": "hh0209.txt:0x05143",
@@ -4960,7 +4960,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「うううううう……」",
-      "en": ""
+      "en": "\"Uuuuuugh...\""
     },
     {
       "id": "hh0209.txt:0x05168",
@@ -4970,7 +4970,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「だろ。\n　が、契約した振りはして貰うぞ」",
-      "en": ""
+      "en": "\"See? You still gotta pretend you swore it, though.\""
     },
     {
       "id": "hh0209.txt:0x051df",
@@ -4980,7 +4980,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「わ、わかった」",
-      "en": ""
+      "en": "\"F-Fine, got it.\""
     },
     {
       "id": "hh0209.txt:0x05200",
@@ -4990,7 +4990,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「よし、尻を撫でるぞ」",
-      "en": ""
+      "en": "\"Alright, time to grab that ass.\""
     },
     {
       "id": "hh0209.txt:0x05234",
@@ -5000,7 +5000,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「うう……\n　契約してもしなくても一緒のような気が……」",
-      "en": ""
+      "en": "\"Ugh... Feels like it makes zero difference whether I swear it or not...\""
     },
     {
       "id": "hh0209.txt:0x0527e",
@@ -5010,7 +5010,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「いざとなれば、俺を殺せるぞ」",
-      "en": ""
+      "en": "\"Hey, if push comes to shove, you can still kill me.\""
     },
     {
       "id": "hh0209.txt:0x052ba",
@@ -5020,7 +5020,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「それは魅力的だけど……」",
-      "en": ""
+      "en": "\"That part is tempting, I'll admit...\""
     },
     {
       "id": "hh0209.txt:0x052e5",
@@ -5030,7 +5030,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ははは。\n　まあ、魔王様にはタイミングを見てバラす」",
-      "en": ""
+      "en": "\"Hahaha. Anyway, I'll come clean to Lady Demon Lord when the timing's right.\""
     },
     {
       "id": "hh0209.txt:0x0532d",
@@ -5040,7 +5040,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「それまで、俺に従った振りをしてろ」",
-      "en": ""
+      "en": "\"Until then, just play along like you're obeying me.\""
     },
     {
       "id": "hh0209.txt:0x0539d",
@@ -5050,7 +5050,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「……わかったわ」",
-      "en": ""
+      "en": "\"...Alright.\""
     },
     {
       "id": "hh0209.txt:0x053c0",
@@ -5060,7 +5060,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「よし、キスをしろ」",
-      "en": ""
+      "en": "\"Good. Now kiss me.\""
     },
     {
       "id": "hh0209.txt:0x053f2",
@@ -5070,7 +5070,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「断る」",
-      "en": ""
+      "en": "\"Refused.\""
     },
     {
       "id": "hh0209.txt:0x0540d",
@@ -5080,7 +5080,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルは鉄拳を俺の顔面にぶち込んだ。",
-      "en": ""
+      "en": "Merril drove an iron fist straight into my face."
     },
     {
       "id": "hh0209.txt:0x0547f",
@@ -5090,7 +5090,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「さ、最後の反抗だ」",
-      "en": ""
+      "en": "\"Th-That's my final act of defiance.\""
     },
     {
       "id": "hh0209.txt:0x054a6",
@@ -5100,7 +5100,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　そう言った後、メリルは躊躇しながら俺にキスを\n　した。",
-      "en": ""
+      "en": "With that said, Merril hesitated a moment, then kissed me."
     },
     {
       "id": "hh0210.txt:0x00027",
@@ -5110,7 +5110,7 @@
       "line_count": 1,
       "speaker_jp": "",
       "jp": "　俺はメリルと飯を食べていた。",
-      "en": ""
+      "en": "I was having a meal with Merril."
     },
     {
       "id": "hh0210.txt:0x00056",
@@ -5120,7 +5120,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そういやさ……」",
-      "en": ""
+      "en": "\"Hey, by the way...\""
     },
     {
       "id": "hh0210.txt:0x000b4",
@@ -5130,7 +5130,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「なに？」",
-      "en": ""
+      "en": "\"What?\""
     },
     {
       "id": "hh0210.txt:0x000cf",
@@ -5140,7 +5140,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「魔王様を攻撃して、逃げようとか考えなかったの\n　か？」",
-      "en": ""
+      "en": "\"Did you ever think about attacking Lady Demon Lord and making a run for it?\""
     },
     {
       "id": "hh0210.txt:0x00126",
@@ -5150,7 +5150,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぶふっ！」",
-      "en": ""
+      "en": "\"Pffft!\""
     },
     {
       "id": "hh0210.txt:0x00145",
@@ -5160,7 +5160,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺の言葉に、メリルは食べていた物を口から噴出\n　した。",
-      "en": ""
+      "en": "At my question, Merril spat her mouthful of food right across the table."
     },
     {
       "id": "hh0210.txt:0x0018f",
@@ -5170,7 +5170,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「吐くなよ。\n　汚いなぁ」",
-      "en": ""
+      "en": "\"Hey, don't spit it out! Gross!\""
     },
     {
       "id": "hh0210.txt:0x001f6",
@@ -5180,7 +5180,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「へ、変な事を言うからよ」",
-      "en": ""
+      "en": "\"W-Well, you asked something completely insane!\""
     },
     {
       "id": "hh0210.txt:0x00221",
@@ -5190,7 +5190,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「そんなに変か？\n　黙っていても死ぬだけなら、抗ってみても損は無\n　いだろう」",
-      "en": ""
+      "en": "\"Is it that weird? If sitting still means dying anyway, might as well fight back, right?\""
     },
     {
       "id": "hh0210.txt:0x0028f",
@@ -5200,7 +5200,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「うーん。\n　それは静かに死ぬのと、ボロボロにされて殺され\n　るのと、どっちが良いかしらって事？」",
-      "en": ""
+      "en": "\"Hmm. So you're asking whether I'd rather die cleanly or get torn to shreds and then killed?\""
     },
     {
       "id": "hh0210.txt:0x00304",
@@ -5210,7 +5210,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「……なるほど。\n　魔王様に逆らうってのは、ボロボロにされて殺さ\n　れるって方か」",
-      "en": ""
+      "en": "\"...Gotcha. Going against Lady Demon Lord means getting torn to shreds first.\""
     },
     {
       "id": "hh0210.txt:0x003a4",
@@ -5220,7 +5220,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「そうよ」",
-      "en": ""
+      "en": "\"Exactly.\""
     },
     {
       "id": "hh0210.txt:0x003bf",
@@ -5230,7 +5230,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「しかし、それだと魔王様は絶対だな」",
-      "en": ""
+      "en": "\"Man, that makes Lady Demon Lord's word absolute.\""
     },
     {
       "id": "hh0210.txt:0x00401",
@@ -5240,7 +5240,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「人間だって王様の言う事は絶対でしょ」",
-      "en": ""
+      "en": "\"Aren't human kings' orders absolute too?\""
     },
     {
       "id": "hh0210.txt:0x00438",
@@ -5250,7 +5250,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「……確かに。\n　でも、死ねと言われたら、逆らうかな」",
-      "en": ""
+      "en": "\"...Fair. Still, if a king told me to drop dead, I'd probably fight back.\""
     },
     {
       "id": "hh0210.txt:0x0048d",
@@ -5260,7 +5260,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「逆らったら、関係者皆殺しって言われても？」",
-      "en": ""
+      "en": "\"Even if defying them meant everyone connected to you gets slaughtered?\""
     },
     {
       "id": "hh0210.txt:0x004ca",
@@ -5270,7 +5270,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「……納得。\n　変な事を聞いて悪かった」",
-      "en": ""
+      "en": "\"...Point taken. Sorry for asking something dumb.\""
     },
     {
       "id": "hh0210.txt:0x00511",
@@ -5280,7 +5280,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「じゃあ、新しい料理を頼んでも良い？」",
-      "en": ""
+      "en": "\"Can I order a fresh plate, then?\""
     },
     {
       "id": "hh0210.txt:0x00548",
@@ -5290,7 +5290,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「どうぞ」",
-      "en": ""
+      "en": "\"Be my guest.\""
     },
     {
       "id": "hh0211.txt:0x00029",
@@ -5300,7 +5300,7 @@
       "line_count": 3,
       "speaker_jp": "",
       "jp": "　テーブルの上に仰向けで寝そべったメリルの口内\n　にモノを突き入れながら、俺はメリルの下半身を\n　弄っていた。",
-      "en": ""
+      "en": "With Merril flat on her back on the table, I thrust my cock into her mouth while fingering her lower half."
     },
     {
       "id": "hh0211.txt:0x000aa",
@@ -5310,7 +5310,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なかなか」",
-      "en": ""
+      "en": "\"Not bad at all.\""
     },
     {
       "id": "hh0211.txt:0x000ba",
@@ -5320,7 +5320,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　メリルの下着の上から、スジを探し出して指でな\n　ぞる。",
-      "en": ""
+      "en": "Tracing through Merril's panties, I found her slit and rubbed along it."
     },
     {
       "id": "hh0211.txt:0x00111",
@@ -5330,7 +5330,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぅぅっ！」",
-      "en": ""
+      "en": "\"Uuuugh!\""
     },
     {
       "id": "hh0211.txt:0x00123",
@@ -5340,7 +5340,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルは苦しそうな声を出すが気にしない。",
-      "en": ""
+      "en": "Merril let out a choked moan, though I paid it no mind."
     },
     {
       "id": "hh0211.txt:0x00151",
@@ -5350,7 +5350,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　ちゃんと喉の奥を突かないように注意はしている\n　し、苦しいのはそういうプレイだからだ。",
-      "en": ""
+      "en": "I was careful not to jam her throat, and struggling a little was half the fun."
     },
     {
       "id": "hh0211.txt:0x001ae",
@@ -5360,7 +5360,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　メリルが本気で嫌がっているなら、いくらでも俺\n　を押し退けられる。",
-      "en": ""
+      "en": "If Merril genuinely hated it, she could shove me off effortlessly."
     },
     {
       "id": "hh0211.txt:0x001f7",
@@ -5370,7 +5370,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺が命じたところで、悪魔契約は偽装だ。",
-      "en": ""
+      "en": "No matter what I ordered, our Demon Contract was a fake."
     },
     {
       "id": "hh0211.txt:0x0023d",
@@ -5380,7 +5380,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「むぅん、ん、んぁむぅ」",
-      "en": ""
+      "en": "\"Mmmgh, ngh, ngahmgh...\""
     },
     {
       "id": "hh0211.txt:0x00259",
@@ -5390,7 +5390,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルの口を塞いでいるので、会話はできない。",
-      "en": ""
+      "en": "With her mouth stuffed full, she couldn't talk."
     },
     {
       "id": "hh0211.txt:0x0028b",
@@ -5400,7 +5400,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺のモノに対するアプローチで、察する。",
-      "en": ""
+      "en": "I just read her cues from how she worked my cock."
     },
     {
       "id": "hh0211.txt:0x002c4",
@@ -5410,7 +5410,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「もっと、弄れと言う事か」",
-      "en": ""
+      "en": "\"Oh, telling me to touch you more?\""
     },
     {
       "id": "hh0211.txt:0x00304",
@@ -5420,7 +5420,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺は下着をずらした。",
-      "en": ""
+      "en": "I pulled her panties aside."
     },
     {
       "id": "hh0211.txt:0x00338",
@@ -5430,7 +5430,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぅぅっ！」",
-      "en": ""
+      "en": "\"Uuuugh!\""
     },
     {
       "id": "hh0211.txt:0x00357",
@@ -5440,7 +5440,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「広げろと」",
-      "en": ""
+      "en": "\"Spread you open, got it.\""
     },
     {
       "id": "hh0211.txt:0x00381",
@@ -5450,7 +5450,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぅっ！」",
-      "en": ""
+      "en": "\"Uuugh!\""
     },
     {
       "id": "hh0211.txt:0x003b3",
@@ -5460,7 +5460,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺はメリルの陰部を指で大きく広げていく。",
-      "en": ""
+      "en": "I pried Merril's pussy wide open with my fingers."
     },
     {
       "id": "hh0211.txt:0x003e1",
@@ -5470,7 +5470,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　幾重にも折りたたまれたヒダが広がり、奥に隠さ\n　れていた膣口が姿を見せる。",
-      "en": ""
+      "en": "Her layered folds parted, exposing the wet entrance tucked deep inside."
     },
     {
       "id": "hh0211.txt:0x0044c",
@@ -5480,7 +5480,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「むぅっ、むぁ、むぁぅっ！」",
-      "en": ""
+      "en": "\"Mgh, mwah, mwauh!\""
     },
     {
       "id": "hh0211.txt:0x0046c",
@@ -5490,7 +5490,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　興奮した俺は腰を動かし、メリルの口内でモノを\n　前後させた。",
-      "en": ""
+      "en": "Getting worked up, I pumped my hips, sliding my cock back and forth in her mouth."
     },
     {
       "id": "hh0211.txt:0x004c9",
@@ -5500,7 +5500,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「むぁ、ぁ、むぅっ、むぅぅっ！」",
-      "en": ""
+      "en": "\"Mwah, ah, mgh, mmmgh!\""
     },
     {
       "id": "hh0211.txt:0x004ed",
@@ -5510,7 +5510,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルの舌がそれを受け止める。",
-      "en": ""
+      "en": "Merril's tongue wrapped eagerly around my shaft."
     },
     {
       "id": "hh0211.txt:0x00511",
@@ -5520,7 +5520,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　心地良い。",
-      "en": ""
+      "en": "Feels awesome."
     },
     {
       "id": "hh0211.txt:0x00521",
@@ -5530,7 +5530,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺は腰を動かしながら、メリルの陰部を弄り続け\n　る。",
-      "en": ""
+      "en": "Pumping steadily into her mouth, I kept working Merril's pussy with my fingers."
     },
     {
       "id": "hh0211.txt:0x00576",
@@ -5540,7 +5540,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「むぅぅぁ、ぅぁ、むぁ、ん、んむぁ……」",
-      "en": ""
+      "en": "\"Muuah, uah, mwah, ngh, ngmwah...\""
     },
     {
       "id": "hh0211.txt:0x005a2",
@@ -5550,7 +5550,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　そして、射精。",
-      "en": ""
+      "en": "Then I hit my limit."
     },
     {
       "id": "hh0211.txt:0x005d0",
@@ -5560,7 +5560,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「むぅぅぅぅっ……」",
-      "en": ""
+      "en": "\"Mmmmmgh...\""
     },
     {
       "id": "hh0211.txt:0x005e8",
@@ -5570,7 +5570,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルの口の奥にぶつけるように射精を行う。",
-      "en": ""
+      "en": "I blasted my load straight against the back of Merril's mouth."
     },
     {
       "id": "hh0211.txt:0x00625",
@@ -5580,7 +5580,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「零すなよ」",
-      "en": ""
+      "en": "\"Don't spill a drop.\""
     },
     {
       "id": "hh0211.txt:0x0064f",
@@ -5590,7 +5590,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅ、ぅぅぅっ！」",
-      "en": ""
+      "en": "\"Ugh, uuuugh!\""
     },
     {
       "id": "hh0211.txt:0x00665",
@@ -5600,7 +5600,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　メリルは返事をする代わりに、モノを強く咥えた。",
-      "en": ""
+      "en": "Instead of answering, Merril sucked down hard around my cock."
     },
     {
       "id": "hh0211.txt:0x006a6",
@@ -5610,7 +5610,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「うおっ」",
-      "en": ""
+      "en": "\"Whoa!\""
     },
     {
       "id": "hh0211.txt:0x006b4",
@@ -5620,7 +5620,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺はメリルとイチャつき続けた。",
-      "en": ""
+      "en": "I kept fooling around with Merril."
     },
     {
       "id": "hh0211.txt:0x00752",
@@ -5630,7 +5630,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「ぅぅ……首が痛い。\n　色々と痛い」",
-      "en": ""
+      "en": "\"Ugh... My neck hurts. Everything hurts.\""
     },
     {
       "id": "hh0211.txt:0x00788",
@@ -5640,7 +5640,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「悪かった」",
-      "en": ""
+      "en": "\"My bad.\""
     },
     {
       "id": "hh0211.txt:0x007b2",
@@ -5650,7 +5650,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「それと……」",
-      "en": ""
+      "en": "\"And another thing...\""
     },
     {
       "id": "hh0211.txt:0x007d1",
@@ -5660,7 +5660,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ん？」",
-      "en": ""
+      "en": "\"Hm?\""
     },
     {
       "id": "hh0211.txt:0x007f7",
@@ -5670,7 +5670,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「く、口に出されて苦しかったんだけど」",
-      "en": ""
+      "en": "\"C-Cumming in my mouth like that made it hard to breathe.\""
     },
     {
       "id": "hh0211.txt:0x0082e",
@@ -5680,7 +5680,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「それだけどな。\n　最初にお前とやった時にも思ったんだが……」",
-      "en": ""
+      "en": "\"About that. Thought the same thing the very first time we did it, actually...\""
     },
     {
       "id": "hh0211.txt:0x0088b",
@@ -5690,7 +5690,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「なにを？」",
-      "en": ""
+      "en": "\"Thought what?\""
     },
     {
       "id": "hh0211.txt:0x008a8",
@@ -5700,7 +5700,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「お前の口は最高に良いぞ」",
-      "en": ""
+      "en": "\"Your mouth feels unbelievable.\""
     },
     {
       "id": "hh0211.txt:0x008e0",
@@ -5710,7 +5710,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "hh0211.txt:0x008f9",
@@ -5720,7 +5720,7 @@
       "line_count": 4,
       "speaker_jp": "ダークス",
       "jp": "「いや、これまで色々な女を抱いてきた俺が言うん\n　だ。\n　間違いない。\n　お前の口はかなりの名器だ」",
-      "en": ""
+      "en": "\"Hey, I've fucked plenty of women, so trust me on this. Your mouth is a genuine masterpiece.\""
     },
     {
       "id": "hh0211.txt:0x00971",
@@ -5730,7 +5730,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「誇って良いぞ」",
-      "en": ""
+      "en": "\"You should be proud.\""
     },
     {
       "id": "hh0211.txt:0x0099f",
@@ -5740,7 +5740,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「…………えっと」",
-      "en": ""
+      "en": "\".........Uh, wait.\""
     },
     {
       "id": "hh0211.txt:0x009c2",
@@ -5750,7 +5750,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「どうした？」",
-      "en": ""
+      "en": "\"What?\""
     },
     {
       "id": "hh0211.txt:0x009ee",
@@ -5760,7 +5760,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「怒るべきか呆れるべきかで、迷っちゃった」",
-      "en": ""
+      "en": "\"I can't decide whether to get mad or just be appalled.\""
     },
     {
       "id": "hh0212.txt:0x00043",
@@ -5770,7 +5770,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「あ、あの……」",
-      "en": ""
+      "en": "\"U-Um...\""
     },
     {
       "id": "hh0212.txt:0x00064",
@@ -5780,7 +5780,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なんだ？」",
-      "en": ""
+      "en": "\"Yeah?\""
     },
     {
       "id": "hh0212.txt:0x0008e",
@@ -5790,7 +5790,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「どうして、連絡するだけでこの態勢に？」",
-      "en": ""
+      "en": "\"Why do we end up in this position every time I just drop by to report in?\""
     },
     {
       "id": "hh0212.txt:0x000c7",
@@ -5800,7 +5800,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「気にするな。\n　ほら、咥えろ」",
-      "en": ""
+      "en": "\"Don't sweat the details. Come on, suck it.\""
     },
     {
       "id": "hh0212.txt:0x00106",
@@ -5810,7 +5810,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぅぅっ」",
-      "en": ""
+      "en": "\"Uuugh...\""
     },
     {
       "id": "hh0212.txt:0x00116",
@@ -5820,7 +5820,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺はメリルとイチャついた。",
-      "en": ""
+      "en": "I fooled around with Merril."
     },
     {
       "id": "hh0213.txt:0x00043",
@@ -5830,7 +5830,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぁ、ぁ、ぅぁ、ぁぁぁぁぁぁっ！」",
-      "en": ""
+      "en": "\"Ah, ah, uah, aaaaaaah!\""
     },
     {
       "id": "hh0213.txt:0x00069",
@@ -5840,7 +5840,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　メリルは達し、膣口をビクビクビクッと痙攣させ\n　た。",
-      "en": ""
+      "en": "Merril climaxed, her tight entrance twitching and spasming rapidly."
     },
     {
       "id": "hh0213.txt:0x000a4",
@@ -5850,7 +5850,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺はそれを目の前で確認する。",
-      "en": ""
+      "en": "I watched the whole show from inches away."
     },
     {
       "id": "hh0213.txt:0x000d3",
@@ -5860,7 +5860,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なかなか魅惑的だな」",
-      "en": ""
+      "en": "\"Pretty damn alluring.\""
     },
     {
       "id": "hh0213.txt:0x000ed",
@@ -5870,7 +5870,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺は指でまだ痙攣を続ける膣口を弄る。",
-      "en": ""
+      "en": "I teased her still-throbbing pussy with my fingers."
     },
     {
       "id": "hh0213.txt:0x00131",
@@ -5880,7 +5880,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ふぁ、ぁ……ぁぁ……」",
-      "en": ""
+      "en": "\"Fwah, ah... aah...\""
     },
     {
       "id": "hh0213.txt:0x0015a",
@@ -5890,7 +5890,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そろそろ、俺のも咥えろ」",
-      "en": ""
+      "en": "\"Alright, time to take me in your mouth.\""
     },
     {
       "id": "hh0213.txt:0x00192",
@@ -5900,7 +5900,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぁ、ん、うん……」",
-      "en": ""
+      "en": "\"Uah, ngh, okay...\""
     },
     {
       "id": "hh0213.txt:0x001ac",
@@ -5910,7 +5910,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺はメリルの陰部を弄りながら、三回の射精を行っ\n　た。",
-      "en": ""
+      "en": "Toying with Merril's pussy the whole time, I came in her mouth three times."
     },
     {
       "id": "hh0213.txt:0x00263",
@@ -5920,7 +5920,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ア、アゴがおかしくなる……」",
-      "en": ""
+      "en": "\"M-My jaw's gonna fall off...\""
     },
     {
       "id": "hh0214.txt:0x00043",
@@ -5930,7 +5930,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「むぁ、むぅ……むむぅっ」",
-      "en": ""
+      "en": "\"Mwah, mgh... mmmgh!\""
     },
     {
       "id": "hh0214.txt:0x00061",
@@ -5940,7 +5940,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　俺はメリルの口内にモノを突っ込みながら、メリ\n　ルの陰部を観察していた。",
-      "en": ""
+      "en": "With my cock stuffed in Merril's mouth, I studied her pussy up close."
     },
     {
       "id": "hh0214.txt:0x000b0",
@@ -5950,7 +5950,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "　指で広げると、膣口からドロリと俺の流し込んだ\n　精液が零れてきた。",
-      "en": ""
+      "en": "When I parted her lips with my fingers, thick globs of my cum oozed sluggishly out."
     },
     {
       "id": "hh0214.txt:0x000f9",
@@ -5960,7 +5960,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺はそれを指ですくい、また膣内へと押し込む。",
-      "en": ""
+      "en": "I scooped it up on my fingertip and pushed it right back inside her."
     },
     {
       "id": "hh0214.txt:0x00145",
@@ -5970,7 +5970,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「むぅぅっ」",
-      "en": ""
+      "en": "\"Mmmgh!\""
     },
     {
       "id": "hh0214.txt:0x00162",
@@ -5980,7 +5980,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「零しっぱなしでも良いが、また流し込むぞ」",
-      "en": ""
+      "en": "\"Could just let it drip, or I can pump another load in you.\""
     },
     {
       "id": "hh0214.txt:0x001aa",
@@ -5990,7 +5990,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「ぅぅ……」",
-      "en": ""
+      "en": "\"Uuugh...\""
     },
     {
       "id": "hh0214.txt:0x001ba",
@@ -6000,7 +6000,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "　俺はメリルの陰部を弄りながら、射精を行った。",
-      "en": ""
+      "en": "Toying with Merril's pussy, I unloaded once more."
     }
   ]
 }

@@ -499,6 +499,92 @@ def patch_exe_strings(
 
 
 # ---------------------------------------------------------------------------
+# 5. AGF (0x8101 RLE/LZ77 32-bit BGRA) Image Codec
+# ---------------------------------------------------------------------------
+
+def decode_agf(raw: bytes) -> tuple[bytes, int, int, bytes]:
+    """Decode SoftHouseChara AGF v1 (fmt 0x8101) into (header_bytes, width, height, bgra_bytes)."""
+    magic, ver, _fsz, hsz = struct.unpack_from("<4sIII", raw, 0)
+    if magic != b"AGF\x00" or ver != 1:
+        raise ValueError(f"Unsupported AGF header: magic={magic!r} ver={ver}")
+    w, h = struct.unpack_from("<II", raw, 28)
+    fmt = struct.unpack_from("<I", raw, 72)[0]
+    if fmt != 0x8101:
+        raise ValueError(f"Unsupported AGF format {fmt:#x}")
+    out = bytearray(w * h * 4)
+    opx = 0
+    pos = hsz
+    n = len(raw)
+    while pos < n:
+        hdr = struct.unpack_from("<I", raw, pos)[0]
+        pos += 4
+        op = hdr & 0xFF
+        v24 = hdr >> 8
+        if op == 1:
+            nb = v24 * 4
+            out[opx : opx + nb] = raw[pos : pos + nb]
+            pos += nb
+            opx += nb
+        elif op == 2:
+            px = raw[pos : pos + 4]
+            pos += 4
+            nb = v24 * 4
+            out[opx : opx + nb] = px * v24
+            opx += nb
+        elif op == 3:
+            rep = v24 & 0xFF
+            plen = v24 >> 8
+            pat = raw[pos : pos + plen * 4]
+            pos += plen * 4
+            nb = plen * rep * 4
+            out[opx : opx + nb] = pat * rep
+            opx += nb
+        elif op == 4:
+            dist = (v24 & 0xFFF) * 4
+            cnt = v24 >> 12
+            src = opx - dist
+            for _ in range(cnt):
+                out[opx : opx + 4] = out[src : src + 4]
+                opx += 4
+                src += 4
+        elif op == 0:
+            break
+        else:
+            raise ValueError(f"Unknown AGF op {op:#x} at {pos - 4:#x}")
+    if opx != w * h * 4:
+        raise ValueError(f"AGF pixel count mismatch: {opx} != {w * h * 4}")
+    return raw[:hsz], w, h, bytes(out)
+
+
+def encode_agf(orig_hdr: bytes, bgra: bytes) -> bytes:
+    """Encode 32-bit BGRA pixels into valid AGF v1 (fmt 0x8101) using RLE + RAW."""
+    hdr = bytearray(orig_hdr)
+    total_px = len(bgra) // 4
+    out = bytearray()
+    i = 0
+    while i < total_px:
+        px = bgra[i * 4 : i * 4 + 4]
+        j = i + 1
+        while j < total_px and j - i < 0xFFFFFF and bgra[j * 4 : j * 4 + 4] == px:
+            j += 1
+        if j - i >= 2:
+            out.extend(struct.pack("<I", 2 | ((j - i) << 8)))
+            out.extend(px)
+            i = j
+        else:
+            start = i
+            i += 1
+            while i < total_px and i - start < 0xFFFFFF:
+                if i + 1 < total_px and bgra[i * 4 : i * 4 + 4] == bgra[(i + 1) * 4 : (i + 1) * 4 + 4]:
+                    break
+                i += 1
+            out.extend(struct.pack("<I", 1 | ((i - start) << 8)))
+            out.extend(bgra[start * 4 : i * 4])
+    struct.pack_into("<I", hdr, 8, len(hdr) + len(out))
+    return bytes(hdr) + bytes(out)
+
+
+# ---------------------------------------------------------------------------
 # Self-Test: 100% lossless round-trip across up110.vfs, all 81 .box, all 40 .obj
 # ---------------------------------------------------------------------------
 

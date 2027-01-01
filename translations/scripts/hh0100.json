@@ -10,7 +10,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「どこだ……」",
-      "en": ""
+      "en": "\"Where is he...\""
     },
     {
       "id": "hh0101.txt:0x00110",
@@ -20,7 +20,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「どこに居る」",
-      "en": ""
+      "en": "\"Where are you hiding?\""
     },
     {
       "id": "hh0101.txt:0x0013c",
@@ -30,7 +30,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「絶対に殺してやる！」",
-      "en": ""
+      "en": "\"I'm going to kill you, I swear it!\""
     },
     {
       "id": "hh0101.txt:0x001f3",
@@ -40,7 +40,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「出て来いダークス！」",
-      "en": ""
+      "en": "\"Come out here, Darkus!\""
     },
     {
       "id": "hh0101.txt:0x00227",
@@ -50,7 +50,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「お前を殺す者がここに居るぞ！」",
-      "en": ""
+      "en": "\"The one who's going to end you is right here!\""
     },
     {
       "id": "hh0101.txt:0x002e8",
@@ -60,7 +60,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「見つけたらこう斬ってやる」",
-      "en": ""
+      "en": "\"When I find you, I'll slice you like this!\""
     },
     {
       "id": "hh0101.txt:0x00322",
@@ -70,7 +70,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「いや、こうか……」",
-      "en": ""
+      "en": "\"No, maybe like this...\""
     },
     {
       "id": "hh0101.txt:0x00354",
@@ -80,7 +80,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ふふ……一番苦しむ方法で殺してやる」",
-      "en": ""
+      "en": "\"Heh heh... I'll kill you in the most agonizing way possible.\""
     },
     {
       "id": "hh0102.txt:0x0007f",
@@ -90,7 +90,7 @@
       "line_count": 2,
       "speaker_jp": "ヒィア",
       "jp": "「キャス隊長。\n　今日はこの辺りですか？」",
-      "en": ""
+      "en": "\"Captain Cass, are we searching around here today?\""
     },
     {
       "id": "hh0102.txt:0x000f6",
@@ -100,7 +100,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「そうね。\n　今日はこの辺りで探しましょう」",
-      "en": ""
+      "en": "\"Yes. Let's sweep this area today.\""
     },
     {
       "id": "hh0102.txt:0x00141",
@@ -110,7 +110,7 @@
       "line_count": 1,
       "speaker_jp": "ヒィア",
       "jp": "「了解」",
-      "en": ""
+      "en": "\"Understood.\""
     },
     {
       "id": "hh0102.txt:0x00167",
@@ -120,7 +120,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「……ふふふ。\n　絶対に殺してやる」",
-      "en": ""
+      "en": "\"...Heh heh heh. I'm going to kill him for sure.\""
     },
     {
       "id": "hh0102.txt:0x001bb",
@@ -130,7 +130,7 @@
       "line_count": 2,
       "speaker_jp": "ルーシー",
       "jp": "「……キャス隊長。\n　あれさえなければ優秀な人なんだけどね」",
-      "en": ""
+      "en": "\"...Captain Cass really would be a top-notch leader if not for that one obsession.\""
     },
     {
       "id": "hh0102.txt:0x00216",
@@ -140,7 +140,7 @@
       "line_count": 1,
       "speaker_jp": "ヒィア",
       "jp": "「まあ、過去に色々とあったみたいだから」",
-      "en": ""
+      "en": "\"Well, sounds like she has quite a history with him.\""
     },
     {
       "id": "hh0102.txt:0x0025a",
@@ -150,7 +150,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "「色々と……」",
-      "en": ""
+      "en": "\"A history...\""
     },
     {
       "id": "hh0102.txt:0x00288",
@@ -160,7 +160,7 @@
       "line_count": 2,
       "speaker_jp": "ルーシー",
       "jp": "「相手はあの有名な女の敵だから……\n　想像はできちゃうわね」",
-      "en": ""
+      "en": "\"We're talking about that infamous public enemy of women... Pretty easy to imagine what happened.\""
     },
     {
       "id": "hh0102.txt:0x002e3",
@@ -170,7 +170,7 @@
       "line_count": 1,
       "speaker_jp": "ヒィア",
       "jp": "「まあ、同じ女としては……」",
-      "en": ""
+      "en": "\"Yeah, as fellow women...\""
     },
     {
       "id": "hh0102.txt:0x0031b",
@@ -180,7 +180,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "「殺す事に異論は無い」",
-      "en": ""
+      "en": "\"No objections to killing him.\""
     },
     {
       "id": "hh0102.txt:0x00351",
@@ -190,7 +190,7 @@
       "line_count": 1,
       "speaker_jp": "ルーシー",
       "jp": "「わよね」",
-      "en": ""
+      "en": "\"Right?\""
     },
     {
       "id": "hh0102.txt:0x00379",
@@ -200,7 +200,7 @@
       "line_count": 1,
       "speaker_jp": "ヒィア",
       "jp": "「頑張ってキャス隊長をサポートしましょう」",
-      "en": ""
+      "en": "\"Let's do our best to back up Captain Cass.\""
     },
     {
       "id": "hh0102.txt:0x003bf",
@@ -210,7 +210,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "「ええ」",
-      "en": ""
+      "en": "\"Yeah.\""
     },
     {
       "id": "hh0103.txt:0x0006e",
@@ -220,7 +220,7 @@
       "line_count": 2,
       "speaker_jp": "メリル",
       "jp": "「貴方の名を呼びながら徘徊する侵入者が居るそう\n　だけど……」",
-      "en": ""
+      "en": "\"Apparently there's an intruder wandering around calling your name...\""
     },
     {
       "id": "hh0103.txt:0x000cb",
@@ -230,7 +230,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「知り合い？」",
-      "en": ""
+      "en": "\"Someone you know?\""
     },
     {
       "id": "hh0103.txt:0x000ea",
@@ -240,7 +240,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「それだけで俺の知り合いにされても……\n　他に特徴はないのか？」",
-      "en": ""
+      "en": "\"Don't pin them on me just from that... Any other details?\""
     },
     {
       "id": "hh0103.txt:0x00149",
@@ -250,7 +250,7 @@
       "line_count": 3,
       "speaker_jp": "メリル",
       "jp": "「さあ？\n　私はそんな侵入者が居るって噂を聞いただけだか\n　ら」",
-      "en": ""
+      "en": "\"Who knows? I just heard a rumor about an intruder like that.\""
     },
     {
       "id": "hh0103.txt:0x0019c",
@@ -260,7 +260,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「うーん……もうちょっと情報が無いと知り合いか\n　どうかわからないな」",
-      "en": ""
+      "en": "\"Hmm... I'll need a bit more to go on before I know if I recognize them.\""
     },
     {
       "id": "hh0103.txt:0x00269",
@@ -270,7 +270,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「その侵入者達は、ダークス殺す、ダークス殺す、\n　ダークス完璧に殺す、と呪詛のように繰り返して\n　いるそうですよ」",
-      "en": ""
+      "en": "\"Word is the intruders keep chanting 'Kill Darkus, kill Darkus, utterly kill Darkus' like a curse.\""
     },
     {
       "id": "hh0103.txt:0x002fb",
@@ -280,7 +280,7 @@
       "line_count": 1,
       "speaker_jp": "メリル",
       "jp": "「……私と気が合いそうね」",
-      "en": ""
+      "en": "\"...Sounds like we'd get along.\""
     },
     {
       "id": "hh0103.txt:0x00333",
@@ -290,7 +290,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「心当たり、ありますか？」",
-      "en": ""
+      "en": "\"Ring any bells?\""
     },
     {
       "id": "hh0103.txt:0x0036d",
@@ -300,7 +300,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「頭に浮かんだヤツは居る」",
-      "en": ""
+      "en": "\"One person comes to mind.\""
     },
     {
       "id": "hh0103.txt:0x003d3",
@@ -310,7 +310,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「では、その方関連の仕事です」",
-      "en": ""
+      "en": "\"Then I have a job for you regarding her.\""
     },
     {
       "id": "hh0103.txt:0x00402",
@@ -320,7 +320,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "hh0103.txt:0x00428",
@@ -330,7 +330,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「その侵入者、かなり激しく暴れているそうなので、\n　退治して欲しいそうです」",
-      "en": ""
+      "en": "\"She's been causing quite a rampage, so we'd like you to deal with her.\""
     },
     {
       "id": "hh0103.txt:0x00493",
@@ -340,7 +340,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「別にダークス様でなくても構わないのですが、せっ\n　かくの指名ですから」",
-      "en": ""
+      "en": "\"Strictly speaking anyone could handle it, but since she asked for you by name...\""
     },
     {
       "id": "hh0103.txt:0x004ed",
@@ -350,7 +350,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ははは……」",
-      "en": ""
+      "en": "\"Hahaha...\""
     },
     {
       "id": "hh0104.txt:0x0005b",
@@ -360,7 +360,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ダークス！」",
-      "en": ""
+      "en": "\"Darkus!\""
     },
     {
       "id": "hh0104.txt:0x0007a",
@@ -370,7 +370,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「やっぱりお前か」",
-      "en": ""
+      "en": "\"Knew it was you.\""
     },
     {
       "id": "hh0104.txt:0x000aa",
@@ -380,7 +380,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「殺すっ！」",
-      "en": ""
+      "en": "\"I'll kill you!\""
     },
     {
       "id": "hh0104.txt:0x000c7",
@@ -390,7 +390,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「おいおい、会話も無しか？」",
-      "en": ""
+      "en": "\"Whoa, whoa, not even a hello first?\""
     },
     {
       "id": "hh0104.txt:0x00101",
@@ -400,7 +400,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「問答無用！\n　死ねっ！」",
-      "en": ""
+      "en": "\"Shut up and die!\""
     },
     {
       "id": "hh0105.txt:0x0006f",
@@ -410,7 +410,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「あうう……」",
-      "en": ""
+      "en": "\"Augh...\""
     },
     {
       "id": "hh0105.txt:0x0008e",
@@ -420,7 +420,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「はっはっはっ。\n　残念だったな」",
-      "en": ""
+      "en": "\"Ha ha ha! Too bad.\""
     },
     {
       "id": "hh0105.txt:0x000cf",
@@ -430,7 +430,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「うう……」",
-      "en": ""
+      "en": "\"Ngh...\""
     },
     {
       "id": "hh0105.txt:0x000ec",
@@ -440,7 +440,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「前よりは強くなっているが……全然駄目だな。\n　まっすぐ過ぎる」",
-      "en": ""
+      "en": "\"You've gotten stronger than before, I'll give you that... Still not good enough, though. Too straightforward.\""
     },
     {
       "id": "hh0105.txt:0x0014b",
@@ -450,7 +450,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「く、くそ……」",
-      "en": ""
+      "en": "\"D-Damn it...\""
     },
     {
       "id": "hh0105.txt:0x0016c",
@@ -460,7 +460,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「まあ、反省会は後でじっくりとやってやる」",
-      "en": ""
+      "en": "\"Well, we'll hold your post-match review nice and thoroughly later.\""
     },
     {
       "id": "hh0105.txt:0x001b4",
@@ -470,7 +470,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「あ」",
-      "en": ""
+      "en": "\"Ah--\""
     },
     {
       "id": "hh0105.txt:0x001cd",
@@ -480,7 +480,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　俺はラキアさんから貰った護符で連絡し、キャス\n　とその仲間を捕らえた。",
-      "en": ""
+      "en": "I called for backup with the talisman Rakia gave me and captured Cass along with her squad."
     },
     {
       "id": "hh0106.txt:0x00081",
@@ -490,7 +490,7 @@
       "line_count": 1,
       "speaker_jp": "ヒィア",
       "jp": "「うう……よ、よくも……」",
-      "en": ""
+      "en": "\"Ugh... H-How dare you...\""
     },
     {
       "id": "hh0106.txt:0x000bb",
@@ -500,7 +500,7 @@
       "line_count": 1,
       "speaker_jp": "ルーシー",
       "jp": "「うぁ、あ、や、やめ、うぁ……」",
-      "en": ""
+      "en": "\"Uah, ah, st-stop, uah...\""
     },
     {
       "id": "hh0106.txt:0x000f7",
@@ -510,7 +510,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "「さ、触らないで、うぁ、ひ、ひぁ、ひぁ……」",
-      "en": ""
+      "en": "\"D-Don't touch me! Uah, hi, hiah, hiah...\""
     },
     {
       "id": "hh0106.txt:0x00127",
@@ -520,7 +520,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "　俺はまず、キャスの仲間達を相手にしていた。",
-      "en": ""
+      "en": "First, I took care of Cass's companions."
     },
     {
       "id": "hh0106.txt:0x00157",
@@ -530,7 +530,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "　全員、男を知らなかったが、俺は遠慮などしない。",
-      "en": ""
+      "en": "None of them had ever known a man, not that I held back."
     },
     {
       "id": "hh0106.txt:0x0018b",
@@ -540,7 +540,7 @@
       "line_count": 2,
       "speaker_jp": "エマ",
       "jp": "　初めてを個々に奪っていった後、並べて相手して\n　いる。",
-      "en": ""
+      "en": "After taking each of their virginities one by one, I lined them up and worked through them."
     },
     {
       "id": "hh0106.txt:0x001ea",
@@ -550,7 +550,7 @@
       "line_count": 2,
       "speaker_jp": "エマ",
       "jp": "　少し離れた所で繋がれているキャスは俺に向かっ\n　て怒鳴っているが、無視する。",
-      "en": ""
+      "en": "Chained up a short ways off, Cass kept screaming at me, so I ignored her."
     },
     {
       "id": "hh0106.txt:0x0023d",
@@ -560,7 +560,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "　まずは、俺の命を狙ったキャスの仲間からだ。",
-      "en": ""
+      "en": "Cass's squad tried to take my life--they go first."
     },
     {
       "id": "hh0106.txt:0x002a9",
@@ -570,7 +570,7 @@
       "line_count": 1,
       "speaker_jp": "ヒィア",
       "jp": "「ひ、ひぁ、ひぁ、うぁ、うぁぁぁっ！」",
-      "en": ""
+      "en": "\"Hi, hiah, hiah, uah, uaaah!\""
     },
     {
       "id": "hh0106.txt:0x002ef",
@@ -580,7 +580,7 @@
       "line_count": 1,
       "speaker_jp": "ルーシー",
       "jp": "「ぁぁぁぁ……」",
-      "en": ""
+      "en": "\"Aaaah...\""
     },
     {
       "id": "hh0106.txt:0x0031b",
@@ -590,7 +590,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "「やめ、うぁ、ぁ、ぁぁぁ、ひぅぁぁ……」",
-      "en": ""
+      "en": "\"Stop, uah, ah, aaah, hiuah...\""
     },
     {
       "id": "hh0106.txt:0x00347",
@@ -600,7 +600,7 @@
       "line_count": 2,
       "speaker_jp": "エマ",
       "jp": "　強気に出ようが、泣こうが俺は手放したりはしな\n　い。",
-      "en": ""
+      "en": "Whether they talked tough or cried, I didn't let a single one go."
     },
     {
       "id": "hh0106.txt:0x00382",
@@ -610,7 +610,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "　そして、俺の体力も尽きない。",
-      "en": ""
+      "en": "And my stamina didn't run dry either."
     },
     {
       "id": "hh0106.txt:0x003a4",
@@ -620,7 +620,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "　魔王様の魔力が効いているのだろう。",
-      "en": ""
+      "en": "Lady Demon Lord's mana must be doing its work."
     },
     {
       "id": "hh0106.txt:0x003cc",
@@ -630,7 +630,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "　俺のモノはキャスの仲間達を延々と蹂躙し続けた。",
-      "en": ""
+      "en": "My cock ravaged Cass's companions endlessly."
     },
     {
       "id": "hh0106.txt:0x0043c",
@@ -640,7 +640,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「うう……」",
-      "en": ""
+      "en": "\"Ugh...\""
     },
     {
       "id": "hh0106.txt:0x0044c",
@@ -650,7 +650,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　鎖で両手を縛られたキャスの前で、俺は不敵に笑\n　う。",
-      "en": ""
+      "en": "Standing before Cass, both her wrists bound in chains, I flashed a cocky grin."
     },
     {
       "id": "hh0106.txt:0x004c3",
@@ -660,7 +660,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「殺す」",
-      "en": ""
+      "en": "\"I'll kill you.\""
     },
     {
       "id": "hh0106.txt:0x004dc",
@@ -670,7 +670,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「強気だな」",
-      "en": ""
+      "en": "\"Still talking tough, huh?\""
     },
     {
       "id": "hh0106.txt:0x00506",
@@ -680,7 +680,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「貴様は私が絶対に殺す！」",
-      "en": ""
+      "en": "\"I swear I will kill you!\""
     },
     {
       "id": "hh0106.txt:0x00531",
@@ -690,7 +690,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「そう意気込むのは良いが……今は俺を楽しませて\n　貰おうか」",
-      "en": ""
+      "en": "\"Love the spirit, really... but right now, how about you entertain me?\""
     },
     {
       "id": "hh0106.txt:0x0058c",
@@ -700,7 +700,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「う……」",
-      "en": ""
+      "en": "\"Ngh...\""
     },
     {
       "id": "hh0106.txt:0x005a7",
@@ -710,7 +710,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「これからなにをされるか、理解しているよな」",
-      "en": ""
+      "en": "\"You know what's coming next, don't you?\""
     },
     {
       "id": "hh0106.txt:0x005d7",
@@ -720,7 +720,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　キャスの前では、キャスの仲間の愛液で汚れたモ\n　ノが見せ付けるように膨張している。",
-      "en": ""
+      "en": "Right in front of Cass, my cock stood rock-hard and glistening with her friends' juices, practically showing off."
     },
     {
       "id": "hh0106.txt:0x0064a",
@@ -730,7 +730,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ひっ、い、いや……」",
-      "en": ""
+      "en": "\"Eek! N-No...\""
     },
     {
       "id": "hh0106.txt:0x00671",
@@ -740,7 +740,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「いやじゃないだろ。\n　俺にされたくて、追いかけてきたぐらいだ」",
-      "en": ""
+      "en": "\"Oh, come on. You chased me all the way down here because you wanted me to do you, right?\""
     },
     {
       "id": "hh0106.txt:0x006d0",
@@ -750,7 +750,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「ち、違う。\n　貴様を殺す為だ」",
-      "en": ""
+      "en": "\"N-No! I came to kill you!\""
     },
     {
       "id": "hh0106.txt:0x00702",
@@ -760,7 +760,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そう言って、何度も何度も俺にやられたな」",
-      "en": ""
+      "en": "\"You always say that, and look how many times I've fucked you anyway.\""
     },
     {
       "id": "hh0106.txt:0x0074a",
@@ -770,7 +770,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「うう……」",
-      "en": ""
+      "en": "\"Ugh...\""
     },
     {
       "id": "hh0106.txt:0x00767",
@@ -780,7 +780,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「まあ、殺そうとしたんだ。\n　ちょっと乱暴に抱かれるぐらい、我慢しろ」",
-      "en": ""
+      "en": "\"Hey, you tried to kill me. Put up with a little rough fucking.\""
     },
     {
       "id": "hh0106.txt:0x007b2",
@@ -790,7 +790,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺はそう言って、キャスのスパッツをズラした。",
-      "en": ""
+      "en": "With that, I pulled Cass's spats aside."
     },
     {
       "id": "hh0106.txt:0x00820",
@@ -800,7 +800,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「あ……う、あ……」",
-      "en": ""
+      "en": "\"Ah... ugh, ah...\""
     },
     {
       "id": "hh0106.txt:0x00845",
@@ -810,7 +810,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「心配するな。\n　今回も徹底的にやってやる」",
-      "en": ""
+      "en": "\"Don't worry. I'll be just as thorough this time.\""
     },
     {
       "id": "hh0106.txt:0x00890",
@@ -820,7 +820,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ひっ……」",
-      "en": ""
+      "en": "\"Eek...\""
     },
     {
       "id": "hh0106.txt:0x008ad",
@@ -830,7 +830,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「なんだ？\n　怯えているのか？」",
-      "en": ""
+      "en": "\"What's wrong? Scared?\""
     },
     {
       "id": "hh0106.txt:0x008ec",
@@ -840,7 +840,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「う……ぁ……だ、誰が……」",
-      "en": ""
+      "en": "\"Ugh... ah... Wh-Who's scared...\""
     },
     {
       "id": "hh0106.txt:0x00919",
@@ -850,7 +850,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「だよな」",
-      "en": ""
+      "en": "\"Thought so.\""
     },
     {
       "id": "hh0106.txt:0x00927",
@@ -860,7 +860,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺はキャスの陰部を下着ごと掴む。",
-      "en": ""
+      "en": "I grabbed Cass's pussy right over her underwear."
     },
     {
       "id": "hh0106.txt:0x00989",
@@ -870,7 +870,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ひっ！」",
-      "en": ""
+      "en": "\"Eek!\""
     },
     {
       "id": "hh0106.txt:0x009a4",
@@ -880,7 +880,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「俺以外の男に突っ込まれたりしてないだろうな」",
-      "en": ""
+      "en": "\"You haven't let any other guy stick it in you, have you?\""
     },
     {
       "id": "hh0106.txt:0x009d6",
@@ -890,7 +890,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　俺は指を動かし、キャスの陰部を下着越しに愛撫\n　する。",
-      "en": ""
+      "en": "Moving my fingers, I rubbed her slit through the fabric."
     },
     {
       "id": "hh0106.txt:0x00a2d",
@@ -900,7 +900,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「う……あ……ぁ……」",
-      "en": ""
+      "en": "\"Ugh... ah... ah...\""
     },
     {
       "id": "hh0106.txt:0x00a54",
@@ -910,7 +910,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「答えろ」",
-      "en": ""
+      "en": "\"Answer me.\""
     },
     {
       "id": "hh0106.txt:0x00a7c",
@@ -920,7 +920,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「あ、あんな事、お前以外に誰がするんだ！」",
-      "en": ""
+      "en": "\"Wh-Who besides you would ever do something like that?!\""
     },
     {
       "id": "hh0106.txt:0x00ab7",
@@ -930,7 +930,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……男なら誰だってやるし、やりたいもんだ」",
-      "en": ""
+      "en": "\"...Any guy would, or at least wants to.\""
     },
     {
       "id": "hh0106.txt:0x00ae7",
@@ -940,7 +940,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　俺の指の一本が、キャスの下着の中に潜り込み、\n　割れ目をなぞる。",
-      "en": ""
+      "en": "One of my fingers slipped beneath her panties and traced her wet slit."
     },
     {
       "id": "hh0106.txt:0x00b48",
@@ -950,7 +950,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ううっ」",
-      "en": ""
+      "en": "\"Uuugh!\""
     },
     {
       "id": "hh0106.txt:0x00b63",
@@ -960,7 +960,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「口では嫌がっていても、身体は期待しているな」",
-      "en": ""
+      "en": "\"Your mouth says no, but your body's already looking forward to it.\""
     },
     {
       "id": "hh0106.txt:0x00b95",
@@ -970,7 +970,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺の指はキャスの愛液によって濡れていた。",
-      "en": ""
+      "en": "My finger came back slick with Cass's juices."
     },
     {
       "id": "hh0106.txt:0x00bc3",
@@ -980,7 +980,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　それをキャスの眼前で見せ付けてやる。",
-      "en": ""
+      "en": "I held it right in front of her face to show her."
     },
     {
       "id": "hh0106.txt:0x00bfa",
@@ -990,7 +990,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「仲間が襲われるのを見て、興奮したか？」",
-      "en": ""
+      "en": "\"Did watching your friends get fucked turn you on?\""
     },
     {
       "id": "hh0106.txt:0x00c40",
@@ -1000,7 +1000,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「く……」",
-      "en": ""
+      "en": "\"Kuh...\""
     },
     {
       "id": "hh0106.txt:0x00c5b",
@@ -1010,7 +1010,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「まあいい。\n　俺以外に突っ込まれてないなら……\n　いつも通り、やってやる」",
-      "en": ""
+      "en": "\"Whatever. Long as no other guy's been inside you... I'll give you the usual.\""
     },
     {
       "id": "hh0106.txt:0x00cc7",
@@ -1020,7 +1020,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「絶対に……殺す」",
-      "en": ""
+      "en": "\"I swear... I'll kill you.\""
     },
     {
       "id": "hh0106.txt:0x00cea",
@@ -1030,7 +1030,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「そうだな。\n　そう言い続けてくれた方が、やりやすい。\n　頑張って俺を恨め」",
-      "en": ""
+      "en": "\"Good. Easier for me when you keep saying that. Keep hating me as hard as you can.\""
     },
     {
       "id": "hh0106.txt:0x00d3c",
@@ -1040,7 +1040,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺はキャスの服を脱がしに掛った。",
-      "en": ""
+      "en": "I started stripping Cass out of her clothes."
     },
     {
       "id": "hh0106.txt:0x00da5",
@@ -1050,7 +1050,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「うっ……くっ……ふぁっ……」",
-      "en": ""
+      "en": "\"Ugh... kuh... fwah...\""
     },
     {
       "id": "hh0106.txt:0x00dc7",
@@ -1060,7 +1060,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　ほぼ全裸に剥かれたキャスの背後から、俺はモノ\n　を突き入れた。",
-      "en": ""
+      "en": "With Cass stripped nearly naked, I lined up behind her and thrust my cock in."
     },
     {
       "id": "hh0106.txt:0x00e0c",
@@ -1070,7 +1070,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　俺のモノがキャスの膣内に潜り込んでいく。",
-      "en": ""
+      "en": "My shaft sank deep into Cass's pussy."
     },
     {
       "id": "hh0106.txt:0x00e54",
@@ -1080,7 +1080,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「うぁ、ぁ、ぁぁ……」",
-      "en": ""
+      "en": "\"Uah, ah, aah...\""
     },
     {
       "id": "hh0106.txt:0x00e6e",
@@ -1090,7 +1090,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　狭くてキツい。",
-      "en": ""
+      "en": "So narrow and tight."
     },
     {
       "id": "hh0106.txt:0x00e82",
@@ -1100,7 +1100,7 @@
       "line_count": 3,
       "speaker_jp": "キャス",
       "jp": "　しかし、ロクに愛撫もしていないのにしっとりと\n　濡れているキャスの膣内は、俺のモノをなんとか\n　迎え入れる。",
-      "en": ""
+      "en": "Even with barely any foreplay, her pussy was already damp enough to take me in."
     },
     {
       "id": "hh0106.txt:0x00f03",
@@ -1110,7 +1110,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「根元まで咥え込んだな」",
-      "en": ""
+      "en": "\"Swallowed me right down to the base.\""
     },
     {
       "id": "hh0106.txt:0x00f39",
@@ -1120,7 +1120,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「うううっ……」",
-      "en": ""
+      "en": "\"Uuuugh...\""
     },
     {
       "id": "hh0106.txt:0x00f5a",
@@ -1130,7 +1130,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「嬉しいなら嬉しいと言え」",
-      "en": ""
+      "en": "\"If you're happy, just say so.\""
     },
     {
       "id": "hh0106.txt:0x00f92",
@@ -1140,7 +1140,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「だ、誰が……くぅぁ……」",
-      "en": ""
+      "en": "\"Wh-Who'd be... kuah...\""
     },
     {
       "id": "hh0106.txt:0x00fbd",
@@ -1150,7 +1150,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「そうか」",
-      "en": ""
+      "en": "\"Suit yourself.\""
     },
     {
       "id": "hh0106.txt:0x00fcb",
@@ -1160,7 +1160,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　俺はキャスの褐色の尻を掴みながら、腰を動かし\n　た。",
-      "en": ""
+      "en": "Gripping Cass's tanned ass, I started pumping my hips."
     },
     {
       "id": "hh0106.txt:0x01042",
@@ -1170,7 +1170,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ふぁ、ぁっ、ぁぁっ！」",
-      "en": ""
+      "en": "\"Fwah, ah, aaah!\""
     },
     {
       "id": "hh0106.txt:0x0105e",
@@ -1180,7 +1180,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　パンパンと肉と肉がぶつかる音を響かせながら、\n　俺のモノが乱暴にキャスの膣内を前後した。",
-      "en": ""
+      "en": "Loud slaps of flesh against flesh echoed as I rammed my cock roughly in and out of her."
     },
     {
       "id": "hh0106.txt:0x010d7",
@@ -1190,7 +1190,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「うぁ、ぁ、ぁっ、ぐぁ……」",
-      "en": ""
+      "en": "\"Uah, ah, ah, gwah...\""
     },
     {
       "id": "hh0106.txt:0x01104",
@@ -1200,7 +1200,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「苦しいか？」",
-      "en": ""
+      "en": "\"Hurts, doesn't it?\""
     },
     {
       "id": "hh0106.txt:0x01130",
@@ -1210,7 +1210,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「あ、うぁ、ぁ、く、ぁ……\n　ひっ、やめ、うぁ、ぁぁぁ……」",
-      "en": ""
+      "en": "\"Ah, uah, ah, ku, ah... Eek, stop, uah, aaah...\""
     },
     {
       "id": "hh0106.txt:0x0117e",
@@ -1220,7 +1220,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「苦しいかと聞いているんだがな」",
-      "en": ""
+      "en": "\"I asked if it hurts.\""
     },
     {
       "id": "hh0106.txt:0x011bc",
@@ -1230,7 +1230,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「うううっ！\n　く、苦しいに決まっている！」",
-      "en": ""
+      "en": "\"Uuuugh! Of c-course it hurts!\""
     },
     {
       "id": "hh0106.txt:0x01207",
@@ -1240,7 +1240,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「ひぁ、や、止めろ……うぁっ。\n　ば、馬鹿、絶対に許さないからな！」",
-      "en": ""
+      "en": "\"Hiah, st-stop... uah! You bastard, I'll never forgive you!\""
     },
     {
       "id": "hh0106.txt:0x0125d",
@@ -1250,7 +1250,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「そうか苦しいか。\n　まあ、止めないがな」",
-      "en": ""
+      "en": "\"Hurts, huh? Well, I'm not stopping.\""
     },
     {
       "id": "hh0106.txt:0x0128c",
@@ -1260,7 +1260,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺は腰の動きを速めた。",
-      "en": ""
+      "en": "I picked up the pace."
     },
     {
       "id": "hh0106.txt:0x012e4",
@@ -1270,7 +1270,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「ひっ、ひぁ、ひぁっ、うぁぁぁぁっ！\n　こ、殺す、絶対に、うぁ、うぁ、殺して、ひぁっ」",
-      "en": ""
+      "en": "\"Eek, hiah, hiah, uaaaah! I-I'll kill... I swear, uah, uah, kill you, hiah!\""
     },
     {
       "id": "hh0106.txt:0x0133f",
@@ -1280,7 +1280,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　俺はキャスの尻を潰すかのように強く掴んだ。",
-      "en": ""
+      "en": "I squeezed Cass's ass hard enough to bruise."
     },
     {
       "id": "hh0106.txt:0x01389",
@@ -1290,7 +1290,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「うぁ、うぁ、ぁ……ぁぁぁっ！」",
-      "en": ""
+      "en": "\"Uah, uah, ah... aaah!\""
     },
     {
       "id": "hh0106.txt:0x013ad",
@@ -1300,7 +1300,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　キャスの目に涙が浮かぶ。",
-      "en": ""
+      "en": "Tears welled up in Cass's eyes."
     },
     {
       "id": "hh0106.txt:0x013e5",
@@ -1310,7 +1310,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「あ、うぁ、ぁ、ぁ、ぁぁぁっ」",
-      "en": ""
+      "en": "\"Ah, uah, ah, ah, aaaah!\""
     },
     {
       "id": "hh0106.txt:0x01407",
@@ -1320,7 +1320,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　俺のモノはかなりの速度でキャスの膣内を前後し\n　ている。",
-      "en": ""
+      "en": "My cock slammed in and out of her pussy at a furious pace."
     },
     {
       "id": "hh0106.txt:0x01446",
@@ -1330,7 +1330,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　なかなか気持ちが良い。",
-      "en": ""
+      "en": "Damn, this feels great."
     },
     {
       "id": "hh0106.txt:0x01462",
@@ -1340,7 +1340,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　俺を憎むヤツを一方的に犯している行為が、また\n　昂ぶらせてくれる。",
-      "en": ""
+      "en": "Having my way with someone who hates my guts only got me more worked up."
     },
     {
       "id": "hh0106.txt:0x014ab",
@@ -1350,7 +1350,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　自然、俺から笑いが零れた。",
-      "en": ""
+      "en": "A laugh slipped out of me on its own."
     },
     {
       "id": "hh0106.txt:0x014e5",
@@ -1360,7 +1360,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「うぁ、うぁ、ぁ、くっ、ぜ、絶対に……\n　あぁぁぁぁぁぁぁぁっ！」",
-      "en": ""
+      "en": "\"Uah, uah, ah, kuh, I-I swear... Aaaaaaaaah!\""
     },
     {
       "id": "hh0106.txt:0x0152c",
@@ -1370,7 +1370,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　キャスが俺に対する呪詛を吐く度に、俺の行為は\n　激しさを増す。",
-      "en": ""
+      "en": "Every time Cass spat another curse at me, I pounded her even harder."
     },
     {
       "id": "hh0106.txt:0x0158b",
@@ -1380,7 +1380,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「ひっ、ひぁ、うぁ、ぁ、ぁ、ぁ、ぁぁぁっ！\n　殺す、殺す、絶対に殺してやる！」",
-      "en": ""
+      "en": "\"Eek, hiah, uah, ah, ah, ah, aaaah! Kill you, kill you, I'll fucking kill you!\""
     },
     {
       "id": "hh0106.txt:0x015de",
@@ -1390,7 +1390,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　ワザと言っているのではないだろうか？",
-      "en": ""
+      "en": "Wait, is she doing this on purpose?"
     },
     {
       "id": "hh0106.txt:0x01608",
@@ -1400,7 +1400,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　それとも、俺が歪んでいるだけだろうか？",
-      "en": ""
+      "en": "Or am I just twisted?"
     },
     {
       "id": "hh0106.txt:0x01634",
@@ -1410,7 +1410,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　どっちでも良い。",
-      "en": ""
+      "en": "Either way works for me."
     },
     {
       "id": "hh0106.txt:0x01664",
@@ -1420,7 +1420,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「うぁっ！」",
-      "en": ""
+      "en": "\"Uah!\""
     },
     {
       "id": "hh0106.txt:0x01674",
@@ -1430,7 +1430,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　俺は膨張しまくったモノをキャスの膣奥に突き入\n　れ、キャスの身体を抱き締めた。",
-      "en": ""
+      "en": "Burying my swollen cock all the way to her depths, I wrapped my arms tight around her."
     },
     {
       "id": "hh0106.txt:0x016e3",
@@ -1440,7 +1440,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「あ、うぁ、あ……や、やめ」",
-      "en": ""
+      "en": "\"Ah, uah, ah... n-no, stop--\""
     },
     {
       "id": "hh0106.txt:0x01703",
@@ -1450,7 +1450,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　キャスは何をされるか理解した。",
-      "en": ""
+      "en": "Cass realized what was about to happen."
     },
     {
       "id": "hh0106.txt:0x01727",
@@ -1460,7 +1460,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　それと同時に、俺のモノ先から大量の精液が飛び\n　出した。",
-      "en": ""
+      "en": "At that exact instant, a massive load erupted from the tip of my cock."
     },
     {
       "id": "hh0106.txt:0x017c1",
@@ -1470,7 +1470,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁ……ぁ……ぁぁぁぁぁっ！」",
-      "en": ""
+      "en": "\"Ah... ah... aaaaah!\""
     },
     {
       "id": "hh0106.txt:0x017e3",
@@ -1480,7 +1480,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　ドクドクドクドクと流れ出すように大量の精液が\n　キャスの膣奥を満たしていく。",
-      "en": ""
+      "en": "Spurt after heavy spurt of cum flooded the deepest part of Cass's pussy."
     },
     {
       "id": "hh0106.txt:0x01850",
@@ -1490,7 +1490,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぅ……ううう……うぁぁぁぁ……」",
-      "en": ""
+      "en": "\"Ugh... uuu... uaaaah...\""
     },
     {
       "id": "hh0106.txt:0x01876",
@@ -1500,7 +1500,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　射精によって気持ち良くなった俺とは対照的に、\n　キャスは一気に沈んだ。",
-      "en": ""
+      "en": "While I basked in the release, Cass went completely limp."
     },
     {
       "id": "hh0106.txt:0x018dd",
@@ -1510,7 +1510,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「ぁ……うぁ……ぁ……ぁぁ……\n　わ、私の膣内に……」",
-      "en": ""
+      "en": "\"Ah... uah... ah... aah... I-Inside me...\""
     },
     {
       "id": "hh0106.txt:0x01925",
@@ -1520,7 +1520,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「ああ、膣内に流し込んでやった。\n　安心しろ。\n　まだまだやってやる」",
-      "en": ""
+      "en": "\"Yeah, pumped you full. Don't worry--I'm nowhere near done.\""
     },
     {
       "id": "hh0106.txt:0x0198b",
@@ -1530,7 +1530,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁ……ぁ……ぁ……」",
-      "en": ""
+      "en": "\"Ah... ah... ah...\""
     },
     {
       "id": "hh0106.txt:0x019a5",
@@ -1540,7 +1540,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　キャスは怯えるように身体を震わせ始めた。",
-      "en": ""
+      "en": "Cass began to tremble as if terrified."
     },
     {
       "id": "hh0106.txt:0x019d3",
@@ -1550,7 +1550,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　それを止めるように、俺はキャスを抱き締めた。",
-      "en": ""
+      "en": "I pulled her into a tight hug to steady her."
     },
     {
       "id": "hh0106.txt:0x01a1f",
@@ -1560,7 +1560,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「ぁ、うぁ、ぁ、ぁぁぁっ……\n　いや、いや、いやぁぁぁ！」",
-      "en": ""
+      "en": "\"Ah, uah, ah, aaaah... No, no, noooo!\""
     },
     {
       "id": "hh0106.txt:0x01a5e",
@@ -1570,7 +1570,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　混乱するかのように暴れるキャスの頭を押さえ、\n　強引に唇を奪う。",
-      "en": ""
+      "en": "Holding her head still as she thrashed in panic, I stole her lips by force."
     },
     {
       "id": "hh0106.txt:0x01abf",
@@ -1580,7 +1580,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「うううううっ！」",
-      "en": ""
+      "en": "\"Mmmghhh!\""
     },
     {
       "id": "hh0106.txt:0x01ad5",
@@ -1590,7 +1590,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　そのキスで、キャスの動きが止まる。",
-      "en": ""
+      "en": "That kiss stopped her struggling cold."
     },
     {
       "id": "hh0106.txt:0x01afd",
@@ -1600,7 +1600,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　そして、ゆっくりと応えるように自分から舌を動\n　かし始めた。",
-      "en": ""
+      "en": "Then, slowly, her tongue began moving back against mine."
     },
     {
       "id": "hh0106.txt:0x01b5a",
@@ -1610,7 +1610,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁ……うぁ……」",
-      "en": ""
+      "en": "\"Ah... uah...\""
     },
     {
       "id": "hh0106.txt:0x01b70",
@@ -1620,7 +1620,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　その目に俺を憎む様子は無く、ただの女になって\n　いる。",
-      "en": ""
+      "en": "All the hatred was gone from her eyes--now she was just a woman."
     },
     {
       "id": "hh0106.txt:0x01bad",
@@ -1630,7 +1630,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　……いつも通りだ。",
-      "en": ""
+      "en": "...Same as always."
     },
     {
       "id": "hh0106.txt:0x01c0d",
@@ -1640,7 +1640,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　俺とキャスの出会いは二年ほど前だろう。",
-      "en": ""
+      "en": "Cass and I first met about two years ago."
     },
     {
       "id": "hh0106.txt:0x01c39",
@@ -1650,7 +1650,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　冒険者として活躍中だった俺に、キャスが挑んで\n　きた。",
-      "en": ""
+      "en": "Back when I was active as an adventurer, Cass came after me."
     },
     {
       "id": "hh0106.txt:0x01c76",
@@ -1660,7 +1660,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　正面からではなく不意打ちで。",
-      "en": ""
+      "en": "Not head-on, either--she tried to ambush me."
     },
     {
       "id": "hh0106.txt:0x01c98",
@@ -1670,7 +1670,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　それも街中でだ。",
-      "en": ""
+      "en": "Right in the middle of town."
     },
     {
       "id": "hh0106.txt:0x01cae",
@@ -1680,7 +1680,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　しかし、彼女はそれでも正義を名乗った。",
-      "en": ""
+      "en": "Yet she still had the nerve to call herself justice."
     },
     {
       "id": "hh0106.txt:0x01cda",
@@ -1690,7 +1690,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　曰く、女とみれば見境無しに手を出し乱暴する俺\n　は悪だそうだ。",
-      "en": ""
+      "en": "Claimed I was evil for forcing myself on any woman I laid eyes on."
     },
     {
       "id": "hh0106.txt:0x01d1f",
@@ -1700,7 +1700,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　誰に聞いたのか、事実もあるが……誤解もある。",
-      "en": ""
+      "en": "Don't know who told her that. Some of it's true, sure... plenty of it was wrong."
     },
     {
       "id": "hh0106.txt:0x01d51",
@@ -1710,7 +1710,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　俺はどうすべきか迷ったが、殺気を込めて剣を振\n　るキャスを相手に手加減はしなかった。",
-      "en": ""
+      "en": "I debated what to do, but against a girl swinging a sword with lethal intent, I didn't hold back."
     },
     {
       "id": "hh0106.txt:0x01dac",
@@ -1720,7 +1720,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　そして、キャスの言う悪らしく、乱暴に抱いた。",
-      "en": ""
+      "en": "And I played the villain she called me, fucking her rough."
     },
     {
       "id": "hh0106.txt:0x01dde",
@@ -1730,7 +1730,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　文句を言われる筋合いは無い。",
-      "en": ""
+      "en": "She had no right to complain."
     },
     {
       "id": "hh0106.txt:0x01e00",
@@ -1740,7 +1740,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　そういった男だと思い、襲ってきたのはキャスが\n　先だ。",
-      "en": ""
+      "en": "She's the one who jumped me assuming I was that kind of bastard."
     },
     {
       "id": "hh0106.txt:0x01e3d",
@@ -1750,7 +1750,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　だから敗れた時は、そうされるのが当然だろう。",
-      "en": ""
+      "en": "So getting treated like that when she lost was only natural."
     },
     {
       "id": "hh0106.txt:0x01e6f",
@@ -1760,7 +1760,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　キャスの初めては全て俺だ。",
-      "en": ""
+      "en": "I took every single one of Cass's first times."
     },
     {
       "id": "hh0106.txt:0x01e8f",
@@ -1770,7 +1770,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　前も後ろも、口も。",
-      "en": ""
+      "en": "Her pussy, her ass, her mouth."
     },
     {
       "id": "hh0106.txt:0x01ea7",
@@ -1780,7 +1780,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　あらゆる場所で俺は欲望を吐き出した。",
-      "en": ""
+      "en": "I poured my lust into every hole she had."
     },
     {
       "id": "hh0106.txt:0x01ed1",
@@ -1790,7 +1790,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　一日では飽きなかったので、俺の定宿に連れ込み、\n　一週間ほど続けた覚えがある。",
-      "en": ""
+      "en": "One day wasn't enough, so I dragged her to my regular inn and kept at it for a week."
     },
     {
       "id": "hh0106.txt:0x01f26",
@@ -1800,7 +1800,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　それで、俺とキャスの関係は終わりだろうと思っ\n　ていた。",
-      "en": ""
+      "en": "I figured that was the end of things between us."
     },
     {
       "id": "hh0106.txt:0x01f65",
@@ -1810,7 +1810,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　だが、キャスは諦めなかった。",
-      "en": ""
+      "en": "But Cass never gave up."
     },
     {
       "id": "hh0106.txt:0x01f87",
@@ -1820,7 +1820,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　俺を殺す事を。",
-      "en": ""
+      "en": "Not on killing me."
     },
     {
       "id": "hh0106.txt:0x01f9b",
@@ -1830,7 +1830,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　驚いた事にキャスは冒険者ではなかった。",
-      "en": ""
+      "en": "Turns out, Cass wasn't even an adventurer back then."
     },
     {
       "id": "hh0106.txt:0x01fc7",
@@ -1840,7 +1840,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　ただの冒険者が集う店の店主の一人娘。",
-      "en": ""
+      "en": "Just the only daughter of a tavern owner whose place adventurers frequented."
     },
     {
       "id": "hh0106.txt:0x01ff1",
@@ -1850,7 +1850,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　もちろん、俺はその店から完全に出入禁止になっ\n　た。",
-      "en": ""
+      "en": "Naturally, I got permanently banned from that tavern."
     },
     {
       "id": "hh0106.txt:0x0202c",
@@ -1860,7 +1860,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　その店で俺の噂を聞いたのだろう。",
-      "en": ""
+      "en": "She must've heard rumors about me there."
     },
     {
       "id": "hh0106.txt:0x02052",
@@ -1870,7 +1870,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　そして、彼女は人一倍、冒険者に憧れていた。",
-      "en": ""
+      "en": "And more than anyone, she idolized adventurers."
     },
     {
       "id": "hh0106.txt:0x02082",
@@ -1880,7 +1880,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　そんな冒険者に俺みたいなヤツが居る事は彼女に\n　とっては許せない事だったのだろう。",
-      "en": ""
+      "en": "Having a guy like me in their ranks was probably something she couldn't stand."
     },
     {
       "id": "hh0106.txt:0x020db",
@@ -1890,7 +1890,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　まあ、噂の真相を確かめもせずに殺しに来るのは\n　どうかと思うが……",
-      "en": ""
+      "en": "Still, trying to murder someone without even checking the rumors is a bit much..."
     },
     {
       "id": "hh0106.txt:0x02124",
@@ -1900,7 +1900,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　俺に抱かれた後のキャスは剣技を磨く為に冒険者\n　として活動を始めた。",
-      "en": ""
+      "en": "After I fucked her, Cass became an adventurer herself to hone her swordsmanship."
     },
     {
       "id": "hh0106.txt:0x0216f",
@@ -1910,7 +1910,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　そして、数ヶ月に一回。短い時は数週間に一回。",
-      "en": ""
+      "en": "And every few months--sometimes every few weeks--she'd come after me."
     },
     {
       "id": "hh0106.txt:0x021a1",
@@ -1920,7 +1920,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　俺を襲った。",
-      "en": ""
+      "en": "She'd jump me again."
     },
     {
       "id": "hh0106.txt:0x021b3",
@@ -1930,7 +1930,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　もちろん、俺が負ける筈がない。",
-      "en": ""
+      "en": "Of course, there was no way I'd lose."
     },
     {
       "id": "hh0106.txt:0x021d7",
@@ -1940,7 +1940,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　向こうが剣技を磨いている間、俺は遊んでいるワ\n　ケではないからだ。",
-      "en": ""
+      "en": "It's not like I was sitting around doing nothing while she trained."
     },
     {
       "id": "hh0106.txt:0x02220",
@@ -1950,7 +1950,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　彼女よりも深い迷宮を探索し、彼女よりも圧倒的\n　に強い魔物と戦っていた。",
-      "en": ""
+      "en": "I was delving deeper dungeons and fighting far stronger monsters than she ever saw."
     },
     {
       "id": "hh0106.txt:0x0226f",
@@ -1960,7 +1960,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　そして、俺は彼女を返り討ちにする度に、ベッド\n　へ引き摺り込んだ。",
-      "en": ""
+      "en": "And every time I beat her back, I dragged her straight to bed."
     },
     {
       "id": "hh0106.txt:0x0233b",
@@ -1970,7 +1970,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「あん、あん、ふぁ、ふぁん、ん、んぁ、んぁ」",
-      "en": ""
+      "en": "\"Ahn, ahn, fwah, fwahn, ngh, ngah, ngah!\""
     },
     {
       "id": "hh0106.txt:0x0236b",
@@ -1980,7 +1980,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　最初の頃は常に俺に対して延々と殺意を向け続け\n　た。",
-      "en": ""
+      "en": "At first, she glared at me with pure killing intent the entire time."
     },
     {
       "id": "hh0106.txt:0x023a6",
@@ -1990,7 +1990,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　まあ、女としての初めてを全て奪った男だ。\n　当たり前だろう。",
-      "en": ""
+      "en": "Well, I was the guy who took every first she had. Made sense."
     },
     {
       "id": "hh0106.txt:0x023e9",
@@ -2000,7 +2000,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　だが、ある程度の回数をこなすと変化が起きた。",
-      "en": ""
+      "en": "After enough rounds, though, something changed."
     },
     {
       "id": "hh0106.txt:0x0241b",
@@ -2010,7 +2010,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　最初はいつも通りに俺に対する呪詛を延々と吐き\n　続ける。",
-      "en": ""
+      "en": "At the start, she still spits curses at me like always."
     },
     {
       "id": "hh0106.txt:0x0245a",
@@ -2020,7 +2020,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　が、一度の射精を受けるとキャスは豹変する。",
-      "en": ""
+      "en": "One load inside her, though, and Cass flips like a switch."
     },
     {
       "id": "hh0106.txt:0x024a4",
@@ -2030,7 +2030,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「あん、ん、んぁ、ふぁん」",
-      "en": ""
+      "en": "\"Ahn, ngh, ngah, fwahn!\""
     },
     {
       "id": "hh0106.txt:0x024c2",
@@ -2040,7 +2040,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　俺に抵抗する事をやめ、求めるように腰を振って\n　くる。",
-      "en": ""
+      "en": "She stops resisting and starts rocking her hips to beg for more."
     },
     {
       "id": "hh0106.txt:0x02519",
@@ -2050,7 +2050,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「あん、あん、んぁ、んぁ、んぁぁぁ」",
-      "en": ""
+      "en": "\"Ahn, ahn, ngah, ngah, ngaaah!\""
     },
     {
       "id": "hh0106.txt:0x02541",
@@ -2060,7 +2060,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　完璧に女になっている。",
-      "en": ""
+      "en": "Turned completely into a needy woman."
     },
     {
       "id": "hh0106.txt:0x0256a",
@@ -2070,7 +2070,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「こんな姿を、他の仲間が見たらどう思うかな？」",
-      "en": ""
+      "en": "\"Wonder what your friends would think if they saw you like this?\""
     },
     {
       "id": "hh0106.txt:0x025b6",
@@ -2080,7 +2080,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁうぁ、ぁ、ん、んぁ、んぁ、あぁぁ……」",
-      "en": ""
+      "en": "\"A-Uah, ah, ngh, ngah, ngah, aaah...\""
     },
     {
       "id": "hh0106.txt:0x025e4",
@@ -2090,7 +2090,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　俺の言葉に一瞬、行為を止めようとするが、すぐ\n　にまた腰を動かし始める。",
-      "en": ""
+      "en": "My words made her hesitate for a split second, then she went right back to rolling her hips."
     },
     {
       "id": "hh0106.txt:0x0264d",
@@ -2100,7 +2100,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「うぁ、も、もっと、ふぁ、もっと……\n　ぁ、突いて……ふぁ、ふぁぁ……」",
-      "en": ""
+      "en": "\"Uah, m-more, fwah, more... Ah, fuck me... fwah, fwaah...\""
     },
     {
       "id": "hh0106.txt:0x026a7",
@@ -2110,7 +2110,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「まあ、今回は初物の女ばかりで揃えてきたからな」",
-      "en": ""
+      "en": "\"Well, you did bring me an all-virgin squad this time.\""
     },
     {
       "id": "hh0106.txt:0x026e8",
@@ -2120,7 +2120,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「サービスしてやろう」",
-      "en": ""
+      "en": "\"Guess I'll give you some extra service.\""
     },
     {
       "id": "hh0106.txt:0x0271c",
@@ -2130,7 +2130,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁぁんっ！」",
-      "en": ""
+      "en": "\"Aaahn!\""
     },
     {
       "id": "hh0106.txt:0x0272e",
@@ -2140,7 +2140,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　俺はキャスの膣奥を掻き回す。",
-      "en": ""
+      "en": "I stirred up the depths of Cass's pussy."
     },
     {
       "id": "hh0106.txt:0x02750",
@@ -2150,7 +2150,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　キャスは初めての相手が俺だった為、男に触れら\n　れる事を嫌がるようになった。",
-      "en": ""
+      "en": "Because I was her first, Cass grew to hate being touched by men."
     },
     {
       "id": "hh0106.txt:0x027a3",
@@ -2160,7 +2160,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　自然、キャスのパーティは女で統一される。",
-      "en": ""
+      "en": "Naturally, she only recruited women for her party."
     },
     {
       "id": "hh0106.txt:0x027d1",
@@ -2170,7 +2170,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　そして、冒険者は街中での騒動はご法度だ。",
-      "en": ""
+      "en": "And since adventurers are forbidden from brawling in town..."
     },
     {
       "id": "hh0106.txt:0x027ff",
@@ -2180,7 +2180,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　だから、キャスが襲ってくるのは探索時に限られ\n　た。",
-      "en": ""
+      "en": "Cass could only ambush me out on expeditions."
     },
     {
       "id": "hh0106.txt:0x0283a",
@@ -2190,7 +2190,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　そうなると、キャスの仲間も行動を同じくしてく\n　る。",
-      "en": ""
+      "en": "Which meant her squad always got dragged along too."
     },
     {
       "id": "hh0106.txt:0x02875",
@@ -2200,7 +2200,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　中には、俺を襲う事に対して協力しない者も居る\n　が、そういった女には手を出さない。",
-      "en": ""
+      "en": "Some of them stay out of it when she jumps me, and I leave those girls alone."
     },
     {
       "id": "hh0106.txt:0x028ce",
@@ -2210,7 +2210,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　手を出すのは、俺に危害を加えようとしたヤツだ\n　けだ。",
-      "en": ""
+      "en": "I only lay hands on the ones who actually try to hurt me."
     },
     {
       "id": "hh0106.txt:0x0290b",
@@ -2220,7 +2220,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　これまで、キャスに引き連れられた女をかなり抱\n　いている。",
-      "en": ""
+      "en": "Still, I've bedded quite a few girls Cass brought along by now."
     },
     {
       "id": "hh0106.txt:0x02966",
@@ -2230,7 +2230,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「あん、あん、あん、あ、うぁ、うぁ、ぁぁ」",
-      "en": ""
+      "en": "\"Ahn, ahn, ahn, ah, uah, uah, aah!\""
     },
     {
       "id": "hh0106.txt:0x029a1",
@@ -2240,7 +2240,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「お前が気持ち良くなる為の生贄のようだな」",
-      "en": ""
+      "en": "\"Almost like you're bringing sacrifices so you can get off.\""
     },
     {
       "id": "hh0106.txt:0x029e9",
@@ -2250,7 +2250,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「ふぁ、ぁ、ぁ……ち、違……\n　うぁ、うぁ、ぁ、ぁぁ、ひぁっ、や、うぁ、ぁ」",
-      "en": ""
+      "en": "\"Fwah, ah, ah... N-No... Uah, uah, ah, aah, hiah, no, uah, ah!\""
     },
     {
       "id": "hh0106.txt:0x02a47",
@@ -2260,7 +2260,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「お前は違うと言っても、現実はそうなっているぞ」",
-      "en": ""
+      "en": "\"Deny it all you want, that's literally what's happening.\""
     },
     {
       "id": "hh0106.txt:0x02a95",
@@ -2270,7 +2270,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「ああ、あ、うぁ、うぁ、ぁぁ……\n　ひぁ、ひぁ、ひぁうっ、ぁぁぁぁっ！」",
-      "en": ""
+      "en": "\"Aaah, ah, uah, uah, aah... Hiah, hiah, hiauh, aaaah!\""
     },
     {
       "id": "hh0106.txt:0x02aef",
@@ -2280,7 +2280,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「まあ、俺にとっては……他の連中よりもお前を抱\n　ける事の方が嬉しいがな」",
-      "en": ""
+      "en": "\"Still, if you ask me... I'd way rather fuck you than any of the others.\""
     },
     {
       "id": "hh0106.txt:0x02b58",
@@ -2290,7 +2290,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁ、うぁ、ぁ……」",
-      "en": ""
+      "en": "\"Ah, uah, ah...\""
     },
     {
       "id": "hh0106.txt:0x02b70",
@@ -2300,7 +2300,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　俺はキャスとキスをする。",
-      "en": ""
+      "en": "I kissed Cass."
     },
     {
       "id": "hh0106.txt:0x02b8e",
@@ -2310,7 +2310,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　舌を絡め、唾液を混ぜ合わせる。",
-      "en": ""
+      "en": "Our tongues tangled, trading saliva."
     },
     {
       "id": "hh0106.txt:0x02bcc",
@@ -2320,7 +2320,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「むぅぅぅぅぅっ！」",
-      "en": ""
+      "en": "\"Mmmmmgh!\""
     },
     {
       "id": "hh0106.txt:0x02be4",
@@ -2330,7 +2330,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　そうしていると、キャスの身体が不意に震え始め\n　た。",
-      "en": ""
+      "en": "Mid-kiss, Cass's body suddenly began to shudder."
     },
     {
       "id": "hh0106.txt:0x02c1f",
@@ -2340,7 +2340,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　達したようだ。",
-      "en": ""
+      "en": "Looks like she's cumming."
     },
     {
       "id": "hh0106.txt:0x02c4d",
@@ -2350,7 +2350,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁ、うぁ、むぁ、ぁ……ぁぁ」",
-      "en": ""
+      "en": "\"Ah, uah, mwah, ah... aah!\""
     },
     {
       "id": "hh0106.txt:0x02c6f",
@@ -2360,7 +2360,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　俺のモノを納めている膣内が、ギュッギュッと締\n　め付けてくる。",
-      "en": ""
+      "en": "Her pussy clamped down tight around my cock in rhythmic pulses."
     },
     {
       "id": "hh0106.txt:0x02cb4",
@@ -2370,7 +2370,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　俺はそれに反発するように、モノをさらに激しく\n　動かした。",
-      "en": ""
+      "en": "Pushing back against her grip, I slammed into her even harder."
     },
     {
       "id": "hh0106.txt:0x02d0f",
@@ -2380,7 +2380,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ふぁぁぁぁぁぁぁぁぁぁぁぁっ！」",
-      "en": ""
+      "en": "\"Fwaaaaaaaaaah!\""
     },
     {
       "id": "hh0106.txt:0x02d35",
@@ -2390,7 +2390,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　そして、射精。",
-      "en": ""
+      "en": "And then I came."
     },
     {
       "id": "hh0106.txt:0x02da4",
@@ -2400,7 +2400,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁ、うぁ、ぁ、ぁぁぁ……」",
-      "en": ""
+      "en": "\"Ah, uah, ah, aaah...\""
     },
     {
       "id": "hh0106.txt:0x02dc4",
@@ -2410,7 +2410,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　キャスの膣内に俺の放った精液が溢れ返る。",
-      "en": ""
+      "en": "My cum overflowed inside Cass's tight pussy."
     },
     {
       "id": "hh0106.txt:0x02e0c",
@@ -2420,7 +2420,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「ぁ、ぁぁ、うぁ……ぁぁぁ……ぁぁ……\n　膣内に……ぁぁ、入って……ふぁ、ぁぁ」",
-      "en": ""
+      "en": "\"Ah, aah, uah... aaah... aah... Inside me... aah, pouring in... fwah, aah...\""
     },
     {
       "id": "hh0106.txt:0x02e6e",
@@ -2430,7 +2430,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「まだ、続けて欲しいか？」",
-      "en": ""
+      "en": "\"Want me to keep going?\""
     },
     {
       "id": "hh0106.txt:0x02ea6",
@@ -2440,7 +2440,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁ……うぁ……ぁ……」",
-      "en": ""
+      "en": "\"Ah... uah... ah...\""
     },
     {
       "id": "hh0106.txt:0x02ecf",
@@ -2450,7 +2450,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「返事は？」",
-      "en": ""
+      "en": "\"Well? Answer me.\""
     },
     {
       "id": "hh0106.txt:0x02ef9",
@@ -2460,7 +2460,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「……つ、続けて……」",
-      "en": ""
+      "en": "\"...K-Keep going...\""
     },
     {
       "id": "hh0106.txt:0x02f13",
@@ -2470,7 +2470,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　俺はキャスの肉体を蹂躙し続けた。",
-      "en": ""
+      "en": "I kept right on ravaging Cass's body."
     },
     {
       "id": "hh0107.txt:0x00081",
@@ -2480,7 +2480,7 @@
       "line_count": 1,
       "speaker_jp": "ヒィア",
       "jp": "「ふぁ、ふぁん、ん、んぁ、んぁぁぁ……」",
-      "en": ""
+      "en": "\"Fwah, fwahn, ngh, ngah, ngaaah...\""
     },
     {
       "id": "hh0107.txt:0x000c9",
@@ -2490,7 +2490,7 @@
       "line_count": 1,
       "speaker_jp": "ルーシー",
       "jp": "「あん、あん、ふぁん」",
-      "en": ""
+      "en": "\"Ahn, ahn, fwahn!\""
     },
     {
       "id": "hh0107.txt:0x000fb",
@@ -2500,7 +2500,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "「ひぁん、ん、んんん……」",
-      "en": ""
+      "en": "\"Hiahn, ngh, mmmgh...\""
     },
     {
       "id": "hh0107.txt:0x00119",
@@ -2510,7 +2510,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "　俺はキャスの仲間と仲良くやっていた。",
-      "en": ""
+      "en": "I was getting along great with Cass's squad."
     },
     {
       "id": "hh0107.txt:0x0015d",
@@ -2520,7 +2520,7 @@
       "line_count": 1,
       "speaker_jp": "ヒィア",
       "jp": "「あ、あ、うぁ、ふぁ、ふぁぁぁ」",
-      "en": ""
+      "en": "\"Ah, ah, uah, fwah, fwaaah!\""
     },
     {
       "id": "hh0107.txt:0x0019d",
@@ -2530,7 +2530,7 @@
       "line_count": 1,
       "speaker_jp": "ルーシー",
       "jp": "「あ、わ、私にも、ふぁ、私にも……」",
-      "en": ""
+      "en": "\"Ah, m-me too, fwah, do me too...\""
     },
     {
       "id": "hh0107.txt:0x001dd",
@@ -2540,7 +2540,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "「あぁぁ、うぁ、うぁぁん」",
-      "en": ""
+      "en": "\"Aaah, uah, uaaahn!\""
     },
     {
       "id": "hh0107.txt:0x001fb",
@@ -2550,7 +2550,7 @@
       "line_count": 2,
       "speaker_jp": "エマ",
       "jp": "　この牢屋に放り込まれて、どれぐらい経つだろう\n　か。",
-      "en": ""
+      "en": "How long had they been locked up in this cell now?"
     },
     {
       "id": "hh0107.txt:0x00236",
@@ -2560,7 +2560,7 @@
       "line_count": 2,
       "speaker_jp": "エマ",
       "jp": "　キャスの仲間達は、俺に対して抵抗する事を止め\n　ていた。",
-      "en": ""
+      "en": "Cass's companions had completely given up resisting me."
     },
     {
       "id": "hh0107.txt:0x00275",
@@ -2570,7 +2570,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "　俺はキャスの仲間達の肉体を堪能した。",
-      "en": ""
+      "en": "I enjoyed every inch of their bodies."
     },
     {
       "id": "hh0107.txt:0x002d3",
@@ -2580,7 +2580,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「お前より、ずいぶんと素直だな」",
-      "en": ""
+      "en": "\"Way more honest than you, aren't they?\""
     },
     {
       "id": "hh0107.txt:0x0033f",
@@ -2590,7 +2590,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ふんっ」",
-      "en": ""
+      "en": "\"Hmph!\""
     },
     {
       "id": "hh0107.txt:0x0035a",
@@ -2600,7 +2600,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ずいぶんと懐いてくれたが、そろそろお別れだ」",
-      "en": ""
+      "en": "\"Shame, right when they're warming up to me, it's time to say goodbye.\""
     },
     {
       "id": "hh0107.txt:0x003a6",
@@ -2610,7 +2610,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「え……」",
-      "en": ""
+      "en": "\"Wait...\""
     },
     {
       "id": "hh0107.txt:0x003c1",
@@ -2620,7 +2620,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「地上に戻れるよう手配してやる」",
-      "en": ""
+      "en": "\"I'll arrange to get you all back to the surface.\""
     },
     {
       "id": "hh0107.txt:0x0042d",
@@ -2630,7 +2630,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「逃がしてくれるの？」",
-      "en": ""
+      "en": "\"You're letting us go?\""
     },
     {
       "id": "hh0107.txt:0x00454",
@@ -2640,7 +2640,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ああ」",
-      "en": ""
+      "en": "\"Yeah.\""
     },
     {
       "id": "hh0107.txt:0x0047a",
@@ -2650,7 +2650,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「……また、貴様を狙うわよ」",
-      "en": ""
+      "en": "\"...I'll come after you again, you know.\""
     },
     {
       "id": "hh0107.txt:0x004a7",
@@ -2660,7 +2660,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「いつでも来い。\n　返り討ちにして、また抱いてやる」",
-      "en": ""
+      "en": "\"Come whenever you like. I'll beat you down and fuck you again.\""
     },
     {
       "id": "hh0107.txt:0x004fa",
@@ -2670,7 +2670,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「…………絶対に殺してやる」",
-      "en": ""
+      "en": "\".........I swear I'll kill you.\""
     },
     {
       "id": "hh0107.txt:0x00527",
@@ -2680,7 +2680,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「そうか。\n　じゃあ、その前に……」",
-      "en": ""
+      "en": "\"Sure, sure. Before that, though...\""
     },
     {
       "id": "hh0107.txt:0x0055f",
@@ -2690,7 +2690,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　俺はキャスとその仲間をまとめて抱いた後、解放\n　してやった。",
-      "en": ""
+      "en": "After fucking Cass and her whole squad one more time, I turned them loose."
     },
     {
       "id": "hh0108.txt:0x00081",
@@ -2700,7 +2700,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「あ、うぁ、ぁ、ぁぁ……ふぁ……」",
-      "en": ""
+      "en": "\"Ah, uah, ah, aah... fwah...\""
     },
     {
       "id": "hh0108.txt:0x000c1",
@@ -2710,7 +2710,7 @@
       "line_count": 1,
       "speaker_jp": "ヒィア",
       "jp": "「あぁ……ひぁ……」",
-      "en": ""
+      "en": "\"Aah... hiah...\""
     },
     {
       "id": "hh0108.txt:0x000f5",
@@ -2720,7 +2720,7 @@
       "line_count": 1,
       "speaker_jp": "ルーシー",
       "jp": "「キャス隊長ばかり……うぁ……私にも」",
-      "en": ""
+      "en": "\"It's always Captain Cass... uah... Do me too!\""
     },
     {
       "id": "hh0108.txt:0x00137",
@@ -2730,7 +2730,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "「ぅぁぁ……」",
-      "en": ""
+      "en": "\"Uaaah...\""
     },
     {
       "id": "hh0108.txt:0x00149",
@@ -2740,7 +2740,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "　俺はキャスとその仲間をまとめて抱いていた。",
-      "en": ""
+      "en": "I was fucking Cass and her whole squad all at once."
     },
     {
       "id": "hh0108.txt:0x00186",
@@ -2750,7 +2750,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「懲りないな」",
-      "en": ""
+      "en": "\"You never learn, do you?\""
     },
     {
       "id": "hh0108.txt:0x001b2",
@@ -2760,7 +2760,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぜ、絶対に……お前を……」",
-      "en": ""
+      "en": "\"I-I swear... I'll...\""
     },
     {
       "id": "hh0108.txt:0x001df",
@@ -2770,7 +2770,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ああ、わかっている。\n　だから、今はこっちをな」",
-      "en": ""
+      "en": "\"Yeah, yeah, I know. Now focus on this.\""
     },
     {
       "id": "hh0108.txt:0x00216",
@@ -2780,7 +2780,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　俺はキャスの膣内に入っているモノを激しく動か\n　した。",
-      "en": ""
+      "en": "I drove my cock hard into Cass's pussy."
     },
     {
       "id": "hh0108.txt:0x0026d",
@@ -2790,7 +2790,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ふぁぁっ」",
-      "en": ""
+      "en": "\"Fwaaah!\""
     },
     {
       "id": "hh0108.txt:0x00299",
@@ -2800,7 +2800,7 @@
       "line_count": 1,
       "speaker_jp": "ルーシー",
       "jp": "「あ、あ、わ、私にも……あ、ぅぁ……」",
-      "en": ""
+      "en": "\"Ah, ah, m-me too... ah, uah...\""
     },
     {
       "id": "hh0108.txt:0x002d0",
@@ -2810,7 +2810,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……良いだろう」",
-      "en": ""
+      "en": "\"...Alright, alright.\""
     },
     {
       "id": "hh0108.txt:0x002e6",
@@ -2820,7 +2820,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　俺はキャスからモノを抜き、望んできたキャスの\n　仲間に挿入してやった。",
-      "en": ""
+      "en": "I pulled out of Cass and slid straight into her needy teammate instead."
     },
     {
       "id": "hh0108.txt:0x0034f",
@@ -2830,7 +2830,7 @@
       "line_count": 1,
       "speaker_jp": "ルーシー",
       "jp": "「ぁぁん、んぁ、んぁ、ふぁぁん」",
-      "en": ""
+      "en": "\"Aaahn, ngah, ngah, fwaaahn!\""
     },
     {
       "id": "hh0108.txt:0x00373",
@@ -2840,7 +2840,7 @@
       "line_count": 2,
       "speaker_jp": "ルーシー",
       "jp": "　俺のモノが納められると、キャスの仲間は喜んで\n　腰を振り始めた。",
-      "en": ""
+      "en": "The moment my cock sank inside her, she eagerly began rolling her hips."
     },
     {
       "id": "hh0108.txt:0x003d6",
@@ -2850,7 +2850,7 @@
       "line_count": 1,
       "speaker_jp": "ルーシー",
       "jp": "「ぁ、ぁ、ぁ、うぁ、うぁぁぁっ」",
-      "en": ""
+      "en": "\"Ah, ah, ah, uah, uaaah!\""
     },
     {
       "id": "hh0108.txt:0x00414",
@@ -2860,7 +2860,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ふぁ……ぁ……ぁ……」",
-      "en": ""
+      "en": "\"Fwah... ah... ah...\""
     },
     {
       "id": "hh0108.txt:0x0043d",
@@ -2870,7 +2870,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「どうしたキャス。\n　切なそうな声を出して」",
-      "en": ""
+      "en": "\"What's the matter, Cass? That's a pretty needy whimper.\""
     },
     {
       "id": "hh0108.txt:0x00488",
@@ -2880,7 +2880,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぅぁ……」",
-      "en": ""
+      "en": "\"Uah...\""
     },
     {
       "id": "hh0108.txt:0x004a5",
@@ -2890,7 +2890,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「自分で弄るのか？」",
-      "en": ""
+      "en": "\"Touching yourself now?\""
     },
     {
       "id": "hh0108.txt:0x004d7",
@@ -2900,7 +2900,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁ、ぅぁ……わ、私……」",
-      "en": ""
+      "en": "\"Ah, uah... I-I...\""
     },
     {
       "id": "hh0108.txt:0x0050f",
@@ -2910,7 +2910,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「私にも……」",
-      "en": ""
+      "en": "\"Do me too...\""
     },
     {
       "id": "hh0108.txt:0x0052e",
@@ -2920,7 +2920,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ああ、こいつの次にな」",
-      "en": ""
+      "en": "\"Sure, right after I finish with her.\""
     },
     {
       "id": "hh0108.txt:0x0054a",
@@ -2930,7 +2930,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　俺は求めるキャスを無視し、モノを突き入れてい\n　るキャスの仲間の膣内に射精した。",
-      "en": ""
+      "en": "Ignoring Cass's pleas, I emptied my load deep inside her teammate's pussy."
     },
     {
       "id": "hh0108.txt:0x005bd",
@@ -2940,7 +2940,7 @@
       "line_count": 1,
       "speaker_jp": "ルーシー",
       "jp": "「ぁぁぁぁぁぁっ！」",
-      "en": ""
+      "en": "\"Aaaaaaah!\""
     },
     {
       "id": "hh0108.txt:0x005e2",
@@ -2950,7 +2950,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「さて……」",
-      "en": ""
+      "en": "\"Now then...\""
     },
     {
       "id": "hh0108.txt:0x005f2",
@@ -2960,7 +2960,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　俺はモノを抜き、またキャスの膣内に潜り込ませ\n　た。",
-      "en": ""
+      "en": "I pulled out and sank right back into Cass."
     },
     {
       "id": "hh0108.txt:0x00647",
@@ -2970,7 +2970,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ふぁ……」",
-      "en": ""
+      "en": "\"Fwah...\""
     },
     {
       "id": "hh0108.txt:0x00657",
@@ -2980,7 +2980,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　先ほどよりも、濡れている。",
-      "en": ""
+      "en": "She was even wetter than before."
     },
     {
       "id": "hh0108.txt:0x00691",
@@ -2990,7 +2990,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁ、ぁ、ぁぁ」",
-      "en": ""
+      "en": "\"Ah, ah, aah!\""
     },
     {
       "id": "hh0108.txt:0x006a5",
@@ -3000,7 +3000,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　そして、キャスは自分から腰を動かし始めていた。",
-      "en": ""
+      "en": "And Cass started moving her own hips right away."
     },
     {
       "id": "hh0108.txt:0x006e6",
@@ -3010,7 +3010,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「よく我慢したな」",
-      "en": ""
+      "en": "\"Good girl for waiting.\""
     },
     {
       "id": "hh0108.txt:0x006fc",
@@ -3020,7 +3020,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　俺はそれに応えるように、腰を激しく動かし始め\n　る。",
-      "en": ""
+      "en": "Matching her rhythm, I began thrusting hard."
     },
     {
       "id": "hh0108.txt:0x00751",
@@ -3030,7 +3030,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁ、ぁ、ぁ、うぁ、うぁ、うは、ぁ、ぁぁっ」",
-      "en": ""
+      "en": "\"Ah, ah, ah, uah, uah, uha, ah, aaah!\""
     },
     {
       "id": "hh0108.txt:0x00781",
@@ -3040,7 +3040,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　キャスは俺の言葉を聞いていないのか、行為に夢\n　中になっていた。",
-      "en": ""
+      "en": "Not even hearing me anymore, Cass was completely lost in the sex."
     },
     {
       "id": "hh0108.txt:0x007e2",
@@ -3050,7 +3050,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁ、ぁ、うぁ……ぁ、ふぁ、ふぁ、ふぁん」",
-      "en": ""
+      "en": "\"Ah, ah, uah... ah, fwah, fwah, fwahn!\""
     },
     {
       "id": "hh0108.txt:0x00810",
@@ -3060,7 +3060,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　行為を中断して苛めてやろうかと思ったが、止め\n　た。",
-      "en": ""
+      "en": "I thought about stopping just to tease her, then decided against it."
     },
     {
       "id": "hh0108.txt:0x0084b",
@@ -3070,7 +3070,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　逆に、思いっきり楽しませてやろうと、腰の動き\n　を複雑にしてやる。",
-      "en": ""
+      "en": "Instead, I shifted my rhythm and angles to drive her wild."
     },
     {
       "id": "hh0108.txt:0x008ae",
@@ -3080,7 +3080,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「ぁっ、ぁっ、うぁ、うぁ、ひぁ、ひぁうっ、く、\n　くぁぅっ、や、ひ、ひぁっ！」",
-      "en": ""
+      "en": "\"Ah, ah, uah, uah, hiah, hiauh, ku, kwauh, no, hi, hiah!\""
     },
     {
       "id": "hh0108.txt:0x00901",
@@ -3090,7 +3090,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　そして、キャスを抱き締めながら何度目かの膣内\n　射精。",
-      "en": ""
+      "en": "Pulling Cass tight against me, I pumped yet another load deep inside her."
     },
     {
       "id": "hh0108.txt:0x00999",
@@ -3100,7 +3100,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぅぁぁっ……ぁ、な、膣内に……」",
-      "en": ""
+      "en": "\"Uaaah... ah, i-inside me...\""
     },
     {
       "id": "hh0108.txt:0x009bf",
@@ -3110,7 +3110,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　俺のモノ先から、大量の精液がキャスの膣内に流\n　し込まれた。",
-      "en": ""
+      "en": "Thick spurts of cum poured from my tip into Cass's pussy."
     },
     {
       "id": "hh0108.txt:0x00a1c",
@@ -3120,7 +3120,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁ……ぅぁ……むぁ……」",
-      "en": ""
+      "en": "\"Ah... uah... mwah...\""
     },
     {
       "id": "hh0108.txt:0x00a3a",
@@ -3130,7 +3130,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　そして、射精を終えた俺はまたモノを動かしてや\n　る。",
-      "en": ""
+      "en": "No sooner had I finished cumming than I started thrusting again."
     },
     {
       "id": "hh0108.txt:0x00a8f",
@@ -3140,7 +3140,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁ……ぁっ、ひっ……」",
-      "en": ""
+      "en": "\"Ah... ah, eek...\""
     },
     {
       "id": "hh0108.txt:0x00aab",
@@ -3150,7 +3150,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　キャスが達するように。",
-      "en": ""
+      "en": "Just to push Cass over the edge."
     },
     {
       "id": "hh0108.txt:0x00ae1",
@@ -3160,7 +3160,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぁ、ぁっ、やっ」",
-      "en": ""
+      "en": "\"Ah, ah, no!\""
     },
     {
       "id": "hh0108.txt:0x00af7",
@@ -3170,7 +3170,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　キャスはそれに抵抗するように身体を強張らせた。",
-      "en": ""
+      "en": "Cass tensed her whole body, trying to fight it off."
     },
     {
       "id": "hh0108.txt:0x00b45",
@@ -3180,7 +3180,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ひっ」",
-      "en": ""
+      "en": "\"Eek!\""
     },
     {
       "id": "hh0108.txt:0x00b51",
@@ -3190,7 +3190,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "　だが、無駄だ。",
-      "en": ""
+      "en": "Completely pointless."
     },
     {
       "id": "hh0108.txt:0x00ba1",
@@ -3200,7 +3200,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ああああああああああっ！」",
-      "en": ""
+      "en": "\"Aaaaaaaaaah!\""
     },
     {
       "id": "hh0108.txt:0x00bc1",
@@ -3210,7 +3210,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　キャスの意思を無視し、キャスの身体は快楽に達\n　して震えた。",
-      "en": ""
+      "en": "Ignoring her pride, Cass's body shook violently as she climaxed."
     },
     {
       "id": "hh0108.txt:0x00c04",
@@ -3220,7 +3220,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "　キャスの陰部から放たれる潮に満足しながら、俺\n　は次の相手を探した。",
-      "en": ""
+      "en": "Satisfied by the rush of juices squirting from her pussy, I looked around for who was next."
     },
     {
       "id": "hh0108.txt:0x00c67",
@@ -3230,7 +3230,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "「ぁ、わ、私に……」",
-      "en": ""
+      "en": "\"Ah, d-do me...\""
     },
     {
       "id": "hh0108.txt:0x00c7f",
@@ -3240,7 +3240,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "　俺はキャスとその仲間達と、長く楽しんだ。",
-      "en": ""
+      "en": "I had a long, thorough session with Cass and her squad."
     },
     {
       "id": "hh0109.txt:0x0007f",
@@ -3250,7 +3250,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "「んぁ、ぁ、ぁ、んぁん」",
-      "en": ""
+      "en": "\"Ngah, ah, ah, ngahn!\""
     },
     {
       "id": "hh0109.txt:0x000b5",
@@ -3260,7 +3260,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「ぅ……」",
-      "en": ""
+      "en": "\"Ugh...\""
     },
     {
       "id": "hh0109.txt:0x000d0",
@@ -3270,7 +3270,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「おい、キャス」",
-      "en": ""
+      "en": "\"Hey, Cass.\""
     },
     {
       "id": "hh0109.txt:0x00120",
@@ -3280,7 +3280,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「な、なに……？」",
-      "en": ""
+      "en": "\"Wh-What...?\""
     },
     {
       "id": "hh0109.txt:0x00143",
@@ -3290,7 +3290,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「いま、地上で変な事になっていないか？」",
-      "en": ""
+      "en": "\"Anything weird going on up on the surface lately?\""
     },
     {
       "id": "hh0109.txt:0x00189",
@@ -3300,7 +3300,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "hh0109.txt:0x001a2",
@@ -3310,7 +3310,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「どうも様子が変だ」",
-      "en": ""
+      "en": "\"Something feels off.\""
     },
     {
       "id": "hh0109.txt:0x001d4",
@@ -3320,7 +3320,7 @@
       "line_count": 2,
       "speaker_jp": "キャス",
       "jp": "「ぅぁ……べ、別に……\n　そんな事は無いと思うけど……」",
-      "en": ""
+      "en": "\"Uah... N-Nothing in particular... I don't think so, anyway...\""
     },
     {
       "id": "hh0109.txt:0x0022d",
@@ -3330,7 +3330,7 @@
       "line_count": 1,
       "speaker_jp": "ルーシー",
       "jp": "「あ、あの……」",
-      "en": ""
+      "en": "\"U-Um...\""
     },
     {
       "id": "hh0109.txt:0x0024e",
@@ -3340,7 +3340,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「なんだ？」",
-      "en": ""
+      "en": "\"What is it?\""
     },
     {
       "id": "hh0109.txt:0x0027a",
@@ -3350,7 +3350,7 @@
       "line_count": 1,
       "speaker_jp": "ルーシー",
       "jp": "「姫様が……兵士を鍛えて、森を攻略するって噂は」",
-      "en": ""
+      "en": "\"There's a rumor the princess is training soldiers to conquer the forest...\""
     },
     {
       "id": "hh0109.txt:0x002bb",
@@ -3360,7 +3360,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「それは、前からだろ」",
-      "en": ""
+      "en": "\"Hasn't she always been doing that?\""
     },
     {
       "id": "hh0109.txt:0x002ef",
@@ -3370,7 +3370,7 @@
       "line_count": 1,
       "speaker_jp": "ヒィア",
       "jp": "「それが、最近は妙に熱心にやっています」",
-      "en": ""
+      "en": "\"Yes, except lately she's been strangely intense about it.\""
     },
     {
       "id": "hh0109.txt:0x00337",
@@ -3380,7 +3380,7 @@
       "line_count": 4,
       "speaker_jp": "ルーシー",
       "jp": "「兵士達の態度も、その……\n　前は冒険者なんかにならう事は無いって態度だっ\n　たけど、今は教えてくださいって頭を下げてくる\n　し」",
-      "en": ""
+      "en": "\"Even the soldiers changed... Before, they acted too proud to learn from adventurers, and now they bow and ask us to teach them.\""
     },
     {
       "id": "hh0109.txt:0x003cd",
@@ -3390,7 +3390,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「む……」",
-      "en": ""
+      "en": "\"Hmm...\""
     },
     {
       "id": "hh0109.txt:0x003db",
@@ -3400,7 +3400,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　それが原因なのか？",
-      "en": ""
+      "en": "Could that be what's behind it?"
     },
     {
       "id": "hh0109.txt:0x003f3",
@@ -3410,7 +3410,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　……",
-      "en": ""
+      "en": "..."
     },
     {
       "id": "hh0109.txt:0x00417",
@@ -3420,7 +3420,7 @@
       "line_count": 1,
       "speaker_jp": "キャス",
       "jp": "「よくわからないけど、戻ったら調べてみるわ」",
-      "en": ""
+      "en": "\"I'm not sure what's going on, but I'll look into it once we get back.\""
     },
     {
       "id": "hh0109.txt:0x00454",
@@ -3430,7 +3430,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ああ、頼んだ。\n　お前達もな」",
-      "en": ""
+      "en": "\"Yeah, appreciate it. You girls too.\""
     },
     {
       "id": "hh0109.txt:0x00493",
@@ -3440,7 +3440,7 @@
       "line_count": 1,
       "speaker_jp": "ヒィア",
       "jp": "「え、あ、はい」",
-      "en": ""
+      "en": "\"Oh, uh, yes!\""
     },
     {
       "id": "hh0109.txt:0x004b4",
@@ -3450,7 +3450,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「よし、雑談は終わりだ。\n　続けるぞ」",
-      "en": ""
+      "en": "\"Alright, enough chitchat. Back to work.\""
     },
     {
       "id": "hh0109.txt:0x004f7",
@@ -3460,7 +3460,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "「ぁぁん」",
-      "en": ""
+      "en": "\"Aaahn!\""
     },
     {
       "id": "hh0109.txt:0x00505",
@@ -3470,7 +3470,7 @@
       "line_count": 1,
       "speaker_jp": "エマ",
       "jp": "　俺はキャスとその仲間達と、長く楽しんだ。",
-      "en": ""
+      "en": "I had a long, thorough session with Cass and her squad."
     }
   ]
 }

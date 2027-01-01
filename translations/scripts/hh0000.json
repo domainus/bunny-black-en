@@ -10,7 +10,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　俺はマイケルから貰った情報を持って、ラキアさ\n　んの元にやってきた。",
-      "en": ""
+      "en": "Armed with the intel I got from Michael, I came to see Rakia."
     },
     {
       "id": "hh0001.txt:0x000c9",
@@ -20,7 +20,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「どうしました？」",
-      "en": ""
+      "en": "\"How may I help you?\""
     },
     {
       "id": "hh0001.txt:0x000ec",
@@ -30,7 +30,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「えーっとだな」",
-      "en": ""
+      "en": "\"Uh, well, see...\""
     },
     {
       "id": "hh0001.txt:0x00100",
@@ -40,7 +40,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺は少し躊躇したが、踏み出した。",
-      "en": ""
+      "en": "I hesitated for a second, then took the plunge."
     },
     {
       "id": "hh0001.txt:0x00133",
@@ -50,7 +50,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさんを買いたい」",
-      "en": ""
+      "en": "\"I want to buy you, Rakia.\""
     },
     {
       "id": "hh0001.txt:0x00169",
@@ -60,7 +60,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「……お支払い金額の提示をお願いします」",
-      "en": ""
+      "en": "\"...Please state the amount you wish to offer.\""
     },
     {
       "id": "hh0001.txt:0x001a4",
@@ -70,7 +70,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　おおおっ。",
-      "en": ""
+      "en": "Whoa!"
     },
     {
       "id": "hh0001.txt:0x001b4",
@@ -80,7 +80,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんが拒否しない。",
-      "en": ""
+      "en": "Rakia didn't turn me down."
     },
     {
       "id": "hh0001.txt:0x001d2",
@@ -90,7 +90,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　つまり、売っているのだ。",
-      "en": ""
+      "en": "That means she really is for sale."
     },
     {
       "id": "hh0001.txt:0x001f0",
@@ -100,7 +100,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　後は……",
-      "en": ""
+      "en": "Now all that's left is..."
     },
     {
       "id": "hh0001.txt:0x00246",
@@ -110,7 +110,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「その前にご注意です」",
-      "en": ""
+      "en": "\"Before that, a word of caution.\""
     },
     {
       "id": "hh0001.txt:0x0026d",
@@ -120,7 +120,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ん？」",
-      "en": ""
+      "en": "\"Hm?\""
     },
     {
       "id": "hh0001.txt:0x00293",
@@ -130,7 +130,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「私には最低金額が設定されていますが、それ以上\n　にお支払いされたとしてもご返却いたしません」",
-      "en": ""
+      "en": "\"I have a set minimum price, and if you pay more than that, I will not refund the difference.\""
     },
     {
       "id": "hh0001.txt:0x00310",
@@ -140,7 +140,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「また、提示金額が最低金額に達しなかった場合、\n　その金額は没収となります」",
-      "en": ""
+      "en": "\"Furthermore, if your offer falls short of that minimum, the entire sum is forfeited.\""
     },
     {
       "id": "hh0001.txt:0x0036e",
@@ -150,7 +150,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「没収？」",
-      "en": ""
+      "en": "\"Forfeited?\""
     },
     {
       "id": "hh0001.txt:0x00396",
@@ -160,7 +160,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「はい。\n　挑戦料とお思いください」",
-      "en": ""
+      "en": "\"Yes. Please think of it as a challenge fee.\""
     },
     {
       "id": "hh0001.txt:0x003cc",
@@ -170,7 +170,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……な、なるほど」",
-      "en": ""
+      "en": "\"...I-I see.\""
     },
     {
       "id": "hh0001.txt:0x003f3",
@@ -180,7 +180,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　低い金額を提示すれば、失うだけ。",
-      "en": ""
+      "en": "Offer too little, and I just throw my money away."
     },
     {
       "id": "hh0001.txt:0x00419",
@@ -190,7 +190,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　多過ぎれば損をする。",
-      "en": ""
+      "en": "Offer too much, and I take a loss."
     },
     {
       "id": "hh0001.txt:0x00433",
@@ -200,7 +200,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　しかし、俺は……",
-      "en": ""
+      "en": "Even so, I'm..."
     },
     {
       "id": "hh0001.txt:0x00449",
@@ -210,7 +210,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　やる！",
-      "en": ""
+      "en": "Doing this!"
     },
     {
       "id": "hh0001.txt:0x00461",
@@ -220,7 +220,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　ラキアさんを買う。",
-      "en": ""
+      "en": "I'm buying Rakia."
     },
     {
       "id": "hh0001.txt:0x00479",
@@ -230,7 +230,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　再チャレンジだ！",
-      "en": ""
+      "en": "Time for another try!"
     },
     {
       "id": "hh0001.txt:0x00506",
@@ -240,7 +240,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「残念でした。\n　またのチャレンジをお待ちしております」",
-      "en": ""
+      "en": "\"Better luck next time. I look forward to your next attempt.\""
     },
     {
       "id": "hh0001.txt:0x00550",
@@ -250,7 +250,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「のぉぉっ！」",
-      "en": ""
+      "en": "\"Nooooo!\""
     },
     {
       "id": "hh0001.txt:0x005bf",
@@ -260,7 +260,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「結構です。\n　では、こちらに」",
-      "en": ""
+      "en": "\"Very well. Right this way, please.\""
     },
     {
       "id": "hh0001.txt:0x005f3",
@@ -270,7 +270,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　俺はラキアさんに案内されるがまま、付いて行っ\n　た。",
-      "en": ""
+      "en": "I let Rakia lead me along and followed right behind her."
     },
     {
       "id": "hh0001.txt:0x0062e",
@@ -280,7 +280,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　そこは、ラキアさんの店の裏側。",
-      "en": ""
+      "en": "She took me into the back of her shop."
     },
     {
       "id": "hh0001.txt:0x00652",
@@ -290,7 +290,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　従業員用の待機場所だった。",
-      "en": ""
+      "en": "It was the staff waiting room."
     },
     {
       "id": "hh0001.txt:0x0069b",
@@ -300,7 +300,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　俺はラキアさんを抱えていた。",
-      "en": ""
+      "en": "Before I knew it, I had Rakia in my arms."
     },
     {
       "id": "hh0001.txt:0x006bd",
@@ -310,7 +310,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　目の前にはラキアさんの胸がある。",
-      "en": ""
+      "en": "Her breasts were right in front of my face."
     },
     {
       "id": "hh0001.txt:0x0071f",
@@ -320,7 +320,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「や、優しく……してくだ……はうっ」",
-      "en": ""
+      "en": "\"B-Be gentle... please... Hah!\""
     },
     {
       "id": "hh0001.txt:0x00747",
@@ -330,7 +330,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　思わず、ラキアさんの胸に吸い付いていた。",
-      "en": ""
+      "en": "Without thinking, I latched my mouth onto her breast."
     },
     {
       "id": "hh0001.txt:0x0078f",
@@ -340,7 +340,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁ、うあっ、ぁぁっ」",
-      "en": ""
+      "en": "\"Ah, uah, aaah!\""
     },
     {
       "id": "hh0001.txt:0x007a9",
@@ -350,7 +350,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　口内に広がるラキアさんの匂い。",
-      "en": ""
+      "en": "Rakia's scent filled my mouth."
     },
     {
       "id": "hh0001.txt:0x007cd",
@@ -360,7 +360,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　味。",
-      "en": ""
+      "en": "Her taste, too."
     },
     {
       "id": "hh0001.txt:0x007d7",
@@ -370,7 +370,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　舌先で乳首を刺激して立たせる。",
-      "en": ""
+      "en": "I flicked her nipple with the tip of my tongue until it stood stiff."
     },
     {
       "id": "hh0001.txt:0x00837",
@@ -380,7 +380,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁ、ぁぅぅっ」",
-      "en": ""
+      "en": "\"Ah, auuuh!\""
     },
     {
       "id": "hh0001.txt:0x0084b",
@@ -390,7 +390,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　そして、ピンっと立った乳首を歯で挟み、引っ張っ\n　た。",
-      "en": ""
+      "en": "Then I caught the erect nipple between my teeth and tugged."
     },
     {
       "id": "hh0001.txt:0x008a2",
@@ -400,7 +400,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ぅぅぅっ\n　ら、乱暴です」",
-      "en": ""
+      "en": "\"Uuugh! Th-That's too rough!\""
     },
     {
       "id": "hh0001.txt:0x008c3",
@@ -410,7 +410,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　片方の胸を堪能した後、もう片方にも同じ事をす\n　る。",
-      "en": ""
+      "en": "After savoring one breast, I gave the other the exact same treatment."
     },
     {
       "id": "hh0001.txt:0x00918",
@@ -420,7 +420,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「くぁ……ぁ……」",
-      "en": ""
+      "en": "\"Kwah... ah...\""
     },
     {
       "id": "hh0001.txt:0x0092e",
@@ -430,7 +430,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　その行為によって、俺のモノはギンギンに膨張し、\n　挿入を待っている。",
-      "en": ""
+      "en": "Just doing that had my cock rock-hard and throbbing, eager to push inside."
     },
     {
       "id": "hh0001.txt:0x00979",
@@ -440,7 +440,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　俺は手をラキアさんの陰部に這わせた。",
-      "en": ""
+      "en": "I slid my hand down to Rakia's pussy."
     },
     {
       "id": "hh0001.txt:0x009bd",
@@ -450,7 +450,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぅぁ……」",
-      "en": ""
+      "en": "\"Uah...\""
     },
     {
       "id": "hh0001.txt:0x009cd",
@@ -460,7 +460,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　まだ準備が出来ていない。",
-      "en": ""
+      "en": "She wasn't wet enough yet."
     },
     {
       "id": "hh0001.txt:0x009eb",
@@ -470,7 +470,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　俺は手でラキアさんの陰部を弄りながら、再度、\n　胸に吸い付く。",
-      "en": ""
+      "en": "Working her pussy with my fingers, I latched back onto her breasts."
     },
     {
       "id": "hh0001.txt:0x00a4a",
@@ -480,7 +480,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「くぅぁっ」",
-      "en": ""
+      "en": "\"Kuuah!\""
     },
     {
       "id": "hh0001.txt:0x00a5a",
@@ -490,7 +490,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんは抵抗したりはせず、それに耐えるよ\n　うにジッとしたままだった。",
-      "en": ""
+      "en": "Rakia didn't resist at all, holding completely still as if enduring it."
     },
     {
       "id": "hh0001.txt:0x00ab8",
@@ -500,7 +500,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさん」",
-      "en": ""
+      "en": "\"Rakia.\""
     },
     {
       "id": "hh0001.txt:0x00b06",
@@ -510,7 +510,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぅぁ……な、なんですか？」",
-      "en": ""
+      "en": "\"Uah... Y-Yes, what is it?\""
     },
     {
       "id": "hh0001.txt:0x00b33",
@@ -520,7 +520,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……どうして、こんな契約を」",
-      "en": ""
+      "en": "\"...Why did you make a contract like this?\""
     },
     {
       "id": "hh0001.txt:0x00b55",
@@ -530,7 +530,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　ラキアさんが行っている悪魔契約。",
-      "en": ""
+      "en": "Rakia's Demon Contract."
     },
     {
       "id": "hh0001.txt:0x00b7b",
@@ -540,7 +540,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　それは“人間に対して、特定の金額で身を許す”\n　と言うものだった。",
-      "en": ""
+      "en": "Its terms were: 'Sell your body to any human who pays a set amount.'"
     },
     {
       "id": "hh0001.txt:0x00bc4",
@@ -550,7 +550,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　契約が精神的な苦行でも、得られる力は大きいら\n　しい。",
-      "en": ""
+      "en": "Apparently, the greater the mental ordeal of a contract, the more power it grants."
     },
     {
       "id": "hh0001.txt:0x00c01",
@@ -560,7 +560,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　なるほど。",
-      "en": ""
+      "en": "Makes sense."
     },
     {
       "id": "hh0001.txt:0x00c11",
@@ -570,7 +570,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　力の弱い人間に、金で身を売るなど悪魔族として\n　は苦行以外の何者でもないだろう。",
-      "en": ""
+      "en": "For a demon, selling your body to a weak human for money would be pure torment."
     },
     {
       "id": "hh0001.txt:0x00c68",
@@ -580,7 +580,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　契約で決めた金額が安ければ安いほど、得られる\n　力はさらに大きくなる。",
-      "en": ""
+      "en": "And the cheaper the price you set in the contract, the stronger the power you gain."
     },
     {
       "id": "hh0001.txt:0x00cc2",
@@ -590,7 +590,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさんのイメージとは掛け離れている」",
-      "en": ""
+      "en": "\"It just doesn't fit my image of you at all.\""
     },
     {
       "id": "hh0001.txt:0x00cf0",
@@ -600,7 +600,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　まあ、その契約を盾に身体を要求している俺が言\n　うのもなんだが……",
-      "en": ""
+      "en": "Well, maybe I'm not one to talk while using that contract to claim her body..."
     },
     {
       "id": "hh0001.txt:0x00d53",
@@ -610,7 +610,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「誰も……」",
-      "en": ""
+      "en": "\"Nobody...\""
     },
     {
       "id": "hh0001.txt:0x00d7d",
@@ -620,7 +620,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「誰も払えない金額でした」",
-      "en": ""
+      "en": "\"It was an amount nobody could ever pay.\""
     },
     {
       "id": "hh0001.txt:0x00db5",
@@ -630,7 +630,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「昔は……」",
-      "en": ""
+      "en": "\"Long ago...\""
     },
     {
       "id": "hh0001.txt:0x00ddf",
@@ -640,7 +640,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「それが、時代が進み……\n　お金の価値が変わって……」",
-      "en": ""
+      "en": "\"But as the eras passed... the value of money changed...\""
     },
     {
       "id": "hh0001.txt:0x00e27",
@@ -650,7 +650,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あの額になったのか」",
-      "en": ""
+      "en": "\"And it ended up at that price?\""
     },
     {
       "id": "hh0001.txt:0x00e41",
@@ -660,7 +660,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　かなり安い。",
-      "en": ""
+      "en": "It was pretty damn cheap."
     },
     {
       "id": "hh0001.txt:0x00e53",
@@ -670,7 +670,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　低級娼婦なみの金額。",
-      "en": ""
+      "en": "About what you'd pay a low-end prostitute."
     },
     {
       "id": "hh0001.txt:0x00e87",
@@ -680,7 +680,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「……はい」",
-      "en": ""
+      "en": "\"...Yes.\""
     },
     {
       "id": "hh0001.txt:0x00e97",
@@ -690,7 +690,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　なるほど、不幸な事だ。",
-      "en": ""
+      "en": "Talk about rotten luck."
     },
     {
       "id": "hh0001.txt:0x00eb3",
@@ -700,7 +700,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　しかし、ラキアさんは微笑んだ。",
-      "en": ""
+      "en": "Still, Rakia gave me a gentle smile."
     },
     {
       "id": "hh0001.txt:0x00ef1",
@@ -710,7 +710,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「私の初めての相手が、ダークス様で……\n　よかったとも思っています」",
-      "en": ""
+      "en": "\"I'm actually glad... that my first time is with you, Lord Darkus.\""
     },
     {
       "id": "hh0001.txt:0x00f47",
@@ -720,7 +720,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさん……」",
-      "en": ""
+      "en": "\"Rakia...\""
     },
     {
       "id": "hh0001.txt:0x00f5d",
@@ -730,7 +730,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　初めて？",
-      "en": ""
+      "en": "Her first time?"
     },
     {
       "id": "hh0001.txt:0x00f6b",
@@ -740,7 +740,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　え？",
-      "en": ""
+      "en": "Wait, what?"
     },
     {
       "id": "hh0001.txt:0x00f75",
@@ -750,7 +750,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　ま、まあ、あの契約を知らなければ、交渉する事\n　も無いか……",
-      "en": ""
+      "en": "W-Well, if nobody knew about the contract, nobody would ever try negotiating..."
     },
     {
       "id": "hh0001.txt:0x00fb8",
@@ -760,7 +760,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　あのラキアさんの初めて……",
-      "en": ""
+      "en": "The Rakia's first time..."
     },
     {
       "id": "hh0001.txt:0x00fd8",
@@ -770,7 +770,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺が……",
-      "en": ""
+      "en": "And I'm the one getting it..."
     },
     {
       "id": "hh0001.txt:0x00ff3",
@@ -780,7 +780,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「我慢できない」",
-      "en": ""
+      "en": "\"I can't hold back anymore.\""
     },
     {
       "id": "hh0001.txt:0x01007",
@@ -790,7 +790,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺はラキアさんの目を見た。",
-      "en": ""
+      "en": "I looked straight into Rakia's eyes."
     },
     {
       "id": "hh0001.txt:0x01063",
@@ -800,7 +800,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁ……」",
-      "en": ""
+      "en": "\"Ah...\""
     },
     {
       "id": "hh0001.txt:0x01071",
@@ -810,7 +810,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんは、少し迷った後、ゆっくりと頷いた。",
-      "en": ""
+      "en": "After a moment's hesitation, Rakia gave a slow nod."
     },
     {
       "id": "hh0001.txt:0x010a5",
@@ -820,7 +820,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　俺はモノ先をラキアさんの陰部に押し付ける。",
-      "en": ""
+      "en": "I pressed the tip of my cock against her wet entrance."
     },
     {
       "id": "hh0001.txt:0x01111",
@@ -830,7 +830,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぅっ」",
-      "en": ""
+      "en": "\"Ugh!\""
     },
     {
       "id": "hh0001.txt:0x0111d",
@@ -840,7 +840,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　モノ先がググッとラキアさんの膣口を押し広げよ\n　うとした。",
-      "en": ""
+      "en": "My head steadily pushed against Rakia's tight opening, prying her apart."
     },
     {
       "id": "hh0001.txt:0x01178",
@@ -850,7 +850,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「っ！」",
-      "en": ""
+      "en": "\"Ngh!\""
     },
     {
       "id": "hh0001.txt:0x01191",
@@ -860,7 +860,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさん、力を抜いて」",
-      "en": ""
+      "en": "\"Relax a little, Rakia.\""
     },
     {
       "id": "hh0001.txt:0x011c9",
@@ -870,7 +870,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぅぁ、で、でも……んっ」",
-      "en": ""
+      "en": "\"Uah, b-but... Ngh!\""
     },
     {
       "id": "hh0001.txt:0x011e7",
@@ -880,7 +880,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんは、戸惑いながらもなんとか力を少し\n　緩めた。",
-      "en": ""
+      "en": "Looking flustered, Rakia managed to ease some of the tension from her body."
     },
     {
       "id": "hh0001.txt:0x01226",
@@ -890,7 +890,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　その瞬間、俺のモノ先がズブッと膣内への侵入を\n　開始する。",
-      "en": ""
+      "en": "The instant she did, the head of my cock sank smoothly into her pussy."
     },
     {
       "id": "hh0001.txt:0x01281",
@@ -900,7 +900,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぅぁぁっ……」",
-      "en": ""
+      "en": "\"Uaaah...\""
     },
     {
       "id": "hh0001.txt:0x01295",
@@ -910,7 +910,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　俺のモノはズブズブと潜り込み、そしてラキアさ\n　んの膜に引っかかる。",
-      "en": ""
+      "en": "My shaft slid deeper and deeper inside until it caught against her hymen."
     },
     {
       "id": "hh0001.txt:0x012fa",
@@ -920,7 +920,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「っ！\n　ぅ……」",
-      "en": ""
+      "en": "\"Ngh! Uuuh...\""
     },
     {
       "id": "hh0001.txt:0x01311",
@@ -930,7 +930,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　しかし、一瞬だ。",
-      "en": ""
+      "en": "It only lasted a second."
     },
     {
       "id": "hh0001.txt:0x01327",
@@ -940,7 +940,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　俺のモノは膜をあっさりと破り、さらに奥を目指\n　した。",
-      "en": ""
+      "en": "My cock tore straight through her maidenhead and drove even deeper."
     },
     {
       "id": "hh0001.txt:0x013a0",
@@ -950,7 +950,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ふぅぅっ！」",
-      "en": ""
+      "en": "\"Fuuuh!\""
     },
     {
       "id": "hh0001.txt:0x013b2",
@@ -960,7 +960,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　モノ先が、ラキアさんの膣奥にある子宮口らしき\n　場所を突いた。",
-      "en": ""
+      "en": "The tip bumped right against what had to be the mouth of her womb."
     },
     {
       "id": "hh0001.txt:0x013f7",
@@ -970,7 +970,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　俺はそれを確認するように、さらに二度、三度と\n　モノ先で突き押す。",
-      "en": ""
+      "en": "To be sure, I nudged and pressed against it two, three more times."
     },
     {
       "id": "hh0001.txt:0x0145a",
@@ -980,7 +980,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁ……ぁ……ぅぁ……」",
-      "en": ""
+      "en": "\"Ah... ah... uah...\""
     },
     {
       "id": "hh0001.txt:0x01476",
@@ -990,7 +990,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　ここが子宮口だと確信した俺は、モノをゆっくり\n　と抜き始めた。",
-      "en": ""
+      "en": "Certain I'd reached her cervix, I slowly began drawing my cock back."
     },
     {
       "id": "hh0001.txt:0x014d5",
@@ -1000,7 +1000,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁ……ぅぁっ」",
-      "en": ""
+      "en": "\"Ah... uah!\""
     },
     {
       "id": "hh0001.txt:0x014e9",
@@ -1010,7 +1010,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　モノを半分ぐらい抜いたところで、また突き入れ\n　る。",
-      "en": ""
+      "en": "Once I'd pulled halfway out, I thrust right back in."
     },
     {
       "id": "hh0001.txt:0x0153e",
@@ -1020,7 +1020,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁぁっ！」",
-      "en": ""
+      "en": "\"Aaah!\""
     },
     {
       "id": "hh0001.txt:0x0154e",
@@ -1030,7 +1030,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんの膣内でモノを擦った俺は、頭の中で\n　欲望が膨らみ始める。",
-      "en": ""
+      "en": "Feeling my cock rub along Rakia's tight walls sent lust surging through my head."
     },
     {
       "id": "hh0001.txt:0x015b3",
@@ -1040,7 +1040,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁっ、ぁっ、ぁぁぁっ！」",
-      "en": ""
+      "en": "\"Ah, ah, aaaah!\""
     },
     {
       "id": "hh0001.txt:0x015d1",
@@ -1050,7 +1050,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　止まらない。",
-      "en": ""
+      "en": "I couldn't stop."
     },
     {
       "id": "hh0001.txt:0x015e3",
@@ -1060,7 +1060,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　俺は腰をガツガツと振り、ラキアさんの膣内を掻\n　き回した。",
-      "en": ""
+      "en": "I slammed my hips into her relentlessly, churning up her tight pussy."
     },
     {
       "id": "hh0001.txt:0x0163e",
@@ -1070,7 +1070,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「うぁ、ぁ、うぁぁぁっ」",
-      "en": ""
+      "en": "\"Uah, ah, uaaah!\""
     },
     {
       "id": "hh0001.txt:0x0165a",
@@ -1080,7 +1080,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　あのラキアさんの膣内にモノを突き入れている。",
-      "en": ""
+      "en": "I was burying my cock deep inside Rakia."
     },
     {
       "id": "hh0001.txt:0x0168c",
@@ -1090,7 +1090,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　その事実が、俺の欲望をさらに膨らませる。",
-      "en": ""
+      "en": "That thought alone made my lust swell even harder."
     },
     {
       "id": "hh0001.txt:0x016d4",
@@ -1100,7 +1100,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁ、ぁ、ひ、ひぁ、うぁ」",
-      "en": ""
+      "en": "\"Ah, ah, h-hiah, uah!\""
     },
     {
       "id": "hh0001.txt:0x016f2",
@@ -1110,7 +1110,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "　初めてだと言ったラキアさんに、優しくして欲し\n　いと言ったラキアさんに、残酷なまでに激しい行\n　為を強要していた。",
-      "en": ""
+      "en": "She'd told me it was her first time, begged me to be gentle, yet I was pounding her with cruel intensity."
     },
     {
       "id": "hh0001.txt:0x01786",
@@ -1120,7 +1120,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁ、ひ、く、うぁ、ぁ、ぁ、ぁぁっ！」",
-      "en": ""
+      "en": "\"Ah, hi, ku, uah, ah, ah, aaah!\""
     },
     {
       "id": "hh0001.txt:0x017b0",
@@ -1130,7 +1130,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　悪いと思う気持ちはある。",
-      "en": ""
+      "en": "Part of me felt bad about it."
     },
     {
       "id": "hh0001.txt:0x017ce",
@@ -1140,7 +1140,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　しかし、それ以上に俺はラキアさんの肉体を求め\n　ていた。",
-      "en": ""
+      "en": "Even so, my hunger for Rakia's body overwhelmed everything else."
     },
     {
       "id": "hh0001.txt:0x01827",
@@ -1150,7 +1150,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「くっ、ぅ、ぅ、ぅぁ、ぅぁっ」",
-      "en": ""
+      "en": "\"Kuh, u, u, uah, uah!\""
     },
     {
       "id": "hh0001.txt:0x01849",
@@ -1160,7 +1160,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　射精する。",
-      "en": ""
+      "en": "I'm gonna cum."
     },
     {
       "id": "hh0001.txt:0x01859",
@@ -1170,7 +1170,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　射精する。",
-      "en": ""
+      "en": "I'm gonna cum."
     },
     {
       "id": "hh0001.txt:0x01869",
@@ -1180,7 +1180,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　俺の頭の中はそれだけだった。",
-      "en": ""
+      "en": "That was the only thought left in my head."
     },
     {
       "id": "hh0001.txt:0x018e6",
@@ -1190,7 +1190,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁぁぁぁぁぁぁぁっ！」",
-      "en": ""
+      "en": "\"Aaaaaaaaah!\""
     },
     {
       "id": "hh0001.txt:0x01902",
@@ -1200,7 +1200,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　俺はラキアさんの膣奥にモノを突き立てながら、\n　射精を開始していた。",
-      "en": ""
+      "en": "Burying my cock as deep inside Rakia as it would go, I erupted."
     },
     {
       "id": "hh0001.txt:0x01967",
@@ -1210,7 +1210,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁぁぁ……ぅぁ……」",
-      "en": ""
+      "en": "\"Aaah... uah...\""
     },
     {
       "id": "hh0001.txt:0x01981",
@@ -1220,7 +1220,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　ドクンッドクンッドクンッドクンッドクンッ……",
-      "en": ""
+      "en": "Spurt, spurt, spurt, spurt, spurt..."
     },
     {
       "id": "hh0001.txt:0x019b3",
@@ -1230,7 +1230,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　鼓動にあわせ、モノ先から精液が飛び出している。",
-      "en": ""
+      "en": "With every pulse of my cock, hot semen shot out from the tip."
     },
     {
       "id": "hh0001.txt:0x019e7",
@@ -1240,7 +1240,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　ドクンッドクンッドクンッドクンッドクンッ……",
-      "en": ""
+      "en": "Spurt, spurt, spurt, spurt, spurt..."
     },
     {
       "id": "hh0001.txt:0x01a19",
@@ -1250,7 +1250,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　止まらない。",
-      "en": ""
+      "en": "It wouldn't stop."
     },
     {
       "id": "hh0001.txt:0x01a2b",
@@ -1260,7 +1260,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　俺の精液が、ラキアさんの膣内に、子宮に流し込\n　まれている。",
-      "en": ""
+      "en": "My cum poured straight into Rakia's pussy, flooding her womb."
     },
     {
       "id": "hh0001.txt:0x01a6e",
@@ -1270,7 +1270,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　その征服感が、俺を包み込む。",
-      "en": ""
+      "en": "A rush of pure conquest washed over me."
     },
     {
       "id": "hh0001.txt:0x01aaa",
@@ -1280,7 +1280,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁぅ……」",
-      "en": ""
+      "en": "\"Auh...\""
     },
     {
       "id": "hh0001.txt:0x01aba",
@@ -1290,7 +1290,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　しかし、その後に来るのは後悔だ。",
-      "en": ""
+      "en": "Right after, though, came a pang of regret."
     },
     {
       "id": "hh0001.txt:0x01aed",
@@ -1300,7 +1300,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「悪い……」",
-      "en": ""
+      "en": "\"Sorry...\""
     },
     {
       "id": "hh0001.txt:0x01afd",
@@ -1310,7 +1310,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　激しくやりすぎた。",
-      "en": ""
+      "en": "I went way too rough on her."
     },
     {
       "id": "hh0001.txt:0x01b2f",
@@ -1320,7 +1320,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「……ぃ、ぃぇ……」",
-      "en": ""
+      "en": "\"...N-No...\""
     },
     {
       "id": "hh0001.txt:0x01b61",
@@ -1330,7 +1330,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「良いんです……好きにしてください」",
-      "en": ""
+      "en": "\"It's fine... Please do whatever you like.\""
     },
     {
       "id": "hh0001.txt:0x01b89",
@@ -1340,7 +1340,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　俺は涙目のラキアさんにキスをした。",
-      "en": ""
+      "en": "I kissed Rakia, her eyes glistening with tears."
     },
     {
       "id": "hh0001.txt:0x01bb1",
@@ -1350,7 +1350,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　あのラキアさんと舌を絡めている。",
-      "en": ""
+      "en": "I was tangling tongues with Rakia."
     },
     {
       "id": "hh0001.txt:0x01bd7",
@@ -1360,7 +1360,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　俺のモノの興奮は収まらない。",
-      "en": ""
+      "en": "My cock refused to go soft."
     },
     {
       "id": "hh0001.txt:0x01c06",
@@ -1370,7 +1370,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あ、あの……ラキアさん」",
-      "en": ""
+      "en": "\"U-Uh... Rakia?\""
     },
     {
       "id": "hh0001.txt:0x01c3e",
@@ -1380,7 +1380,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「な、なんですか？」",
-      "en": ""
+      "en": "\"Y-Yes, what is it?\""
     },
     {
       "id": "hh0001.txt:0x01c63",
@@ -1390,7 +1390,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あの金で、ラキアさんをどれだけ拘束できるんだ」",
-      "en": ""
+      "en": "\"How long does that money buy me with you?\""
     },
     {
       "id": "hh0001.txt:0x01c97",
@@ -1400,7 +1400,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　一回だけか？",
-      "en": ""
+      "en": "Just one round?"
     },
     {
       "id": "hh0001.txt:0x01ca9",
@@ -1410,7 +1410,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　それとも……",
-      "en": ""
+      "en": "Or maybe..."
     },
     {
       "id": "hh0001.txt:0x01cd5",
@@ -1420,7 +1420,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ひ、一晩です」",
-      "en": ""
+      "en": "\"O-One whole night.\""
     },
     {
       "id": "hh0001.txt:0x01cf6",
@@ -1430,7 +1430,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……」",
-      "en": ""
+      "en": "\"...\""
     },
     {
       "id": "hh0001.txt:0x01d02",
@@ -1440,7 +1440,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺はラキアさんの肉体を、さらに求めた。",
-      "en": ""
+      "en": "I claimed Rakia's body all over again."
     },
     {
       "id": "hh0001.txt:0x01d9c",
@@ -1450,7 +1450,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぅぅ……」",
-      "en": ""
+      "en": "\"Uuu...\""
     },
     {
       "id": "hh0001.txt:0x01db9",
@@ -1460,7 +1460,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「かわいかったぞ」",
-      "en": ""
+      "en": "\"You were super cute.\""
     },
     {
       "id": "hh0001.txt:0x01de9",
@@ -1470,7 +1470,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「褒めてくださらなくても、大丈夫です」",
-      "en": ""
+      "en": "\"You really don't need to flatter me.\""
     },
     {
       "id": "hh0001.txt:0x01e2d",
@@ -1480,7 +1480,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「それよりも、どこで私の契約を知ったのですか？」",
-      "en": ""
+      "en": "\"More importantly, where did you learn about my contract?\""
     },
     {
       "id": "hh0001.txt:0x01e6e",
@@ -1490,7 +1490,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「クヴァルから、報酬だって」",
-      "en": ""
+      "en": "\"From Kval. Said it was my reward.\""
     },
     {
       "id": "hh0001.txt:0x01ed6",
@@ -1500,7 +1500,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「あの小僧……」",
-      "en": ""
+      "en": "\"That little brat...\""
     },
     {
       "id": "hh0001.txt:0x01ef9",
@@ -1510,7 +1510,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　……こ、怖い。",
-      "en": ""
+      "en": "...S-Scary."
     },
     {
       "id": "hh0001.txt:0x01f0d",
@@ -1520,7 +1520,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　この女性をさっきまで抱いていたのか。\n　俺は……",
-      "en": ""
+      "en": "Wait, I was just fucking this woman a minute ago...?"
     },
     {
       "id": "hh0001.txt:0x01f51",
@@ -1530,7 +1530,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさんが、迷宮に出ないのはあの契約があっ\n　たからなのか？」",
-      "en": ""
+      "en": "\"Is that contract the reason you never go out into the dungeons?\""
     },
     {
       "id": "hh0001.txt:0x01fe0",
@@ -1540,7 +1540,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「……ええ」",
-      "en": ""
+      "en": "\"...Yes.\""
     },
     {
       "id": "hh0001.txt:0x0200a",
@@ -1550,7 +1550,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「私の契約だと……侵入者から“金を払うから、助\n　けてくれ”と言われた時、断れません」",
-      "en": ""
+      "en": "\"Under my contract... if an intruder says, 'I'll pay you, so save me,' I cannot refuse.\""
     },
     {
       "id": "hh0001.txt:0x02072",
@@ -1560,7 +1560,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ああ、なるほど」",
-      "en": ""
+      "en": "\"Ah, that makes sense.\""
     },
     {
       "id": "hh0001.txt:0x02097",
@@ -1570,7 +1570,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "　金で助けてくれる魔族と変に有名になれば、金で\n　なんでも言う事を聞くんじゃないかと思いつくヤ\n　ツが出てくるかもしれない。",
-      "en": ""
+      "en": "If word spread about a demon who helps for gold, someone might figure out she'll obey anything for a price."
     },
     {
       "id": "hh0001.txt:0x02161",
@@ -1580,7 +1580,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「……私を封じるのは簡単です」",
-      "en": ""
+      "en": "\"...Sealing me away would be easy.\""
     },
     {
       "id": "hh0001.txt:0x0219d",
@@ -1590,7 +1590,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「私を地上に連れて行き、娼館にでも放り込めば良\n　いんです」",
-      "en": ""
+      "en": "\"All someone has to do is haul me to the surface and toss me in a brothel.\""
     },
     {
       "id": "hh0001.txt:0x021f8",
@@ -1600,7 +1600,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「買い続けられている間、私は逃げられませんし、\n　反抗もできません」",
-      "en": ""
+      "en": "\"As long as someone keeps buying me, I can't run away or fight back.\""
     },
     {
       "id": "hh0001.txt:0x0225b",
@@ -1610,7 +1610,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「それに、どんな要望にも応じなければなりません」",
-      "en": ""
+      "en": "\"And I have to fulfill every single demand they make.\""
     },
     {
       "id": "hh0001.txt:0x0228f",
@@ -1620,7 +1620,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　それは確認した。",
-      "en": ""
+      "en": "Yeah, I just saw that firsthand."
     },
     {
       "id": "hh0001.txt:0x022bf",
@@ -1630,7 +1630,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「私は、自分の身を守る為に人間と出会ってはいけ\n　ないんですが……」",
-      "en": ""
+      "en": "\"To protect myself, I'm not supposed to meet humans at all, yet...\""
     },
     {
       "id": "hh0001.txt:0x02322",
@@ -1640,7 +1640,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ダークス様と出会ったのは運命でしょうか」",
-      "en": ""
+      "en": "\"Meeting you, Lord Darkus... I wonder if it was fate.\""
     },
     {
       "id": "hh0001.txt:0x0235d",
@@ -1650,7 +1650,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「それだと、光栄だな」",
-      "en": ""
+      "en": "\"If it is, I'm honored.\""
     },
     {
       "id": "hh0001.txt:0x02391",
@@ -1660,7 +1660,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「……それで、どうします？」",
-      "en": ""
+      "en": "\"...So, what will you do?\""
     },
     {
       "id": "hh0001.txt:0x023be",
@@ -1670,7 +1670,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ん？\n　どうしますとは？」",
-      "en": ""
+      "en": "\"Hm? What do you mean?\""
     },
     {
       "id": "hh0001.txt:0x023f9",
@@ -1680,7 +1680,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「私の事です。\n　まだ、契約中ですから、言われた通りに動きます\n　よ」",
-      "en": ""
+      "en": "\"With me. The contract is still in effect, so I'll do whatever you order.\""
     },
     {
       "id": "hh0001.txt:0x0245f",
@@ -1690,7 +1690,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「先ほど言った、地上に行って娼館に就職してこい\n　と命じられれば抵抗できません」",
-      "en": ""
+      "en": "\"If you told me to go work at a surface brothel like I mentioned, I couldn't refuse.\""
     },
     {
       "id": "hh0001.txt:0x024c1",
@@ -1700,7 +1700,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「……ラキアさん。\n　俺が抱いた女を他の連中に渡すと思うか？」",
-      "en": ""
+      "en": "\"...Rakia. Do you really think I'd hand a woman I've fucked over to other guys?\""
     },
     {
       "id": "hh0001.txt:0x0251e",
@@ -1710,7 +1710,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「……でしたね」",
-      "en": ""
+      "en": "\"...Right, of course not.\""
     },
     {
       "id": "hh0001.txt:0x0253f",
@@ -1720,7 +1720,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「あと、服従する女は好きじゃない。\n　嫌な時は嫌と言ってくれないと、わからないしな」",
-      "en": ""
+      "en": "\"Besides, I don't like women who just obey. If you don't tell me when you hate something, how am I supposed to know?\""
     },
     {
       "id": "hh0001.txt:0x025b2",
@@ -1730,7 +1730,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「そうですか」",
-      "en": ""
+      "en": "\"Is that so?\""
     },
     {
       "id": "hh0001.txt:0x025d1",
@@ -1740,7 +1740,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「なので、今後は……\n　ラキアさんの意思で抱かれて欲しいかな。\n　契約の件は忘れるから」",
-      "en": ""
+      "en": "\"So from now on... I want you to sleep with me of your own free will. I'll forget all about the contract.\""
     },
     {
       "id": "hh0001.txt:0x02649",
@@ -1750,7 +1750,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「…………考えておきますが」",
-      "en": ""
+      "en": "\".........I'll think about it, though...\""
     },
     {
       "id": "hh0001.txt:0x02676",
@@ -1760,7 +1760,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「が？」",
-      "en": ""
+      "en": "\"Though?\""
     },
     {
       "id": "hh0001.txt:0x026ca",
@@ -1770,7 +1770,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ダークス様が良い男でないと」",
-      "en": ""
+      "en": "\"Only if you prove yourself a good man, Lord Darkus.\""
     },
     {
       "id": "hh0001.txt:0x026f9",
@@ -1780,7 +1780,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「……が、頑張る」",
-      "en": ""
+      "en": "\"...I-I'll do my best.\""
     },
     {
       "id": "hh0002.txt:0x00043",
@@ -1790,7 +1790,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「も、もう……早く終わらせてくださいね」",
-      "en": ""
+      "en": "\"C-Come on... please finish up quickly.\""
     },
     {
       "id": "hh0002.txt:0x0007c",
@@ -1800,7 +1800,7 @@
       "line_count": 3,
       "speaker_jp": "ダークス",
       "jp": "「ああ……\n　でも、ラキアさんの膣内が気持ち良いからすぐに\n　終わる」",
-      "en": ""
+      "en": "\"Yeah... Well, your pussy feels so damn good, I'll be done soon enough.\""
     },
     {
       "id": "hh0002.txt:0x000c8",
@@ -1810,7 +1810,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "　俺はラキアさんの胸を揉みながら、モノを膣内で\n　動かしていた。",
-      "en": ""
+      "en": "Kneading Rakia's breasts, I worked my cock steadily inside her pussy."
     },
     {
       "id": "hh0002.txt:0x00149",
@@ -1820,7 +1820,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「んぁ、ぁ、ぁ」",
-      "en": ""
+      "en": "\"Ngah, ah, ah...\""
     },
     {
       "id": "hh0002.txt:0x0016a",
@@ -1830,7 +1830,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「が、気持ち良すぎて、なかなか萎えない」",
-      "en": ""
+      "en": "\"Except it feels so good I can't stay soft for long.\""
     },
     {
       "id": "hh0002.txt:0x00196",
@@ -1840,7 +1840,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　すでに一回、射精を終えている。",
-      "en": ""
+      "en": "I'd already finished one load inside her."
     },
     {
       "id": "hh0002.txt:0x001d4",
@@ -1850,7 +1850,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「も、もう、ダークス様……」",
-      "en": ""
+      "en": "\"R-Really, Lord Darkus...\""
     },
     {
       "id": "hh0002.txt:0x00201",
@@ -1860,7 +1860,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさん」",
-      "en": ""
+      "en": "\"Rakia...\""
     },
     {
       "id": "hh0002.txt:0x00213",
@@ -1870,7 +1870,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺は腰を速く動かし、ラキアさんの膣内を楽しむ。",
-      "en": ""
+      "en": "I sped up my hips, savoring the tight warmth of her pussy."
     },
     {
       "id": "hh0002.txt:0x00261",
@@ -1880,7 +1880,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁ、うぁ、ぁ、ぁ、ぁ……」",
-      "en": ""
+      "en": "\"Ah, uah, ah, ah, ah...\""
     },
     {
       "id": "hh0002.txt:0x00281",
@@ -1890,7 +1890,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんは、声を殺しながら俺の行為を受け続\n　ける。",
-      "en": ""
+      "en": "Rakia muffled her voice, taking every thrust I gave her."
     },
     {
       "id": "hh0002.txt:0x002cb",
@@ -1900,7 +1900,7 @@
       "line_count": 2,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさん。\n　声を出しても……」",
-      "en": ""
+      "en": "\"Rakia, you can let it out...\""
     },
     {
       "id": "hh0002.txt:0x0030e",
@@ -1910,7 +1910,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「お、お店に、ふぁ、聞こえます」",
-      "en": ""
+      "en": "\"Th-They'll hear... fwah... out in the shop!\""
     },
     {
       "id": "hh0002.txt:0x00332",
@@ -1920,7 +1920,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　なるほど。",
-      "en": ""
+      "en": "Fair point."
     },
     {
       "id": "hh0002.txt:0x0035c",
@@ -1930,7 +1930,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「んぁ、ぁ、ぁ、うぁ、ぁ……」",
-      "en": ""
+      "en": "\"Ngah, ah, ah, uah, ah...\""
     },
     {
       "id": "hh0002.txt:0x0037e",
@@ -1940,7 +1940,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　しかし、声を殺されているのも盛り上がる。",
-      "en": ""
+      "en": "Then again, watching her hold her voice back only turned me on more."
     },
     {
       "id": "hh0002.txt:0x003c6",
@@ -1950,7 +1950,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ぅぁ、ぁ、ぁっ、くぁ、ダ、ダークス様、ふぁ、\n　も、もう少し、ゆ、ゆっくり……」",
-      "en": ""
+      "en": "\"Uah, ah, ah, kwah! L-Lord Darkus, fwah, a l-little... slower...\""
     },
     {
       "id": "hh0002.txt:0x0041d",
@@ -1960,7 +1960,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　俺はさらに速度を上げる。",
-      "en": ""
+      "en": "I sped up even faster."
     },
     {
       "id": "hh0002.txt:0x00477",
@@ -1970,7 +1970,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「くぁ……ぁぁ、ぅぅぅぅっ！」",
-      "en": ""
+      "en": "\"Kwah... aah, uuuuh!\""
     },
     {
       "id": "hh0002.txt:0x00499",
@@ -1980,7 +1980,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんに声を上げさせるかのように、モノを\n　激しく動かしていく。",
-      "en": ""
+      "en": "Almost daring her to cry out, I slammed my cock into her harder and faster."
     },
     {
       "id": "hh0002.txt:0x00520",
@@ -1990,7 +1990,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁぁぁぁぁぁっ！」",
-      "en": ""
+      "en": "\"Aaaaaaah!\""
     },
     {
       "id": "hh0002.txt:0x00538",
@@ -2000,7 +2000,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんは身体を震わせ、達した。",
-      "en": ""
+      "en": "Rakia's body trembled hard as she climaxed."
     },
     {
       "id": "hh0002.txt:0x00560",
@@ -2010,7 +2010,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　それに遅れ、俺の射精が開始される。",
-      "en": ""
+      "en": "A heartbeat later, I started cumming too."
     },
     {
       "id": "hh0002.txt:0x005e3",
@@ -2020,7 +2020,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぅぁ……ぁ……ぁぁ……」",
-      "en": ""
+      "en": "\"Uah... ah... aah...\""
     },
     {
       "id": "hh0002.txt:0x00601",
@@ -2030,7 +2030,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　俺のモノ先から飛び出した精液が、ラキアさんの\n　膣内と子宮を満たしていく。",
-      "en": ""
+      "en": "Thick spurts of semen shot from my tip, filling Rakia's pussy and womb."
     },
     {
       "id": "hh0002.txt:0x0066c",
@@ -2040,7 +2040,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ぁ……ん、んん……また、たくさん……\n　出てますね」",
-      "en": ""
+      "en": "\"Ah... ngh, mgh... So much again... You're cumming so much...\""
     },
     {
       "id": "hh0002.txt:0x006b4",
@@ -2050,7 +2050,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさんの身体が気持ち良いから」",
-      "en": ""
+      "en": "\"Only because your body feels amazing.\""
     },
     {
       "id": "hh0002.txt:0x006f6",
@@ -2060,7 +2060,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「お、お世辞でも、嬉しいです」",
-      "en": ""
+      "en": "\"E-Even if that's flattery, I'm happy to hear it.\""
     },
     {
       "id": "hh0002.txt:0x00725",
@@ -2070,7 +2070,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「お世辞じゃない事を証明してみせよう」",
-      "en": ""
+      "en": "\"Let me prove it's not flattery.\""
     },
     {
       "id": "hh0002.txt:0x00769",
@@ -2080,7 +2080,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「え？」",
-      "en": ""
+      "en": "\"Huh?\""
     },
     {
       "id": "hh0002.txt:0x00775",
@@ -2090,7 +2090,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　俺はラキアさんが立てなくなるまで、行為を続け\n　た。",
-      "en": ""
+      "en": "I kept going until Rakia couldn't even stand."
     },
     {
       "id": "hh0002.txt:0x007ca",
@@ -2100,7 +2100,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁ……ぁぁ……ぅぁ……」",
-      "en": ""
+      "en": "\"Ah... aah... uah...\""
     },
     {
       "id": "hh0002.txt:0x00856",
@@ -2110,7 +2110,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぅぁ……」",
-      "en": ""
+      "en": "\"Uah...\""
     },
     {
       "id": "hh0002.txt:0x00873",
@@ -2120,7 +2120,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「あ、復活した」",
-      "en": ""
+      "en": "\"Oh, I'm hard again.\""
     },
     {
       "id": "hh0002.txt:0x008a1",
@@ -2130,7 +2130,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「は、初めて……\n　牢屋で捕まっていた女性達に同情を覚えました」",
-      "en": ""
+      "en": "\"F-For the first time... I actually sympathize with the women locked up in the cells.\""
     },
     {
       "id": "hh0002.txt:0x008f3",
@@ -2140,7 +2140,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ははは」",
-      "en": ""
+      "en": "\"Hahaha!\""
     },
     {
       "id": "hh0002.txt:0x0091b",
@@ -2150,7 +2150,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「そう言えば、女性達を捕まえる事をやめていました\n　が……再開しますか？」",
-      "en": ""
+      "en": "\"Come to think of it, you stopped capturing women, didn't you? Planning to start again?\""
     },
     {
       "id": "hh0002.txt:0x00977",
@@ -2160,7 +2160,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさんが居るから、別に良いよ」",
-      "en": ""
+      "en": "\"I've got you, Rakia, so I'm good.\""
     },
     {
       "id": "hh0002.txt:0x009b9",
@@ -2170,7 +2170,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「それはそれで嬉しいですが……」",
-      "en": ""
+      "en": "\"That makes me happy in its own way, but...\""
     },
     {
       "id": "hh0002.txt:0x009ec",
@@ -2180,7 +2180,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　ラキアさんは少し迷った後、大きな溜息を吐いた。",
-      "en": ""
+      "en": "After hesitating for a second, Rakia let out a long sigh."
     },
     {
       "id": "hh0002.txt:0x00a68",
@@ -2190,7 +2190,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「頑張ります」",
-      "en": ""
+      "en": "\"I'll do my best.\""
     },
     {
       "id": "hh0002.txt:0x00a87",
@@ -2200,7 +2200,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「よろしく」",
-      "en": ""
+      "en": "\"Counting on you.\""
     },
     {
       "id": "hh0003.txt:0x00043",
@@ -2210,7 +2210,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「んぁっ」",
-      "en": ""
+      "en": "\"Ngah!\""
     },
     {
       "id": "hh0003.txt:0x00051",
@@ -2220,7 +2220,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　俺はラキアさんの膣内で、射精を終えた。",
-      "en": ""
+      "en": "I finished cumming deep inside Rakia's pussy."
     },
     {
       "id": "hh0003.txt:0x00097",
@@ -2230,7 +2230,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「あの……\n　お店に来る度に、こうなるのは止めて欲しいので\n　すが」",
-      "en": ""
+      "en": "\"Um... could you please stop doing this every single time you visit the shop?\""
     },
     {
       "id": "hh0003.txt:0x000ee",
@@ -2240,7 +2240,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「無理だ」",
-      "en": ""
+      "en": "\"Impossible.\""
     },
     {
       "id": "hh0003.txt:0x00116",
@@ -2250,7 +2250,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「どうしてですか？」",
-      "en": ""
+      "en": "\"Why?\""
     },
     {
       "id": "hh0003.txt:0x0013b",
@@ -2260,7 +2260,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさんがかわいいから」",
-      "en": ""
+      "en": "\"Because you're too cute, Rakia.\""
     },
     {
       "id": "hh0003.txt:0x00175",
@@ -2270,7 +2270,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぅ……」",
-      "en": ""
+      "en": "\"Ugh...\""
     },
     {
       "id": "hh0003.txt:0x00190",
@@ -2280,7 +2280,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「続けるぞ」",
-      "en": ""
+      "en": "\"Here comes round two.\""
     },
     {
       "id": "hh0003.txt:0x001ba",
@@ -2290,7 +2290,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "「ほ、他の従業員にバレないうちに、終わらせてく\n　ださい」",
-      "en": ""
+      "en": "\"P-Please finish before the other staff find out.\""
     },
     {
       "id": "hh0003.txt:0x00206",
@@ -2300,7 +2300,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「任せろ」",
-      "en": ""
+      "en": "\"Leave it to me.\""
     },
     {
       "id": "hh0003.txt:0x00214",
@@ -2310,7 +2310,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺はラキアさんの身体を、楽しみ続けた。",
-      "en": ""
+      "en": "I kept right on enjoying Rakia's body."
     },
     {
       "id": "hh0004.txt:0x00029",
@@ -2320,7 +2320,7 @@
       "line_count": 2,
       "speaker_jp": "",
       "jp": "　色々な客が見ていたラキアさんを、俺一人がこう\n　やって楽しめている事に、もの凄い優越感がある。",
-      "en": ""
+      "en": "Every kind of customer stares at Rakia all day, and I'm the only one who gets to enjoy her like this--the superiority rush is unreal."
     },
     {
       "id": "hh0004.txt:0x000a8",
@@ -2330,7 +2330,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「んぁ、ぁ……」",
-      "en": ""
+      "en": "\"Ngah, ah...\""
     },
     {
       "id": "hh0004.txt:0x000bc",
@@ -2340,7 +2340,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　そして、制服の下に隠されていた胸や陰部を自由\n　にし、精液を流し込む。",
-      "en": ""
+      "en": "Having my way with the breasts and pussy hidden under her uniform, pumping her full of my seed."
     },
     {
       "id": "hh0004.txt:0x00123",
@@ -2350,7 +2350,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁ……」",
-      "en": ""
+      "en": "\"Ah...\""
     },
     {
       "id": "hh0004.txt:0x00131",
@@ -2360,7 +2360,7 @@
       "line_count": 2,
       "speaker_jp": "ラキア",
       "jp": "　行為の後、俺の精液を子宮に蓄えたまま、接客に\n　戻るラキアさん。",
-      "en": ""
+      "en": "And after we're done, Rakia goes right back to serving customers with my cum still pooling in her womb."
     },
     {
       "id": "hh0004.txt:0x00185",
@@ -2370,7 +2370,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「興奮する！」",
-      "en": ""
+      "en": "\"Man, that gets me hot!\""
     },
     {
       "id": "hh0004.txt:0x001d3",
@@ -2380,7 +2380,7 @@
       "line_count": 3,
       "speaker_jp": "ラキア",
       "jp": "「え？　え？\n　なんですか？\n　急に？」",
-      "en": ""
+      "en": "\"Wh-What? What is it all of a sudden?\""
     },
     {
       "id": "hh0004.txt:0x00201",
@@ -2390,7 +2390,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　俺はラキアさんと楽しんだ。",
-      "en": ""
+      "en": "I had a great time with Rakia."
     },
     {
       "id": "hh0005.txt:0x00036",
@@ -2400,7 +2400,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさん、ラキアさん、ラキアさん」",
-      "en": ""
+      "en": "\"Rakia, Rakia, Rakia.\""
     },
     {
       "id": "hh0005.txt:0x0007a",
@@ -2410,7 +2410,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁ、うぁ、ぁ、な、なんですか」",
-      "en": ""
+      "en": "\"Ah, uah, ah, wh-what is it?\""
     },
     {
       "id": "hh0005.txt:0x000ab",
@@ -2420,7 +2420,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「最高に気持ち良い」",
-      "en": ""
+      "en": "\"You feel incredible.\""
     },
     {
       "id": "hh0005.txt:0x000dd",
@@ -2430,7 +2430,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ふぁ、い、言わないでください」",
-      "en": ""
+      "en": "\"Fwah, d-don't say that!\""
     },
     {
       "id": "hh0005.txt:0x0011b",
@@ -2440,7 +2440,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「あ、あと、他の人に聞かれるから……」",
-      "en": ""
+      "en": "\"A-And someone might hear...\""
     },
     {
       "id": "hh0005.txt:0x00152",
@@ -2450,7 +2450,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさん、ラキアさん、ラキアさん」",
-      "en": ""
+      "en": "\"Rakia, Rakia, Rakia.\""
     },
     {
       "id": "hh0005.txt:0x001d7",
@@ -2460,7 +2460,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ぁぁぁぁぁっ」",
-      "en": ""
+      "en": "\"Aaaaaah!\""
     },
     {
       "id": "hh0005.txt:0x001eb",
@@ -2470,7 +2470,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　俺はラキアさんを求め続けた。",
-      "en": ""
+      "en": "I kept taking Rakia over and over."
     },
     {
       "id": "hh0005.txt:0x0021a",
@@ -2480,7 +2480,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさん」",
-      "en": ""
+      "en": "\"Rakia.\""
     },
     {
       "id": "hh0005.txt:0x00246",
@@ -2490,7 +2490,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「な、なんですか？」",
-      "en": ""
+      "en": "\"Y-Yes, what?\""
     },
     {
       "id": "hh0005.txt:0x0026b",
@@ -2500,7 +2500,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「お尻がかわいい」",
-      "en": ""
+      "en": "\"Your ass is adorable.\""
     },
     {
       "id": "hh0005.txt:0x0029b",
@@ -2510,7 +2510,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「う……」",
-      "en": ""
+      "en": "\"Ugh...\""
     },
     {
       "id": "hh0005.txt:0x002b6",
@@ -2520,7 +2520,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「もう一回」",
-      "en": ""
+      "en": "\"One more round.\""
     },
     {
       "id": "hh0005.txt:0x002c6",
@@ -2530,7 +2530,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺はラキアさんと楽しみ続けた。",
-      "en": ""
+      "en": "I kept enjoying myself with Rakia."
     },
     {
       "id": "hh0006.txt:0x00036",
@@ -2540,7 +2540,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「ラキアさんの膣内、ヌルヌルしていて気持ち良い」",
-      "en": ""
+      "en": "\"Your pussy's all slick and slimy, Rakia. Feels amazing.\""
     },
     {
       "id": "hh0006.txt:0x0006a",
@@ -2550,7 +2550,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺はラキアさんの膣内で、モノを動かす。",
-      "en": ""
+      "en": "I worked my cock in and out of Rakia's tight pussy."
     },
     {
       "id": "hh0006.txt:0x000b0",
@@ -2560,7 +2560,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「そ、そうですか」",
-      "en": ""
+      "en": "\"I-Is that so...\""
     },
     {
       "id": "hh0006.txt:0x000d3",
@@ -2570,7 +2570,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「胸も好きだ」",
-      "en": ""
+      "en": "\"Love your breasts, too.\""
     },
     {
       "id": "hh0006.txt:0x000e5",
@@ -2580,7 +2580,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "　俺はラキアさんの胸を弄る。",
-      "en": ""
+      "en": "I toyed with Rakia's breasts."
     },
     {
       "id": "hh0006.txt:0x0011f",
@@ -2590,7 +2590,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「ありがとうございます」",
-      "en": ""
+      "en": "\"Thank you very much.\""
     },
     {
       "id": "hh0006.txt:0x00148",
@@ -2600,7 +2600,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「でも一番は……」",
-      "en": ""
+      "en": "\"But my favorite part is...\""
     },
     {
       "id": "hh0006.txt:0x00178",
@@ -2610,7 +2610,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「一番は？」",
-      "en": ""
+      "en": "\"Your favorite part?\""
     },
     {
       "id": "hh0006.txt:0x00195",
@@ -2620,7 +2620,7 @@
       "line_count": 1,
       "speaker_jp": "ダークス",
       "jp": "「性格かな」",
-      "en": ""
+      "en": "\"Probably your personality.\""
     },
     {
       "id": "hh0006.txt:0x001bf",
@@ -2630,7 +2630,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "「……」",
-      "en": ""
+      "en": "\"...\""
     },
     {
       "id": "hh0006.txt:0x001cb",
@@ -2640,7 +2640,7 @@
       "line_count": 1,
       "speaker_jp": "ラキア",
       "jp": "　今日のラキアさんは、積極的だった。",
-      "en": ""
+      "en": "Rakia was unusually eager today."
     }
   ]
 }
