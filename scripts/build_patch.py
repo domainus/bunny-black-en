@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Build a lightweight 2-file drag-and-drop English patch for Bunny Black v1.11:
-  - dist/up110.vfs    (preserves all 72 stock v1.10 unit .agf sprites + patched .box & .obj overrides)
-  - dist/BunnyDRM.exe (appends a read-only .en PE32 section with translated UI strings)
+"""Build a lightweight 3-file drag-and-drop English patch for Bunny Black v1.11:
+  - dist/up110.vfs    (preserves all 72 stock v1.10 unit .agf sprites + patched .box, .obj, & UI .agf overrides)
+  - dist/BunnyDRM.exe (appends a read-only .en PE32 section with translated UI strings + fixes >2TB HDD check)
+  - dist/Ags4.dll     (translates SystemAoi exit/restart confirmation dialogs, system menu, and F10 Settings)
 
 Usage:
   python3 scripts/build_patch.py [--install] [--max-line-chars 46]
@@ -272,19 +273,57 @@ def build_patched_exe(orig_exe_path: Path, out_exe_path: Path) -> None:
     print(f"Built {out_exe_path} ({len(replacements)} EXE strings patched, {reloc_count} pointer refs retargeted)")
 
 
+def build_patched_ags(orig_ags_path: Path, out_ags_path: Path) -> None:
+    """Patch SystemAoi Ags4.dll exit/restart confirmation dialogs, window system menu,
+    and F10 System Settings dialog (Dialog ID 103).
+    """
+    ags_json = TRANSLATIONS_DIR / "ags_strings.json"
+    orig_bytes = orig_ags_path.read_bytes()
+    if not ags_json.exists():
+        return
+
+    doc = json.loads(ags_json.read_text(encoding="utf-8"))
+    replacements: dict[int, str] = {}
+    for e in doc.get("rdata_entries", []):
+        raw_en = e.get("en") or ""
+        if raw_en.strip():
+            replacements[int(e["va"], 16)] = raw_en
+
+    # 1. Patch .rdata strings via .en section (all .text refs have HIGHLOW .reloc entries, so ASLR-safe)
+    patched_bytes, reloc_count = ac.patch_exe_strings(orig_bytes, replacements)
+
+    # 2. Patch Dialog ID 103 (SystemAoi F10 Settings) in .rsrc in place
+    dlg = doc.get("dialog_103")
+    if dlg:
+        patched_bytes = ac.patch_dlgtemplateex(
+            patched_bytes,
+            dlg_raw_off=0x4C870,
+            dlg_orig_size=2196,
+            rsrc_entry_off=0x4B3F0,
+            title=dlg.get("title"),
+            font=dlg.get("font"),
+            control_map=dlg.get("controls", {}),
+        )
+
+    out_ags_path.parent.mkdir(parents=True, exist_ok=True)
+    out_ags_path.write_bytes(patched_bytes)
+    print(f"Built {out_ags_path} ({len(replacements)} DLL strings patched, {reloc_count} pointer refs retargeted + Dialog 103)")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--game-dir", type=Path, default=ac.DEFAULT_GAME_DIR)
     parser.add_argument("--backup-dir", type=Path, default=ORIG_BACKUP_DIR)
     parser.add_argument("--max-line-chars", type=int, default=DEFAULT_MAX_LINE_CHARS)
     parser.add_argument("--no-ui-graphics", action="store_true", help="Skip localized UI .agf graphics (smaller text-only build)")
-    parser.add_argument("--install", action="store_true", help="Copy dist/up110.vfs and dist/BunnyDRM.exe into game-dir")
+    parser.add_argument("--install", action="store_true", help="Copy dist/up110.vfs, dist/BunnyDRM.exe, and dist/Ags4.dll into game-dir")
     args = parser.parse_args()
 
     orig_up110 = args.backup_dir / "up110.vfs"
     orig_exe = args.backup_dir / "BunnyDRM.exe"
-    if not orig_up110.exists() or not orig_exe.exists():
-        print(f"ERROR: Original backups missing in {args.backup_dir}. Back up stock up110.vfs and BunnyDRM.exe first.")
+    orig_ags = args.backup_dir / "Ags4.dll"
+    if not orig_up110.exists() or not orig_exe.exists() or not orig_ags.exists():
+        print(f"ERROR: Original backups missing in {args.backup_dir}. Back up stock up110.vfs, BunnyDRM.exe, and Ags4.dll first.")
         sys.exit(1)
 
     glossary = json.loads((TRANSLATIONS_DIR / "glossary.json").read_text(encoding="utf-8"))
@@ -304,7 +343,10 @@ def main() -> None:
         import localize_ui_agf
         ui_out = REPO_ROOT / "work" / "ui_agf_out"
         patched_agfs = localize_ui_agf.generate_localized_agfs(args.game_dir, out_dir=ui_out)
-        print(f"Localized {len(patched_agfs)} UI .agf graphics ({sum(len(v) for v in patched_agfs.values()):,} bytes)")
+        # Strict PgsvTd.dll memmove-safety verification across all localized AGFs
+        for agf_name, agf_bytes in patched_agfs.items():
+            ac.decode_agf(agf_bytes)
+        print(f"Localized {len(patched_agfs)} UI .agf graphics ({sum(len(v) for v in patched_agfs.values()):,} bytes, 0 op=4 overlap errors)")
 
     # Merge overlays into up110.vfs (update existing entries in place, append new overrides)
     overlays: dict[str, bytes] = {}
@@ -339,10 +381,14 @@ def main() -> None:
     out_exe = DIST_DIR / "BunnyDRM.exe"
     build_patched_exe(orig_exe, out_exe)
 
+    out_ags = DIST_DIR / "Ags4.dll"
+    build_patched_ags(orig_ags, out_ags)
+
     if args.install:
         shutil.copy2(out_vfs, args.game_dir / "up110.vfs")
         shutil.copy2(out_exe, args.game_dir / "BunnyDRM.exe")
-        print(f"Installed patch -> {args.game_dir / 'up110.vfs'} and {args.game_dir / 'BunnyDRM.exe'}")
+        shutil.copy2(out_ags, args.game_dir / "Ags4.dll")
+        print(f"Installed patch -> {args.game_dir / 'up110.vfs'}, {args.game_dir / 'BunnyDRM.exe'}, and {args.game_dir / 'Ags4.dll'}")
 
 
 if __name__ == "__main__":

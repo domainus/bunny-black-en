@@ -77,6 +77,31 @@ def validate_all(strict: bool = False, max_line_chars: int = MAX_LINE_CHARS) -> 
             if jp_tags != en_tags:
                 errors.append(f"exe_strings {va}: tag mismatch jp={jp_tags} en={en_tags} ({en!r})")
 
+    # 2b. Ags4.dll strings
+    ags_path = TRANSLATIONS_DIR / "ags_strings.json"
+    ags_total = ags_done = 0
+    if ags_path.exists():
+        doc = json.loads(ags_path.read_text(encoding="utf-8"))
+        for e in doc.get("rdata_entries", []):
+            ags_total += 1
+            en = (e.get("en") or "").strip()
+            if not en:
+                continue
+            ags_done += 1
+            if JP_RE.search(en):
+                errors.append(f"ags_strings {e['va']}: leftover JP in {en!r}")
+            jp_fmts = FMT_RE.findall(e["jp"])
+            en_fmts = FMT_RE.findall(en)
+            if jp_fmts != en_fmts:
+                errors.append(f"ags_strings {e['va']}: format mismatch jp={jp_fmts} en={en_fmts}")
+        dlg = doc.get("dialog_103", {})
+        for k, v in dlg.get("controls", {}).items():
+            ags_total += 1
+            if v.strip():
+                ags_done += 1
+                if JP_RE.search(v):
+                    errors.append(f"ags_strings dialog_103[{k!r}]: leftover JP in {v!r}")
+
     # 3. RPG Tables
     tbl_stats: list[tuple[str, int, int]] = []
     tbl_dir = TRANSLATIONS_DIR / "tables"
@@ -153,6 +178,7 @@ def validate_all(strict: bool = False, max_line_chars: int = MAX_LINE_CHARS) -> 
     print("=== Bunny Black Translation Status ===")
     print(f"  Glossary speakers: {spk_done:5d} / {spk_total:5d}")
     print(f"  EXE UI strings:    {exe_done:5d} / {exe_total:5d}")
+    print(f"  Ags4.dll dialogs:  {ags_done:5d} / {ags_total:5d}")
     tbl_done_sum = sum(d for _, d, _ in tbl_stats)
     tbl_tot_sum = sum(t for _, _, t in tbl_stats)
     print(f"  RPG tables total:  {tbl_done_sum:5d} / {tbl_tot_sum:5d}")

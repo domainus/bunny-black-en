@@ -498,6 +498,97 @@ def patch_exe_strings(
     return bytes(data), patched_refs
 
 
+def patch_dlgtemplateex(
+    pe_bytes: bytes,
+    dlg_raw_off: int,
+    dlg_orig_size: int,
+    rsrc_entry_off: int,
+    title: str | None = None,
+    font: str | None = None,
+    control_map: dict[str, str] | None = None,
+) -> bytes:
+    """Rebuild a Win32 DLGTEMPLATEEX resource in place with localized title/font/control labels.
+    Verifies the rebuilt template fits within dlg_orig_size and updates IMAGE_RESOURCE_DATA_ENTRY.Size.
+    """
+    control_map = control_map or {}
+    d = pe_bytes[dlg_raw_off : dlg_raw_off + dlg_orig_size]
+    ver, sig, helpid, exstyle, style, cdit, x, y, cx, cy = struct.unpack_from("<HHIIIHHHHH", d, 0)
+    if ver != 1 or sig != 0xFFFF:
+        raise ValueError(f"Not a DLGTEMPLATEEX at {dlg_raw_off:#x}")
+
+    def read_sz_or_ord(buf: bytes, pos: int) -> tuple[tuple[str, object], int]:
+        v = struct.unpack_from("<H", buf, pos)[0]
+        if v == 0:
+            return ("none", None), pos + 2
+        if v == 0xFFFF:
+            return ("ord", struct.unpack_from("<H", buf, pos + 2)[0]), pos + 4
+        end = pos
+        while buf[end : end + 2] != b"\x00\x00":
+            end += 2
+        return ("str", buf[pos:end].decode("utf-16le")), end + 2
+
+    def write_sz_or_ord(out: bytearray, kind: str, val: object) -> None:
+        if kind == "none":
+            out.extend(b"\x00\x00")
+        elif kind == "ord":
+            out.extend(struct.pack("<HH", 0xFFFF, int(val)))
+        else:
+            out.extend(str(val).encode("utf-16le") + b"\x00\x00")
+
+    p = 26
+    menu, p = read_sz_or_ord(d, p)
+    wcls, p = read_sz_or_ord(d, p)
+    wtitle, p = read_sz_or_ord(d, p)
+
+    out = bytearray(d[:26])
+    write_sz_or_ord(out, *menu)
+    write_sz_or_ord(out, *wcls)
+    if title is not None and wtitle[0] == "str":
+        write_sz_or_ord(out, "str", title)
+    else:
+        write_sz_or_ord(out, *wtitle)
+
+    if style & 0x40:  # DS_SETFONT
+        font_hdr = d[p : p + 6]
+        p += 6
+        end = p
+        while d[end : end + 2] != b"\x00\x00":
+            end += 2
+        orig_font = d[p:end].decode("utf-16le")
+        p = end + 2
+        out.extend(font_hdr)
+        out.extend((font if font is not None else orig_font).encode("utf-16le") + b"\x00\x00")
+
+    for _ in range(cdit):
+        p = (p + 3) & ~3
+        while len(out) % 4 != 0:
+            out.append(0)
+        out.extend(d[p : p + 24])
+        p += 24
+        ccls, p = read_sz_or_ord(d, p)
+        ctitle, p = read_sz_or_ord(d, p)
+        extra_sz = struct.unpack_from("<H", d, p)[0]
+        extra = d[p + 2 : p + 2 + extra_sz]
+        p += 2 + extra_sz
+        write_sz_or_ord(out, *ccls)
+        if ctitle[0] == "str" and ctitle[1] in control_map:
+            write_sz_or_ord(out, "str", control_map[str(ctitle[1])])
+        else:
+            write_sz_or_ord(out, *ctitle)
+        out.extend(struct.pack("<H", extra_sz))
+        out.extend(extra)
+
+    if len(out) > dlg_orig_size:
+        raise ValueError(f"Rebuilt DLGTEMPLATEEX ({len(out)} B) exceeds original size ({dlg_orig_size} B)")
+
+    buf = bytearray(pe_bytes)
+    buf[dlg_raw_off : dlg_raw_off + len(out)] = out
+    buf[dlg_raw_off + len(out) : dlg_raw_off + dlg_orig_size] = b"\x00" * (dlg_orig_size - len(out))
+    # Update IMAGE_RESOURCE_DATA_ENTRY.Size (4 bytes after DataRVA)
+    struct.pack_into("<I", buf, rsrc_entry_off + 4, len(out))
+    return bytes(buf)
+
+
 # ---------------------------------------------------------------------------
 # 5. AGF (0x8101 RLE/LZ77 32-bit BGRA) Image Codec
 # ---------------------------------------------------------------------------
@@ -540,13 +631,17 @@ def decode_agf(raw: bytes) -> tuple[bytes, int, int, bytes]:
             out[opx : opx + nb] = pat * rep
             opx += nb
         elif op == 4:
-            dist = (v24 & 0xFFF) * 4
+            dist_px = v24 & 0xFFF
             cnt = v24 >> 12
+            if cnt > dist_px:
+                raise ValueError(
+                    f"Overlapping AGF op=4 (cnt={cnt} > dist={dist_px}) at {pos - 4:#x}: "
+                    "PgsvTd.dll uses memmove and corrupts overlapping copies"
+                )
+            dist = dist_px * 4
             src = opx - dist
-            for _ in range(cnt):
-                out[opx : opx + 4] = out[src : src + 4]
-                opx += 4
-                src += 4
+            out[opx : opx + cnt * 4] = out[src : src + cnt * 4]
+            opx += cnt * 4
         elif op == 0:
             break
         else:
@@ -589,14 +684,16 @@ def encode_agf(orig_hdr: bytes, bgra: bytes) -> bytes:
         rle_len = rle_end - i
 
         # 2. Measure LZ77 match (op=4: 4 bytes total, beats RAW whenever len >= 2, beats RLE when len > rle_len)
+        # CRITICAL: PgsvTd.dll executes op=4 via memmove(dst, dst - dist*4, cnt*4), so cnt MUST be <= dist
+        # (non-overlapping). Any cnt > dist causes backward memmove from uninitialized 0x00000000 pixels!
         best_lz_len = 0
         best_lz_dist = 0
-        lz_lim = min(total_px, i + 4095)
         # Candidate A: exact 1 scanline back (dist == w, very common in UI gradients/borders)
-        if 0 < w <= 4095 and i >= w and pxs[i - w] == p:
+        if 2 <= w <= 4095 and i >= w and pxs[i - w] == p:
             src = i - w
+            lz_lim_a = min(total_px, i + min(4095, w))
             k = 1
-            while i + k < lz_lim and pxs[src + k] == pxs[i + k]:
+            while i + k < lz_lim_a and pxs[src + k] == pxs[i + k]:
                 k += 1
             best_lz_len = k
             best_lz_dist = w
@@ -606,9 +703,10 @@ def encode_agf(orig_hdr: bytes, bgra: bytes) -> bytes:
             prev = last_pos.get(pair)
             if prev is not None:
                 dist = i - prev
-                if 1 <= dist <= 4095 and dist != best_lz_dist:
+                if 2 <= dist <= 4095 and dist != best_lz_dist:
+                    lz_lim_b = min(total_px, i + min(4095, dist))
                     k = 2
-                    while i + k < lz_lim and pxs[prev + k] == pxs[i + k]:
+                    while i + k < lz_lim_b and pxs[prev + k] == pxs[i + k]:
                         k += 1
                     if k > best_lz_len:
                         best_lz_len = k

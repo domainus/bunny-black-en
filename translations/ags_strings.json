@@ -1,0 +1,140 @@
+{
+  "target": "Ags4.dll",
+  "description": "SystemAoi Ags4.dll exit/restart confirmation dialogs, window system menu items, and F10 System Settings dialog",
+  "rdata_entries": [
+    {
+      "va": "0x10044b6c",
+      "jp": "ゲームを終了しますか？",
+      "en": "Exit the game?"
+    },
+    {
+      "va": "0x10044b84",
+      "jp": "ゲームの終了",
+      "en": "Exit Game"
+    },
+    {
+      "va": "0x10044b08",
+      "jp": "システムを再起動しますか？\nここでキャンセルを選択すると\n設定は保存しません。",
+      "en": "Restart the game?\nIf you click Cancel,\nyour settings will not be saved."
+    },
+    {
+      "va": "0x10044b58",
+      "jp": "システムの再起動",
+      "en": "Restart Game"
+    },
+    {
+      "va": "0x10044b94",
+      "jp": "システムを再起動しますか？",
+      "en": "Restart the game?"
+    },
+    {
+      "va": "0x10044bb0",
+      "jp": "システムの再起動",
+      "en": "Restart Game"
+    },
+    {
+      "va": "0x10044bc4",
+      "jp": "システムを再起動しますか？",
+      "en": "Restart the game?"
+    },
+    {
+      "va": "0x10044be0",
+      "jp": "システムの再起動",
+      "en": "Restart Game"
+    },
+    {
+      "va": "0x10044c6c",
+      "jp": "SystemAoi システム設定  \t(F10)",
+      "en": "SystemAoi Settings\t(F10)"
+    },
+    {
+      "va": "0x10044ca0",
+      "jp": "SystemAoi システムの再起動  \t(F9)",
+      "en": "SystemAoi Restart\t(F9)"
+    },
+    {
+      "va": "0x10044a20",
+      "jp": "(推奨)",
+      "en": "(Recommended)"
+    },
+    {
+      "va": "0x10044a2c",
+      "jp": "自動判定(推奨)",
+      "en": "Auto-Detect (Recommended)"
+    },
+    {
+      "va": "0x10044a40",
+      "jp": "ゲームパッドを使用しない",
+      "en": "Do not use gamepad"
+    },
+    {
+      "va": "0x10044a5c",
+      "jp": "%d×%d  %2dBit色 %3dHz [%s]",
+      "en": "%dx%d  %2d-bit %3dHz [%s]"
+    },
+    {
+      "va": "0x10044a90",
+      "jp": "自動判定(推奨)",
+      "en": "Auto-Detect (Recommended)"
+    },
+    {
+      "va": "0x10044cdc",
+      "jp": "core数",
+      "en": "Cores"
+    },
+    {
+      "va": "0x10042c00",
+      "jp": "ウインドウがモニター内に収まりません。\n画面を%d％に縮小して表示します。\n縮小時は画質が劣化し、ちらつく場合があります。",
+      "en": "The window does not fit on the monitor.\nScaling display to %d%%.\nImage quality may be reduced when scaled."
+    },
+    {
+      "va": "0x10042c7c",
+      "jp": "画面を %d％ に設定しました。",
+      "en": "Display scaled to %d%%."
+    },
+    {
+      "va": "0x100431f8",
+      "jp": "DirectXがインストールされていない可能性があります。",
+      "en": "DirectX may not be installed."
+    },
+    {
+      "va": "0x1004357c",
+      "jp": "ダイレクトサウンドエラー\n",
+      "en": "DirectSound Error\n"
+    },
+    {
+      "va": "0x100437e0",
+      "jp": "WAVの初期化に失敗しました。",
+      "en": "Failed to initialize WAV audio."
+    }
+  ],
+  "dialog_103": {
+    "title": "System Settings",
+    "font": "Tahoma",
+    "controls": {
+      "自動選択（デフォルトＯＮ）": "Auto (Default ON)",
+      "使用しない": "Disabled",
+      "マウスの左右ボタンを入れ替える（デフォルトＯＦＦ）": "Swap L/R mouse buttons (Default OFF)",
+      "デフォルト": "Defaults",
+      "ｷｬﾝｾﾙ": "Cancel",
+      "ＷＡＶの再生方法を自動的に選択します。": "Auto-select WAV playback.",
+      "ＷＡＶの再生を行わない時選択してください。": "Disable WAV audio.",
+      "DirectSoundに対応したサウンドカードを搭載していて、DirectSound5以降がインストールされていてる必要があります。\nインストールされていない場合は使用できません。": "Requires DirectSound 5 or later.",
+      "サウンド（ＷＡＶ）": "Sound (WAV)",
+      "アプリケーションのシステム設定を変更できます。\n変更したときはアプリケーションを再起動してください。\n再起動するまで設定は反映されません。": "Configure system settings.\nRestart the game to apply changes.",
+      "マウス": "Mouse",
+      "左利きの方など、マウスの左右のボタンを入れ替えたいときにチェックしてください。": "Swap left and right mouse buttons.",
+      "フルスクリーン": "Fullscreen",
+      "画面の解像度を変更します。一部の環境では正常に動作しない場合があります。": "Changes screen resolution.",
+      "ハードウェア（推奨）": "Hardware (Rec.)",
+      "ソフトウェア": "Software",
+      "画質が低下しますが、ハードウェアでフルスクリーン表示を行えない表示環境や縦横比が合わない表示環境でもフルスクリーンに近い状態で表示されます。": "Fallback fullscreen mode (lower quality).",
+      "サウンド（CD-DA）": "Sound (CD-DA)",
+      "ＣＤ－ＤＡのボリュームのミキサーの選択\nＣＤのボリュームが変更されない場合に設定を変更してください。": "Select CD-DA volume mixer.",
+      "ボリュームの制御を行う（デフォルトＯＦＦ）": "Control volume (Default OFF)",
+      "現在指定されているミキサーのゲーム起動時の\nボリュームをゲーム中のボリューム１０として\n制御します。": "Treat launch mixer volume\nas in-game volume 10.",
+      "ゲームパッド": "Gamepad",
+      "使用するゲームパッドを選択します。": "Select gamepad."
+    }
+  }
+}
