@@ -1,0 +1,3476 @@
+{
+  "box_file": "hh0100.box",
+  "count": 347,
+  "entries": [
+    {
+      "id": "hh0101.txt:0x000e4",
+      "sub": "hh0101.txt",
+      "addr": 228,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「どこだ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0101.txt:0x00110",
+      "sub": "hh0101.txt",
+      "addr": 272,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「どこに居る」",
+      "en": ""
+    },
+    {
+      "id": "hh0101.txt:0x0013c",
+      "sub": "hh0101.txt",
+      "addr": 316,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「絶対に殺してやる！」",
+      "en": ""
+    },
+    {
+      "id": "hh0101.txt:0x001f3",
+      "sub": "hh0101.txt",
+      "addr": 499,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「出て来いダークス！」",
+      "en": ""
+    },
+    {
+      "id": "hh0101.txt:0x00227",
+      "sub": "hh0101.txt",
+      "addr": 551,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「お前を殺す者がここに居るぞ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0101.txt:0x002e8",
+      "sub": "hh0101.txt",
+      "addr": 744,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「見つけたらこう斬ってやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0101.txt:0x00322",
+      "sub": "hh0101.txt",
+      "addr": 802,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「いや、こうか……」",
+      "en": ""
+    },
+    {
+      "id": "hh0101.txt:0x00354",
+      "sub": "hh0101.txt",
+      "addr": 852,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ふふ……一番苦しむ方法で殺してやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0102.txt:0x0007f",
+      "sub": "hh0102.txt",
+      "addr": 127,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ヒィア",
+      "jp": "「キャス隊長。\n　今日はこの辺りですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0102.txt:0x000f6",
+      "sub": "hh0102.txt",
+      "addr": 246,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「そうね。\n　今日はこの辺りで探しましょう」",
+      "en": ""
+    },
+    {
+      "id": "hh0102.txt:0x00141",
+      "sub": "hh0102.txt",
+      "addr": 321,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ヒィア",
+      "jp": "「了解」",
+      "en": ""
+    },
+    {
+      "id": "hh0102.txt:0x00167",
+      "sub": "hh0102.txt",
+      "addr": 359,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「……ふふふ。\n　絶対に殺してやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0102.txt:0x001bb",
+      "sub": "hh0102.txt",
+      "addr": 443,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ルーシー",
+      "jp": "「……キャス隊長。\n　あれさえなければ優秀な人なんだけどね」",
+      "en": ""
+    },
+    {
+      "id": "hh0102.txt:0x00216",
+      "sub": "hh0102.txt",
+      "addr": 534,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ヒィア",
+      "jp": "「まあ、過去に色々とあったみたいだから」",
+      "en": ""
+    },
+    {
+      "id": "hh0102.txt:0x0025a",
+      "sub": "hh0102.txt",
+      "addr": 602,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "「色々と……」",
+      "en": ""
+    },
+    {
+      "id": "hh0102.txt:0x00288",
+      "sub": "hh0102.txt",
+      "addr": 648,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ルーシー",
+      "jp": "「相手はあの有名な女の敵だから……\n　想像はできちゃうわね」",
+      "en": ""
+    },
+    {
+      "id": "hh0102.txt:0x002e3",
+      "sub": "hh0102.txt",
+      "addr": 739,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ヒィア",
+      "jp": "「まあ、同じ女としては……」",
+      "en": ""
+    },
+    {
+      "id": "hh0102.txt:0x0031b",
+      "sub": "hh0102.txt",
+      "addr": 795,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "「殺す事に異論は無い」",
+      "en": ""
+    },
+    {
+      "id": "hh0102.txt:0x00351",
+      "sub": "hh0102.txt",
+      "addr": 849,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ルーシー",
+      "jp": "「わよね」",
+      "en": ""
+    },
+    {
+      "id": "hh0102.txt:0x00379",
+      "sub": "hh0102.txt",
+      "addr": 889,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ヒィア",
+      "jp": "「頑張ってキャス隊長をサポートしましょう」",
+      "en": ""
+    },
+    {
+      "id": "hh0102.txt:0x003bf",
+      "sub": "hh0102.txt",
+      "addr": 959,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "「ええ」",
+      "en": ""
+    },
+    {
+      "id": "hh0103.txt:0x0006e",
+      "sub": "hh0103.txt",
+      "addr": 110,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「貴方の名を呼びながら徘徊する侵入者が居るそう\n　だけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0103.txt:0x000cb",
+      "sub": "hh0103.txt",
+      "addr": 203,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「知り合い？」",
+      "en": ""
+    },
+    {
+      "id": "hh0103.txt:0x000ea",
+      "sub": "hh0103.txt",
+      "addr": 234,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「それだけで俺の知り合いにされても……\n　他に特徴はないのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0103.txt:0x00149",
+      "sub": "hh0103.txt",
+      "addr": 329,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「さあ？\n　私はそんな侵入者が居るって噂を聞いただけだか\n　ら」",
+      "en": ""
+    },
+    {
+      "id": "hh0103.txt:0x0019c",
+      "sub": "hh0103.txt",
+      "addr": 412,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「うーん……もうちょっと情報が無いと知り合いか\n　どうかわからないな」",
+      "en": ""
+    },
+    {
+      "id": "hh0103.txt:0x00269",
+      "sub": "hh0103.txt",
+      "addr": 617,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「その侵入者達は、ダークス殺す、ダークス殺す、\n　ダークス完璧に殺す、と呪詛のように繰り返して\n　いるそうですよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0103.txt:0x002fb",
+      "sub": "hh0103.txt",
+      "addr": 763,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……私と気が合いそうね」",
+      "en": ""
+    },
+    {
+      "id": "hh0103.txt:0x00333",
+      "sub": "hh0103.txt",
+      "addr": 819,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「心当たり、ありますか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0103.txt:0x0036d",
+      "sub": "hh0103.txt",
+      "addr": 877,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「頭に浮かんだヤツは居る」",
+      "en": ""
+    },
+    {
+      "id": "hh0103.txt:0x003d3",
+      "sub": "hh0103.txt",
+      "addr": 979,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「では、その方関連の仕事です」",
+      "en": ""
+    },
+    {
+      "id": "hh0103.txt:0x00402",
+      "sub": "hh0103.txt",
+      "addr": 1026,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0103.txt:0x00428",
+      "sub": "hh0103.txt",
+      "addr": 1064,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「その侵入者、かなり激しく暴れているそうなので、\n　退治して欲しいそうです」",
+      "en": ""
+    },
+    {
+      "id": "hh0103.txt:0x00493",
+      "sub": "hh0103.txt",
+      "addr": 1171,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「別にダークス様でなくても構わないのですが、せっ\n　かくの指名ですから」",
+      "en": ""
+    },
+    {
+      "id": "hh0103.txt:0x004ed",
+      "sub": "hh0103.txt",
+      "addr": 1261,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは……」",
+      "en": ""
+    },
+    {
+      "id": "hh0104.txt:0x0005b",
+      "sub": "hh0104.txt",
+      "addr": 91,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ダークス！」",
+      "en": ""
+    },
+    {
+      "id": "hh0104.txt:0x0007a",
+      "sub": "hh0104.txt",
+      "addr": 122,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「やっぱりお前か」",
+      "en": ""
+    },
+    {
+      "id": "hh0104.txt:0x000aa",
+      "sub": "hh0104.txt",
+      "addr": 170,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「殺すっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0104.txt:0x000c7",
+      "sub": "hh0104.txt",
+      "addr": 199,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「おいおい、会話も無しか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0104.txt:0x00101",
+      "sub": "hh0104.txt",
+      "addr": 257,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「問答無用！\n　死ねっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0105.txt:0x0006f",
+      "sub": "hh0105.txt",
+      "addr": 111,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「あうう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0105.txt:0x0008e",
+      "sub": "hh0105.txt",
+      "addr": 142,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「はっはっはっ。\n　残念だったな」",
+      "en": ""
+    },
+    {
+      "id": "hh0105.txt:0x000cf",
+      "sub": "hh0105.txt",
+      "addr": 207,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「うう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0105.txt:0x000ec",
+      "sub": "hh0105.txt",
+      "addr": 236,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「前よりは強くなっているが……全然駄目だな。\n　まっすぐ過ぎる」",
+      "en": ""
+    },
+    {
+      "id": "hh0105.txt:0x0014b",
+      "sub": "hh0105.txt",
+      "addr": 331,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「く、くそ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0105.txt:0x0016c",
+      "sub": "hh0105.txt",
+      "addr": 364,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、反省会は後でじっくりとやってやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0105.txt:0x001b4",
+      "sub": "hh0105.txt",
+      "addr": 436,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「あ」",
+      "en": ""
+    },
+    {
+      "id": "hh0105.txt:0x001cd",
+      "sub": "hh0105.txt",
+      "addr": 461,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　俺はラキアさんから貰った護符で連絡し、キャス\n　とその仲間を捕らえた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00081",
+      "sub": "hh0106.txt",
+      "addr": 129,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ヒィア",
+      "jp": "「うう……よ、よくも……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x000bb",
+      "sub": "hh0106.txt",
+      "addr": 187,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ルーシー",
+      "jp": "「うぁ、あ、や、やめ、うぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x000f7",
+      "sub": "hh0106.txt",
+      "addr": 247,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "「さ、触らないで、うぁ、ひ、ひぁ、ひぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00127",
+      "sub": "hh0106.txt",
+      "addr": 295,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "　俺はまず、キャスの仲間達を相手にしていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00157",
+      "sub": "hh0106.txt",
+      "addr": 343,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "　全員、男を知らなかったが、俺は遠慮などしない。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0018b",
+      "sub": "hh0106.txt",
+      "addr": 395,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エマ",
+      "jp": "　初めてを個々に奪っていった後、並べて相手して\n　いる。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x001ea",
+      "sub": "hh0106.txt",
+      "addr": 490,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エマ",
+      "jp": "　少し離れた所で繋がれているキャスは俺に向かっ\n　て怒鳴っているが、無視する。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0023d",
+      "sub": "hh0106.txt",
+      "addr": 573,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "　まずは、俺の命を狙ったキャスの仲間からだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x002a9",
+      "sub": "hh0106.txt",
+      "addr": 681,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ヒィア",
+      "jp": "「ひ、ひぁ、ひぁ、うぁ、うぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x002ef",
+      "sub": "hh0106.txt",
+      "addr": 751,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ルーシー",
+      "jp": "「ぁぁぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0031b",
+      "sub": "hh0106.txt",
+      "addr": 795,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "「やめ、うぁ、ぁ、ぁぁぁ、ひぅぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00347",
+      "sub": "hh0106.txt",
+      "addr": 839,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エマ",
+      "jp": "　強気に出ようが、泣こうが俺は手放したりはしな\n　い。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00382",
+      "sub": "hh0106.txt",
+      "addr": 898,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "　そして、俺の体力も尽きない。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x003a4",
+      "sub": "hh0106.txt",
+      "addr": 932,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "　魔王様の魔力が効いているのだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x003cc",
+      "sub": "hh0106.txt",
+      "addr": 972,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "　俺のモノはキャスの仲間達を延々と蹂躙し続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0043c",
+      "sub": "hh0106.txt",
+      "addr": 1084,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「うう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0044c",
+      "sub": "hh0106.txt",
+      "addr": 1100,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　鎖で両手を縛られたキャスの前で、俺は不敵に笑\n　う。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x004c3",
+      "sub": "hh0106.txt",
+      "addr": 1219,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「殺す」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x004dc",
+      "sub": "hh0106.txt",
+      "addr": 1244,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「強気だな」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00506",
+      "sub": "hh0106.txt",
+      "addr": 1286,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「貴様は私が絶対に殺す！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00531",
+      "sub": "hh0106.txt",
+      "addr": 1329,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そう意気込むのは良いが……今は俺を楽しませて\n　貰おうか」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0058c",
+      "sub": "hh0106.txt",
+      "addr": 1420,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「う……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x005a7",
+      "sub": "hh0106.txt",
+      "addr": 1447,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「これからなにをされるか、理解しているよな」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x005d7",
+      "sub": "hh0106.txt",
+      "addr": 1495,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　キャスの前では、キャスの仲間の愛液で汚れたモ\n　ノが見せ付けるように膨張している。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0064a",
+      "sub": "hh0106.txt",
+      "addr": 1610,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ひっ、い、いや……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00671",
+      "sub": "hh0106.txt",
+      "addr": 1649,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いやじゃないだろ。\n　俺にされたくて、追いかけてきたぐらいだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x006d0",
+      "sub": "hh0106.txt",
+      "addr": 1744,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「ち、違う。\n　貴様を殺す為だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00702",
+      "sub": "hh0106.txt",
+      "addr": 1794,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そう言って、何度も何度も俺にやられたな」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0074a",
+      "sub": "hh0106.txt",
+      "addr": 1866,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「うう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00767",
+      "sub": "hh0106.txt",
+      "addr": 1895,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、殺そうとしたんだ。\n　ちょっと乱暴に抱かれるぐらい、我慢しろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x007b2",
+      "sub": "hh0106.txt",
+      "addr": 1970,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はそう言って、キャスのスパッツをズラした。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00820",
+      "sub": "hh0106.txt",
+      "addr": 2080,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「あ……う、あ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00845",
+      "sub": "hh0106.txt",
+      "addr": 2117,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「心配するな。\n　今回も徹底的にやってやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00890",
+      "sub": "hh0106.txt",
+      "addr": 2192,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ひっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x008ad",
+      "sub": "hh0106.txt",
+      "addr": 2221,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ？\n　怯えているのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x008ec",
+      "sub": "hh0106.txt",
+      "addr": 2284,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「う……ぁ……だ、誰が……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00919",
+      "sub": "hh0106.txt",
+      "addr": 2329,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「だよな」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00927",
+      "sub": "hh0106.txt",
+      "addr": 2343,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はキャスの陰部を下着ごと掴む。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00989",
+      "sub": "hh0106.txt",
+      "addr": 2441,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ひっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x009a4",
+      "sub": "hh0106.txt",
+      "addr": 2468,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺以外の男に突っ込まれたりしてないだろうな」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x009d6",
+      "sub": "hh0106.txt",
+      "addr": 2518,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は指を動かし、キャスの陰部を下着越しに愛撫\n　する。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00a2d",
+      "sub": "hh0106.txt",
+      "addr": 2605,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「う……あ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00a54",
+      "sub": "hh0106.txt",
+      "addr": 2644,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「答えろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00a7c",
+      "sub": "hh0106.txt",
+      "addr": 2684,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「あ、あんな事、お前以外に誰がするんだ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00ab7",
+      "sub": "hh0106.txt",
+      "addr": 2743,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……男なら誰だってやるし、やりたいもんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00ae7",
+      "sub": "hh0106.txt",
+      "addr": 2791,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺の指の一本が、キャスの下着の中に潜り込み、\n　割れ目をなぞる。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00b48",
+      "sub": "hh0106.txt",
+      "addr": 2888,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ううっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00b63",
+      "sub": "hh0106.txt",
+      "addr": 2915,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「口では嫌がっていても、身体は期待しているな」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00b95",
+      "sub": "hh0106.txt",
+      "addr": 2965,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺の指はキャスの愛液によって濡れていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00bc3",
+      "sub": "hh0106.txt",
+      "addr": 3011,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　それをキャスの眼前で見せ付けてやる。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00bfa",
+      "sub": "hh0106.txt",
+      "addr": 3066,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「仲間が襲われるのを見て、興奮したか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00c40",
+      "sub": "hh0106.txt",
+      "addr": 3136,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「く……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00c5b",
+      "sub": "hh0106.txt",
+      "addr": 3163,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「まあいい。\n　俺以外に突っ込まれてないなら……\n　いつも通り、やってやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00cc7",
+      "sub": "hh0106.txt",
+      "addr": 3271,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「絶対に……殺す」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00cea",
+      "sub": "hh0106.txt",
+      "addr": 3306,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「そうだな。\n　そう言い続けてくれた方が、やりやすい。\n　頑張って俺を恨め」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00d3c",
+      "sub": "hh0106.txt",
+      "addr": 3388,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はキャスの服を脱がしに掛った。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00da5",
+      "sub": "hh0106.txt",
+      "addr": 3493,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「うっ……くっ……ふぁっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00dc7",
+      "sub": "hh0106.txt",
+      "addr": 3527,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　ほぼ全裸に剥かれたキャスの背後から、俺はモノ\n　を突き入れた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00e0c",
+      "sub": "hh0106.txt",
+      "addr": 3596,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　俺のモノがキャスの膣内に潜り込んでいく。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00e54",
+      "sub": "hh0106.txt",
+      "addr": 3668,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「うぁ、ぁ、ぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00e6e",
+      "sub": "hh0106.txt",
+      "addr": 3694,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　狭くてキツい。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00e82",
+      "sub": "hh0106.txt",
+      "addr": 3714,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "キャス",
+      "jp": "　しかし、ロクに愛撫もしていないのにしっとりと\n　濡れているキャスの膣内は、俺のモノをなんとか\n　迎え入れる。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00f03",
+      "sub": "hh0106.txt",
+      "addr": 3843,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「根元まで咥え込んだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00f39",
+      "sub": "hh0106.txt",
+      "addr": 3897,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「うううっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00f5a",
+      "sub": "hh0106.txt",
+      "addr": 3930,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「嬉しいなら嬉しいと言え」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00f92",
+      "sub": "hh0106.txt",
+      "addr": 3986,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「だ、誰が……くぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00fbd",
+      "sub": "hh0106.txt",
+      "addr": 4029,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x00fcb",
+      "sub": "hh0106.txt",
+      "addr": 4043,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はキャスの褐色の尻を掴みながら、腰を動かし\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01042",
+      "sub": "hh0106.txt",
+      "addr": 4162,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ふぁ、ぁっ、ぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0105e",
+      "sub": "hh0106.txt",
+      "addr": 4190,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　パンパンと肉と肉がぶつかる音を響かせながら、\n　俺のモノが乱暴にキャスの膣内を前後した。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x010d7",
+      "sub": "hh0106.txt",
+      "addr": 4311,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「うぁ、ぁ、ぁっ、ぐぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01104",
+      "sub": "hh0106.txt",
+      "addr": 4356,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「苦しいか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01130",
+      "sub": "hh0106.txt",
+      "addr": 4400,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「あ、うぁ、ぁ、く、ぁ……\n　ひっ、やめ、うぁ、ぁぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0117e",
+      "sub": "hh0106.txt",
+      "addr": 4478,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「苦しいかと聞いているんだがな」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x011bc",
+      "sub": "hh0106.txt",
+      "addr": 4540,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「うううっ！\n　く、苦しいに決まっている！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01207",
+      "sub": "hh0106.txt",
+      "addr": 4615,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「ひぁ、や、止めろ……うぁっ。\n　ば、馬鹿、絶対に許さないからな！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0125d",
+      "sub": "hh0106.txt",
+      "addr": 4701,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか苦しいか。\n　まあ、止めないがな」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0128c",
+      "sub": "hh0106.txt",
+      "addr": 4748,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は腰の動きを速めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x012e4",
+      "sub": "hh0106.txt",
+      "addr": 4836,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「ひっ、ひぁ、ひぁっ、うぁぁぁぁっ！\n　こ、殺す、絶対に、うぁ、うぁ、殺して、ひぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0133f",
+      "sub": "hh0106.txt",
+      "addr": 4927,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　俺はキャスの尻を潰すかのように強く掴んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01389",
+      "sub": "hh0106.txt",
+      "addr": 5001,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「うぁ、うぁ、ぁ……ぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x013ad",
+      "sub": "hh0106.txt",
+      "addr": 5037,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　キャスの目に涙が浮かぶ。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x013e5",
+      "sub": "hh0106.txt",
+      "addr": 5093,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「あ、うぁ、ぁ、ぁ、ぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01407",
+      "sub": "hh0106.txt",
+      "addr": 5127,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　俺のモノはかなりの速度でキャスの膣内を前後し\n　ている。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01446",
+      "sub": "hh0106.txt",
+      "addr": 5190,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　なかなか気持ちが良い。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01462",
+      "sub": "hh0106.txt",
+      "addr": 5218,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　俺を憎むヤツを一方的に犯している行為が、また\n　昂ぶらせてくれる。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x014ab",
+      "sub": "hh0106.txt",
+      "addr": 5291,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　自然、俺から笑いが零れた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x014e5",
+      "sub": "hh0106.txt",
+      "addr": 5349,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「うぁ、うぁ、ぁ、くっ、ぜ、絶対に……\n　あぁぁぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0152c",
+      "sub": "hh0106.txt",
+      "addr": 5420,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　キャスが俺に対する呪詛を吐く度に、俺の行為は\n　激しさを増す。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0158b",
+      "sub": "hh0106.txt",
+      "addr": 5515,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「ひっ、ひぁ、うぁ、ぁ、ぁ、ぁ、ぁぁぁっ！\n　殺す、殺す、絶対に殺してやる！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x015de",
+      "sub": "hh0106.txt",
+      "addr": 5598,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　ワザと言っているのではないだろうか？",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01608",
+      "sub": "hh0106.txt",
+      "addr": 5640,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　それとも、俺が歪んでいるだけだろうか？",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01634",
+      "sub": "hh0106.txt",
+      "addr": 5684,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　どっちでも良い。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01664",
+      "sub": "hh0106.txt",
+      "addr": 5732,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「うぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01674",
+      "sub": "hh0106.txt",
+      "addr": 5748,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　俺は膨張しまくったモノをキャスの膣奥に突き入\n　れ、キャスの身体を抱き締めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x016e3",
+      "sub": "hh0106.txt",
+      "addr": 5859,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「あ、うぁ、あ……や、やめ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01703",
+      "sub": "hh0106.txt",
+      "addr": 5891,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　キャスは何をされるか理解した。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01727",
+      "sub": "hh0106.txt",
+      "addr": 5927,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　それと同時に、俺のモノ先から大量の精液が飛び\n　出した。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x017c1",
+      "sub": "hh0106.txt",
+      "addr": 6081,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ……ぁ……ぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x017e3",
+      "sub": "hh0106.txt",
+      "addr": 6115,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　ドクドクドクドクと流れ出すように大量の精液が\n　キャスの膣奥を満たしていく。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01850",
+      "sub": "hh0106.txt",
+      "addr": 6224,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぅ……ううう……うぁぁぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01876",
+      "sub": "hh0106.txt",
+      "addr": 6262,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　射精によって気持ち良くなった俺とは対照的に、\n　キャスは一気に沈んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x018dd",
+      "sub": "hh0106.txt",
+      "addr": 6365,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ……うぁ……ぁ……ぁぁ……\n　わ、私の膣内に……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01925",
+      "sub": "hh0106.txt",
+      "addr": 6437,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、膣内に流し込んでやった。\n　安心しろ。\n　まだまだやってやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0198b",
+      "sub": "hh0106.txt",
+      "addr": 6539,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ……ぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x019a5",
+      "sub": "hh0106.txt",
+      "addr": 6565,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　キャスは怯えるように身体を震わせ始めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x019d3",
+      "sub": "hh0106.txt",
+      "addr": 6611,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　それを止めるように、俺はキャスを抱き締めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01a1f",
+      "sub": "hh0106.txt",
+      "addr": 6687,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ、うぁ、ぁ、ぁぁぁっ……\n　いや、いや、いやぁぁぁ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01a5e",
+      "sub": "hh0106.txt",
+      "addr": 6750,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　混乱するかのように暴れるキャスの頭を押さえ、\n　強引に唇を奪う。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01abf",
+      "sub": "hh0106.txt",
+      "addr": 6847,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「うううううっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01ad5",
+      "sub": "hh0106.txt",
+      "addr": 6869,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　そのキスで、キャスの動きが止まる。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01afd",
+      "sub": "hh0106.txt",
+      "addr": 6909,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　そして、ゆっくりと応えるように自分から舌を動\n　かし始めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01b5a",
+      "sub": "hh0106.txt",
+      "addr": 7002,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ……うぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01b70",
+      "sub": "hh0106.txt",
+      "addr": 7024,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　その目に俺を憎む様子は無く、ただの女になって\n　いる。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01bad",
+      "sub": "hh0106.txt",
+      "addr": 7085,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　……いつも通りだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01c0d",
+      "sub": "hh0106.txt",
+      "addr": 7181,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　俺とキャスの出会いは二年ほど前だろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01c39",
+      "sub": "hh0106.txt",
+      "addr": 7225,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　冒険者として活躍中だった俺に、キャスが挑んで\n　きた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01c76",
+      "sub": "hh0106.txt",
+      "addr": 7286,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　正面からではなく不意打ちで。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01c98",
+      "sub": "hh0106.txt",
+      "addr": 7320,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　それも街中でだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01cae",
+      "sub": "hh0106.txt",
+      "addr": 7342,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　しかし、彼女はそれでも正義を名乗った。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01cda",
+      "sub": "hh0106.txt",
+      "addr": 7386,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　曰く、女とみれば見境無しに手を出し乱暴する俺\n　は悪だそうだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01d1f",
+      "sub": "hh0106.txt",
+      "addr": 7455,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　誰に聞いたのか、事実もあるが……誤解もある。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01d51",
+      "sub": "hh0106.txt",
+      "addr": 7505,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　俺はどうすべきか迷ったが、殺気を込めて剣を振\n　るキャスを相手に手加減はしなかった。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01dac",
+      "sub": "hh0106.txt",
+      "addr": 7596,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　そして、キャスの言う悪らしく、乱暴に抱いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01dde",
+      "sub": "hh0106.txt",
+      "addr": 7646,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　文句を言われる筋合いは無い。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01e00",
+      "sub": "hh0106.txt",
+      "addr": 7680,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　そういった男だと思い、襲ってきたのはキャスが\n　先だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01e3d",
+      "sub": "hh0106.txt",
+      "addr": 7741,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　だから敗れた時は、そうされるのが当然だろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01e6f",
+      "sub": "hh0106.txt",
+      "addr": 7791,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　キャスの初めては全て俺だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01e8f",
+      "sub": "hh0106.txt",
+      "addr": 7823,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　前も後ろも、口も。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01ea7",
+      "sub": "hh0106.txt",
+      "addr": 7847,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　あらゆる場所で俺は欲望を吐き出した。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01ed1",
+      "sub": "hh0106.txt",
+      "addr": 7889,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　一日では飽きなかったので、俺の定宿に連れ込み、\n　一週間ほど続けた覚えがある。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01f26",
+      "sub": "hh0106.txt",
+      "addr": 7974,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　それで、俺とキャスの関係は終わりだろうと思っ\n　ていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01f65",
+      "sub": "hh0106.txt",
+      "addr": 8037,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　だが、キャスは諦めなかった。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01f87",
+      "sub": "hh0106.txt",
+      "addr": 8071,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　俺を殺す事を。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01f9b",
+      "sub": "hh0106.txt",
+      "addr": 8091,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　驚いた事にキャスは冒険者ではなかった。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01fc7",
+      "sub": "hh0106.txt",
+      "addr": 8135,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　ただの冒険者が集う店の店主の一人娘。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x01ff1",
+      "sub": "hh0106.txt",
+      "addr": 8177,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　もちろん、俺はその店から完全に出入禁止になっ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0202c",
+      "sub": "hh0106.txt",
+      "addr": 8236,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　その店で俺の噂を聞いたのだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02052",
+      "sub": "hh0106.txt",
+      "addr": 8274,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　そして、彼女は人一倍、冒険者に憧れていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02082",
+      "sub": "hh0106.txt",
+      "addr": 8322,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　そんな冒険者に俺みたいなヤツが居る事は彼女に\n　とっては許せない事だったのだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x020db",
+      "sub": "hh0106.txt",
+      "addr": 8411,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　まあ、噂の真相を確かめもせずに殺しに来るのは\n　どうかと思うが……",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02124",
+      "sub": "hh0106.txt",
+      "addr": 8484,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　俺に抱かれた後のキャスは剣技を磨く為に冒険者\n　として活動を始めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0216f",
+      "sub": "hh0106.txt",
+      "addr": 8559,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　そして、数ヶ月に一回。短い時は数週間に一回。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x021a1",
+      "sub": "hh0106.txt",
+      "addr": 8609,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　俺を襲った。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x021b3",
+      "sub": "hh0106.txt",
+      "addr": 8627,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　もちろん、俺が負ける筈がない。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x021d7",
+      "sub": "hh0106.txt",
+      "addr": 8663,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　向こうが剣技を磨いている間、俺は遊んでいるワ\n　ケではないからだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02220",
+      "sub": "hh0106.txt",
+      "addr": 8736,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　彼女よりも深い迷宮を探索し、彼女よりも圧倒的\n　に強い魔物と戦っていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0226f",
+      "sub": "hh0106.txt",
+      "addr": 8815,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　そして、俺は彼女を返り討ちにする度に、ベッド\n　へ引き摺り込んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0233b",
+      "sub": "hh0106.txt",
+      "addr": 9019,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「あん、あん、ふぁ、ふぁん、ん、んぁ、んぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0236b",
+      "sub": "hh0106.txt",
+      "addr": 9067,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　最初の頃は常に俺に対して延々と殺意を向け続け\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x023a6",
+      "sub": "hh0106.txt",
+      "addr": 9126,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　まあ、女としての初めてを全て奪った男だ。\n　当たり前だろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x023e9",
+      "sub": "hh0106.txt",
+      "addr": 9193,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　だが、ある程度の回数をこなすと変化が起きた。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0241b",
+      "sub": "hh0106.txt",
+      "addr": 9243,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　最初はいつも通りに俺に対する呪詛を延々と吐き\n　続ける。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0245a",
+      "sub": "hh0106.txt",
+      "addr": 9306,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　が、一度の射精を受けるとキャスは豹変する。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x024a4",
+      "sub": "hh0106.txt",
+      "addr": 9380,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「あん、ん、んぁ、ふぁん」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x024c2",
+      "sub": "hh0106.txt",
+      "addr": 9410,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　俺に抵抗する事をやめ、求めるように腰を振って\n　くる。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02519",
+      "sub": "hh0106.txt",
+      "addr": 9497,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「あん、あん、んぁ、んぁ、んぁぁぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02541",
+      "sub": "hh0106.txt",
+      "addr": 9537,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　完璧に女になっている。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0256a",
+      "sub": "hh0106.txt",
+      "addr": 9578,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「こんな姿を、他の仲間が見たらどう思うかな？」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x025b6",
+      "sub": "hh0106.txt",
+      "addr": 9654,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁうぁ、ぁ、ん、んぁ、んぁ、あぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x025e4",
+      "sub": "hh0106.txt",
+      "addr": 9700,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　俺の言葉に一瞬、行為を止めようとするが、すぐ\n　にまた腰を動かし始める。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0264d",
+      "sub": "hh0106.txt",
+      "addr": 9805,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「うぁ、も、もっと、ふぁ、もっと……\n　ぁ、突いて……ふぁ、ふぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x026a7",
+      "sub": "hh0106.txt",
+      "addr": 9895,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、今回は初物の女ばかりで揃えてきたからな」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x026e8",
+      "sub": "hh0106.txt",
+      "addr": 9960,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「サービスしてやろう」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0271c",
+      "sub": "hh0106.txt",
+      "addr": 10012,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁぁんっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0272e",
+      "sub": "hh0106.txt",
+      "addr": 10030,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　俺はキャスの膣奥を掻き回す。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02750",
+      "sub": "hh0106.txt",
+      "addr": 10064,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　キャスは初めての相手が俺だった為、男に触れら\n　れる事を嫌がるようになった。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x027a3",
+      "sub": "hh0106.txt",
+      "addr": 10147,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　自然、キャスのパーティは女で統一される。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x027d1",
+      "sub": "hh0106.txt",
+      "addr": 10193,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　そして、冒険者は街中での騒動はご法度だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x027ff",
+      "sub": "hh0106.txt",
+      "addr": 10239,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　だから、キャスが襲ってくるのは探索時に限られ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0283a",
+      "sub": "hh0106.txt",
+      "addr": 10298,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　そうなると、キャスの仲間も行動を同じくしてく\n　る。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02875",
+      "sub": "hh0106.txt",
+      "addr": 10357,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　中には、俺を襲う事に対して協力しない者も居る\n　が、そういった女には手を出さない。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x028ce",
+      "sub": "hh0106.txt",
+      "addr": 10446,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　手を出すのは、俺に危害を加えようとしたヤツだ\n　けだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x0290b",
+      "sub": "hh0106.txt",
+      "addr": 10507,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　これまで、キャスに引き連れられた女をかなり抱\n　いている。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02966",
+      "sub": "hh0106.txt",
+      "addr": 10598,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「あん、あん、あん、あ、うぁ、うぁ、ぁぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x029a1",
+      "sub": "hh0106.txt",
+      "addr": 10657,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前が気持ち良くなる為の生贄のようだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x029e9",
+      "sub": "hh0106.txt",
+      "addr": 10729,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「ふぁ、ぁ、ぁ……ち、違……\n　うぁ、うぁ、ぁ、ぁぁ、ひぁっ、や、うぁ、ぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02a47",
+      "sub": "hh0106.txt",
+      "addr": 10823,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前は違うと言っても、現実はそうなっているぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02a95",
+      "sub": "hh0106.txt",
+      "addr": 10901,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「ああ、あ、うぁ、うぁ、ぁぁ……\n　ひぁ、ひぁ、ひぁうっ、ぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02aef",
+      "sub": "hh0106.txt",
+      "addr": 10991,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、俺にとっては……他の連中よりもお前を抱\n　ける事の方が嬉しいがな」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02b58",
+      "sub": "hh0106.txt",
+      "addr": 11096,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ、うぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02b70",
+      "sub": "hh0106.txt",
+      "addr": 11120,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　俺はキャスとキスをする。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02b8e",
+      "sub": "hh0106.txt",
+      "addr": 11150,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　舌を絡め、唾液を混ぜ合わせる。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02bcc",
+      "sub": "hh0106.txt",
+      "addr": 11212,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「むぅぅぅぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02be4",
+      "sub": "hh0106.txt",
+      "addr": 11236,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　そうしていると、キャスの身体が不意に震え始め\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02c1f",
+      "sub": "hh0106.txt",
+      "addr": 11295,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　達したようだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02c4d",
+      "sub": "hh0106.txt",
+      "addr": 11341,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ、うぁ、むぁ、ぁ……ぁぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02c6f",
+      "sub": "hh0106.txt",
+      "addr": 11375,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　俺のモノを納めている膣内が、ギュッギュッと締\n　め付けてくる。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02cb4",
+      "sub": "hh0106.txt",
+      "addr": 11444,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　俺はそれに反発するように、モノをさらに激しく\n　動かした。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02d0f",
+      "sub": "hh0106.txt",
+      "addr": 11535,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ふぁぁぁぁぁぁぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02d35",
+      "sub": "hh0106.txt",
+      "addr": 11573,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　そして、射精。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02da4",
+      "sub": "hh0106.txt",
+      "addr": 11684,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ、うぁ、ぁ、ぁぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02dc4",
+      "sub": "hh0106.txt",
+      "addr": 11716,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　キャスの膣内に俺の放った精液が溢れ返る。",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02e0c",
+      "sub": "hh0106.txt",
+      "addr": 11788,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ、ぁぁ、うぁ……ぁぁぁ……ぁぁ……\n　膣内に……ぁぁ、入って……ふぁ、ぁぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02e6e",
+      "sub": "hh0106.txt",
+      "addr": 11886,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まだ、続けて欲しいか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02ea6",
+      "sub": "hh0106.txt",
+      "addr": 11942,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ……うぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02ecf",
+      "sub": "hh0106.txt",
+      "addr": 11983,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「返事は？」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02ef9",
+      "sub": "hh0106.txt",
+      "addr": 12025,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「……つ、続けて……」",
+      "en": ""
+    },
+    {
+      "id": "hh0106.txt:0x02f13",
+      "sub": "hh0106.txt",
+      "addr": 12051,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　俺はキャスの肉体を蹂躙し続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x00081",
+      "sub": "hh0107.txt",
+      "addr": 129,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ヒィア",
+      "jp": "「ふぁ、ふぁん、ん、んぁ、んぁぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x000c9",
+      "sub": "hh0107.txt",
+      "addr": 201,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ルーシー",
+      "jp": "「あん、あん、ふぁん」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x000fb",
+      "sub": "hh0107.txt",
+      "addr": 251,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "「ひぁん、ん、んんん……」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x00119",
+      "sub": "hh0107.txt",
+      "addr": 281,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "　俺はキャスの仲間と仲良くやっていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x0015d",
+      "sub": "hh0107.txt",
+      "addr": 349,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ヒィア",
+      "jp": "「あ、あ、うぁ、ふぁ、ふぁぁぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x0019d",
+      "sub": "hh0107.txt",
+      "addr": 413,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ルーシー",
+      "jp": "「あ、わ、私にも、ふぁ、私にも……」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x001dd",
+      "sub": "hh0107.txt",
+      "addr": 477,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "「あぁぁ、うぁ、うぁぁん」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x001fb",
+      "sub": "hh0107.txt",
+      "addr": 507,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エマ",
+      "jp": "　この牢屋に放り込まれて、どれぐらい経つだろう\n　か。",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x00236",
+      "sub": "hh0107.txt",
+      "addr": 566,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エマ",
+      "jp": "　キャスの仲間達は、俺に対して抵抗する事を止め\n　ていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x00275",
+      "sub": "hh0107.txt",
+      "addr": 629,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "　俺はキャスの仲間達の肉体を堪能した。",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x002d3",
+      "sub": "hh0107.txt",
+      "addr": 723,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前より、ずいぶんと素直だな」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x0033f",
+      "sub": "hh0107.txt",
+      "addr": 831,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ふんっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x0035a",
+      "sub": "hh0107.txt",
+      "addr": 858,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ずいぶんと懐いてくれたが、そろそろお別れだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x003a6",
+      "sub": "hh0107.txt",
+      "addr": 934,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「え……」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x003c1",
+      "sub": "hh0107.txt",
+      "addr": 961,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「地上に戻れるよう手配してやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x0042d",
+      "sub": "hh0107.txt",
+      "addr": 1069,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「逃がしてくれるの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x00454",
+      "sub": "hh0107.txt",
+      "addr": 1108,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x0047a",
+      "sub": "hh0107.txt",
+      "addr": 1146,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「……また、貴様を狙うわよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x004a7",
+      "sub": "hh0107.txt",
+      "addr": 1191,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いつでも来い。\n　返り討ちにして、また抱いてやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x004fa",
+      "sub": "hh0107.txt",
+      "addr": 1274,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「…………絶対に殺してやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x00527",
+      "sub": "hh0107.txt",
+      "addr": 1319,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか。\n　じゃあ、その前に……」",
+      "en": ""
+    },
+    {
+      "id": "hh0107.txt:0x0055f",
+      "sub": "hh0107.txt",
+      "addr": 1375,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はキャスとその仲間をまとめて抱いた後、解放\n　してやった。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00081",
+      "sub": "hh0108.txt",
+      "addr": 129,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「あ、うぁ、ぁ、ぁぁ……ふぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x000c1",
+      "sub": "hh0108.txt",
+      "addr": 193,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ヒィア",
+      "jp": "「あぁ……ひぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x000f5",
+      "sub": "hh0108.txt",
+      "addr": 245,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ルーシー",
+      "jp": "「キャス隊長ばかり……うぁ……私にも」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00137",
+      "sub": "hh0108.txt",
+      "addr": 311,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "「ぅぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00149",
+      "sub": "hh0108.txt",
+      "addr": 329,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "　俺はキャスとその仲間をまとめて抱いていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00186",
+      "sub": "hh0108.txt",
+      "addr": 390,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「懲りないな」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x001b2",
+      "sub": "hh0108.txt",
+      "addr": 434,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぜ、絶対に……お前を……」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x001df",
+      "sub": "hh0108.txt",
+      "addr": 479,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、わかっている。\n　だから、今はこっちをな」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00216",
+      "sub": "hh0108.txt",
+      "addr": 534,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はキャスの膣内に入っているモノを激しく動か\n　した。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x0026d",
+      "sub": "hh0108.txt",
+      "addr": 621,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ふぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00299",
+      "sub": "hh0108.txt",
+      "addr": 665,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ルーシー",
+      "jp": "「あ、あ、わ、私にも……あ、ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x002d0",
+      "sub": "hh0108.txt",
+      "addr": 720,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……良いだろう」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x002e6",
+      "sub": "hh0108.txt",
+      "addr": 742,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はキャスからモノを抜き、望んできたキャスの\n　仲間に挿入してやった。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x0034f",
+      "sub": "hh0108.txt",
+      "addr": 847,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ルーシー",
+      "jp": "「ぁぁん、んぁ、んぁ、ふぁぁん」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00373",
+      "sub": "hh0108.txt",
+      "addr": 883,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ルーシー",
+      "jp": "　俺のモノが納められると、キャスの仲間は喜んで\n　腰を振り始めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x003d6",
+      "sub": "hh0108.txt",
+      "addr": 982,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ルーシー",
+      "jp": "「ぁ、ぁ、ぁ、うぁ、うぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00414",
+      "sub": "hh0108.txt",
+      "addr": 1044,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ふぁ……ぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x0043d",
+      "sub": "hh0108.txt",
+      "addr": 1085,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「どうしたキャス。\n　切なそうな声を出して」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00488",
+      "sub": "hh0108.txt",
+      "addr": 1160,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x004a5",
+      "sub": "hh0108.txt",
+      "addr": 1189,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「自分で弄るのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x004d7",
+      "sub": "hh0108.txt",
+      "addr": 1239,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ、ぅぁ……わ、私……」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x0050f",
+      "sub": "hh0108.txt",
+      "addr": 1295,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「私にも……」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x0052e",
+      "sub": "hh0108.txt",
+      "addr": 1326,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、こいつの次にな」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x0054a",
+      "sub": "hh0108.txt",
+      "addr": 1354,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は求めるキャスを無視し、モノを突き入れてい\n　るキャスの仲間の膣内に射精した。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x005bd",
+      "sub": "hh0108.txt",
+      "addr": 1469,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ルーシー",
+      "jp": "「ぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x005e2",
+      "sub": "hh0108.txt",
+      "addr": 1506,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「さて……」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x005f2",
+      "sub": "hh0108.txt",
+      "addr": 1522,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はモノを抜き、またキャスの膣内に潜り込ませ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00647",
+      "sub": "hh0108.txt",
+      "addr": 1607,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ふぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00657",
+      "sub": "hh0108.txt",
+      "addr": 1623,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　先ほどよりも、濡れている。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00691",
+      "sub": "hh0108.txt",
+      "addr": 1681,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ、ぁ、ぁぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x006a5",
+      "sub": "hh0108.txt",
+      "addr": 1701,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　そして、キャスは自分から腰を動かし始めていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x006e6",
+      "sub": "hh0108.txt",
+      "addr": 1766,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よく我慢したな」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x006fc",
+      "sub": "hh0108.txt",
+      "addr": 1788,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はそれに応えるように、腰を激しく動かし始め\n　る。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00751",
+      "sub": "hh0108.txt",
+      "addr": 1873,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ、ぁ、ぁ、うぁ、うぁ、うは、ぁ、ぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00781",
+      "sub": "hh0108.txt",
+      "addr": 1921,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　キャスは俺の言葉を聞いていないのか、行為に夢\n　中になっていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x007e2",
+      "sub": "hh0108.txt",
+      "addr": 2018,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ、ぁ、うぁ……ぁ、ふぁ、ふぁ、ふぁん」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00810",
+      "sub": "hh0108.txt",
+      "addr": 2064,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　行為を中断して苛めてやろうかと思ったが、止め\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x0084b",
+      "sub": "hh0108.txt",
+      "addr": 2123,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　逆に、思いっきり楽しませてやろうと、腰の動き\n　を複雑にしてやる。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x008ae",
+      "sub": "hh0108.txt",
+      "addr": 2222,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「ぁっ、ぁっ、うぁ、うぁ、ひぁ、ひぁうっ、く、\n　くぁぅっ、や、ひ、ひぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00901",
+      "sub": "hh0108.txt",
+      "addr": 2305,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　そして、キャスを抱き締めながら何度目かの膣内\n　射精。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00999",
+      "sub": "hh0108.txt",
+      "addr": 2457,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぅぁぁっ……ぁ、な、膣内に……」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x009bf",
+      "sub": "hh0108.txt",
+      "addr": 2495,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　俺のモノ先から、大量の精液がキャスの膣内に流\n　し込まれた。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00a1c",
+      "sub": "hh0108.txt",
+      "addr": 2588,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ……ぅぁ……むぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00a3a",
+      "sub": "hh0108.txt",
+      "addr": 2618,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　そして、射精を終えた俺はまたモノを動かしてや\n　る。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00a8f",
+      "sub": "hh0108.txt",
+      "addr": 2703,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ……ぁっ、ひっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00aab",
+      "sub": "hh0108.txt",
+      "addr": 2731,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　キャスが達するように。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00ae1",
+      "sub": "hh0108.txt",
+      "addr": 2785,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぁ、ぁっ、やっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00af7",
+      "sub": "hh0108.txt",
+      "addr": 2807,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　キャスはそれに抵抗するように身体を強張らせた。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00b45",
+      "sub": "hh0108.txt",
+      "addr": 2885,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ひっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00b51",
+      "sub": "hh0108.txt",
+      "addr": 2897,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "　だが、無駄だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00ba1",
+      "sub": "hh0108.txt",
+      "addr": 2977,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ああああああああああっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00bc1",
+      "sub": "hh0108.txt",
+      "addr": 3009,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　キャスの意思を無視し、キャスの身体は快楽に達\n　して震えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00c04",
+      "sub": "hh0108.txt",
+      "addr": 3076,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "　キャスの陰部から放たれる潮に満足しながら、俺\n　は次の相手を探した。",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00c67",
+      "sub": "hh0108.txt",
+      "addr": 3175,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "「ぁ、わ、私に……」",
+      "en": ""
+    },
+    {
+      "id": "hh0108.txt:0x00c7f",
+      "sub": "hh0108.txt",
+      "addr": 3199,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "　俺はキャスとその仲間達と、長く楽しんだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x0007f",
+      "sub": "hh0109.txt",
+      "addr": 127,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "「んぁ、ぁ、ぁ、んぁん」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x000b5",
+      "sub": "hh0109.txt",
+      "addr": 181,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x000d0",
+      "sub": "hh0109.txt",
+      "addr": 208,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「おい、キャス」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x00120",
+      "sub": "hh0109.txt",
+      "addr": 288,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「な、なに……？」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x00143",
+      "sub": "hh0109.txt",
+      "addr": 323,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いま、地上で変な事になっていないか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x00189",
+      "sub": "hh0109.txt",
+      "addr": 393,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x001a2",
+      "sub": "hh0109.txt",
+      "addr": 418,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうも様子が変だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x001d4",
+      "sub": "hh0109.txt",
+      "addr": 468,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「ぅぁ……べ、別に……\n　そんな事は無いと思うけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x0022d",
+      "sub": "hh0109.txt",
+      "addr": 557,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ルーシー",
+      "jp": "「あ、あの……」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x0024e",
+      "sub": "hh0109.txt",
+      "addr": 590,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x0027a",
+      "sub": "hh0109.txt",
+      "addr": 634,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ルーシー",
+      "jp": "「姫様が……兵士を鍛えて、森を攻略するって噂は」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x002bb",
+      "sub": "hh0109.txt",
+      "addr": 699,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それは、前からだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x002ef",
+      "sub": "hh0109.txt",
+      "addr": 751,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ヒィア",
+      "jp": "「それが、最近は妙に熱心にやっています」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x00337",
+      "sub": "hh0109.txt",
+      "addr": 823,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ルーシー",
+      "jp": "「兵士達の態度も、その……\n　前は冒険者なんかにならう事は無いって態度だっ\n　たけど、今は教えてくださいって頭を下げてくる\n　し」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x003cd",
+      "sub": "hh0109.txt",
+      "addr": 973,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「む……」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x003db",
+      "sub": "hh0109.txt",
+      "addr": 987,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　それが原因なのか？",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x003f3",
+      "sub": "hh0109.txt",
+      "addr": 1011,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x00417",
+      "sub": "hh0109.txt",
+      "addr": 1047,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「よくわからないけど、戻ったら調べてみるわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x00454",
+      "sub": "hh0109.txt",
+      "addr": 1108,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、頼んだ。\n　お前達もな」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x00493",
+      "sub": "hh0109.txt",
+      "addr": 1171,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ヒィア",
+      "jp": "「え、あ、はい」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x004b4",
+      "sub": "hh0109.txt",
+      "addr": 1204,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「よし、雑談は終わりだ。\n　続けるぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x004f7",
+      "sub": "hh0109.txt",
+      "addr": 1271,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "「ぁぁん」",
+      "en": ""
+    },
+    {
+      "id": "hh0109.txt:0x00505",
+      "sub": "hh0109.txt",
+      "addr": 1285,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エマ",
+      "jp": "　俺はキャスとその仲間達と、長く楽しんだ。",
+      "en": ""
+    }
+  ]
+}

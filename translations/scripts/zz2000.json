@@ -1,0 +1,8596 @@
+{
+  "box_file": "zz2000.box",
+  "count": 859,
+  "entries": [
+    {
+      "id": "zz2001.txt:0x0004e",
+      "sub": "zz2001.txt",
+      "addr": 78,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「これか。\n　探したぞ」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00087",
+      "sub": "zz2001.txt",
+      "addr": 135,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "悪戯妖精",
+      "jp": "「助けに来てくれたの！\n　ありがとう♪」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x000c1",
+      "sub": "zz2001.txt",
+      "addr": 193,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「あー……喜んでいるところ、悪いが……\n　お仕置きする為にな」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00120",
+      "sub": "zz2001.txt",
+      "addr": 288,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "「え……」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x0013b",
+      "sub": "zz2001.txt",
+      "addr": 315,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「かなり悪戯したみたいだな」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00177",
+      "sub": "zz2001.txt",
+      "addr": 375,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "「お、追っ手……なの」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x0019e",
+      "sub": "zz2001.txt",
+      "addr": 414,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「何をしたかしらないが、覚悟しろ」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x001e0",
+      "sub": "zz2001.txt",
+      "addr": 480,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "「ひっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x001ec",
+      "sub": "zz2001.txt",
+      "addr": 492,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "　しかし、このサイズ……",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00208",
+      "sub": "zz2001.txt",
+      "addr": 520,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "　下手な事をしたら、悲惨な事になってしまう。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00238",
+      "sub": "zz2001.txt",
+      "addr": 568,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "　それにこのビン。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x0024e",
+      "sub": "zz2001.txt",
+      "addr": 590,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "　邪魔だ。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x0025c",
+      "sub": "zz2001.txt",
+      "addr": 604,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "　だが、ビンから出した途端に逃亡するだろう。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00299",
+      "sub": "zz2001.txt",
+      "addr": 665,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……水責めが良いか？」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x002f3",
+      "sub": "zz2001.txt",
+      "addr": 755,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "悪戯妖精",
+      "jp": "「ば、馬鹿！\n　良いわけないでしょ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x0032b",
+      "sub": "zz2001.txt",
+      "addr": 811,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00339",
+      "sub": "zz2001.txt",
+      "addr": 825,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はメリルを呼んだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x0036d",
+      "sub": "zz2001.txt",
+      "addr": 877,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「なに？」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00388",
+      "sub": "zz2001.txt",
+      "addr": 904,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ちょっと俺のモノ、咥えろ」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x003c2",
+      "sub": "zz2001.txt",
+      "addr": 962,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「な、なにを言ってるのよ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x003ef",
+      "sub": "zz2001.txt",
+      "addr": 1007,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いいからやれ」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00403",
+      "sub": "zz2001.txt",
+      "addr": 1027,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はメリルの口内でモノを扱いた。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00429",
+      "sub": "zz2001.txt",
+      "addr": 1065,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　そして、そのまま口内に射精する。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x0045c",
+      "sub": "zz2001.txt",
+      "addr": 1116,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「飲むなよ。\n　そのまま口に蓄えて……」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x004a3",
+      "sub": "zz2001.txt",
+      "addr": 1187,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「む……むぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x004c6",
+      "sub": "zz2001.txt",
+      "addr": 1222,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ここに出せ」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x004d8",
+      "sub": "zz2001.txt",
+      "addr": 1240,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は妖精の入ったままのビンをメリルに差し出し\n　た。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x0052f",
+      "sub": "zz2001.txt",
+      "addr": 1327,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x0053b",
+      "sub": "zz2001.txt",
+      "addr": 1339,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "悪戯妖精",
+      "jp": "　メリルは俺の精液を口内に留めるのが苦しいのか、\n　ビンを受け取ると蓋を取り、口を向けた。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x005f7",
+      "sub": "zz2001.txt",
+      "addr": 1527,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "「いやぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00611",
+      "sub": "zz2001.txt",
+      "addr": 1553,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "　妖精が逃げる暇はなかった。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00631",
+      "sub": "zz2001.txt",
+      "addr": 1585,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "悪戯妖精",
+      "jp": "　ビンの中に俺の精液とメリルの唾液が流し込まれ\n　る。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00688",
+      "sub": "zz2001.txt",
+      "addr": 1672,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "悪戯妖精",
+      "jp": "「いや、いやぁぁっ！\n　ベタベタする！\n　気持ち悪い！\n　変な匂い！」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x006d5",
+      "sub": "zz2001.txt",
+      "addr": 1749,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "　かなり精神的に来るだろう。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x006f5",
+      "sub": "zz2001.txt",
+      "addr": 1781,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "　逃げ出す前に、蓋を閉じる。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00731",
+      "sub": "zz2001.txt",
+      "addr": 1841,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "「だ、出して、出して出して！」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00753",
+      "sub": "zz2001.txt",
+      "addr": 1875,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "悪戯妖精",
+      "jp": "　ビンの中で悶える妖精を無視し、俺はまたメリル\n　の口を使ってモノを扱く。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x007bc",
+      "sub": "zz2001.txt",
+      "addr": 1980,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むうううっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x007ce",
+      "sub": "zz2001.txt",
+      "addr": 1998,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　そして、口内射精。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x007e6",
+      "sub": "zz2001.txt",
+      "addr": 2022,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　ビンの中へ吐き出させる。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00820",
+      "sub": "zz2001.txt",
+      "addr": 2080,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "「いやぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00834",
+      "sub": "zz2001.txt",
+      "addr": 2100,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "　俺はメリルの口内で五度、射精を行った。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x0087c",
+      "sub": "zz2001.txt",
+      "addr": 2172,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "「ううう……」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x0089b",
+      "sub": "zz2001.txt",
+      "addr": 2203,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「反省したか？」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x008cb",
+      "sub": "zz2001.txt",
+      "addr": 2251,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "「した、したから……お願い……出して」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00902",
+      "sub": "zz2001.txt",
+      "addr": 2306,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「残念だが駄目だ。\n　ラキアさんの店にこの状態で連れて行く」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x0095f",
+      "sub": "zz2001.txt",
+      "addr": 2399,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "「ひっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x0096b",
+      "sub": "zz2001.txt",
+      "addr": 2411,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "　妖精は現状を忘れ、かなりビビッている。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00997",
+      "sub": "zz2001.txt",
+      "addr": 2455,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "　ラキアさん、怖がられてるなぁ。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x009bb",
+      "sub": "zz2001.txt",
+      "addr": 2491,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "　いや、怖がられる悪戯をしたって事か。",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x009f2",
+      "sub": "zz2001.txt",
+      "addr": 2546,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「このまま俺の精液とメリルの唾液に塗れて差し出\n　されれば、現状維持で許して貰えるかもしれない\n　ぞ」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00a7a",
+      "sub": "zz2001.txt",
+      "addr": 2682,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "悪戯妖精",
+      "jp": "「うううう……」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00a9b",
+      "sub": "zz2001.txt",
+      "addr": 2715,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「とりあえず、帰るか」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00acf",
+      "sub": "zz2001.txt",
+      "addr": 2767,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そ、その前に一言、良い？」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00afc",
+      "sub": "zz2001.txt",
+      "addr": 2812,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00b22",
+      "sub": "zz2001.txt",
+      "addr": 2850,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「私が一番の被害者な気がするんだけど」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00b59",
+      "sub": "zz2001.txt",
+      "addr": 2905,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……飲みたかったのか？」",
+      "en": ""
+    },
+    {
+      "id": "zz2001.txt:0x00b91",
+      "sub": "zz2001.txt",
+      "addr": 2961,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「違うっ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2002.txt:0x00034",
+      "sub": "zz2002.txt",
+      "addr": 52,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そーいや、あの妖精のした悪戯ってなんなんだ？」",
+      "en": ""
+    },
+    {
+      "id": "zz2002.txt:0x000b0",
+      "sub": "zz2002.txt",
+      "addr": 176,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「聞いた話だと、ラキアさんの下着を盗んで商品と\n　して並べたみたい」",
+      "en": ""
+    },
+    {
+      "id": "zz2002.txt:0x00108",
+      "sub": "zz2002.txt",
+      "addr": 264,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　お、恐ろしい事を……",
+      "en": ""
+    },
+    {
+      "id": "zz2002.txt:0x00122",
+      "sub": "zz2002.txt",
+      "addr": 290,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　そして、買えなかった事が悔やまれる。",
+      "en": ""
+    },
+    {
+      "id": "zz2002.txt:0x00159",
+      "sub": "zz2002.txt",
+      "addr": 345,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……それで、あの妖精はどうなっているんだ？」",
+      "en": ""
+    },
+    {
+      "id": "zz2002.txt:0x001d3",
+      "sub": "zz2002.txt",
+      "addr": 467,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「しばらくはラキアさんの元でタダ働きするみたい\n　よ」",
+      "en": ""
+    },
+    {
+      "id": "zz2002.txt:0x0021b",
+      "sub": "zz2002.txt",
+      "addr": 539,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、あのビンからは出して貰えたんだ」",
+      "en": ""
+    },
+    {
+      "id": "zz2002.txt:0x00258",
+      "sub": "zz2002.txt",
+      "addr": 600,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺も本気で言ったわけじゃなかったが、まさかあ\n　のまま展示されるとは思わなかった。",
+      "en": ""
+    },
+    {
+      "id": "zz2002.txt:0x002f9",
+      "sub": "zz2002.txt",
+      "addr": 761,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「あはは……\n　それが、休む時はあのビンの中に戻されるみたい」",
+      "en": ""
+    },
+    {
+      "id": "zz2002.txt:0x00356",
+      "sub": "zz2002.txt",
+      "addr": 854,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「中身は残ったまま……」",
+      "en": ""
+    },
+    {
+      "id": "zz2002.txt:0x0037f",
+      "sub": "zz2002.txt",
+      "addr": 895,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺、ラキアさんは絶対に怒らせないようにする」",
+      "en": ""
+    },
+    {
+      "id": "zz2002.txt:0x003cb",
+      "sub": "zz2002.txt",
+      "addr": 971,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「私も」",
+      "en": ""
+    },
+    {
+      "id": "zz2002.txt:0x003e6",
+      "sub": "zz2002.txt",
+      "addr": 998,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　後日、ビンの中身の補充を頼まれて戦慄する事に\n　なるのだが、それはまた別のお話。",
+      "en": ""
+    },
+    {
+      "id": "zz2002.txt:0x0043d",
+      "sub": "zz2002.txt",
+      "addr": 1085,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　妖精が解放されるのは、まだまだ先のようだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00047",
+      "sub": "zz2003.txt",
+      "addr": 71,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "「え、な、なに？\n　なんですか、これは？」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00076",
+      "sub": "zz2003.txt",
+      "addr": 118,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "　俺はエリザベスの両足を持ち上げながら、壁に押\n　し付けている。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x000bb",
+      "sub": "zz2003.txt",
+      "addr": 187,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "　エリザベスのスカートが捲くれ、下着が見えてい\n　る。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00114",
+      "sub": "zz2003.txt",
+      "addr": 276,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "「は、離しなさい、人間。\n　許しませんよ」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00150",
+      "sub": "zz2003.txt",
+      "addr": 336,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、許してくれなくて結構だ」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00174",
+      "sub": "zz2003.txt",
+      "addr": 372,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はエリザベスの下着を剥いだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x001d8",
+      "sub": "zz2003.txt",
+      "addr": 472,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「ひっ、な、なにを……」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00201",
+      "sub": "zz2003.txt",
+      "addr": 513,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なに、少し俺を楽しませるだけだ」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00227",
+      "sub": "zz2003.txt",
+      "addr": 551,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　むき出しになったエリザベスの陰部に俺は自分の\n　モノを擦りつけた。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x0028e",
+      "sub": "zz2003.txt",
+      "addr": 654,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「え、え、え……」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x002a4",
+      "sub": "zz2003.txt",
+      "addr": 676,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　数回擦りつけると、徐々に大きくなっていく。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x002f2",
+      "sub": "zz2003.txt",
+      "addr": 754,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「ひっ、な、え……」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x0030a",
+      "sub": "zz2003.txt",
+      "addr": 778,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "　そして、十分に大きくなったモノを遠慮なくエリ\n　ザベスの陰部に突き立て、膣内へ侵入させた。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x003ab",
+      "sub": "zz2003.txt",
+      "addr": 939,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「っ！！」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x003b9",
+      "sub": "zz2003.txt",
+      "addr": 953,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　まるっきり濡れていない膣内への侵入。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00401",
+      "sub": "zz2003.txt",
+      "addr": 1025,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「あ、うぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00419",
+      "sub": "zz2003.txt",
+      "addr": 1049,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　それはエリザベスに苦痛を与えていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00443",
+      "sub": "zz2003.txt",
+      "addr": 1091,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　そしてもう一つ。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00459",
+      "sub": "zz2003.txt",
+      "addr": 1113,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "　エリザベスは膣内に異性を迎えるのは初めてだっ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x004b2",
+      "sub": "zz2003.txt",
+      "addr": 1202,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「ぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x004c4",
+      "sub": "zz2003.txt",
+      "addr": 1220,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　エリザベスの身体が苦痛に震える。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x004ea",
+      "sub": "zz2003.txt",
+      "addr": 1258,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "　だが、俺は躊躇せずにモノをさらに奥へと突き進\n　めた。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00545",
+      "sub": "zz2003.txt",
+      "addr": 1349,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「うぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00559",
+      "sub": "zz2003.txt",
+      "addr": 1369,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　モノ先がエリザベスの膣奥の子宮を突いた。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00587",
+      "sub": "zz2003.txt",
+      "addr": 1415,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　俺はそれを確認すると、腰を激しく前後させた。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x005d7",
+      "sub": "zz2003.txt",
+      "addr": 1495,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「っ！！」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x005e5",
+      "sub": "zz2003.txt",
+      "addr": 1509,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　エリザベスの声にならない悲鳴が響く。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x0062d",
+      "sub": "zz2003.txt",
+      "addr": 1581,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「あっ、うあっ、ぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x0064d",
+      "sub": "zz2003.txt",
+      "addr": 1613,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　苦痛に悶えるエリザベス。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x0066b",
+      "sub": "zz2003.txt",
+      "addr": 1643,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　それとは、対照的に俺は快楽に浸っていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00699",
+      "sub": "zz2003.txt",
+      "addr": 1689,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "エリザベス",
+      "jp": "　俺のモノがエリザベスの膣内を前後する度に、全\n　身を襲うような快楽が俺の行動をさらに激しくし\n　ていく。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00749",
+      "sub": "zz2003.txt",
+      "addr": 1865,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「うぁっ、ひっ、くっ、ううっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x0076b",
+      "sub": "zz2003.txt",
+      "addr": 1899,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "　両足を持たれているエリザベスは俺から逃れる事\n　はできない。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x007ae",
+      "sub": "zz2003.txt",
+      "addr": 1966,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　歯を食いしばって苦痛に耐えるだけだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x007d8",
+      "sub": "zz2003.txt",
+      "addr": 2008,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　それで十分。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x007ea",
+      "sub": "zz2003.txt",
+      "addr": 2026,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　俺が欲するのは、この女の陰部のみ。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00812",
+      "sub": "zz2003.txt",
+      "addr": 2066,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　ただモノのように扱い、そして……",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00856",
+      "sub": "zz2003.txt",
+      "addr": 2134,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「ううぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00868",
+      "sub": "zz2003.txt",
+      "addr": 2152,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　その膣内で射精を行う。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x008e3",
+      "sub": "zz2003.txt",
+      "addr": 2275,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「ぁ、ぁ、ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x008fb",
+      "sub": "zz2003.txt",
+      "addr": 2299,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "　ドクドクとモノ先から精液を飛ばし、エリザベス\n　の膣内と子宮を汚す。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00946",
+      "sub": "zz2003.txt",
+      "addr": 2374,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　一回目だけにかなりの量が飛び出していく。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00992",
+      "sub": "zz2003.txt",
+      "addr": 2450,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「よ、よくも……」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x009a8",
+      "sub": "zz2003.txt",
+      "addr": 2472,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　なにをされたか理解したエリザベスは俺を睨む。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x009da",
+      "sub": "zz2003.txt",
+      "addr": 2522,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　だが、俺は気にせずにモノを抜き、行為を終えた。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00a0e",
+      "sub": "zz2003.txt",
+      "addr": 2574,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　そして、捨てるかのようにエリザベスを解放する。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00a60",
+      "sub": "zz2003.txt",
+      "addr": 2656,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "「こ、これしきで……\n　この私が屈するとでも、お、思っているのですか」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00ab8",
+      "sub": "zz2003.txt",
+      "addr": 2744,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、全然」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00ae8",
+      "sub": "zz2003.txt",
+      "addr": 2792,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00af4",
+      "sub": "zz2003.txt",
+      "addr": 2804,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　俺はエリザベスを放置し、立ち去った。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00b1e",
+      "sub": "zz2003.txt",
+      "addr": 2846,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "　ちなみに、当然ながら一回では収まらない俺のモ\n　ノは、メリルに頑張って貰った。",
+      "en": ""
+    },
+    {
+      "id": "zz2003.txt:0x00b8d",
+      "sub": "zz2003.txt",
+      "addr": 2957,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「うう……」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00047",
+      "sub": "zz2004.txt",
+      "addr": 71,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「ひっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00053",
+      "sub": "zz2004.txt",
+      "addr": 83,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "　俺はエリザベスを見かけると、どこであろうとも\n　襲った。",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00092",
+      "sub": "zz2004.txt",
+      "addr": 146,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　エリザベスが泣こうが喚こうが行為に及んだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x000c2",
+      "sub": "zz2004.txt",
+      "addr": 194,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "　生活区では、多少の遠慮があり、物陰とかで勘弁\n　してやった。",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00105",
+      "sub": "zz2004.txt",
+      "addr": 261,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　とにかく、見かけたら襲った。",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00127",
+      "sub": "zz2004.txt",
+      "addr": 295,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　かわりに、射精は一回だけ。",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00147",
+      "sub": "zz2004.txt",
+      "addr": 327,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　相手を気持ち良くなどしてやらない。",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x0016f",
+      "sub": "zz2004.txt",
+      "addr": 367,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "　モノを相手にするかのように、相手を無視して行\n　為だけに集中する。",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x001b8",
+      "sub": "zz2004.txt",
+      "addr": 440,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "　俺と出会う度に、エリザベスは俺の精液を膣内に\n　流し込まれた。",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x0028e",
+      "sub": "zz2004.txt",
+      "addr": 654,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "「も、申し訳ありませんでした。\n　もう、ゆ、許して……ください」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x002e2",
+      "sub": "zz2004.txt",
+      "addr": 738,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　エリザベスは、メリルを盾に謝罪してきた。",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00358",
+      "sub": "zz2004.txt",
+      "addr": 856,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「と、いうワケで……私からもお願いする」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00391",
+      "sub": "zz2004.txt",
+      "addr": 913,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「謝る相手が違うな」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00403",
+      "sub": "zz2004.txt",
+      "addr": 1027,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「……え、え……あ、い、いやっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00436",
+      "sub": "zz2004.txt",
+      "addr": 1078,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　俺はエリザベスを物陰に連れ込み、襲った。",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x004dc",
+      "sub": "zz2004.txt",
+      "addr": 1244,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「う、うう……」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x0050a",
+      "sub": "zz2004.txt",
+      "addr": 1290,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「ダ、ダークス。\n　エリザベスの戦意はもう無いから……」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00554",
+      "sub": "zz2004.txt",
+      "addr": 1364,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうなのか？」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00586",
+      "sub": "zz2004.txt",
+      "addr": 1414,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「ひっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x005ac",
+      "sub": "zz2004.txt",
+      "addr": 1452,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「だ、だから……」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x005cf",
+      "sub": "zz2004.txt",
+      "addr": 1487,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……シアが許せば、許してやる」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x0060d",
+      "sub": "zz2004.txt",
+      "addr": 1549,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「え、ええ。\n　わかったわ。\n　私が責任を持って謝らせるから」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x0065e",
+      "sub": "zz2004.txt",
+      "addr": 1630,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……エリザベス」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00692",
+      "sub": "zz2004.txt",
+      "addr": 1682,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「ひっ、あ、謝るから、ちゃんと謝るから」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x006cb",
+      "sub": "zz2004.txt",
+      "addr": 1739,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「シアが、俺に許してやってくれと言ってくるまで、\n　続ける。\n　しっかりと謝れ」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x0073f",
+      "sub": "zz2004.txt",
+      "addr": 1855,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「わ、わかりました」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00766",
+      "sub": "zz2004.txt",
+      "addr": 1894,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "　こうして、俺はエリザベスと和解した。",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x007d8",
+      "sub": "zz2004.txt",
+      "addr": 2008,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「貴方にしては、陰湿じゃない」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00807",
+      "sub": "zz2004.txt",
+      "addr": 2055,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「俺に直接やってくるならともかく、周りから責め\n　るような奴に手段は選ばん」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00872",
+      "sub": "zz2004.txt",
+      "addr": 2162,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「……シアじゃなくて、私がされてもそうしてくれ\n　るのかしら」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x008c2",
+      "sub": "zz2004.txt",
+      "addr": 2242,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「もちろんだ」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x008ee",
+      "sub": "zz2004.txt",
+      "addr": 2286,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「え」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00905",
+      "sub": "zz2004.txt",
+      "addr": 2309,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ダークス",
+      "jp": "「お前も俺の女だ。\n　手を出す奴には同じ目にあわせる。\n　ああ、女限定な。\n　男の場合はその場で……ふふふ」",
+      "en": ""
+    },
+    {
+      "id": "zz2004.txt:0x00992",
+      "sub": "zz2004.txt",
+      "addr": 2450,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「と、とりあえず……ありがとう」",
+      "en": ""
+    },
+    {
+      "id": "zz2005.txt:0x00072",
+      "sub": "zz2005.txt",
+      "addr": 114,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "「ダ、ダークス様。\n　ご機嫌よう」",
+      "en": ""
+    },
+    {
+      "id": "zz2005.txt:0x000a6",
+      "sub": "zz2005.txt",
+      "addr": 166,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "zz2005.txt:0x000d0",
+      "sub": "zz2005.txt",
+      "addr": 208,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「きょ、今日はお手伝いに来ました」",
+      "en": ""
+    },
+    {
+      "id": "zz2005.txt:0x00103",
+      "sub": "zz2005.txt",
+      "addr": 259,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "zz2005.txt:0x00120",
+      "sub": "zz2005.txt",
+      "addr": 288,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　エリザベスは、シアのお手伝いによく来るように\n　なった。",
+      "en": ""
+    },
+    {
+      "id": "zz2005.txt:0x0015f",
+      "sub": "zz2005.txt",
+      "addr": 351,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　まあ、良い事だ。",
+      "en": ""
+    },
+    {
+      "id": "zz2005.txt:0x001bd",
+      "sub": "zz2005.txt",
+      "addr": 445,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むう……」",
+      "en": ""
+    },
+    {
+      "id": "zz2005.txt:0x001da",
+      "sub": "zz2005.txt",
+      "addr": 474,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "zz2005.txt:0x00200",
+      "sub": "zz2005.txt",
+      "addr": 512,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「あんなに怯えていたのに、態度が変わり過ぎてい\n　る気が……」",
+      "en": ""
+    },
+    {
+      "id": "zz2005.txt:0x00250",
+      "sub": "zz2005.txt",
+      "addr": 592,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、一応……その、ちゃんとしたヤツをな」",
+      "en": ""
+    },
+    {
+      "id": "zz2005.txt:0x0028f",
+      "sub": "zz2005.txt",
+      "addr": 655,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　別に情けを掛けたわけではないが、あまりに怯え\n　ていたので敵意が無い事を証明する為に。",
+      "en": ""
+    },
+    {
+      "id": "zz2005.txt:0x00338",
+      "sub": "zz2005.txt",
+      "addr": 824,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「ダークス様♪」",
+      "en": ""
+    },
+    {
+      "id": "zz2005.txt:0x003a2",
+      "sub": "zz2005.txt",
+      "addr": 930,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「なるほど。\n　お優しい事で」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00034",
+      "sub": "zz2006.txt",
+      "addr": 52,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よーし、休憩」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00048",
+      "sub": "zz2006.txt",
+      "addr": 72,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は周囲を警戒しつつ、休憩した。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0006e",
+      "sub": "zz2006.txt",
+      "addr": 110,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　休憩と言っても油断する事は無い。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00094",
+      "sub": "zz2006.txt",
+      "addr": 148,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　襲撃されても、即座に対応できるようにするのは\n　基本だ。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x000f3",
+      "sub": "zz2006.txt",
+      "addr": 243,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　だが、不意に睡魔に襲われた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00115",
+      "sub": "zz2006.txt",
+      "addr": 277,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　色々と疲れが溜まっているのだろうか。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0013f",
+      "sub": "zz2006.txt",
+      "addr": 319,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　倒れこむように寝てしまった。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00161",
+      "sub": "zz2006.txt",
+      "addr": 353,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　そして気がついた時、目の前には女が居た。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x001d4",
+      "sub": "zz2006.txt",
+      "addr": 468,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「あら、起きたの……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x001ee",
+      "sub": "zz2006.txt",
+      "addr": 494,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x001f8",
+      "sub": "zz2006.txt",
+      "addr": 504,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　ぼーっとする頭で状況を確認する。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0021e",
+      "sub": "zz2006.txt",
+      "addr": 542,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　俺は仰向けで寝ていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0023a",
+      "sub": "zz2006.txt",
+      "addr": 570,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　そして、ズボンからモノが放り出され、そのモノ\n　は女の膣内に潜り込んでいた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0028d",
+      "sub": "zz2006.txt",
+      "addr": 653,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　誰か抱いていたっけ？",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x002a7",
+      "sub": "zz2006.txt",
+      "addr": 679,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　思い出そうとするが……",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00301",
+      "sub": "zz2006.txt",
+      "addr": 769,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ふふ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00311",
+      "sub": "zz2006.txt",
+      "addr": 785,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　俺のモノがお邪魔している膣内の持ち主が、激し\n　く腰を動かし始めた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00378",
+      "sub": "zz2006.txt",
+      "addr": 888,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「んぁ、ん、ふぁん」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00390",
+      "sub": "zz2006.txt",
+      "addr": 912,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　上下の単純な運動だけではなく、左右や回転を混\n　ぜている。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x003ed",
+      "sub": "zz2006.txt",
+      "addr": 1005,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ふぁ、ぁ、んぁ、んんぁ、ふふふ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00417",
+      "sub": "zz2006.txt",
+      "addr": 1047,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　かなり上手い。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00447",
+      "sub": "zz2006.txt",
+      "addr": 1095,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「どうかしら、私のここは？」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00474",
+      "sub": "zz2006.txt",
+      "addr": 1140,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「え、あ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00486",
+      "sub": "zz2006.txt",
+      "addr": 1158,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は身体を動かそうとしたが、動けなかった。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x004b6",
+      "sub": "zz2006.txt",
+      "addr": 1206,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　なんだ？",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x004e0",
+      "sub": "zz2006.txt",
+      "addr": 1248,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「ああ、動けないわよ。\n　口は動かせるけどね」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00513",
+      "sub": "zz2006.txt",
+      "addr": 1299,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　女は不敵に笑う。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00529",
+      "sub": "zz2006.txt",
+      "addr": 1321,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　……この女、サキューのカテリアだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00551",
+      "sub": "zz2006.txt",
+      "addr": 1361,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　前に一度、メリルに紹介された覚えがある。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0057f",
+      "sub": "zz2006.txt",
+      "addr": 1407,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　たしか、サキューは淫魔だ。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0059f",
+      "sub": "zz2006.txt",
+      "addr": 1439,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　人間の精を吸う。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x005c2",
+      "sub": "zz2006.txt",
+      "addr": 1474,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうして、こんな事を……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x005fe",
+      "sub": "zz2006.txt",
+      "addr": 1534,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「あら、貴方がそんな事を言うなんてね」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00644",
+      "sub": "zz2006.txt",
+      "addr": 1604,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「女を見れば襲うんじゃないの？」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00675",
+      "sub": "zz2006.txt",
+      "addr": 1653,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「相手は選ぶさ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x006a5",
+      "sub": "zz2006.txt",
+      "addr": 1701,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "カテリア",
+      "jp": "「ふふ……\n　そうね。\n　私もそうよ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x006de",
+      "sub": "zz2006.txt",
+      "addr": 1758,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、俺はお目に適ったってヤツか？」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00726",
+      "sub": "zz2006.txt",
+      "addr": 1830,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「ええ、魔王様のお気に入り。\n　どんな味かと思ってね」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00761",
+      "sub": "zz2006.txt",
+      "addr": 1889,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　カテリアはさらに腰の動きを激しくしていく。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x007ad",
+      "sub": "zz2006.txt",
+      "addr": 1965,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "カテリア",
+      "jp": "「ふふふ……大きさは十分。\n　長さもね。\n　凄いわよ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00805",
+      "sub": "zz2006.txt",
+      "addr": 2053,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「そして、私のここも凄いでしょ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00845",
+      "sub": "zz2006.txt",
+      "addr": 2117,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「幾多の男を喜ばしてきたの」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00865",
+      "sub": "zz2006.txt",
+      "addr": 2149,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　確かに。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00873",
+      "sub": "zz2006.txt",
+      "addr": 2163,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　絶妙の温かさ、キツ過ぎずユル過ぎない締め具合、\n　それでいて十分な濡れ。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x008c2",
+      "sub": "zz2006.txt",
+      "addr": 2242,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　膣内の突起の多さや場所も良い。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x008e6",
+      "sub": "zz2006.txt",
+      "addr": 2278,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　俺のモノはかなり興奮している。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00926",
+      "sub": "zz2006.txt",
+      "addr": 2342,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「だから、遠慮無く……\n　私の膣内に射精しても良いのよ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0097f",
+      "sub": "zz2006.txt",
+      "addr": 2431,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「全部、受け止めてあげるから」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x009ae",
+      "sub": "zz2006.txt",
+      "addr": 2478,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……じゃあ、頑張って動いてくれよ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x009d6",
+      "sub": "zz2006.txt",
+      "addr": 2518,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は身体を動かせない。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x009f2",
+      "sub": "zz2006.txt",
+      "addr": 2546,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　行為は全てカテリア任せだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00a2e",
+      "sub": "zz2006.txt",
+      "addr": 2606,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "カテリア",
+      "jp": "「ふふ……\n　そうね。\n　じゃあ、本気よ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00a5e",
+      "sub": "zz2006.txt",
+      "addr": 2654,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　カテリアは俺のモノを膣内深くに収めた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00a8a",
+      "sub": "zz2006.txt",
+      "addr": 2698,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　俺のモノが根元まで咥え込まれているのは流石だ。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00abe",
+      "sub": "zz2006.txt",
+      "addr": 2750,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　そして、俺のモノをキツく締め上げてきた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00aec",
+      "sub": "zz2006.txt",
+      "addr": 2796,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　俺はそのまま激しく腰を振ってくれるのかと思っ\n　たが違った。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00b2f",
+      "sub": "zz2006.txt",
+      "addr": 2863,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　カテリアは動きを完全に止めた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00b53",
+      "sub": "zz2006.txt",
+      "addr": 2899,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　焦らすのか？",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00b65",
+      "sub": "zz2006.txt",
+      "addr": 2917,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　いや、違う。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00b77",
+      "sub": "zz2006.txt",
+      "addr": 2935,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　膣内が激しく動いている。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00b95",
+      "sub": "zz2006.txt",
+      "addr": 2965,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　膣全体で俺のモノを包み込み、それだけを動かし\n　ている感じだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00be7",
+      "sub": "zz2006.txt",
+      "addr": 3047,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……す、凄いな」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00c19",
+      "sub": "zz2006.txt",
+      "addr": 3097,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ふふ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00c29",
+      "sub": "zz2006.txt",
+      "addr": 3113,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　カテリアが俺の耳元に口を近づけた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00c51",
+      "sub": "zz2006.txt",
+      "addr": 3153,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　そして俺の耳を軽く噛んだ後、甘い息を吐いた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00c83",
+      "sub": "zz2006.txt",
+      "addr": 3203,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　俺の下半身がビクビクビクッと反応したのがわか\n　る。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00cda",
+      "sub": "zz2006.txt",
+      "addr": 3290,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "カテリア",
+      "jp": "「あら、大抵の人間は今のでだらしなく射精しちゃ\n　うのだけど。\n　頑張るわね」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00d4a",
+      "sub": "zz2006.txt",
+      "addr": 3402,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「でも、反応はしたわけだし……もう一押しかな」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00d7c",
+      "sub": "zz2006.txt",
+      "addr": 3452,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　カテリアは露骨に自分の胸を俺に見せつける。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00dc8",
+      "sub": "zz2006.txt",
+      "addr": 3528,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「んぁ、あ、あん、あん、ああん」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00dec",
+      "sub": "zz2006.txt",
+      "addr": 3564,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　視覚だけでなく聴覚でも責めてくる。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00e14",
+      "sub": "zz2006.txt",
+      "addr": 3604,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　凄い快楽だ。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00e42",
+      "sub": "zz2006.txt",
+      "addr": 3650,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「あん、ん、んぁ、ふぁ、ふぁん、あ、ぁぁ、やぁ、\n　ひぁん、ん、ふぁん、んぁ、ぁ……ぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00ea5",
+      "sub": "zz2006.txt",
+      "addr": 3749,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　俺はそれに浸った。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00ed9",
+      "sub": "zz2006.txt",
+      "addr": 3801,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ふぁ、ぁ、ぁ、ぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00ef7",
+      "sub": "zz2006.txt",
+      "addr": 3831,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　心地良い。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00f23",
+      "sub": "zz2006.txt",
+      "addr": 3875,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「あ、ふぁ、ふぁぅ、んぁ、ぁ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00f45",
+      "sub": "zz2006.txt",
+      "addr": 3909,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　天国のようだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00f75",
+      "sub": "zz2006.txt",
+      "addr": 3957,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「あん、あん、ん、んぁ、んぁ、ふぁ、ふぁぅっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00fa7",
+      "sub": "zz2006.txt",
+      "addr": 4007,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　それが少し翳った。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x00fcc",
+      "sub": "zz2006.txt",
+      "addr": 4044,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうした？」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0101c",
+      "sub": "zz2006.txt",
+      "addr": 4124,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「えぁ？」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0102a",
+      "sub": "zz2006.txt",
+      "addr": 4138,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　カテリアは驚いていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01062",
+      "sub": "zz2006.txt",
+      "addr": 4194,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「んぁ、ぁ、な、なかなか、ね、粘るから、ふぁん。\n　ん、んぁ、ん、や、ふぁ、ちょ、調子が、んぁ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x010d4",
+      "sub": "zz2006.txt",
+      "addr": 4308,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか。\n　まあ、遠慮せずに動いてくれ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0111f",
+      "sub": "zz2006.txt",
+      "addr": 4383,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ぁ、うぁ、あ、当たり、前、んぁ、ぁっ、ぁっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01151",
+      "sub": "zz2006.txt",
+      "addr": 4433,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　理由はわからないが、カテリアは困惑しているよ\n　うだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0118e",
+      "sub": "zz2006.txt",
+      "addr": 4494,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　どうでも良いが、しっかりして欲しい。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x011b8",
+      "sub": "zz2006.txt",
+      "addr": 4536,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　今でも十分に気持ちは良いが、さっきまで体験し\n　ていた心地良さを俺は欲する。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01249",
+      "sub": "zz2006.txt",
+      "addr": 4681,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ん、んぁ、んぁ、ふぁ、ぁっ、ぁっ、ぁぁ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01277",
+      "sub": "zz2006.txt",
+      "addr": 4727,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　俺の不満に気付いたのだろう、カテリアの動きは\n　復活したが、またすぐに落ちる。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x012cc",
+      "sub": "zz2006.txt",
+      "addr": 4812,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　意図はしていないだろうが、焦らしプレイのよう\n　だ。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01307",
+      "sub": "zz2006.txt",
+      "addr": 4871,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　正直、焦らされるのは好きではない。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0132f",
+      "sub": "zz2006.txt",
+      "addr": 4911,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　しかし、身体が動けないのだから、カテリアに任\n　せるしかない。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x013b2",
+      "sub": "zz2006.txt",
+      "addr": 5042,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ふぁ、ぁ、うぁ、ぁぁ、ぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x013d8",
+      "sub": "zz2006.txt",
+      "addr": 5080,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　だが、カテリアの動きは劣化していく一方だ。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01424",
+      "sub": "zz2006.txt",
+      "addr": 5156,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ぁぁ、ぁぁん、んぁ、んぁ、ぁぁぁ、くぁ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01452",
+      "sub": "zz2006.txt",
+      "addr": 5202,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　耐えられない。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01466",
+      "sub": "zz2006.txt",
+      "addr": 5222,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　怒るべきか。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01478",
+      "sub": "zz2006.txt",
+      "addr": 5240,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　それとも、励ますべきか。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01496",
+      "sub": "zz2006.txt",
+      "addr": 5270,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　機嫌を損ね、中断されては困る。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x014ba",
+      "sub": "zz2006.txt",
+      "addr": 5306,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　俺は頭の中で考えた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x014e1",
+      "sub": "zz2006.txt",
+      "addr": 5345,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「が、頑張れ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x014f3",
+      "sub": "zz2006.txt",
+      "addr": 5363,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　応援する事にした。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01527",
+      "sub": "zz2006.txt",
+      "addr": 5415,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ふぁぁ、ぁっ、うぁ、うぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0154b",
+      "sub": "zz2006.txt",
+      "addr": 5451,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　だが、駄目だった。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01563",
+      "sub": "zz2006.txt",
+      "addr": 5475,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　もどかしい。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01575",
+      "sub": "zz2006.txt",
+      "addr": 5493,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　俺の不満が近付きつつあった時、俺は気付いた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x015a7",
+      "sub": "zz2006.txt",
+      "addr": 5543,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　俺の手足が動く。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x015bd",
+      "sub": "zz2006.txt",
+      "addr": 5565,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　腰も。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x015e5",
+      "sub": "zz2006.txt",
+      "addr": 5605,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「えあ？」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x015f3",
+      "sub": "zz2006.txt",
+      "addr": 5619,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　俺は腰を跳ね上げ、カテリアの膣内でモノを疾駆\n　させた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01670",
+      "sub": "zz2006.txt",
+      "addr": 5744,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ぁ、ぁっ、ぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0168e",
+      "sub": "zz2006.txt",
+      "addr": 5774,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　先ほどまで一方的にされていたが、自分の意思で\n　動けるとまた違う。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x016f3",
+      "sub": "zz2006.txt",
+      "addr": 5875,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「あ、あ、あっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01707",
+      "sub": "zz2006.txt",
+      "addr": 5895,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　カテリアの膣内を楽しむように俺はモノを激しく\n　動かし、そして射精に向かった。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01778",
+      "sub": "zz2006.txt",
+      "addr": 6008,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ぁ、ぁ、うぁ、うぁ、うぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0179c",
+      "sub": "zz2006.txt",
+      "addr": 6044,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　そして、一気の射精。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x017b6",
+      "sub": "zz2006.txt",
+      "addr": 6070,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　大量の精液がカテリアの膣内で放たれた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0183f",
+      "sub": "zz2006.txt",
+      "addr": 6207,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ぁぁぁぁぁぁぁぁぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01867",
+      "sub": "zz2006.txt",
+      "addr": 6247,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　それに少し遅れ、カテリアも大きく達する。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x018b1",
+      "sub": "zz2006.txt",
+      "addr": 6321,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ふぁ、ぁ、うぁ、うぁ、あ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x018d9",
+      "sub": "zz2006.txt",
+      "addr": 6361,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　ビクビクビクッと全身を震わせているのが、また\n　俺を誘う。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01936",
+      "sub": "zz2006.txt",
+      "addr": 6454,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ぁ、うぁ……なに、これ……こ、この感覚……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01968",
+      "sub": "zz2006.txt",
+      "addr": 6504,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　カテリアはそう言った後、果てた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0199b",
+      "sub": "zz2006.txt",
+      "addr": 6555,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x019a7",
+      "sub": "zz2006.txt",
+      "addr": 6567,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　……とりあえず、俺は果てたカテリアを相手にも\n　う数回、射精を行った。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x019f4",
+      "sub": "zz2006.txt",
+      "addr": 6644,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　気を失っていても、具合は良かった。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01a6f",
+      "sub": "zz2006.txt",
+      "addr": 6767,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「大丈夫か？」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01acb",
+      "sub": "zz2006.txt",
+      "addr": 6859,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「え、ええ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01aec",
+      "sub": "zz2006.txt",
+      "addr": 6892,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「しかし、達した事が無いって……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01b21",
+      "sub": "zz2006.txt",
+      "addr": 6945,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　明らかに初めての体験で、果てていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01b4b",
+      "sub": "zz2006.txt",
+      "addr": 6987,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　でなければ、人の精を吸う淫魔が一回や二回で果\n　てたりはしないだろう。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01ba5",
+      "sub": "zz2006.txt",
+      "addr": 7077,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、あれか。\n　名器ゆえに、相手が長持ちしなかったと」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01be4",
+      "sub": "zz2006.txt",
+      "addr": 7140,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　それで、自分が気持ち良くなれないとは不幸な事\n　だ。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01c69",
+      "sub": "zz2006.txt",
+      "addr": 7273,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ぅ、ぁ、あの……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01c8e",
+      "sub": "zz2006.txt",
+      "addr": 7310,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ？」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01cba",
+      "sub": "zz2006.txt",
+      "addr": 7354,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「その……\n　だ、男性を相手にするのも初めてで……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01d00",
+      "sub": "zz2006.txt",
+      "addr": 7424,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01d28",
+      "sub": "zz2006.txt",
+      "addr": 7464,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「色々、やり方とかテクニックとかは先輩達から教\n　わっていたんだけど、こ、怖くて……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01d9f",
+      "sub": "zz2006.txt",
+      "addr": 7583,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「それで、その、魔王様の部下になった人なら、大\n　丈夫かなって……」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01df5",
+      "sub": "zz2006.txt",
+      "addr": 7669,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……それで、俺の動きを封じて、あんな真似を？」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01e45",
+      "sub": "zz2006.txt",
+      "addr": 7749,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ご、ごめんなさい」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01e6a",
+      "sub": "zz2006.txt",
+      "addr": 7786,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「むう」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01e85",
+      "sub": "zz2006.txt",
+      "addr": 7813,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　初めてであの名器具合。",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01ea1",
+      "sub": "zz2006.txt",
+      "addr": 7841,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　種族特性か……",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01ec2",
+      "sub": "zz2006.txt",
+      "addr": 7874,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「とりあえずカテリア君」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01f28",
+      "sub": "zz2006.txt",
+      "addr": 7976,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「は、はい」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01f45",
+      "sub": "zz2006.txt",
+      "addr": 8005,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「経験豊富っぽい事を言っていたが、嘘は良くない」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01f95",
+      "sub": "zz2006.txt",
+      "addr": 8085,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「す、すみません」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x01fb8",
+      "sub": "zz2006.txt",
+      "addr": 8120,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「わかればよろしい。\n　では、ちゃんとしたのをしよう」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x0200f",
+      "sub": "zz2006.txt",
+      "addr": 8207,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「え？\n　あ、え？」",
+      "en": ""
+    },
+    {
+      "id": "zz2006.txt:0x02037",
+      "sub": "zz2006.txt",
+      "addr": 8247,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　俺はカテリアと楽しんだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2007.txt:0x00070",
+      "sub": "zz2007.txt",
+      "addr": 112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「あ、あの……」",
+      "en": ""
+    },
+    {
+      "id": "zz2007.txt:0x00091",
+      "sub": "zz2007.txt",
+      "addr": 145,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ？」",
+      "en": ""
+    },
+    {
+      "id": "zz2007.txt:0x000bd",
+      "sub": "zz2007.txt",
+      "addr": 189,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「いきなり胸を揉むのは止めて欲しいんですけど」",
+      "en": ""
+    },
+    {
+      "id": "zz2007.txt:0x000fc",
+      "sub": "zz2007.txt",
+      "addr": 252,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「良い胸を放り出しておいて、それは無いだろう」",
+      "en": ""
+    },
+    {
+      "id": "zz2007.txt:0x0014a",
+      "sub": "zz2007.txt",
+      "addr": 330,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ほ、放り出しているワケでは……」",
+      "en": ""
+    },
+    {
+      "id": "zz2007.txt:0x0018a",
+      "sub": "zz2007.txt",
+      "addr": 394,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ダークス様、カテリア様。\n　ここでの本番行為はお止めください」",
+      "en": ""
+    },
+    {
+      "id": "zz2007.txt:0x001eb",
+      "sub": "zz2007.txt",
+      "addr": 491,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「は、はい。\n　すみません」",
+      "en": ""
+    },
+    {
+      "id": "zz2007.txt:0x00219",
+      "sub": "zz2007.txt",
+      "addr": 537,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは」",
+      "en": ""
+    },
+    {
+      "id": "zz2007.txt:0x00243",
+      "sub": "zz2007.txt",
+      "addr": 579,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「笑っている場合では……\n　え、あ、どこに私を連れて行くつもりで……」",
+      "en": ""
+    },
+    {
+      "id": "zz2007.txt:0x0028e",
+      "sub": "zz2007.txt",
+      "addr": 654,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　俺はラキアさんに注意されたので、行為をしても\n　良い場所にカテリアを連れ込み、楽しんだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2007.txt:0x00309",
+      "sub": "zz2007.txt",
+      "addr": 777,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「う、うう……」",
+      "en": ""
+    },
+    {
+      "id": "zz2007.txt:0x0032a",
+      "sub": "zz2007.txt",
+      "addr": 810,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「気持ち良かっただろ」",
+      "en": ""
+    },
+    {
+      "id": "zz2007.txt:0x00360",
+      "sub": "zz2007.txt",
+      "addr": 864,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「そ、それはまあ」",
+      "en": ""
+    },
+    {
+      "id": "zz2007.txt:0x00383",
+      "sub": "zz2007.txt",
+      "addr": 899,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「大丈夫だ。\n　ちゃんと経験豊富にしてやる」",
+      "en": ""
+    },
+    {
+      "id": "zz2007.txt:0x003d0",
+      "sub": "zz2007.txt",
+      "addr": 976,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「そ、それは、それで……怖い気が……」",
+      "en": ""
+    },
+    {
+      "id": "zz2008.txt:0x00034",
+      "sub": "zz2008.txt",
+      "addr": 52,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前、後ろも名器だ」",
+      "en": ""
+    },
+    {
+      "id": "zz2008.txt:0x00098",
+      "sub": "zz2008.txt",
+      "addr": 152,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「嬉しくない褒められ方な気がする」",
+      "en": ""
+    },
+    {
+      "id": "zz2008.txt:0x000cb",
+      "sub": "zz2008.txt",
+      "addr": 203,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「まさに、男を喜ばす為の種族。\n　サキュー、俺の心に永遠に刻み込んでおく」",
+      "en": ""
+    },
+    {
+      "id": "zz2008.txt:0x00136",
+      "sub": "zz2008.txt",
+      "addr": 310,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「は、はぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2008.txt:0x00157",
+      "sub": "zz2008.txt",
+      "addr": 343,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「俺がこの先魔界に行く事があったら、真っ先にサ\n　キューの里に行くだろう」",
+      "en": ""
+    },
+    {
+      "id": "zz2008.txt:0x001c2",
+      "sub": "zz2008.txt",
+      "addr": 450,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "カテリア",
+      "jp": "「サキューの里なんて無いけど……\n　この人を他のサキューと出会わせてはいけない気\n　がする」",
+      "en": ""
+    },
+    {
+      "id": "zz2008.txt:0x00231",
+      "sub": "zz2008.txt",
+      "addr": 561,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ、嫉妬か？\n　大丈夫だ。\n　お前は特別に可愛がってやるぞ」",
+      "en": ""
+    },
+    {
+      "id": "zz2008.txt:0x00295",
+      "sub": "zz2008.txt",
+      "addr": 661,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「ち、違うから。\n　嫉妬じゃないから」",
+      "en": ""
+    },
+    {
+      "id": "zz2008.txt:0x002cd",
+      "sub": "zz2008.txt",
+      "addr": 717,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、特別に可愛がらなくても良いのか？」",
+      "en": ""
+    },
+    {
+      "id": "zz2008.txt:0x00319",
+      "sub": "zz2008.txt",
+      "addr": 793,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「そ、それは……して欲しいかも」",
+      "en": ""
+    },
+    {
+      "id": "zz2008.txt:0x0034a",
+      "sub": "zz2008.txt",
+      "addr": 842,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは」",
+      "en": ""
+    },
+    {
+      "id": "zz2008.txt:0x00367",
+      "sub": "zz2008.txt",
+      "addr": 871,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はカテリアを可愛がってやった。",
+      "en": ""
+    },
+    {
+      "id": "zz2009.txt:0x00070",
+      "sub": "zz2009.txt",
+      "addr": 112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「う、後ろばっかりは嫌なんだけど」",
+      "en": ""
+    },
+    {
+      "id": "zz2009.txt:0x000a3",
+      "sub": "zz2009.txt",
+      "addr": 163,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あまりにもお前の後ろが名器でな」",
+      "en": ""
+    },
+    {
+      "id": "zz2009.txt:0x000e5",
+      "sub": "zz2009.txt",
+      "addr": 229,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「でも……」",
+      "en": ""
+    },
+    {
+      "id": "zz2009.txt:0x00102",
+      "sub": "zz2009.txt",
+      "addr": 258,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「わかっている。\n　前もちゃんと可愛がってやるから」",
+      "en": ""
+    },
+    {
+      "id": "zz2009.txt:0x00157",
+      "sub": "zz2009.txt",
+      "addr": 343,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「うん」",
+      "en": ""
+    },
+    {
+      "id": "zz2009.txt:0x00172",
+      "sub": "zz2009.txt",
+      "addr": 370,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "zz2009.txt:0x001c4",
+      "sub": "zz2009.txt",
+      "addr": 452,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「あのカテリアを……凄いわね」",
+      "en": ""
+    },
+    {
+      "id": "zz2009.txt:0x0026c",
+      "sub": "zz2009.txt",
+      "addr": 620,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「うう、私のダークス様を……」",
+      "en": ""
+    },
+    {
+      "id": "zz2009.txt:0x002a8",
+      "sub": "zz2009.txt",
+      "addr": 680,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「えーっと……」",
+      "en": ""
+    },
+    {
+      "id": "zz2009.txt:0x002cb",
+      "sub": "zz2009.txt",
+      "addr": 715,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　ラキアさんに、生活区の女性達を退避させるよう\n　に進言しようかどうか本気で悩むメリルであった。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x0006c",
+      "sub": "zz2010.txt",
+      "addr": 108,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「ダークス」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00089",
+      "sub": "zz2010.txt",
+      "addr": 137,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x000ad",
+      "sub": "zz2010.txt",
+      "addr": 173,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "「いつも、ダークスが女の人とやっているのってな\n　んだ？」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x000f9",
+      "sub": "zz2010.txt",
+      "addr": 249,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「え？\n　あ、あはははは……\n　愛情表現だ」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00143",
+      "sub": "zz2010.txt",
+      "addr": 323,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「私にはしないのか？」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x0016a",
+      "sub": "zz2010.txt",
+      "addr": 362,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あー、別にそんな事をしなくても大丈夫だろ」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x001b2",
+      "sub": "zz2010.txt",
+      "addr": 434,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「するべきだと思う」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x001d7",
+      "sub": "zz2010.txt",
+      "addr": 471,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……どうしたんだ？」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00209",
+      "sub": "zz2010.txt",
+      "addr": 521,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「わ、私もやってみたい」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00232",
+      "sub": "zz2010.txt",
+      "addr": 562,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……痛いぞ」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x0025c",
+      "sub": "zz2010.txt",
+      "addr": 604,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "「痛いのか？\n　みんな、気持ち良さそうな声を出していたが……」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x002ac",
+      "sub": "zz2010.txt",
+      "addr": 684,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「慣れたら気持ち良いんだ」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x002e2",
+      "sub": "zz2010.txt",
+      "addr": 738,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「じゃあ、慣れる」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00307",
+      "sub": "zz2010.txt",
+      "addr": 775,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00311",
+      "sub": "zz2010.txt",
+      "addr": 785,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　俺はどうしようかと悩んだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00331",
+      "sub": "zz2010.txt",
+      "addr": 817,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　一瞬だけ。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x0034e",
+      "sub": "zz2010.txt",
+      "addr": 846,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「こい」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x003a0",
+      "sub": "zz2010.txt",
+      "addr": 928,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「うん」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x003bb",
+      "sub": "zz2010.txt",
+      "addr": 955,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　俺はリズを物陰に連れ込んだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x0041e",
+      "sub": "zz2010.txt",
+      "addr": 1054,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「くぁ、ぁ、うぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00438",
+      "sub": "zz2010.txt",
+      "addr": 1080,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　俺はリズの膣内にモノを突き入れた。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00478",
+      "sub": "zz2010.txt",
+      "addr": 1144,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「くうううっ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x0048e",
+      "sub": "zz2010.txt",
+      "addr": 1166,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　初めて男を迎え入れたリズは、苦痛に声を上げる。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x004c2",
+      "sub": "zz2010.txt",
+      "addr": 1218,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　しかし、流石はタイフル。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x004e0",
+      "sub": "zz2010.txt",
+      "addr": 1248,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　苦痛に悶えつつも耐えている。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x0050f",
+      "sub": "zz2010.txt",
+      "addr": 1295,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「大丈夫か？」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00539",
+      "sub": "zz2010.txt",
+      "addr": 1337,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「ふぁ、ん、だ、大丈夫……」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00566",
+      "sub": "zz2010.txt",
+      "addr": 1382,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00574",
+      "sub": "zz2010.txt",
+      "addr": 1396,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はそう返事をしながら、リズが痛みに慣れるま\n　でジッとしてやる。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x005bd",
+      "sub": "zz2010.txt",
+      "addr": 1469,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　明らかに無理しているのがわかるからだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00601",
+      "sub": "zz2010.txt",
+      "addr": 1537,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「んぁ、ぁ……んんっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x0061b",
+      "sub": "zz2010.txt",
+      "addr": 1563,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　モノを挿入されているだけでも、痛いのだろう。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x0064d",
+      "sub": "zz2010.txt",
+      "addr": 1613,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "　俺もジッとはしているが、モノの膨張を抑える事\n　はできない。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00690",
+      "sub": "zz2010.txt",
+      "addr": 1680,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "　リズの膣内のキツい締め付けによって、刺激され\n　続けているのだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x006ef",
+      "sub": "zz2010.txt",
+      "addr": 1775,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「ぁ、うぁ、ぁ……は……あ……ぁ……ん」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x0071b",
+      "sub": "zz2010.txt",
+      "addr": 1819,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　リズがグッと構えた。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00742",
+      "sub": "zz2010.txt",
+      "addr": 1858,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いけるか」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x0076a",
+      "sub": "zz2010.txt",
+      "addr": 1898,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「……う、うん」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x0077e",
+      "sub": "zz2010.txt",
+      "addr": 1918,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　俺はゆっくりと腰を動かした。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x007da",
+      "sub": "zz2010.txt",
+      "addr": 2010,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「ぅぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x007ec",
+      "sub": "zz2010.txt",
+      "addr": 2028,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "　ジッとしていたのでモノが膣壁にガッチリと掴ま\n　れてしまっていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00835",
+      "sub": "zz2010.txt",
+      "addr": 2101,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "　腰を引いてモノを抜こうとしたが、リズの膣壁を\n　引き摺り出すような感覚を味わう。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x008a4",
+      "sub": "zz2010.txt",
+      "addr": 2212,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「ぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x008b4",
+      "sub": "zz2010.txt",
+      "addr": 2228,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "　だが、硬いリズの膣内は抵抗し、ズルッと俺のモ\n　ノがズレた。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x0090f",
+      "sub": "zz2010.txt",
+      "addr": 2319,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「くぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00921",
+      "sub": "zz2010.txt",
+      "addr": 2337,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　ジッとしたらまた掴まれる。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00941",
+      "sub": "zz2010.txt",
+      "addr": 2369,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　俺は腰の動きを止めないように動かし続けた。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00989",
+      "sub": "zz2010.txt",
+      "addr": 2441,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "「うぁっ、ぁっ、くぅっ、くぅぁっ、くぁ、くぁっ、\n　ふぁ、ぁ、ぁ、ぁぅぅぅぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x009e2",
+      "sub": "zz2010.txt",
+      "addr": 2530,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "　リズは苦痛に耐えながら、俺のモノを受け止め続\n　ける。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00a2c",
+      "sub": "zz2010.txt",
+      "addr": 2604,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「リズ、リズ、リズ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00a60",
+      "sub": "zz2010.txt",
+      "addr": 2656,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「ぁ、うぁ、うぁ、ふぁぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00a84",
+      "sub": "zz2010.txt",
+      "addr": 2692,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "　俺はリズの名前を連呼しながら、モノを動かし続\n　けた。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00ac1",
+      "sub": "zz2010.txt",
+      "addr": 2753,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　名前を呼ばれたリズが、露骨に喜んでいるからだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00af5",
+      "sub": "zz2010.txt",
+      "addr": 2805,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　膣内に愛液が満たされていく。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00b24",
+      "sub": "zz2010.txt",
+      "addr": 2852,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「可愛いぞ」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00b4c",
+      "sub": "zz2010.txt",
+      "addr": 2892,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「ぁふぁ、ぁっ、ふぁっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00b68",
+      "sub": "zz2010.txt",
+      "addr": 2920,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　声に甘さが出てきている。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00b9e",
+      "sub": "zz2010.txt",
+      "addr": 2974,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「あ、ぁ、うぁ、ふぁ、ふぁん、ん、んぁ、ぁっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00bd0",
+      "sub": "zz2010.txt",
+      "addr": 3024,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　リズは苦痛の中に、歓喜を覚え初めていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00bfe",
+      "sub": "zz2010.txt",
+      "addr": 3070,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　適応が早い。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00c10",
+      "sub": "zz2010.txt",
+      "addr": 3088,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "　俺はリズの頭を撫でながら、さらに腰の動きを速\n　めた。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00c65",
+      "sub": "zz2010.txt",
+      "addr": 3173,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「ぁっ、ぁっ、ぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00c89",
+      "sub": "zz2010.txt",
+      "addr": 3209,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　リズの足が震え始めた。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00ca5",
+      "sub": "zz2010.txt",
+      "addr": 3237,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　タイフルであるリズの体力が尽きたとは考え難い。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00cd9",
+      "sub": "zz2010.txt",
+      "addr": 3289,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "　俺は腰を動かしながら、モノ先でリズの子宮の場\n　所を確認する。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00d36",
+      "sub": "zz2010.txt",
+      "addr": 3382,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「ぁ、うぁ、うぁ、ぁっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00d52",
+      "sub": "zz2010.txt",
+      "addr": 3410,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "　そして、リズのタイミングに合わせるように腰を\n　動かし、射精を開始した。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00dfa",
+      "sub": "zz2010.txt",
+      "addr": 3578,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「ぁぁぁぁぁぁぁぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00e20",
+      "sub": "zz2010.txt",
+      "addr": 3616,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "　俺の放った精液を子宮口で受けながら、リズは大\n　きな声を上げて達した。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00ec0",
+      "sub": "zz2010.txt",
+      "addr": 3776,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「大丈夫か？」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00f18",
+      "sub": "zz2010.txt",
+      "addr": 3864,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「い、痛かったけど、大丈夫」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00f45",
+      "sub": "zz2010.txt",
+      "addr": 3909,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、回数をこなせば気持ち良くなってくる」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00f8d",
+      "sub": "zz2010.txt",
+      "addr": 3981,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「そ、それだけど……」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00fb4",
+      "sub": "zz2010.txt",
+      "addr": 4020,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x00fd8",
+      "sub": "zz2010.txt",
+      "addr": 4056,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "「気持ち良かった。\n　名前呼ばれたり、キスされたりでも……」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x01026",
+      "sub": "zz2010.txt",
+      "addr": 4134,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x01043",
+      "sub": "zz2010.txt",
+      "addr": 4163,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はリズの頭を撫でてやる。",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x010a9",
+      "sub": "zz2010.txt",
+      "addr": 4265,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「ごろごろごろ～」",
+      "en": ""
+    },
+    {
+      "id": "zz2010.txt:0x010ce",
+      "sub": "zz2010.txt",
+      "addr": 4302,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　リズは甘えるように、頭を俺に出し続けた。",
+      "en": ""
+    },
+    {
+      "id": "zz2011.txt:0x00034",
+      "sub": "zz2011.txt",
+      "addr": 52,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前の舌はザラザラしているな」",
+      "en": ""
+    },
+    {
+      "id": "zz2011.txt:0x0009e",
+      "sub": "zz2011.txt",
+      "addr": 158,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「駄目か？」",
+      "en": ""
+    },
+    {
+      "id": "zz2011.txt:0x000bb",
+      "sub": "zz2011.txt",
+      "addr": 187,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、キスした時に一発でお前だとわかるなと思っ\n　て」",
+      "en": ""
+    },
+    {
+      "id": "zz2011.txt:0x00110",
+      "sub": "zz2011.txt",
+      "addr": 272,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "「ほ、他の人とするな。\n　ダークスは私のだ」",
+      "en": ""
+    },
+    {
+      "id": "zz2011.txt:0x0014e",
+      "sub": "zz2011.txt",
+      "addr": 334,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「嬉しい事を言ってくれるな」",
+      "en": ""
+    },
+    {
+      "id": "zz2011.txt:0x0017d",
+      "sub": "zz2011.txt",
+      "addr": 381,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はリズとイチャイチャした。",
+      "en": ""
+    },
+    {
+      "id": "zz2012.txt:0x0006c",
+      "sub": "zz2012.txt",
+      "addr": 108,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "リズ",
+      "jp": "「ダークス。\n　私の口でやったりしなくて良いのか？」",
+      "en": ""
+    },
+    {
+      "id": "zz2012.txt:0x000b2",
+      "sub": "zz2012.txt",
+      "addr": 178,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どこで覚えてくるんだ、そんな事」",
+      "en": ""
+    },
+    {
+      "id": "zz2012.txt:0x000f0",
+      "sub": "zz2012.txt",
+      "addr": 240,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「秘密だ」",
+      "en": ""
+    },
+    {
+      "id": "zz2012.txt:0x0010b",
+      "sub": "zz2012.txt",
+      "addr": 267,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、いいけど……」",
+      "en": ""
+    },
+    {
+      "id": "zz2012.txt:0x00134",
+      "sub": "zz2012.txt",
+      "addr": 308,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はリズにフェラをやらないのは、リズの舌が獣\n　人族特有のザラザラした舌だからだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2012.txt:0x0018d",
+      "sub": "zz2012.txt",
+      "addr": 397,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　そんな舌のある口にモノを突っ込むのは……",
+      "en": ""
+    },
+    {
+      "id": "zz2012.txt:0x001c8",
+      "sub": "zz2012.txt",
+      "addr": 456,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「試してみよう」",
+      "en": ""
+    },
+    {
+      "id": "zz2012.txt:0x00222",
+      "sub": "zz2012.txt",
+      "addr": 546,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「うん」",
+      "en": ""
+    },
+    {
+      "id": "zz2012.txt:0x0023d",
+      "sub": "zz2012.txt",
+      "addr": 573,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　やってみた。",
+      "en": ""
+    },
+    {
+      "id": "zz2012.txt:0x0024f",
+      "sub": "zz2012.txt",
+      "addr": 591,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　気持ちよかったが、かなり痛かった。",
+      "en": ""
+    },
+    {
+      "id": "zz2012.txt:0x002bd",
+      "sub": "zz2012.txt",
+      "addr": 701,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「うう、変な感じがするぅ」",
+      "en": ""
+    },
+    {
+      "id": "zz2012.txt:0x002ea",
+      "sub": "zz2012.txt",
+      "addr": 746,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　今後は、優しく舐めて貰うだけにしよう。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00074",
+      "sub": "zz2013.txt",
+      "addr": 116,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「つ、強い」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x000a4",
+      "sub": "zz2013.txt",
+      "addr": 164,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「どうして人間が……」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x000de",
+      "sub": "zz2013.txt",
+      "addr": 222,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「ひょ、ひょっとしてアンタ。\n　魔王様の部下のダークスって人間？」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00132",
+      "sub": "zz2013.txt",
+      "addr": 306,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうだ」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00160",
+      "sub": "zz2013.txt",
+      "addr": 352,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「…………ちょ、ちょっと待って」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00191",
+      "sub": "zz2013.txt",
+      "addr": 401,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「？」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x001f2",
+      "sub": "zz2013.txt",
+      "addr": 498,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「ほら、これで許してくれない」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00214",
+      "sub": "zz2013.txt",
+      "addr": 532,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドーラミーア",
+      "jp": "　ドーラミーアは、冒険者の女を俺の前に差し出し\n　た。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0024f",
+      "sub": "zz2013.txt",
+      "addr": 591,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "　服はボロボロで、大事な部分が隠れていない。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0028c",
+      "sub": "zz2013.txt",
+      "addr": 652,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「おいおい、俺がその程度で……」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x002b0",
+      "sub": "zz2013.txt",
+      "addr": 688,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　そう言いながらも、俺の手は差し出された冒険者\n　の女の胸や陰部を触る。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0031b",
+      "sub": "zz2013.txt",
+      "addr": 795,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "「い、いやっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0032d",
+      "sub": "zz2013.txt",
+      "addr": 813,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "冒険者の女",
+      "jp": "　冒険者の女は逃げようと暴れ出したが、ドーラミ\n　ーアの拘束からは逃げられない。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x003a2",
+      "sub": "zz2013.txt",
+      "addr": 930,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「ジッとしていなさい。\n　ダークス様が困るでしょ」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x003d9",
+      "sub": "zz2013.txt",
+      "addr": 985,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドーラミーア",
+      "jp": "　ドーラミーアは冒険者の女を脅し、俺に笑顔を見\n　せる。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00436",
+      "sub": "zz2013.txt",
+      "addr": 1078,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「ささ、どうぞ」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0044a",
+      "sub": "zz2013.txt",
+      "addr": 1098,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドーラミーア",
+      "jp": "　俺が挿入しやすいように、冒険者の女の位置を調\n　整してくれる。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x004ad",
+      "sub": "zz2013.txt",
+      "addr": 1197,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "「や、やめて……やめてください」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x004d1",
+      "sub": "zz2013.txt",
+      "addr": 1233,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "　冒険者の怯えた声を無視し、俺はモノを取り出す。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00525",
+      "sub": "zz2013.txt",
+      "addr": 1317,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「お任せください」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0053b",
+      "sub": "zz2013.txt",
+      "addr": 1339,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドーラミーア",
+      "jp": "　まだ勃起していない俺のモノを、ドーラミーアが\n　手で扱いて大きくしてくれた。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0058e",
+      "sub": "zz2013.txt",
+      "addr": 1422,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドーラミーア",
+      "jp": "　その手の扱いもさる事ながら、ヌルヌルした感触\n　がまるで挿入したかのような錯覚を覚えさせる。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x005fe",
+      "sub": "zz2013.txt",
+      "addr": 1534,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なかなか良いぞ」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00614",
+      "sub": "zz2013.txt",
+      "addr": 1556,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺のモノはあっと言う間に大きくなっている。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00664",
+      "sub": "zz2013.txt",
+      "addr": 1636,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「こちらにも……」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0067a",
+      "sub": "zz2013.txt",
+      "addr": 1658,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドーラミーア",
+      "jp": "　ドーラミーアは冒険者の女の陰部を弄り、自分の\n　粘液を塗りつけた。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x006e1",
+      "sub": "zz2013.txt",
+      "addr": 1761,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "「ひっ、ひぃぁっ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x006fb",
+      "sub": "zz2013.txt",
+      "addr": 1787,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "冒険者の女",
+      "jp": "　俺はドーラミーアの粘液に塗れた陰部にモノを押\n　し付けた。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0075a",
+      "sub": "zz2013.txt",
+      "addr": 1882,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "「っ」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00764",
+      "sub": "zz2013.txt",
+      "addr": 1892,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "　ヌルッとした感触がモノに触れる。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0078a",
+      "sub": "zz2013.txt",
+      "addr": 1930,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "　ドーラミーアの粘液だろう。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x007aa",
+      "sub": "zz2013.txt",
+      "addr": 1962,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "　心地良い。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x007ba",
+      "sub": "zz2013.txt",
+      "addr": 1978,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "冒険者の女",
+      "jp": "　その感覚を欲し、挿入前に何度か陰部に擦り付け\n　る。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00813",
+      "sub": "zz2013.txt",
+      "addr": 2067,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "「ぅ、い、いや……」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0082b",
+      "sub": "zz2013.txt",
+      "addr": 2091,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "冒険者の女",
+      "jp": "　そして、膣口を捜した後、突き立てるようにモノ\n　先を向けた。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0088c",
+      "sub": "zz2013.txt",
+      "addr": 2188,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "「ぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x008a0",
+      "sub": "zz2013.txt",
+      "addr": 2208,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "　なかなかモノ先が膣口に入らない。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x008c6",
+      "sub": "zz2013.txt",
+      "addr": 2246,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "　ヌルッとし過ぎるのも問題か。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x008e8",
+      "sub": "zz2013.txt",
+      "addr": 2280,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "冒険者の女",
+      "jp": "　そう思いながらも、なんとかモノ先を膣口に押し\n　込むと、その後は一気に腰を押し付けた。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00963",
+      "sub": "zz2013.txt",
+      "addr": 2403,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "「っっ！！」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00973",
+      "sub": "zz2013.txt",
+      "addr": 2419,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "冒険者の女",
+      "jp": "　俺のモノ先は途中の膜を無残に破り抜き、冒険者\n　の女の膣奥にまで達した。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00a02",
+      "sub": "zz2013.txt",
+      "addr": 2562,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "「ぁ、ぁ、ぁっ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00a1a",
+      "sub": "zz2013.txt",
+      "addr": 2586,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "　冒険者の女は苦痛に悶えている。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00a3e",
+      "sub": "zz2013.txt",
+      "addr": 2622,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "　だが、俺は妙な感覚を味わっていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00a66",
+      "sub": "zz2013.txt",
+      "addr": 2662,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "冒険者の女",
+      "jp": "　締め付け具合は処女なのに、濡れ具合は経験豊富\n　な女のようだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00ab8",
+      "sub": "zz2013.txt",
+      "addr": 2744,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「お前の粘液。\n　なかなか良いな」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00aff",
+      "sub": "zz2013.txt",
+      "addr": 2815,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「ありがとうございます」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00b1b",
+      "sub": "zz2013.txt",
+      "addr": 2843,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドーラミーア",
+      "jp": "　俺は腰を振り、冒険者の女の膣内でモノを激しく\n　前後させる。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00b5e",
+      "sub": "zz2013.txt",
+      "addr": 2910,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドーラミーア",
+      "jp": "　グチュグチュした水音も、ドーラミーアの粘液で\n　さらに大きくなっている。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00bad",
+      "sub": "zz2013.txt",
+      "addr": 2989,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドーラミーア",
+      "jp": "　そして、女を抱きながら他の女の事を考えてしま\n　う。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00be8",
+      "sub": "zz2013.txt",
+      "addr": 3048,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドーラミーア",
+      "jp": "　シアやメリル、他の女にもこの粘液を使ってみた\n　いと。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00c43",
+      "sub": "zz2013.txt",
+      "addr": 3139,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "「くっ、ぅっ、ぅぅぅっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00c5f",
+      "sub": "zz2013.txt",
+      "addr": 3167,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "冒険者の女",
+      "jp": "　だが、俺はそれらを頭から振り落とし、行為に集\n　中する。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00c9e",
+      "sub": "zz2013.txt",
+      "addr": 3230,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "冒険者の女",
+      "jp": "　襲っていてなんだが、抱いている際は他の女の事\n　は考えない。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00ce1",
+      "sub": "zz2013.txt",
+      "addr": 3297,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "　俺のルールだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00d13",
+      "sub": "zz2013.txt",
+      "addr": 3347,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "「ぁっ、ぅぁっ、ぁっ、ぁっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00d33",
+      "sub": "zz2013.txt",
+      "addr": 3379,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "冒険者の女",
+      "jp": "　俺は腰の動きをさらに速め、冒険者の女の膣内で\n　射精を開始した。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00dd9",
+      "sub": "zz2013.txt",
+      "addr": 3545,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "冒険者の女",
+      "jp": "「ぁ……ぁぁ……膣内に……\n　そんな……」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00e15",
+      "sub": "zz2013.txt",
+      "addr": 3605,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なかなか良かったぞ」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00e2f",
+      "sub": "zz2013.txt",
+      "addr": 3631,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は冒険者の女にキスをする。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00e71",
+      "sub": "zz2013.txt",
+      "addr": 3697,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「ご満足頂けましたか？」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00e9a",
+      "sub": "zz2013.txt",
+      "addr": 3738,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、まだだ」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00ece",
+      "sub": "zz2013.txt",
+      "addr": 3790,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00ef8",
+      "sub": "zz2013.txt",
+      "addr": 3832,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00f04",
+      "sub": "zz2013.txt",
+      "addr": 3844,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "　俺は腰の動きを再開する。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00f40",
+      "sub": "zz2013.txt",
+      "addr": 3904,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "「ひっ、ひぁっ、ひぅぅっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00f6b",
+      "sub": "zz2013.txt",
+      "addr": 3947,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「初物を一回で終わらすのは勿体無い」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00fb1",
+      "sub": "zz2013.txt",
+      "addr": 4017,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "冒険者の女",
+      "jp": "「ぁ、ぅぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x00fd6",
+      "sub": "zz2013.txt",
+      "addr": 4054,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ドーラミーア」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0100a",
+      "sub": "zz2013.txt",
+      "addr": 4106,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「は、はい」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x01027",
+      "sub": "zz2013.txt",
+      "addr": 4135,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前も混じれ」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0105b",
+      "sub": "zz2013.txt",
+      "addr": 4187,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「わ、わかりました」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x010b4",
+      "sub": "zz2013.txt",
+      "addr": 4276,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "　俺はドーラミーアと冒険者と混じわり続けた。",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x01137",
+      "sub": "zz2013.txt",
+      "addr": 4407,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「満足したぞ」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x01197",
+      "sub": "zz2013.txt",
+      "addr": 4503,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「ぁ……ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x011ba",
+      "sub": "zz2013.txt",
+      "addr": 4538,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうした？」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x011ec",
+      "sub": "zz2013.txt",
+      "addr": 4588,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「ぅ……ぅごけ……ない」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x01215",
+      "sub": "zz2013.txt",
+      "addr": 4629,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「体力が無いな」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x01249",
+      "sub": "zz2013.txt",
+      "addr": 4681,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「違う……この、化け物……」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x01276",
+      "sub": "zz2013.txt",
+      "addr": 4726,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは。\n　まあ、取り成してはやる。\n　が、商売はしばらくやめておけ」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x012e4",
+      "sub": "zz2013.txt",
+      "addr": 4836,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「う……わ、わかりました」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0130f",
+      "sub": "zz2013.txt",
+      "addr": 4879,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ちなみに、どんな商売をやっていたんだ？」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x0135d",
+      "sub": "zz2013.txt",
+      "addr": 4957,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドーラミーア",
+      "jp": "「私の粘液の販売を」",
+      "en": ""
+    },
+    {
+      "id": "zz2013.txt:0x01382",
+      "sub": "zz2013.txt",
+      "addr": 4994,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……最後の客になってやろう。\n　在庫を持ってきなさい」",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x0006e",
+      "sub": "zz2014.txt",
+      "addr": 110,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ダークス様」",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x0008d",
+      "sub": "zz2014.txt",
+      "addr": 141,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「依頼は達成したぞ」",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x000bf",
+      "sub": "zz2014.txt",
+      "addr": 191,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ええ……ですが」",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x000e4",
+      "sub": "zz2014.txt",
+      "addr": 228,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんは、俺がドーラミーアから買った粘液\n　を奪った。",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x0016d",
+      "sub": "zz2014.txt",
+      "addr": 365,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「これは没収します」",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x00192",
+      "sub": "zz2014.txt",
+      "addr": 402,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「えええ！\n　お、横暴だ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x001cd",
+      "sub": "zz2014.txt",
+      "addr": 461,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「一回二回では平気なのですが、使い続けるとこれ\n　無しのプレイでは勃起すらしなくなるという危険\n　性があるんです」",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x00252",
+      "sub": "zz2014.txt",
+      "addr": 594,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x00278",
+      "sub": "zz2014.txt",
+      "addr": 632,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「使います？」",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x00297",
+      "sub": "zz2014.txt",
+      "addr": 663,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いえ、没収で構いません」",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x002c4",
+      "sub": "zz2014.txt",
+      "addr": 708,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　むー、そうか。\n　そんな危険性があったのか。",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x002f7",
+      "sub": "zz2014.txt",
+      "addr": 759,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　確かに気持ち良かったからなぁ。",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x00363",
+      "sub": "zz2014.txt",
+      "addr": 867,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「さて、ダークス様。\n　新しい仕事です」",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x0039d",
+      "sub": "zz2014.txt",
+      "addr": 925,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「？」",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x003ef",
+      "sub": "zz2014.txt",
+      "addr": 1007,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「私の事をオバサン呼ばわりした生意気な小娘を、\n　ここに連れてきて貰えますか」",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x0044f",
+      "sub": "zz2014.txt",
+      "addr": 1103,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「は、ははははは……」",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x00478",
+      "sub": "zz2014.txt",
+      "addr": 1144,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　あまりに怖かったので、俺が代わりに謝っておい\n　てやった。",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x004b9",
+      "sub": "zz2014.txt",
+      "addr": 1209,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　後日。",
+      "en": ""
+    },
+    {
+      "id": "zz2014.txt:0x004c5",
+      "sub": "zz2014.txt",
+      "addr": 1221,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ドーラミーアから感謝状が送られてきた。",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x00070",
+      "sub": "zz2015.txt",
+      "addr": 112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「えっと……」",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x0009e",
+      "sub": "zz2015.txt",
+      "addr": 158,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「あのー……」",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x000cc",
+      "sub": "zz2015.txt",
+      "addr": 204,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「先ほどから、何を……」",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x00104",
+      "sub": "zz2015.txt",
+      "addr": 260,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「しているのですか……」",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x0012f",
+      "sub": "zz2015.txt",
+      "addr": 303,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "　俺は目の前の女の胸を舐めていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x0019d",
+      "sub": "zz2015.txt",
+      "addr": 413,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「こらぁ！\n　やめなさい！」",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x001cd",
+      "sub": "zz2015.txt",
+      "addr": 461,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルに殴られた。",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x0022d",
+      "sub": "zz2015.txt",
+      "addr": 557,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ジュジュ様になにをやっているのよ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x00264",
+      "sub": "zz2015.txt",
+      "addr": 612,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ジュジュ様？」",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x00292",
+      "sub": "zz2015.txt",
+      "addr": 658,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「幹部の一人よ。\n　偉いんだから！」",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x002c8",
+      "sub": "zz2015.txt",
+      "addr": 712,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そりゃそうだろうけど……」",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x00302",
+      "sub": "zz2015.txt",
+      "addr": 770,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「申し訳ありません。\n　十分に躾けておきますので！」",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x00393",
+      "sub": "zz2015.txt",
+      "addr": 915,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「気にしないで……」",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x003ba",
+      "sub": "zz2015.txt",
+      "addr": 954,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "　そう言って、ジュジュは離れていった。",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x0042c",
+      "sub": "zz2015.txt",
+      "addr": 1068,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「いきなり襲うなんて何を考えているのよ」",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x00465",
+      "sub": "zz2015.txt",
+      "addr": 1125,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、全裸だったから好きにして良いのかと……」",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x004b3",
+      "sub": "zz2015.txt",
+      "addr": 1203,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「全裸の女の子を見たら、襲わなきゃいけないって\n　事は無いでしょ」",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x00507",
+      "sub": "zz2015.txt",
+      "addr": 1287,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あるに決まっているだろうが！」",
+      "en": ""
+    },
+    {
+      "id": "zz2015.txt:0x00545",
+      "sub": "zz2015.txt",
+      "addr": 1349,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「……もう良い。\n　頭が痛くなってきたから」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00070",
+      "sub": "zz2016.txt",
+      "addr": 112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「あ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x0009a",
+      "sub": "zz2016.txt",
+      "addr": 154,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「いいところに……」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x000e9",
+      "sub": "zz2016.txt",
+      "addr": 233,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "　俺の前に冒険者の女が差し出された。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x0011e",
+      "sub": "zz2016.txt",
+      "addr": 286,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x0012a",
+      "sub": "zz2016.txt",
+      "addr": 298,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ツタに絡まり、冒険者の女は身動きが取れない。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x0015c",
+      "sub": "zz2016.txt",
+      "addr": 348,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　それどころか、半裸にひん剥かれ、大事な部分を\n　俺に曝け出している。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x001b4",
+      "sub": "zz2016.txt",
+      "addr": 436,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「えっと……」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x001c6",
+      "sub": "zz2016.txt",
+      "addr": 454,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ジュジュはなぜ、俺の前にこれを差し出したのか。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x001fa",
+      "sub": "zz2016.txt",
+      "addr": 506,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は頭をフル回転させる。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00218",
+      "sub": "zz2016.txt",
+      "addr": 536,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　そして結論。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x0022a",
+      "sub": "zz2016.txt",
+      "addr": 554,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　わからない。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x0023c",
+      "sub": "zz2016.txt",
+      "addr": 572,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　が……",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00248",
+      "sub": "zz2016.txt",
+      "addr": 584,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　ツタに絡まった冒険者の女の胸や股間が、俺を誘っ\n　ているように見える。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x002a2",
+      "sub": "zz2016.txt",
+      "addr": 674,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「やっちゃって良いか？」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x002be",
+      "sub": "zz2016.txt",
+      "addr": 702,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　そう言いながら、ズボンを脱ぎ始める俺。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x002ea",
+      "sub": "zz2016.txt",
+      "addr": 746,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　断られた場合は……",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00302",
+      "sub": "zz2016.txt",
+      "addr": 770,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　考えない。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00312",
+      "sub": "zz2016.txt",
+      "addr": 786,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺がモノを放り出すと、冒険者の女は小さく悲鳴\n　を上げた。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00353",
+      "sub": "zz2016.txt",
+      "addr": 851,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　そして、ジュジュはその冒険者の女を、俺の前に\n　さらに差し出した。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x0039c",
+      "sub": "zz2016.txt",
+      "addr": 924,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　挿入しやすい位置だ。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x003d2",
+      "sub": "zz2016.txt",
+      "addr": 978,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「前に……私に……しようとした事を……見せて」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00411",
+      "sub": "zz2016.txt",
+      "addr": 1041,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……なるほど」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00425",
+      "sub": "zz2016.txt",
+      "addr": 1061,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はジュジュの意図を汲み、冒険者の女の陰部に\n　モノを押し当てた。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x0046e",
+      "sub": "zz2016.txt",
+      "addr": 1134,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　冒険者の女は暴れて逃れようとするが、それをジュ\n　ジュが押さえ込む。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x004d5",
+      "sub": "zz2016.txt",
+      "addr": 1237,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「さあ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00507",
+      "sub": "zz2016.txt",
+      "addr": 1287,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジュジュ",
+      "jp": "　俺は遠慮なく、冒険者の女の膣内にモノを突き入\n　れ、前後運動を開始した。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00556",
+      "sub": "zz2016.txt",
+      "addr": 1366,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "　冒険者の女の悲鳴が響く。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00590",
+      "sub": "zz2016.txt",
+      "addr": 1424,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「……痛いの？」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x005b1",
+      "sub": "zz2016.txt",
+      "addr": 1457,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「慣れていない時はな」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x005cb",
+      "sub": "zz2016.txt",
+      "addr": 1483,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は腰を激しく動かし、冒険者の女の膣内を掻き\n　混ぜ続けた。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x0060e",
+      "sub": "zz2016.txt",
+      "addr": 1550,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　そして、射精。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x0067f",
+      "sub": "zz2016.txt",
+      "addr": 1663,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「なにか……零れてる……」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x0069d",
+      "sub": "zz2016.txt",
+      "addr": 1693,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジュジュ",
+      "jp": "　ジュジュが、冒険者の女との接合部から漏れる精\n　液をすくう。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x006ed",
+      "sub": "zz2016.txt",
+      "addr": 1773,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、俺の子種だ」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00721",
+      "sub": "zz2016.txt",
+      "addr": 1825,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「これが……」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00740",
+      "sub": "zz2016.txt",
+      "addr": 1856,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうだ」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x0074e",
+      "sub": "zz2016.txt",
+      "addr": 1870,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は射精を終えると、また腰を動かし始める。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x0077e",
+      "sub": "zz2016.txt",
+      "addr": 1918,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　魔王様に貰った魔力と生命力が、俺に無限の精力\n　を与えているようだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x007e5",
+      "sub": "zz2016.txt",
+      "addr": 2021,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「……私にも……」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00808",
+      "sub": "zz2016.txt",
+      "addr": 2056,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00830",
+      "sub": "zz2016.txt",
+      "addr": 2096,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「私にも……やって……」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00859",
+      "sub": "zz2016.txt",
+      "addr": 2137,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00865",
+      "sub": "zz2016.txt",
+      "addr": 2149,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は冒険者の女からモノを抜き、ジュジュに向け\n　た。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x008bc",
+      "sub": "zz2016.txt",
+      "addr": 2236,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x008ca",
+      "sub": "zz2016.txt",
+      "addr": 2250,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "　そして、ジュジュの陰部に押し当てる。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00932",
+      "sub": "zz2016.txt",
+      "addr": 2354,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「ん……」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00940",
+      "sub": "zz2016.txt",
+      "addr": 2368,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジュジュ",
+      "jp": "　モノ先がゆっくりとジュジュの膣内に潜り込んで\n　行く。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x0098a",
+      "sub": "zz2016.txt",
+      "addr": 2442,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「痛くないか？」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x009ba",
+      "sub": "zz2016.txt",
+      "addr": 2490,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「……大丈夫」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x009e8",
+      "sub": "zz2016.txt",
+      "addr": 2536,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「慣れてないのに？」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00a0d",
+      "sub": "zz2016.txt",
+      "addr": 2573,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そんな女も居る。\n　気にするな」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00a34",
+      "sub": "zz2016.txt",
+      "addr": 2612,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はモノをジュジュの膣内で動かした。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00a7a",
+      "sub": "zz2016.txt",
+      "addr": 2682,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「凄く……気持ち良い……」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00a98",
+      "sub": "zz2016.txt",
+      "addr": 2712,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "　ジュジュのツタが俺に絡みつく。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00ad8",
+      "sub": "zz2016.txt",
+      "addr": 2776,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「もっと……」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00b2b",
+      "sub": "zz2016.txt",
+      "addr": 2859,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジュジュ",
+      "jp": "　俺はジュジュの希望に応え、激しく腰を動かしな\n　がら何度かの射精を行った。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00b7c",
+      "sub": "zz2016.txt",
+      "addr": 2940,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "　無限の精力とか思ったが、間違いだった。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00ba8",
+      "sub": "zz2016.txt",
+      "addr": 2984,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "　限界はある。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00bd6",
+      "sub": "zz2016.txt",
+      "addr": 3030,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「もっと……」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00bf5",
+      "sub": "zz2016.txt",
+      "addr": 3061,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「む、無理」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00c05",
+      "sub": "zz2016.txt",
+      "addr": 3077,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　休憩は必要だ。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00c35",
+      "sub": "zz2016.txt",
+      "addr": 3125,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「もっと……」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00c47",
+      "sub": "zz2016.txt",
+      "addr": 3143,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジュジュ",
+      "jp": "　しかし、ジュジュは諦めず、自分の胸を俺に押し\n　付けてきた。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00c8a",
+      "sub": "zz2016.txt",
+      "addr": 3210,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "　その程度で元気に……",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00ca4",
+      "sub": "zz2016.txt",
+      "addr": 3236,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "　なった自分が悲しい。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00ccb",
+      "sub": "zz2016.txt",
+      "addr": 3275,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そっちが気絶するまで、やってやる！」",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00cf5",
+      "sub": "zz2016.txt",
+      "addr": 3317,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は頑張って、ジュジュを満足させた。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00d1f",
+      "sub": "zz2016.txt",
+      "addr": 3359,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　余談だが……",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00d31",
+      "sub": "zz2016.txt",
+      "addr": 3377,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　この一件で、もっとも被害者だったと思うのは、\n　ジュジュに捕まった冒険者の女だろう。",
+      "en": ""
+    },
+    {
+      "id": "zz2016.txt:0x00d8c",
+      "sub": "zz2016.txt",
+      "addr": 3468,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺に処女を奪われた後、延々と俺とジュジュの行\n　為を見せつけられたのだから。",
+      "en": ""
+    },
+    {
+      "id": "zz2017.txt:0x00027",
+      "sub": "zz2017.txt",
+      "addr": 39,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　後日。",
+      "en": ""
+    },
+    {
+      "id": "zz2017.txt:0x0007d",
+      "sub": "zz2017.txt",
+      "addr": 125,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジュジュ",
+      "jp": "「ダークス……居る？」",
+      "en": ""
+    },
+    {
+      "id": "zz2017.txt:0x000ed",
+      "sub": "zz2017.txt",
+      "addr": 237,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ええ、そこに……あれ？」",
+      "en": ""
+    },
+    {
+      "id": "zz2017.txt:0x0011a",
+      "sub": "zz2017.txt",
+      "addr": 282,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　ジュジュから逃げる俺が居た。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00041",
+      "sub": "zz2018.txt",
+      "addr": 65,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「あ、ダ、ダークスさん……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00061",
+      "sub": "zz2018.txt",
+      "addr": 97,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　俺はマキを壁に向けさせ、そのまま背後から抱き\n　締めるようにしながら尻を撫でた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x000d0",
+      "sub": "zz2018.txt",
+      "addr": 208,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁ……ダークスさん……なにを……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x000f8",
+      "sub": "zz2018.txt",
+      "addr": 248,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　俺は無言で、マキの尻を撫で続けた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00138",
+      "sub": "zz2018.txt",
+      "addr": 312,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00146",
+      "sub": "zz2018.txt",
+      "addr": 326,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　マキは抵抗しない。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0015e",
+      "sub": "zz2018.txt",
+      "addr": 350,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　ただ、俺に尻を撫でられ続ける。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0019a",
+      "sub": "zz2018.txt",
+      "addr": 410,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぅぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x001b0",
+      "sub": "zz2018.txt",
+      "addr": 432,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　そして、俺の手がマキの着物の裾を掴み、捲し上\n　げた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00227",
+      "sub": "zz2018.txt",
+      "addr": 551,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00233",
+      "sub": "zz2018.txt",
+      "addr": 563,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　マキの尻が丸見えだった。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00251",
+      "sub": "zz2018.txt",
+      "addr": 593,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　下着はつけない主義らしい。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0027e",
+      "sub": "zz2018.txt",
+      "addr": 638,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「やるぞ」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x002a4",
+      "sub": "zz2018.txt",
+      "addr": 676,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぅぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x002ba",
+      "sub": "zz2018.txt",
+      "addr": 698,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　マキは断らず、そして逃げようともしない。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x002f5",
+      "sub": "zz2018.txt",
+      "addr": 757,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いいな」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0031b",
+      "sub": "zz2018.txt",
+      "addr": 795,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「……ぅ……は、はい」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00335",
+      "sub": "zz2018.txt",
+      "addr": 821,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　マキはか細い声で、そう答えた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00359",
+      "sub": "zz2018.txt",
+      "addr": 857,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　マキは前から、俺との行為を望んでいた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00385",
+      "sub": "zz2018.txt",
+      "addr": 901,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　俺が他の女達とやっているのを目撃したりして、\n　興味を持っていたのかもしれない。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x003dc",
+      "sub": "zz2018.txt",
+      "addr": 988,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　口に出したりはしないが、その態度を俺は感じ取っ\n　ていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0042a",
+      "sub": "zz2018.txt",
+      "addr": 1066,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「マキ」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0044e",
+      "sub": "zz2018.txt",
+      "addr": 1102,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁ……ダークスさん」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00468",
+      "sub": "zz2018.txt",
+      "addr": 1128,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　俺はマキにキスをした。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00484",
+      "sub": "zz2018.txt",
+      "addr": 1156,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　興味を持たせたまま放置しておいて、他の男に持っ\n　ていかれるのは避けたい。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0050f",
+      "sub": "zz2018.txt",
+      "addr": 1295,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「んぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0051f",
+      "sub": "zz2018.txt",
+      "addr": 1311,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　マキは俺とのキスで動揺を見せた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00545",
+      "sub": "zz2018.txt",
+      "addr": 1349,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　だが、すぐに受け入れる。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00563",
+      "sub": "zz2018.txt",
+      "addr": 1379,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　俺が舌を伸ばしてマキの口内に潜り込ませると、\n　それを迎えるように舌を絡めてきた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x005d4",
+      "sub": "zz2018.txt",
+      "addr": 1492,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「……ふぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x005e8",
+      "sub": "zz2018.txt",
+      "addr": 1512,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　俺は自分のモノをマキの尻に擦り付ける。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0062c",
+      "sub": "zz2018.txt",
+      "addr": 1580,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁ、んぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00640",
+      "sub": "zz2018.txt",
+      "addr": 1600,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　マキがビクッと怯えたのはわかったが、俺はやめ\n　ない。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0067d",
+      "sub": "zz2018.txt",
+      "addr": 1661,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　俺はマキの尻にモノを擦りつけ、大きくしていく。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x006c9",
+      "sub": "zz2018.txt",
+      "addr": 1737,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぅぅっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x006d7",
+      "sub": "zz2018.txt",
+      "addr": 1751,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　そして、俺のモノが大きくなっていく感覚に、マ\n　キは困惑していた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00738",
+      "sub": "zz2018.txt",
+      "addr": 1848,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「こ、これが……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0074e",
+      "sub": "zz2018.txt",
+      "addr": 1870,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　どうする物かは知っていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0077b",
+      "sub": "zz2018.txt",
+      "addr": 1915,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ちゃんと入る」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0078f",
+      "sub": "zz2018.txt",
+      "addr": 1935,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はそう言い、マキの陰部に指を這わせた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x007d5",
+      "sub": "zz2018.txt",
+      "addr": 2005,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ん、ぁ、ぁっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x007e9",
+      "sub": "zz2018.txt",
+      "addr": 2025,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　マキの足がギュッと閉じられ、指の動きを封じよ\n　うとする。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0082a",
+      "sub": "zz2018.txt",
+      "addr": 2090,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　しかし、俺の指は止まらない。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00864",
+      "sub": "zz2018.txt",
+      "addr": 2148,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「う、ううっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00876",
+      "sub": "zz2018.txt",
+      "addr": 2166,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　マキの陰部を指で軽く弄りながら、もう一回キス\n　をする。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x008cd",
+      "sub": "zz2018.txt",
+      "addr": 2253,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ふぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x008e3",
+      "sub": "zz2018.txt",
+      "addr": 2275,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　俺の指に、トロリとした液体が絡みつく。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0090f",
+      "sub": "zz2018.txt",
+      "addr": 2319,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　そうなったのを理解したのかマキは焦った。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00955",
+      "sub": "zz2018.txt",
+      "addr": 2389,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁ、こ、これは……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0097c",
+      "sub": "zz2018.txt",
+      "addr": 2428,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「別に恥ずかしくない」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00996",
+      "sub": "zz2018.txt",
+      "addr": 2454,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は指を離し、代わりに大きくなったモノを陰部\n　に押し当て、擦り始めた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x009fd",
+      "sub": "zz2018.txt",
+      "addr": 2557,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00a0f",
+      "sub": "zz2018.txt",
+      "addr": 2575,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　マキの陰部を湿らせる愛液が、俺のモノに絡み付\n　いていく。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00a68",
+      "sub": "zz2018.txt",
+      "addr": 2664,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぅ、ぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00a7e",
+      "sub": "zz2018.txt",
+      "addr": 2686,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　俺のモノが前後し、マキの陰部を擦る度にマキは\n　身体を硬直させている。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00ae3",
+      "sub": "zz2018.txt",
+      "addr": 2787,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00af3",
+      "sub": "zz2018.txt",
+      "addr": 2803,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　だが、マキの視線は自分の股間から出てくる俺の\n　モノを凝視していた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00b4b",
+      "sub": "zz2018.txt",
+      "addr": 2891,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「入れるぞ」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00b5b",
+      "sub": "zz2018.txt",
+      "addr": 2907,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はマキの腰を持ち、モノ先をマキの陰部に押し\n　当てた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00bb2",
+      "sub": "zz2018.txt",
+      "addr": 2994,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぇ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00bc4",
+      "sub": "zz2018.txt",
+      "addr": 3012,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　モノ先は陰部を掻き分け、膣口を探し当てる。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00c0c",
+      "sub": "zz2018.txt",
+      "addr": 3084,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ま、待って、ください」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00c28",
+      "sub": "zz2018.txt",
+      "addr": 3112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　待たない。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00c38",
+      "sub": "zz2018.txt",
+      "addr": 3128,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　俺はグッとモノ先をマキの膣口に押し込んだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00c80",
+      "sub": "zz2018.txt",
+      "addr": 3200,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ふぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00c90",
+      "sub": "zz2018.txt",
+      "addr": 3216,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　マキの膣口がグリッと広げられ、俺のモノ先が侵\n　入を試みる。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00ceb",
+      "sub": "zz2018.txt",
+      "addr": 3307,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぅぅっっ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00cfd",
+      "sub": "zz2018.txt",
+      "addr": 3325,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　俺のモノ先はゆっくりとマキの膣口を広げ、確実\n　に侵入していく。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00d44",
+      "sub": "zz2018.txt",
+      "addr": 3396,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　そして、俺のモノのもっとも広い部分が潜り込む\n　と、ズルリと侵入した。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00da9",
+      "sub": "zz2018.txt",
+      "addr": 3497,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「っ！！」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00db7",
+      "sub": "zz2018.txt",
+      "addr": 3511,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　だが、それで障害が無くなったワケではない。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00de7",
+      "sub": "zz2018.txt",
+      "addr": 3559,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　膣内で急に狭くなる部分があった。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00e0d",
+      "sub": "zz2018.txt",
+      "addr": 3597,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　膜だ。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00e19",
+      "sub": "zz2018.txt",
+      "addr": 3609,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　マキの膜は、膣壁周辺にあるタイプのようだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00e56",
+      "sub": "zz2018.txt",
+      "addr": 3670,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「かなり痛いぞ」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00e82",
+      "sub": "zz2018.txt",
+      "addr": 3714,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぇ、ぇ、ぇ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00ea5",
+      "sub": "zz2018.txt",
+      "addr": 3749,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「歯を食いしばれ」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00ed3",
+      "sub": "zz2018.txt",
+      "addr": 3795,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00ee3",
+      "sub": "zz2018.txt",
+      "addr": 3811,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　俺はマキが歯を食いしばったのを確認し、モノを\n　勢い良く押し込んだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00f2e",
+      "sub": "zz2018.txt",
+      "addr": 3886,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "マキ",
+      "jp": "　ブチッと粘りのある肉を裂いたような音をさせた\n　と思うと、俺のモノは深くマキの膣内に潜り込ん\n　でいた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00f9e",
+      "sub": "zz2018.txt",
+      "addr": 3998,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　モノ先がマキの膣奥を突いている。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x00ffe",
+      "sub": "zz2018.txt",
+      "addr": 4094,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁ、ぅぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01016",
+      "sub": "zz2018.txt",
+      "addr": 4118,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　マキが苦痛に悶えていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01041",
+      "sub": "zz2018.txt",
+      "addr": 4161,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「耐えられるか？」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0106f",
+      "sub": "zz2018.txt",
+      "addr": 4207,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぅぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01085",
+      "sub": "zz2018.txt",
+      "addr": 4229,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　マキは苦痛の表情ながらも、頭をコクンと下げた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x010c6",
+      "sub": "zz2018.txt",
+      "addr": 4294,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「マキ」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x010d2",
+      "sub": "zz2018.txt",
+      "addr": 4306,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はマキに再度キスをし、腰を動かし始めた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0113c",
+      "sub": "zz2018.txt",
+      "addr": 4412,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぅっ……ぅっ……ぅぅっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0115a",
+      "sub": "zz2018.txt",
+      "addr": 4442,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　ゆっくりと、だが大きく。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01178",
+      "sub": "zz2018.txt",
+      "addr": 4472,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　俺のモノがマキの膣内で前後する。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x011b6",
+      "sub": "zz2018.txt",
+      "addr": 4534,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぅぁ……ぅ、くぁ……ぅぅ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x011da",
+      "sub": "zz2018.txt",
+      "addr": 4570,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　それをある程度繰り返すと、俺は腰の動きを徐々\n　に速め、小刻みなものにしていく。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01249",
+      "sub": "zz2018.txt",
+      "addr": 4681,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁっ、ぅぁ、ぁ、ぁ、ぁ、ひぁ、くぅぁん」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01277",
+      "sub": "zz2018.txt",
+      "addr": 4727,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　俺の腰がマキの柔らかい尻に当たって、小気味良\n　い音を立て始める。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x012d8",
+      "sub": "zz2018.txt",
+      "addr": 4824,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「あ、は、は、うぁ、ぁ、ぁ、ぁぁ」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x012fe",
+      "sub": "zz2018.txt",
+      "addr": 4862,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　その音とマキの声を聞きながら、俺は一回目の射\n　精に向けて行為に集中し始めた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0136b",
+      "sub": "zz2018.txt",
+      "addr": 4971,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "「ぁっ、ぅぁっ、ぁっ、ダ、ダークスさん、ふぁっ、\n　ひ、ふぁっ、ひぁ、くぁ、ぁ、ぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x013cc",
+      "sub": "zz2018.txt",
+      "addr": 5068,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　初めてのマキに対しては、かなり激しい行為をし\n　ているとの自覚はある。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01419",
+      "sub": "zz2018.txt",
+      "addr": 5145,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　だが、止まらない。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01449",
+      "sub": "zz2018.txt",
+      "addr": 5193,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "「ふぁっ、ふぁっ、ぁっ、ぁぁ、くぁん、ひっ……\n　うぁ、ぁ、くぅぅっ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01498",
+      "sub": "zz2018.txt",
+      "addr": 5272,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　マキは俺の激しい行為を受け止める為、両手に力\n　を入れて耐えた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x014f7",
+      "sub": "zz2018.txt",
+      "addr": 5367,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁ、くぁ、ぁ、ぁ、ふぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01519",
+      "sub": "zz2018.txt",
+      "addr": 5401,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　俺はそうやって耐えているマキを壁に押し付ける\n　ように腰を打ちつけ続け、一回目の射精を行った。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x015d7",
+      "sub": "zz2018.txt",
+      "addr": 5591,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁ、ぅぁ、ぁ……ぁ……ぁぁ……ふぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01605",
+      "sub": "zz2018.txt",
+      "addr": 5637,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　ドクッドクッと脈打つように、モノ先から精液が\n　飛び出し、マキの膣内と子宮を満たしていく。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0167e",
+      "sub": "zz2018.txt",
+      "addr": 5758,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁ……ふぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0169a",
+      "sub": "zz2018.txt",
+      "addr": 5786,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　俺は射精を終えると、マキを抱き締める。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x016de",
+      "sub": "zz2018.txt",
+      "addr": 5854,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁ、ダ、ダークス……さん……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0170f",
+      "sub": "zz2018.txt",
+      "addr": 5903,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「良かったぞ」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01739",
+      "sub": "zz2018.txt",
+      "addr": 5945,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「は、はひ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0174d",
+      "sub": "zz2018.txt",
+      "addr": 5965,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　俺はマキにキスをしてやった。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01787",
+      "sub": "zz2018.txt",
+      "addr": 6023,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁ、ふぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x017f5",
+      "sub": "zz2018.txt",
+      "addr": 6133,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「歩けるか」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0184b",
+      "sub": "zz2018.txt",
+      "addr": 6219,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "「は、はい。\n　でも、フワフワして……変な感じです」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01893",
+      "sub": "zz2018.txt",
+      "addr": 6291,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　俺はマキを部屋に連れ込んでいた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x018b9",
+      "sub": "zz2018.txt",
+      "addr": 6329,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　マキが行為直後に歩けなかったからだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x018f0",
+      "sub": "zz2018.txt",
+      "addr": 6384,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「頑張ったからな」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0194c",
+      "sub": "zz2018.txt",
+      "addr": 6476,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「い、いえ……その、すみません」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x0197d",
+      "sub": "zz2018.txt",
+      "addr": 6525,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「謝る事は無い」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x019a0",
+      "sub": "zz2018.txt",
+      "addr": 6560,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　どちらかと言えば、襲った形の俺が謝るべきだろ\n　う。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01a21",
+      "sub": "zz2018.txt",
+      "addr": 6689,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ですが……その、一回で終わらせてしまって」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01a60",
+      "sub": "zz2018.txt",
+      "addr": 6752,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　俺とマキの行為は、名残惜しかったが一回で終わ\n　らせた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01a9f",
+      "sub": "zz2018.txt",
+      "addr": 6815,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　マキが限界だったからだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01aca",
+      "sub": "zz2018.txt",
+      "addr": 6858,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「別に一回は普通だろ」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01b2a",
+      "sub": "zz2018.txt",
+      "addr": 6954,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ダ、ダークスさんは、そ、その……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01b5f",
+      "sub": "zz2018.txt",
+      "addr": 7007,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「複数回する事もあるが……\n　お前は一気に味わうより、長く味わいたいからな」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01bc8",
+      "sub": "zz2018.txt",
+      "addr": 7112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01be3",
+      "sub": "zz2018.txt",
+      "addr": 7139,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「また、相手をしてくれるんだろ」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01c1f",
+      "sub": "zz2018.txt",
+      "addr": 7199,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「わ、私でよければ……」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01c48",
+      "sub": "zz2018.txt",
+      "addr": 7240,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よしよし」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01c67",
+      "sub": "zz2018.txt",
+      "addr": 7271,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はマキの頭を撫でてやった。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01c89",
+      "sub": "zz2018.txt",
+      "addr": 7305,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　マキは俺を誘っていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01ca5",
+      "sub": "zz2018.txt",
+      "addr": 7333,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ラキアさんの店から家に向かう時などは露骨だ。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01cd7",
+      "sub": "zz2018.txt",
+      "addr": 7383,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　隙を見ては二人っきりに、人目のない場所に行き\n　たがった。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01d18",
+      "sub": "zz2018.txt",
+      "addr": 7448,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　明らかに俺を誘っていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01d36",
+      "sub": "zz2018.txt",
+      "addr": 7478,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　だが、俺はそれに対しては追及しない。",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01d6d",
+      "sub": "zz2018.txt",
+      "addr": 7533,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「部屋まで送ってやろう」",
+      "en": ""
+    },
+    {
+      "id": "zz2018.txt:0x01dcf",
+      "sub": "zz2018.txt",
+      "addr": 7631,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「は、はい」",
+      "en": ""
+    },
+    {
+      "id": "zz2019.txt:0x00061",
+      "sub": "zz2019.txt",
+      "addr": 97,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前は俺に対し、そうそう積極的に来ないな」",
+      "en": ""
+    },
+    {
+      "id": "zz2019.txt:0x000a9",
+      "sub": "zz2019.txt",
+      "addr": 169,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「シアさんや、他の方が居ますから」",
+      "en": ""
+    },
+    {
+      "id": "zz2019.txt:0x000dc",
+      "sub": "zz2019.txt",
+      "addr": 220,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「遠慮する事は無いだろ」",
+      "en": ""
+    },
+    {
+      "id": "zz2019.txt:0x00110",
+      "sub": "zz2019.txt",
+      "addr": 272,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "マキ",
+      "jp": "「良いんです。\n　ダークスさんの気が向いた時に、相手をしてくだ\n　されば」",
+      "en": ""
+    },
+    {
+      "id": "zz2019.txt:0x0016d",
+      "sub": "zz2019.txt",
+      "addr": 365,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「損な性格だな」",
+      "en": ""
+    },
+    {
+      "id": "zz2019.txt:0x00199",
+      "sub": "zz2019.txt",
+      "addr": 409,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「そうですか？」",
+      "en": ""
+    },
+    {
+      "id": "zz2019.txt:0x001ba",
+      "sub": "zz2019.txt",
+      "addr": 442,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "zz2019.txt:0x001d5",
+      "sub": "zz2019.txt",
+      "addr": 469,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はそう言いながら、マキをベッドに連れ込んだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x00098",
+      "sub": "zz2020.txt",
+      "addr": 152,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぼー……」",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x000c0",
+      "sub": "zz2020.txt",
+      "addr": 192,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「ぼー……」",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x000df",
+      "sub": "zz2020.txt",
+      "addr": 223,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　マキとリズは俺の部屋でぼーっとしていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x0010d",
+      "sub": "zz2020.txt",
+      "addr": 269,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　先ほどまで、俺の相手をしていたからだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x001ab",
+      "sub": "zz2020.txt",
+      "addr": 427,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「リズさん……」",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x001d7",
+      "sub": "zz2020.txt",
+      "addr": 471,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「なに？」",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x001fd",
+      "sub": "zz2020.txt",
+      "addr": 509,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「何回でした？」",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x00229",
+      "sub": "zz2020.txt",
+      "addr": 553,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「さ、三回」",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x00251",
+      "sub": "zz2020.txt",
+      "addr": 593,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「私もです」",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x00279",
+      "sub": "zz2020.txt",
+      "addr": 633,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「それが……どうしたの？」",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x002af",
+      "sub": "zz2020.txt",
+      "addr": 687,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "「い、いえ……その後にシアさんを抱いているダー\n　クスさんの体力は……凄いなぁと」",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x0031e",
+      "sub": "zz2020.txt",
+      "addr": 798,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「シアも凄い……」",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x0034c",
+      "sub": "zz2020.txt",
+      "addr": 844,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「確かに……」",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x00376",
+      "sub": "zz2020.txt",
+      "addr": 886,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「私も、一人で受け止められるように……頑張る」",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x003c0",
+      "sub": "zz2020.txt",
+      "addr": 960,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「負けません」",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x003e1",
+      "sub": "zz2020.txt",
+      "addr": 993,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　俺で揉めるかと思ったが、意外と懐の広いマキと\n　リズだった。",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x00424",
+      "sub": "zz2020.txt",
+      "addr": 1060,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　ちょっと寂しい。",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x00480",
+      "sub": "zz2020.txt",
+      "addr": 1152,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「うー……」",
+      "en": ""
+    },
+    {
+      "id": "zz2020.txt:0x0049f",
+      "sub": "zz2020.txt",
+      "addr": 1183,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　その分、シアが怒ったが。",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x00029",
+      "sub": "zz2021.txt",
+      "addr": 41,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　ロッちゃんとロックンが水浴びをしていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x00075",
+      "sub": "zz2021.txt",
+      "addr": 117,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "「しゃわしゃわ～」",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x000a9",
+      "sub": "zz2021.txt",
+      "addr": 169,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "「うーん、綺麗になった」",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x000e3",
+      "sub": "zz2021.txt",
+      "addr": 227,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "「ロックン、大きいから大変だよ」",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x00125",
+      "sub": "zz2021.txt",
+      "addr": 293,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "「でも、大きいから頼もしいんだけどね」",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x0016d",
+      "sub": "zz2021.txt",
+      "addr": 365,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "「えへへ……テレちゃうなぁ」",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x0018d",
+      "sub": "zz2021.txt",
+      "addr": 397,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ロッちゃん",
+      "jp": "　ロックンが喋らないから、ロッちゃんの独り言の\n　ように聞こえてしまうが、二人の間では会話が成\n　立しているのだろう。",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x00227",
+      "sub": "zz2021.txt",
+      "addr": 551,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "「あ、私も頭を洗うね」",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x00241",
+      "sub": "zz2021.txt",
+      "addr": 577,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x0024b",
+      "sub": "zz2021.txt",
+      "addr": 587,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "　前にメリルに注意された事を思い出す。",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x00275",
+      "sub": "zz2021.txt",
+      "addr": 629,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロッちゃん",
+      "jp": "　ロッちゃんに手を出すと、ロームス全体を敵に回\n　すと。",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x002b2",
+      "sub": "zz2021.txt",
+      "addr": 690,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロッちゃん",
+      "jp": "　メリルは俺を女なら見境無しに手を出すと言って\n　いたが、間違いだ。",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x002fb",
+      "sub": "zz2021.txt",
+      "addr": 763,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロッちゃん",
+      "jp": "　ロッちゃんは、残念ながら俺の好みから僅かに離\n　れている。",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x0033c",
+      "sub": "zz2021.txt",
+      "addr": 828,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "　もうちょっと胸か身長があれば……",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x00362",
+      "sub": "zz2021.txt",
+      "addr": 866,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "　ごほん。",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x00370",
+      "sub": "zz2021.txt",
+      "addr": 880,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "　とりあえず、興味は無いので立ち去ろう。",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x003ba",
+      "sub": "zz2021.txt",
+      "addr": 954,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロッちゃん",
+      "jp": "「ああん、どこを触ってるのよ。\n　ロックンのエッチ」",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x00400",
+      "sub": "zz2021.txt",
+      "addr": 1024,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x0042a",
+      "sub": "zz2021.txt",
+      "addr": 1066,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "「そんな事するんだったら、私も……えいっ」",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x00476",
+      "sub": "zz2021.txt",
+      "addr": 1142,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロッちゃん",
+      "jp": "「ふふ。\n　ロックンたら、赤くなっちゃって……」",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x004c9",
+      "sub": "zz2021.txt",
+      "addr": 1225,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "「じゃあ、こっちを弄るとどうなっちゃうのかな」",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x00519",
+      "sub": "zz2021.txt",
+      "addr": 1305,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "「逃げても駄目よ」",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x0053c",
+      "sub": "zz2021.txt",
+      "addr": 1340,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "zz2021.txt:0x00548",
+      "sub": "zz2021.txt",
+      "addr": 1352,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　い、意外と大人だ！",
+      "en": ""
+    },
+    {
+      "id": "zz2022.txt:0x00047",
+      "sub": "zz2022.txt",
+      "addr": 71,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "「あ、ダークス様」",
+      "en": ""
+    },
+    {
+      "id": "zz2022.txt:0x0006a",
+      "sub": "zz2022.txt",
+      "addr": 106,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「悪い。\n　覗くつもりは無かった」",
+      "en": ""
+    },
+    {
+      "id": "zz2022.txt:0x00091",
+      "sub": "zz2022.txt",
+      "addr": 145,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ロッちゃんは水浴びをしていた。",
+      "en": ""
+    },
+    {
+      "id": "zz2022.txt:0x000b5",
+      "sub": "zz2022.txt",
+      "addr": 181,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　全裸だ。",
+      "en": ""
+    },
+    {
+      "id": "zz2022.txt:0x000e1",
+      "sub": "zz2022.txt",
+      "addr": 225,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "「えへへ……いいよ、気にしないで」",
+      "en": ""
+    },
+    {
+      "id": "zz2022.txt:0x00114",
+      "sub": "zz2022.txt",
+      "addr": 276,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "zz2022.txt:0x00140",
+      "sub": "zz2022.txt",
+      "addr": 320,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロッちゃん",
+      "jp": "「でも、じっと見られるのは……」",
+      "en": ""
+    },
+    {
+      "id": "zz2022.txt:0x00182",
+      "sub": "zz2022.txt",
+      "addr": 386,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロッちゃん",
+      "jp": "「ああ！\n　隠すほど胸が無いって思ったでしょ！」",
+      "en": ""
+    },
+    {
+      "id": "zz2022.txt:0x001c4",
+      "sub": "zz2022.txt",
+      "addr": 452,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ははははは」",
+      "en": ""
+    },
+    {
+      "id": "zz2022.txt:0x001d6",
+      "sub": "zz2022.txt",
+      "addr": 470,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は笑って誤魔化しながら、立ち去った。",
+      "en": ""
+    },
+    {
+      "id": "zz2023.txt:0x00036",
+      "sub": "zz2023.txt",
+      "addr": 54,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺は思うんだ」",
+      "en": ""
+    },
+    {
+      "id": "zz2023.txt:0x00057",
+      "sub": "zz2023.txt",
+      "addr": 87,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「女は胸じゃない！\n　尻だと」",
+      "en": ""
+    },
+    {
+      "id": "zz2023.txt:0x00094",
+      "sub": "zz2023.txt",
+      "addr": 148,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……それを私に伝える意図は？」",
+      "en": ""
+    },
+    {
+      "id": "zz2023.txt:0x000c5",
+      "sub": "zz2023.txt",
+      "addr": 197,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、お前も胸が小さいから」",
+      "en": ""
+    },
+    {
+      "id": "zz2023.txt:0x00101",
+      "sub": "zz2023.txt",
+      "addr": 257,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「あそこまで小さくは無い！」",
+      "en": ""
+    }
+  ]
+}

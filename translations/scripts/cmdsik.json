@@ -1,0 +1,177 @@
+{
+  "box_file": "cmdsik.box",
+  "count": 19,
+  "entries": [
+    {
+      "id": "cmdsik.txt:0x00080",
+      "sub": "cmdsik.txt",
+      "addr": 128,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "鍵を開いた。",
+      "en": "Unlocked the door."
+    },
+    {
+      "id": "cmdsik.txt:0x0009b",
+      "sub": "cmdsik.txt",
+      "addr": 155,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "鍵が掛っている。|開きそうにない。",
+      "en": "It's locked.|Doesn't look like it'll budge."
+    },
+    {
+      "id": "cmdsik.txt:0x00160",
+      "sub": "cmdsik.txt",
+      "addr": 352,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "大きな音がした。|何か変化したのか？",
+      "en": "A loud sound echoed.|Did something change?"
+    },
+    {
+      "id": "cmdsik.txt:0x002e7",
+      "sub": "cmdsik.txt",
+      "addr": 743,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "大きな音がした。|何か変化したのか？",
+      "en": "A loud sound echoed.|Did something change?"
+    },
+    {
+      "id": "cmdsik.txt:0x0047d",
+      "sub": "cmdsik.txt",
+      "addr": 1149,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ガチャ……|なんだろう？",
+      "en": "Click...|What could that be?"
+    },
+    {
+      "id": "cmdsik.txt:0x0053a",
+      "sub": "cmdsik.txt",
+      "addr": 1338,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ガチャ……|なんだろう？",
+      "en": "Click...|What could that be?"
+    },
+    {
+      "id": "cmdsik.txt:0x005f7",
+      "sub": "cmdsik.txt",
+      "addr": 1527,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ガチャ……|なんだろう？",
+      "en": "Click...|What could that be?"
+    },
+    {
+      "id": "cmdsik.txt:0x006b4",
+      "sub": "cmdsik.txt",
+      "addr": 1716,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ガチャン！|“宝箱は近くにある！”",
+      "en": "Clank!|\"The treasure chest is nearby!\""
+    },
+    {
+      "id": "cmdsik.txt:0x00711",
+      "sub": "cmdsik.txt",
+      "addr": 1809,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ガチャガチャ……|あれ？",
+      "en": "Clatter, clatter...|Huh?"
+    },
+    {
+      "id": "cmdsik.txt:0x007a0",
+      "sub": "cmdsik.txt",
+      "addr": 1952,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "戻った？|……順番が大事なのか？",
+      "en": "It reset?|...Does the order matter?"
+    },
+    {
+      "id": "cmdsik.txt:0x007c9",
+      "sub": "cmdsik.txt",
+      "addr": 1993,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ガチャガチャ……|あれ？",
+      "en": "Clatter, clatter...|Huh?"
+    },
+    {
+      "id": "cmdsik.txt:0x00858",
+      "sub": "cmdsik.txt",
+      "addr": 2136,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "戻った？|……まあ、今は関係無い。",
+      "en": "It reset?|...Well, doesn't matter right now."
+    },
+    {
+      "id": "cmdsik.txt:0x00941",
+      "sub": "cmdsik.txt",
+      "addr": 2369,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ガチャ……|良い音がする。",
+      "en": "Click...|That sounded promising."
+    },
+    {
+      "id": "cmdsik.txt:0x00a27",
+      "sub": "cmdsik.txt",
+      "addr": 2599,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ガチャ……|良い音がする。",
+      "en": "Click...|That sounded promising."
+    },
+    {
+      "id": "cmdsik.txt:0x00b0d",
+      "sub": "cmdsik.txt",
+      "addr": 2829,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ガチャ……|良い音がする。",
+      "en": "Click...|That sounded promising."
+    },
+    {
+      "id": "cmdsik.txt:0x00bf3",
+      "sub": "cmdsik.txt",
+      "addr": 3059,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ガチャ……ん？|ゴゴッ……|重たい物が動いた音がする。",
+      "en": "Click... hm?|Rumble...|Something heavy just moved."
+    },
+    {
+      "id": "cmdsik.txt:0x00d6f",
+      "sub": "cmdsik.txt",
+      "addr": 3439,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ゴゴッ……|重たい物が動いた音がする。",
+      "en": "Rumble...|Something heavy just moved."
+    },
+    {
+      "id": "cmdsik.txt:0x00d9e",
+      "sub": "cmdsik.txt",
+      "addr": 3486,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ガチャガチャ……|あれ？",
+      "en": "Clatter, clatter...|Huh?"
+    },
+    {
+      "id": "cmdsik.txt:0x00e4a",
+      "sub": "cmdsik.txt",
+      "addr": 3658,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "戻った？|……順番が大事なのか？",
+      "en": "It reset?|...Does the order matter?"
+    }
+  ]
+}

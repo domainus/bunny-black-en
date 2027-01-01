@@ -1,0 +1,2720 @@
+{
+  "table": "mission",
+  "source_files": [
+    "mission.obj",
+    "misOld.obj"
+  ],
+  "cols": {
+    "1": "title",
+    "43": "desc",
+    "44": "comment"
+  },
+  "count": 187,
+  "entries": [
+    {
+      "id": "mission:title:0000",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔１階で清掃",
+      "en": "Clean Storm Tower 1F"
+    },
+    {
+      "id": "mission:desc:0001",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 30,
+      "jp": "ダンジョン内の汚れを見つけ、掃除してく|ださい。",
+      "en": "Find the dirt in the dungeon|and clean it up.",
+      "context": "嵐の塔１階で清掃"
+    },
+    {
+      "id": "mission:comment:0002",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 38,
+      "jp": "汚れを叩きのめせ！",
+      "en": "Beat the grime into submission!",
+      "context": "嵐の塔１階で清掃"
+    },
+    {
+      "id": "mission:title:0003",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔２階で清掃",
+      "en": "Clean Storm Tower 2F"
+    },
+    {
+      "id": "mission:title:0004",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔３階で清掃",
+      "en": "Clean Storm Tower 3F"
+    },
+    {
+      "id": "mission:title:0005",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔４階で清掃",
+      "en": "Clean Storm Tower 4F"
+    },
+    {
+      "id": "mission:title:0006",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔５階で清掃",
+      "en": "Clean Storm Tower 5F"
+    },
+    {
+      "id": "mission:title:0007",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔６階で清掃",
+      "en": "Clean Storm Tower 6F"
+    },
+    {
+      "id": "mission:title:0008",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔７階で清掃",
+      "en": "Clean Storm Tower 7F"
+    },
+    {
+      "id": "mission:title:0009",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔８階で清掃",
+      "en": "Clean Storm Tower 8F"
+    },
+    {
+      "id": "mission:title:0010",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔９階で清掃",
+      "en": "Clean Storm Tower 9F"
+    },
+    {
+      "id": "mission:title:0011",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔１０階で清掃",
+      "en": "Clean Storm Tower 10F"
+    },
+    {
+      "id": "mission:title:0012",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔１１階で清掃",
+      "en": "Clean Storm Tower 11F"
+    },
+    {
+      "id": "mission:title:0013",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔１２階で清掃",
+      "en": "Clean Storm Tower 12F"
+    },
+    {
+      "id": "mission:title:0014",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔１３階で清掃",
+      "en": "Clean Storm Tower 13F"
+    },
+    {
+      "id": "mission:desc:0015",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 8,
+      "jp": "ダンジョン内の汚れを見つけ、掃除してく|ださい。|少し広い場所ですよ。",
+      "en": "Find the dirt in the dungeon|and clean it up.|This area is a bit wide.",
+      "context": "嵐の塔１３階で清掃"
+    },
+    {
+      "id": "mission:title:0016",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔１４階で清掃",
+      "en": "Clean Storm Tower 14F"
+    },
+    {
+      "id": "mission:title:0017",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔１５階で清掃",
+      "en": "Clean Storm Tower 15F"
+    },
+    {
+      "id": "mission:title:0018",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "嵐の塔１６階で清掃",
+      "en": "Clean Storm Tower 16F"
+    },
+    {
+      "id": "mission:title:0019",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "銅魔の穴で清掃作業",
+      "en": "Clean Copper Demon Cavern"
+    },
+    {
+      "id": "mission:title:0020",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "魔窟園で清掃作業",
+      "en": "Clean Demon Den Garden"
+    },
+    {
+      "id": "mission:title:0021",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "禍根の地下迷宮で清掃作業",
+      "en": "Clean Labyrinth of Calamity"
+    },
+    {
+      "id": "mission:title:0022",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 27,
+      "jp": "銅魔の穴で偵察",
+      "en": "Scout Copper Demon Cavern"
+    },
+    {
+      "id": "mission:desc:0023",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 82,
+      "jp": "適当にウロウロしてください。|それで十分です。|ええ、文句を言ったりしませんから頑張ってください。",
+      "en": "Wander around aimlessly.|That's all you need to do.|Yes, we won't complain, so do your best.",
+      "context": "銅魔の穴で偵察"
+    },
+    {
+      "id": "mission:comment:0024",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 82,
+      "jp": "偵察と言う名の散歩である！",
+      "en": "A stroll disguised as scouting!",
+      "context": "銅魔の穴で偵察"
+    },
+    {
+      "id": "mission:title:0025",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 20,
+      "jp": "魔窟園で偵察",
+      "en": "Scout Demon Den Garden"
+    },
+    {
+      "id": "mission:title:0026",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 20,
+      "jp": "禍根の地下迷宮で偵察",
+      "en": "Scout Labyrinth of Calamity"
+    },
+    {
+      "id": "mission:title:0027",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 8,
+      "jp": "嵐の塔で偵察",
+      "en": "Scout Storm Tower"
+    },
+    {
+      "id": "mission:title:0028",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 29,
+      "jp": "銅魔の穴で見回り",
+      "en": "Patrol Copper Demon Cavern"
+    },
+    {
+      "id": "mission:desc:0029",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 89,
+      "jp": "指定の階で、×印のある場所にまで行ってください。|それが見回りの証です。|知っている場所なら簡単ですよ。",
+      "en": "Go to the X mark on the assigned floor.|That serves as proof of your patrol.|Easy enough if you know the place.",
+      "context": "銅魔の穴で見回り"
+    },
+    {
+      "id": "mission:comment:0030",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 77,
+      "jp": "見回りと言うより、×印探し。",
+      "en": "More of an X-mark hunt than a patrol.",
+      "context": "銅魔の穴で見回り"
+    },
+    {
+      "id": "mission:title:0031",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 22,
+      "jp": "魔窟園で見回り",
+      "en": "Patrol Demon Den Garden"
+    },
+    {
+      "id": "mission:title:0032",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 22,
+      "jp": "禍根の地下迷宮で見回り",
+      "en": "Patrol Labyrinth of Calamity"
+    },
+    {
+      "id": "mission:title:0033",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 8,
+      "jp": "嵐の塔で見回り",
+      "en": "Patrol Storm Tower"
+    },
+    {
+      "id": "mission:title:0034",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 6,
+      "jp": "銅魔の穴で守備",
+      "en": "Defend Copper Demon Cavern"
+    },
+    {
+      "id": "mission:desc:0035",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "北西にある記号「Ａ」が書かれた部屋の中央に敵の侵入を許さないでください。|仕事の終了タイミングは、敵の殲滅か、一定時間の経過です。",
+      "en": "Don't let enemies reach the center of the|northwest room marked \"A\".|Ends when foes fall or time runs out.",
+      "context": "銅魔の穴で守備"
+    },
+    {
+      "id": "mission:comment:0036",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 14,
+      "jp": "ジッとしていても、進みません。",
+      "en": "Standing still won't move things along.",
+      "context": "銅魔の穴で守備"
+    },
+    {
+      "id": "mission:desc:0037",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "記号「Ａ」と書かれた場所に敵の侵入を許さないでください。|仕事の終了タイミングは、敵の殲滅か、一定時間の経過です。",
+      "en": "Don't let enemies reach the spot marked \"A\".|Ends when foes fall or time runs out.",
+      "context": "銅魔の穴で守備"
+    },
+    {
+      "id": "mission:desc:0038",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 4,
+      "jp": "記号「Ａ」で囲まれた部屋の中央に敵の侵入を許さないでください。|仕事の終了タイミングは、敵の殲滅か、一定時間の経過です。",
+      "en": "Don't let enemies reach the center of the|room surrounded by \"A\" marks.|Ends when foes fall or time runs out.",
+      "context": "銅魔の穴で守備"
+    },
+    {
+      "id": "mission:title:0039",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 6,
+      "jp": "魔窟園で守備",
+      "en": "Defend Demon Den Garden"
+    },
+    {
+      "id": "mission:desc:0040",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 4,
+      "jp": "記号「Ａ」が書かれた部屋の中央に敵の侵入を許さないでください。|仕事の終了タイミングは、敵の殲滅か、一定時間の経過です。",
+      "en": "Don't let enemies reach the center of the|room marked \"A\".|Ends when foes fall or time runs out.",
+      "context": "魔窟園で守備"
+    },
+    {
+      "id": "mission:desc:0041",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "記号「星」が書かれた部屋の中央に敵の侵入を許さないでください。|仕事の終了タイミングは、敵の殲滅か、一定時間の経過です。",
+      "en": "Don't let enemies reach the center of the|room marked with a star.|Ends when foes fall or time runs out.",
+      "context": "魔窟園で守備"
+    },
+    {
+      "id": "mission:title:0042",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 27,
+      "jp": "銅魔の穴で迎撃",
+      "en": "Intercept in Copper Demon Cavern"
+    },
+    {
+      "id": "mission:desc:0043",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 67,
+      "jp": "一定回数の戦闘での勝利を望みます。|敵の質は問いませんので頑張ってください。",
+      "en": "Win a set number of battles.|Enemy strength doesn't matter, so do your best.",
+      "context": "銅魔の穴で迎撃"
+    },
+    {
+      "id": "mission:comment:0044",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 67,
+      "jp": "侵入者を放置して、調子に乗らせては後々困りますので。",
+      "en": "Leave intruders alone and they get cocky.",
+      "context": "銅魔の穴で迎撃"
+    },
+    {
+      "id": "mission:title:0045",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 20,
+      "jp": "魔窟園で迎撃",
+      "en": "Intercept in Demon Den Garden"
+    },
+    {
+      "id": "mission:title:0046",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 20,
+      "jp": "禍根の地下迷宮で迎撃",
+      "en": "Intercept in Labyrinth of Calamity"
+    },
+    {
+      "id": "mission:title:0047",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 20,
+      "jp": "銅魔の穴で討伐",
+      "en": "Hunt in Copper Demon Cavern"
+    },
+    {
+      "id": "mission:desc:0048",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 6,
+      "jp": "指定の階で、女戦士を十人以上倒してください。|戦士は防御力に優れています。|装備の確認を忘れずに。",
+      "en": "Defeat at least 10 Female Warriors|on the assigned floor.|Warriors have high defense; check your gear.",
+      "context": "銅魔の穴で討伐"
+    },
+    {
+      "id": "mission:comment:0049",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 42,
+      "jp": "男女を間違えないように。",
+      "en": "Don't mix up the genders.",
+      "context": "銅魔の穴で討伐"
+    },
+    {
+      "id": "mission:desc:0050",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 4,
+      "jp": "指定の階で、女盗賊を十人以上倒してください。|侵入者の中ではポピュラーな職業なので、すぐに見つけられるでしょう。",
+      "en": "Defeat at least 10 Female Thieves|on the assigned floor.|A common intruder class, so easy to find.",
+      "context": "銅魔の穴で討伐"
+    },
+    {
+      "id": "mission:desc:0051",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 4,
+      "jp": "指定の階で、女侍を十人以上倒す事を望みます。|侍は攻撃力が抜き出ています。|隊列のチェックを忘れずに。",
+      "en": "Defeat at least 10 Female Samurai|on the assigned floor.|Samurai hit hard. Check your formation.",
+      "context": "銅魔の穴で討伐"
+    },
+    {
+      "id": "mission:desc:0052",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 4,
+      "jp": "指定の階で、女魔法使いを五人以上倒してください。|魔法使いは後方に居る事が多いので、後ろを攻撃できるようにしましょう。",
+      "en": "Defeat at least 5 Female Mages|on the assigned floor.|They stay in back, so bring rear-row attacks.",
+      "context": "銅魔の穴で討伐"
+    },
+    {
+      "id": "mission:desc:0053",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "指定の階で、女騎士を十人以上倒してください。|騎士は戦士よりも攻撃力、防御力に優れています。|速度は遅いですが、注意してください。",
+      "en": "Defeat at least 10 Female Knights|on the assigned floor.|Tougher and stronger than Warriors.|Slow, but stay sharp.",
+      "context": "銅魔の穴で討伐"
+    },
+    {
+      "id": "mission:desc:0054",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 6,
+      "jp": "指定の階で、女神官を十人以上倒してください。|神官は回復魔法の使い手です。|神官自身はそれほど強くありませんが、周囲を助けるので厄介です。",
+      "en": "Defeat at least 10 Female Clerics|on the assigned floor.|Clerics cast healing magic.|Weak alone, but a nuisance supporting allies.",
+      "context": "銅魔の穴で討伐"
+    },
+    {
+      "id": "mission:desc:0055",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 6,
+      "jp": "指定の階で、女忍者を五人以上倒してください。|忍者は戦闘に特化した盗賊です。|盗賊と同じくどこに居ても変わらない戦闘力を有しますので、注意です。",
+      "en": "Defeat at least 5 Female Ninjas|on the assigned floor.|Ninjas are combat-focused thieves.|They fight at full power from any row.",
+      "context": "銅魔の穴で討伐"
+    },
+    {
+      "id": "mission:desc:0056",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj"
+      ],
+      "count": 2,
+      "jp": "指定の階で、女神官を五人以上倒してください。|神官は回復魔法の使い手です。|神官自身はそれほど強くありませんが、周囲を助けるので厄介です。",
+      "en": "Defeat at least 5 Female Clerics|on the assigned floor.|Clerics cast healing magic.|Weak alone, but a nuisance supporting allies.",
+      "context": "銅魔の穴で討伐"
+    },
+    {
+      "id": "mission:desc:0057",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 6,
+      "jp": "指定の階で、巫女を五人以上倒す事を望みます。|巫女とは東方の魔法使いのようなものです。|魔法使いよりも多少、厄介らしいですね。",
+      "en": "Defeat at least 5 Shrine Maidens|on the assigned floor.|Like Eastern mages, only a bit trickier.",
+      "context": "銅魔の穴で討伐"
+    },
+    {
+      "id": "mission:comment:0058",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 14,
+      "jp": "油断は禁物ですよ。",
+      "en": "Don't let your guard down.",
+      "context": "銅魔の穴で討伐"
+    },
+    {
+      "id": "mission:title:0059",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 20,
+      "jp": "魔窟園で討伐",
+      "en": "Hunt in Demon Den Garden"
+    },
+    {
+      "id": "mission:desc:0060",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "指定の階で、女学者を五人以上倒してください。|学者は弱そうですが、魔法を使います。|油断してはいけません。",
+      "en": "Defeat at least 5 Female Scholars|on the assigned floor.|They look weak, but they cast magic.|Don't underestimate them.",
+      "context": "魔窟園で討伐"
+    },
+    {
+      "id": "mission:desc:0061",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 6,
+      "jp": "指定の階で、メイドを五人以上倒してください。|メイドの周囲にはその主人たる強い者が居ます。|ご注意を。",
+      "en": "Defeat at least 5 Maids on the assigned floor.|Their strong masters are usually nearby.|Be careful.",
+      "context": "魔窟園で討伐"
+    },
+    {
+      "id": "mission:desc:0062",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 4,
+      "jp": "指定の階で、戦闘メイドを五人以上倒してください。|戦闘メイドは戦闘に特化したメイドです。|どうして戦士ではなくメイドなんでしょう。",
+      "en": "Defeat at least 5 Battle Maids|on the assigned floor.|Combat-trained maids.|Why be a maid instead of a warrior?",
+      "context": "魔窟園で討伐"
+    },
+    {
+      "id": "mission:title:0063",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 14,
+      "jp": "禍根の地下迷宮で討伐",
+      "en": "Hunt in Labyrinth of Calamity"
+    },
+    {
+      "id": "mission:desc:0064",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "指定の階で、女魔法戦士を五人以上倒してください。|魔法戦士はその名の通り、魔法を使える戦士です。|隊列のどこに居ても油断しないように。",
+      "en": "Defeat at least 5 Female Spellblades|on the assigned floor.|Warriors who can cast magic.|Stay alert no matter which row they're in.",
+      "context": "禍根の地下迷宮で討伐"
+    },
+    {
+      "id": "mission:desc:0065",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "指定の階で、女神官戦士を五人以上倒してください。|回復魔法を使う戦士です。|倒す時は一気にやっちゃいましょう。",
+      "en": "Defeat at least 5 Female Paladins|on the assigned floor.|Warriors who cast healing magic.|Take them down in one push.",
+      "context": "禍根の地下迷宮で討伐"
+    },
+    {
+      "id": "mission:title:0066",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 4,
+      "jp": "炎山洞で撃破",
+      "en": "Slay in Flame Peak Cavern"
+    },
+    {
+      "id": "mission:desc:0067",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 4,
+      "jp": "炎山洞の奥に居るファイアクークーデンを倒してください。",
+      "en": "Defeat the Fire Kukuden deep inside Flame Peak Cavern.",
+      "context": "炎山洞で撃破"
+    },
+    {
+      "id": "mission:comment:0068",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 5,
+      "jp": "最近、調子に乗っているみたいなので。",
+      "en": "It's been getting cocky lately.",
+      "context": "炎山洞で撃破"
+    },
+    {
+      "id": "mission:title:0069",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 5,
+      "jp": "氷林窟で撃破",
+      "en": "Slay in Frostwood Grotto"
+    },
+    {
+      "id": "mission:desc:0070",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 5,
+      "jp": "氷林窟の奥に居るアイスクークーデンを倒してください。",
+      "en": "Defeat the Ice Kukuden deep inside Frostwood Grotto.",
+      "context": "氷林窟で撃破"
+    },
+    {
+      "id": "mission:comment:0071",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj"
+      ],
+      "count": 1,
+      "jp": "生意気な態度が気になります。",
+      "en": "Its cheeky attitude is getting on my nerves.",
+      "context": "氷林窟で撃破"
+    },
+    {
+      "id": "mission:title:0072",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 12,
+      "jp": "千樹庭で撃破",
+      "en": "Slay in Thousand-Tree Courtyard"
+    },
+    {
+      "id": "mission:desc:0073",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "千樹庭の奥に居るベチャを倒してください。",
+      "en": "Defeat the Becha deep inside Thousand-Tree Courtyard.",
+      "context": "千樹庭で撃破"
+    },
+    {
+      "id": "mission:comment:0074",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 4,
+      "jp": "ベチャはベトが大きくなった魔物です。",
+      "en": "A Becha is a giant, overgrown Beto.",
+      "context": "千樹庭で撃破"
+    },
+    {
+      "id": "mission:desc:0075",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "千樹庭の奥に居る青いベチャを倒してください。",
+      "en": "Defeat the Blue Becha deep inside Thousand-Tree Courtyard.",
+      "context": "千樹庭で撃破"
+    },
+    {
+      "id": "mission:desc:0076",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "千樹庭の奥に居るプクを倒してください。",
+      "en": "Defeat the Puku deep inside Thousand-Tree Courtyard.",
+      "context": "千樹庭で撃破"
+    },
+    {
+      "id": "mission:comment:0077",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "プクは幽霊です。",
+      "en": "Puku is a ghost.",
+      "context": "千樹庭で撃破"
+    },
+    {
+      "id": "mission:desc:0078",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "千樹庭の奥に居るマジョリティアームを倒してください。",
+      "en": "Defeat the Majority Arm deep inside Thousand-Tree Courtyard.",
+      "context": "千樹庭で撃破"
+    },
+    {
+      "id": "mission:comment:0079",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "マジョリティアームは腕が複数ある悪魔です。",
+      "en": "Majority Arm is a multi-armed demon.",
+      "context": "千樹庭で撃破"
+    },
+    {
+      "id": "mission:desc:0080",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "千樹庭の奥に居るゴツンを倒してください。",
+      "en": "Defeat the Gotsun deep inside Thousand-Tree Courtyard.",
+      "context": "千樹庭で撃破"
+    },
+    {
+      "id": "mission:comment:0081",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "ゴツンは岩の魔神です。",
+      "en": "Gotsun is a rock fiend.",
+      "context": "千樹庭で撃破"
+    },
+    {
+      "id": "mission:desc:0082",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj"
+      ],
+      "count": 1,
+      "jp": "千樹庭の奥に居るオトーを倒してください。",
+      "en": "Defeat the Oto deep inside Thousand-Tree Courtyard.",
+      "context": "千樹庭で撃破"
+    },
+    {
+      "id": "mission:title:0083",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 26,
+      "jp": "銅魔の穴で殲滅",
+      "en": "Purge Copper Demon Cavern"
+    },
+    {
+      "id": "mission:desc:0084",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 68,
+      "jp": "指定されたフロアの敵を全て全滅させてください。|この仕事中、侵入者がさらに侵入してくる事はありません。|ただし、迷宮から抜けられるとその限りではありません。",
+      "en": "Wipe out every enemy on the assigned floor.|No new intruders will arrive during the job.|Leaving the dungeon cancels this, however.",
+      "context": "銅魔の穴で殲滅"
+    },
+    {
+      "id": "mission:comment:0085",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 68,
+      "jp": "迷宮の点検作業の為に、侵入者が邪魔だそうだ。",
+      "en": "Intruders are getting in the way of inspections.",
+      "context": "銅魔の穴で殲滅"
+    },
+    {
+      "id": "mission:title:0086",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 20,
+      "jp": "魔窟園で殲滅",
+      "en": "Purge Demon Den Garden"
+    },
+    {
+      "id": "mission:title:0087",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 20,
+      "jp": "禍根の地下迷宮で殲滅",
+      "en": "Purge Labyrinth of Calamity"
+    },
+    {
+      "id": "mission:title:0088",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 26,
+      "jp": "銅魔の穴で配達",
+      "en": "Deliver in Copper Demon Cavern"
+    },
+    {
+      "id": "mission:desc:0089",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 66,
+      "jp": "配達をお願いします。|相手は、色が違うのですぐにわかると思います。",
+      "en": "Please make a delivery.|The recipient has a different color,|so you'll spot them right away.",
+      "context": "銅魔の穴で配達"
+    },
+    {
+      "id": "mission:comment:0090",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 66,
+      "jp": "頑張ってください。",
+      "en": "Good luck out there.",
+      "context": "銅魔の穴で配達"
+    },
+    {
+      "id": "mission:title:0091",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 20,
+      "jp": "魔窟園で配達",
+      "en": "Deliver in Demon Den Garden"
+    },
+    {
+      "id": "mission:title:0092",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 20,
+      "jp": "禍根の地下迷宮で配達",
+      "en": "Deliver in Labyrinth of Calamity"
+    },
+    {
+      "id": "mission:title:0093",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 26,
+      "jp": "銅魔の穴で通達",
+      "en": "Dispatch in Copper Demon Cavern"
+    },
+    {
+      "id": "mission:desc:0094",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 70,
+      "jp": "通達をお願いします。|相手は、色が違うのですぐにわかると思います。|大事な内容なので、急ぎでお願いします。",
+      "en": "Please deliver a dispatch.|The recipient has a different color, so they stand out.|It's urgent, so please hurry.",
+      "context": "銅魔の穴で通達"
+    },
+    {
+      "id": "mission:comment:0095",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 68,
+      "jp": "通達……伝令と言っても良いですね。",
+      "en": "A dispatch... basically messenger duty.",
+      "context": "銅魔の穴で通達"
+    },
+    {
+      "id": "mission:title:0096",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 20,
+      "jp": "魔窟園で通達",
+      "en": "Dispatch in Demon Den Garden"
+    },
+    {
+      "id": "mission:title:0097",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 20,
+      "jp": "禍根の地下迷宮で通達",
+      "en": "Dispatch in Labyrinth of Calamity"
+    },
+    {
+      "id": "mission:title:0098",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "入手",
+      "en": "Acquire"
+    },
+    {
+      "id": "mission:desc:0099",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 10,
+      "jp": "説明文",
+      "en": "Description",
+      "context": "入手"
+    },
+    {
+      "id": "mission:comment:0100",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 10,
+      "jp": "フレーバーテキスト",
+      "en": "Flavor text",
+      "context": "入手"
+    },
+    {
+      "id": "mission:title:0101",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "教育",
+      "en": "Training"
+    },
+    {
+      "id": "mission:title:0102",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "実践",
+      "en": "Field Practice"
+    },
+    {
+      "id": "mission:title:0103",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 26,
+      "jp": "銅魔の穴で地図製作",
+      "en": "Map Copper Demon Cavern"
+    },
+    {
+      "id": "mission:desc:0104",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 95,
+      "jp": "地図を作ってください。|大体、四割ぐらいあれば十分です。|敵と戦う必要はありません。",
+      "en": "Please map out the floor.|Around 40% coverage is plenty.|No need to fight enemies.",
+      "context": "銅魔の穴で地図製作"
+    },
+    {
+      "id": "mission:comment:0105",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 95,
+      "jp": "実は、地図はすでにあります。これは、新人さんに道を覚えて貰う為の仕事なんです。",
+      "en": "We already have maps; this is just so rookies learn the layout.",
+      "context": "銅魔の穴で地図製作"
+    },
+    {
+      "id": "mission:title:0106",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 20,
+      "jp": "魔窟園で地図製作",
+      "en": "Map Demon Den Garden"
+    },
+    {
+      "id": "mission:title:0107",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 20,
+      "jp": "禍根の地下迷宮で地図製作",
+      "en": "Map Labyrinth of Calamity"
+    },
+    {
+      "id": "mission:title:0108",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 6,
+      "jp": "魔王の宮で地図製作",
+      "en": "Map Demon Lord's Palace"
+    },
+    {
+      "id": "mission:title:0109",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 4,
+      "jp": "炎山洞で地図製作",
+      "en": "Map Flame Peak Cavern"
+    },
+    {
+      "id": "mission:title:0110",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 5,
+      "jp": "氷林窟で地図製作",
+      "en": "Map Frostwood Grotto"
+    },
+    {
+      "id": "mission:title:0111",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 14,
+      "jp": "千樹庭で地図製作",
+      "en": "Map Thousand-Tree Courtyard"
+    },
+    {
+      "id": "mission:title:0112",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 4,
+      "jp": "禍根の地下迷宮で罠実験",
+      "en": "Trap Test in Labyrinth of Calamity"
+    },
+    {
+      "id": "mission:desc:0113",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 4,
+      "jp": "転移の罠に五回、掛ってください。|転移の罠は記号「〇」の場所です。",
+      "en": "Trigger a teleport trap five times.|Teleport traps are at the \"O\" mark.",
+      "context": "禍根の地下迷宮で罠実験"
+    },
+    {
+      "id": "mission:comment:0114",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 4,
+      "jp": "罠の動作チェックです。",
+      "en": "Just checking if the traps work.",
+      "context": "禍根の地下迷宮で罠実験"
+    },
+    {
+      "id": "mission:title:0115",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "封鎖",
+      "en": "Blockade"
+    },
+    {
+      "id": "mission:title:0116",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "謎解き",
+      "en": "Puzzle Solving"
+    },
+    {
+      "id": "mission:desc:0117",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "設置されている機械を動かし、宝箱を得てください。|操作方法は良くわかっていません。",
+      "en": "Operate the installed machine|and claim the treasure chest.|We aren't quite sure how it works.",
+      "context": "謎解き"
+    },
+    {
+      "id": "mission:comment:0118",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 4,
+      "jp": "宝箱から出てきた物は、差し上げます。",
+      "en": "You can keep whatever comes out of the chest.",
+      "context": "謎解き"
+    },
+    {
+      "id": "mission:title:0119",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "装置起動",
+      "en": "Activate Device"
+    },
+    {
+      "id": "mission:desc:0120",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "装置の起動実験をお願いします。|正しく動けば、宝箱が出ます。|よろしくお願いします。",
+      "en": "Please run a startup test on the device.|If it works right, a chest will appear.|Counting on you.",
+      "context": "装置起動"
+    },
+    {
+      "id": "mission:title:0121",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "技使用",
+      "en": "Use Skill"
+    },
+    {
+      "id": "mission:title:0122",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 26,
+      "jp": "銅魔の穴で情報操作",
+      "en": "Mislead in Copper Demon Cavern"
+    },
+    {
+      "id": "mission:desc:0123",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 73,
+      "jp": "人間の侵入者相手に“ささやき”、偽情報を伝えてください。|少なくとも１０組ぐらいにお願いします。|魔物には意味がありませんよ。",
+      "en": "Use \"Whisper\" on human intruders|to feed them false intel.|Hit at least 10 groups. Useless on monsters.",
+      "context": "銅魔の穴で情報操作"
+    },
+    {
+      "id": "mission:comment:0124",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 73,
+      "jp": "“ささやき”は、一回の戦闘で一回すれば十分です。",
+      "en": "One \"Whisper\" per battle is plenty.",
+      "context": "銅魔の穴で情報操作"
+    },
+    {
+      "id": "mission:title:0125",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 20,
+      "jp": "魔窟園で情報操作",
+      "en": "Mislead in Demon Den Garden"
+    },
+    {
+      "id": "mission:title:0126",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 18,
+      "jp": "禍根の地下迷宮で情報操作",
+      "en": "Mislead in Labyrinth of Calamity"
+    },
+    {
+      "id": "mission:title:0127",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 9,
+      "jp": "魔王の宮で情報操作",
+      "en": "Mislead in Demon Lord's Palace"
+    },
+    {
+      "id": "mission:title:0128",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "名を呼ぶ声",
+      "en": "A Voice Calling My Name"
+    },
+    {
+      "id": "mission:desc:0129",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "誰かが俺の名前を呼びながら徘徊しているらしい。|友好的ではなさそうなので、気にせずに攻撃だ！",
+      "en": "Someone's wandering around calling my name.|Doesn't sound friendly, so attack without mercy!",
+      "context": "名を呼ぶ声"
+    },
+    {
+      "id": "mission:comment:0130",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "誰だろう？",
+      "en": "Who could it be?",
+      "context": "名を呼ぶ声"
+    },
+    {
+      "id": "mission:title:0131",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "宝玉を奪い戻せ",
+      "en": "Reclaim the Gem"
+    },
+    {
+      "id": "mission:desc:0132",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "奪われた宝玉を奪還してください。|相手は道に迷っているみたいなので、チャンスです。",
+      "en": "Recover the stolen gem.|The thief seems lost, so now's your chance.",
+      "context": "宝玉を奪い戻せ"
+    },
+    {
+      "id": "mission:comment:0133",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "帰還中に銅魔の穴に迷い込んだみたいですね。",
+      "en": "Looks like they got lost in Copper Demon Cavern on the way back.",
+      "context": "宝玉を奪い戻せ"
+    },
+    {
+      "id": "mission:title:0134",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "裏切りのエカテー",
+      "en": "Hecate's Betrayal"
+    },
+    {
+      "id": "mission:desc:0135",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "エカテー様が乱心されたようです。|原因は人間のようなのですが……|エカテー様をなんとかしてください。",
+      "en": "Lady Hecate seems to have lost her mind.|A human appears to be the cause...|Please do something about Lady Hecate.",
+      "context": "裏切りのエカテー"
+    },
+    {
+      "id": "mission:comment:0136",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "エカテー様、強いですよ。",
+      "en": "Lady Hecate is seriously strong.",
+      "context": "裏切りのエカテー"
+    },
+    {
+      "id": "mission:title:0137",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "姫はどこ？",
+      "en": "Where Is the Princess?"
+    },
+    {
+      "id": "mission:desc:0138",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "地上の姫が浚われ、侵入者が押し寄せてくる状況をなんとかしてください。",
+      "en": "A surface princess was kidnapped, and intruders|are flooding in. Please handle the situation.",
+      "context": "姫はどこ？"
+    },
+    {
+      "id": "mission:comment:0139",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "姫を見つけ、返してあげれば良いと思います。",
+      "en": "Just find the princess and send her back.",
+      "context": "姫はどこ？"
+    },
+    {
+      "id": "mission:title:0140",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "未開の銅魔で地図製作",
+      "en": "Map Uncharted Copper Cavern"
+    },
+    {
+      "id": "mission:desc:0141",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "地図を作ってください。|大体、四割ぐらいあれば十分です。|頑張ってください。",
+      "en": "Please map out the floor.|Around 40% coverage is plenty.|Do your best.",
+      "context": "未開の銅魔で地図製作"
+    },
+    {
+      "id": "mission:comment:0142",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "この仕事をする事で、単調な生活に何か変化があると良いですね。",
+      "en": "Hopefully this job shakes up the daily routine.",
+      "context": "未開の銅魔で地図製作"
+    },
+    {
+      "id": "mission:title:0143",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "メリルを捕まえろ",
+      "en": "Capture Merril"
+    },
+    {
+      "id": "mission:desc:0144",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "迷宮にて抵抗活動を続けるメリルを捕まえてください。|生死は問いません。",
+      "en": "Capture Merril, who continues her resistance|in the dungeon.|Dead or alive.",
+      "context": "メリルを捕まえろ"
+    },
+    {
+      "id": "mission:comment:0145",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "ダークス様なら捕まえると信じています。",
+      "en": "I believe you can catch her, Lord Darkus.",
+      "context": "メリルを捕まえろ"
+    },
+    {
+      "id": "mission:title:0146",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "ゴランとトージョ",
+      "en": "Goran and Toujou"
+    },
+    {
+      "id": "mission:desc:0147",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "迷宮にて抵抗活動を続けるゴラン、トージョの両名を撃破してください。",
+      "en": "Defeat Goran and Toujou, who continue|their resistance in the dungeon.",
+      "context": "ゴランとトージョ"
+    },
+    {
+      "id": "mission:comment:0148",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "ダークス様……",
+      "en": "Lord Darkus...",
+      "context": "ゴランとトージョ"
+    },
+    {
+      "id": "mission:comment:0149",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 12,
+      "jp": "クヴァルが出現したのが、その×のある辺りです。",
+      "en": "Kval appeared right around that X mark.",
+      "context": "銅魔の穴で見回り"
+    },
+    {
+      "id": "mission:title:0150",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 6,
+      "jp": "魔王の宮で見回り",
+      "en": "Patrol Demon Lord's Palace"
+    },
+    {
+      "id": "mission:title:0151",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "迷宮を元に戻す",
+      "en": "Restore the Dungeon"
+    },
+    {
+      "id": "mission:desc:0152",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "クヴァルの弄った場所が予想できました。|この場所に行き、怪しい場所を調べてください。",
+      "en": "We've predicted where Kval tampered.|Go there and inspect anything suspicious.",
+      "context": "迷宮を元に戻す"
+    },
+    {
+      "id": "mission:comment:0153",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "調べる場所は複数あります。",
+      "en": "There are multiple spots to inspect.",
+      "context": "迷宮を元に戻す"
+    },
+    {
+      "id": "mission:title:0154",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "クヴァルと対決！",
+      "en": "Showdown with Kval!"
+    },
+    {
+      "id": "mission:desc:0155",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "クヴァルの居場所が判明しました。|周囲には多くのクヴァルの手下が居ると思われます。|ご注意ください。",
+      "en": "We've located Kval.|Expect plenty of his underlings nearby.|Please be careful.",
+      "context": "クヴァルと対決！"
+    },
+    {
+      "id": "mission:comment:0156",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "クヴァルと決着です！",
+      "en": "Time to settle things with Kval!",
+      "context": "クヴァルと対決！"
+    },
+    {
+      "id": "mission:title:0157",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "通達のお仕事",
+      "en": "Dispatch Job"
+    },
+    {
+      "id": "mission:comment:0158",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "ダークス様ならやれる筈です。",
+      "en": "You can pull this off, Lord Darkus.",
+      "context": "通達のお仕事"
+    },
+    {
+      "id": "mission:title:0159",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "注意してきてください",
+      "en": "Please Give Them a Warning"
+    },
+    {
+      "id": "mission:desc:0160",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "ハメを外している方を、丁寧に注意する仕事です。|ええ、ダークス様がいつも通りにやって頂ければなんの問題もありません。",
+      "en": "Politely reprimand someone getting carried away.|Just handle it your usual way, Lord Darkus,|and there'll be no problem.",
+      "context": "注意してきてください"
+    },
+    {
+      "id": "mission:comment:0161",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "期待しています。",
+      "en": "Looking forward to results.",
+      "context": "注意してきてください"
+    },
+    {
+      "id": "mission:title:0162",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "妖精を取り戻せ！",
+      "en": "Bring Back the Fairy!"
+    },
+    {
+      "id": "mission:desc:0163",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "悪戯妖精が侵入者に捕まりました。|お仕置きをする為に、救出して連れて来てください。",
+      "en": "The Mischievous Fairy was caught by intruders.|Rescue and bring her back so we can punish her.",
+      "context": "妖精を取り戻せ！"
+    },
+    {
+      "id": "mission:comment:0164",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "生死は問いません。",
+      "en": "Dead or alive.",
+      "context": "妖精を取り戻せ！"
+    },
+    {
+      "id": "mission:title:0165",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "挑戦状！",
+      "en": "A Challenge!"
+    },
+    {
+      "id": "mission:desc:0166",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "ダークス様宛に挑戦状が届いています。|相手するのもなんだと思いますが、無視するのも気が引けますね。",
+      "en": "A challenge has arrived for you, Lord Darkus.|Feels silly to humor it, yet hard to ignore.",
+      "context": "挑戦状！"
+    },
+    {
+      "id": "mission:comment:0167",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "ダークス様、人気者ですね。",
+      "en": "You're quite popular, Lord Darkus.",
+      "context": "挑戦状！"
+    },
+    {
+      "id": "mission:title:0168",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "暴れる闇",
+      "en": "Rampaging Darkness"
+    },
+    {
+      "id": "mission:desc:0169",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "迷宮内でメチャクチャに暴れる者が居るらしいのですが……それが魔物か人間かよくわからないみたいなのですが、女性だという事は判明しています。",
+      "en": "Someone's tearing through the dungeon wildly.|We can't tell if she's monster or human,|only that she's female.",
+      "context": "暴れる闇"
+    },
+    {
+      "id": "mission:comment:0170",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "ダークス様の出番です！",
+      "en": "Your time to shine, Lord Darkus!",
+      "context": "暴れる闇"
+    },
+    {
+      "id": "mission:title:0171",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "逃げる魔法使い",
+      "en": "The Fleeing Mage"
+    },
+    {
+      "id": "mission:desc:0172",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "なんでも、転移魔法を使って逃げる魔法使いが居るらしく、手を焼いているそうです。|ダークス様、よろしくお願いします。",
+      "en": "A mage keeps escaping with teleport magic,|and she's proving a real headache.|We're counting on you, Lord Darkus.",
+      "context": "逃げる魔法使い"
+    },
+    {
+      "id": "mission:comment:0173",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "ダークス様頼りです。",
+      "en": "We're relying on you, Lord Darkus.",
+      "context": "逃げる魔法使い"
+    },
+    {
+      "id": "mission:title:0174",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "ゴラン様より通達依頼",
+      "en": "Goran's Dispatch Request"
+    },
+    {
+      "id": "mission:title:0175",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "ゴラン様より討伐依頼",
+      "en": "Goran's Hunt Request"
+    },
+    {
+      "id": "mission:title:0176",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "ゴラン様より守備依頼",
+      "en": "Goran's Defense Request"
+    },
+    {
+      "id": "mission:title:0177",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "トージョ様より殲滅依頼",
+      "en": "Toujou's Purge Request"
+    },
+    {
+      "id": "mission:title:0178",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj",
+        "misOld.obj"
+      ],
+      "count": 2,
+      "jp": "トージョ様より見回り依頼",
+      "en": "Toujou's Patrol Request"
+    },
+    {
+      "id": "mission:title:0179",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj"
+      ],
+      "count": 3,
+      "jp": "炎山洞で偵察",
+      "en": "Scout Flame Peak Cavern"
+    },
+    {
+      "id": "mission:title:0180",
+      "field": "title",
+      "cols": [
+        1
+      ],
+      "files": [
+        "mission.obj"
+      ],
+      "count": 4,
+      "jp": "氷林窟で偵察",
+      "en": "Scout Frostwood Grotto"
+    },
+    {
+      "id": "mission:comment:0181",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj"
+      ],
+      "count": 1,
+      "jp": "妙に態度が悪いんですよね。",
+      "en": "It's got a weirdly rotten attitude.",
+      "context": "炎山洞で撃破"
+    },
+    {
+      "id": "mission:comment:0182",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj"
+      ],
+      "count": 1,
+      "jp": "露骨な敵対姿勢が見えます。",
+      "en": "It's showing blatant hostility.",
+      "context": "炎山洞で撃破"
+    },
+    {
+      "id": "mission:comment:0183",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj"
+      ],
+      "count": 1,
+      "jp": "挑発的な態度を取ってます。",
+      "en": "It's been acting pretty provocative.",
+      "context": "氷林窟で撃破"
+    },
+    {
+      "id": "mission:comment:0184",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj"
+      ],
+      "count": 1,
+      "jp": "不幸の手紙を送りつけてきました。",
+      "en": "It sent us a chain letter.",
+      "context": "氷林窟で撃破"
+    },
+    {
+      "id": "mission:comment:0185",
+      "field": "comment",
+      "cols": [
+        44
+      ],
+      "files": [
+        "mission.obj"
+      ],
+      "count": 1,
+      "jp": "悪口を言ってました。",
+      "en": "It's been talking trash about us.",
+      "context": "氷林窟で撃破"
+    },
+    {
+      "id": "mission:desc:0186",
+      "field": "desc",
+      "cols": [
+        43
+      ],
+      "files": [
+        "misOld.obj"
+      ],
+      "count": 1,
+      "jp": "千樹庭の奥に居るドライアトを倒してください。",
+      "en": "Defeat the Dryat deep inside Thousand-Tree Courtyard.",
+      "context": "千樹庭で撃破"
+    }
+  ]
+}

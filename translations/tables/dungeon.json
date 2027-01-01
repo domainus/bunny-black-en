@@ -1,0 +1,378 @@
+{
+  "table": "dungeon",
+  "source_files": [
+    "dungeon.obj"
+  ],
+  "cols": {
+    "1": "name",
+    "5": "desc",
+    "6": "note"
+  },
+  "count": 28,
+  "entries": [
+    {
+      "id": "dungeon:name:0000",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "銅魔の穴",
+      "en": "Copper Demon Cavern"
+    },
+    {
+      "id": "dungeon:desc:0001",
+      "field": "desc",
+      "cols": [
+        5
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "魔王の森の主なる迷宮の一つ。|魔王様の完全支配下なので、敵対する魔物は居ない。",
+      "en": "One of the main dungeons in the Demon Lord's Forest.|Fully under Lady Demon Lord's control, with no hostile monsters."
+    },
+    {
+      "id": "dungeon:note:0002",
+      "field": "note",
+      "cols": [
+        6
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "少数パーティの侵入者に人気の場所。",
+      "en": "Popular among small intruder parties."
+    },
+    {
+      "id": "dungeon:name:0003",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "魔窟園",
+      "en": "Demon Den Garden"
+    },
+    {
+      "id": "dungeon:desc:0004",
+      "field": "desc",
+      "cols": [
+        5
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "魔王の森の主なる迷宮の一つ。|魔王様に従わない魔物も少し居る。",
+      "en": "One of the main dungeons in the Demon Lord's Forest.|Home to a few monsters that defy Lady Demon Lord."
+    },
+    {
+      "id": "dungeon:note:0005",
+      "field": "note",
+      "cols": [
+        6
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "中級の侵入者に人気の場所。",
+      "en": "Popular among intermediate intruders."
+    },
+    {
+      "id": "dungeon:name:0006",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "禍根の地下迷宮",
+      "en": "Labyrinth of Calamity"
+    },
+    {
+      "id": "dungeon:desc:0007",
+      "field": "desc",
+      "cols": [
+        5
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "魔王の森の主なる迷宮の一つ。|他の迷宮に繋がる通路の役目がある。",
+      "en": "One of the main dungeons in the Demon Lord's Forest.|Serves as a passage linking to other dungeons."
+    },
+    {
+      "id": "dungeon:note:0008",
+      "field": "note",
+      "cols": [
+        6
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "侵入者の数は多いが、その強さはマチマチ。|油断は禁物。",
+      "en": "Many intruders enter, with wildly varying strength.|Never let your guard down."
+    },
+    {
+      "id": "dungeon:name:0009",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "嵐の塔",
+      "en": "Storm Tower"
+    },
+    {
+      "id": "dungeon:desc:0010",
+      "field": "desc",
+      "cols": [
+        5
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "地下に埋もれた塔。|狭い分、乱戦になると苦戦する。",
+      "en": "A tower buried underground.|Its cramped layout makes brawls tough."
+    },
+    {
+      "id": "dungeon:note:0011",
+      "field": "note",
+      "cols": [
+        6
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "侵入者に人気は無いが……|時々、迷い込む者が居る。",
+      "en": "Unpopular with intruders...|Still, a few wander in from time to time."
+    },
+    {
+      "id": "dungeon:name:0012",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "魔王の宮",
+      "en": "Demon Lord's Palace"
+    },
+    {
+      "id": "dungeon:desc:0013",
+      "field": "desc",
+      "cols": [
+        5
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "魔王様の住む宮。",
+      "en": "The palace where Lady Demon Lord resides."
+    },
+    {
+      "id": "dungeon:note:0014",
+      "field": "note",
+      "cols": [
+        6
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "ここに来る侵入者は手強い。",
+      "en": "Intruders who make it here are formidable."
+    },
+    {
+      "id": "dungeon:name:0015",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "氷林窟",
+      "en": "Frostwood Grotto"
+    },
+    {
+      "id": "dungeon:desc:0016",
+      "field": "desc",
+      "cols": [
+        5
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "氷の迷宮。|よく滑る。",
+      "en": "A dungeon of ice.|Very slippery."
+    },
+    {
+      "id": "dungeon:note:0017",
+      "field": "note",
+      "cols": [
+        6
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 3,
+      "jp": "侵入者に人気は無い。",
+      "en": "Unpopular with intruders."
+    },
+    {
+      "id": "dungeon:name:0018",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "炎山洞",
+      "en": "Flame Peak Cavern"
+    },
+    {
+      "id": "dungeon:desc:0019",
+      "field": "desc",
+      "cols": [
+        5
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "炎の迷宮。|歩くだけでダメージを受ける。",
+      "en": "A dungeon of fire.|Just walking here deals damage."
+    },
+    {
+      "id": "dungeon:name:0020",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "千樹庭",
+      "en": "Thousand-Tree Courtyard"
+    },
+    {
+      "id": "dungeon:desc:0021",
+      "field": "desc",
+      "cols": [
+        5
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "樹木の迷宮。",
+      "en": "A dungeon of trees."
+    },
+    {
+      "id": "dungeon:name:0022",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "竜の巣",
+      "en": "Dragon's Nest"
+    },
+    {
+      "id": "dungeon:desc:0023",
+      "field": "desc",
+      "cols": [
+        5
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "竜の巣。|ここを守る魔物はかなり強い。",
+      "en": "The Dragon's Nest.|The monsters guarding this place are seriously strong."
+    },
+    {
+      "id": "dungeon:note:0024",
+      "field": "note",
+      "cols": [
+        6
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "侵入者は精鋭揃い。",
+      "en": "Every intruder here is an elite."
+    },
+    {
+      "id": "dungeon:name:0025",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "魔界門",
+      "en": "Demon Realm Gate"
+    },
+    {
+      "id": "dungeon:desc:0026",
+      "field": "desc",
+      "cols": [
+        5
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "魔王様に従わない魔物が多く居る迷宮。",
+      "en": "A dungeon filled with monsters that defy Lady Demon Lord."
+    },
+    {
+      "id": "dungeon:note:0027",
+      "field": "note",
+      "cols": [
+        6
+      ],
+      "files": [
+        "dungeon.obj"
+      ],
+      "count": 1,
+      "jp": "滅多に居ないが、居る侵入者は強敵揃い。",
+      "en": "Rarely visited, but any intruders here are tough foes."
+    }
+  ]
+}

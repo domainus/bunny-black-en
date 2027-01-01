@@ -1,0 +1,216 @@
+{
+  "box_file": "ie0200.box",
+  "count": 21,
+  "entries": [
+    {
+      "id": "ie0200.txt:0x0024a",
+      "sub": "ie0200.txt",
+      "addr": 586,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　地上だ！",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x00258",
+      "sub": "ie0200.txt",
+      "addr": 600,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　うーん、解放感！",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x0026e",
+      "sub": "ie0200.txt",
+      "addr": 622,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　ん？",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x00278",
+      "sub": "ie0200.txt",
+      "addr": 632,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　……やべっ、兵士だ！",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x00292",
+      "sub": "ie0200.txt",
+      "addr": 658,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　逃げろっ！",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x002b4",
+      "sub": "ie0200.txt",
+      "addr": 692,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　太陽が眩しい！",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x002c8",
+      "sub": "ie0200.txt",
+      "addr": 712,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　撤収っ！",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x002e8",
+      "sub": "ie0200.txt",
+      "addr": 744,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　うう……暑い。",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x002fc",
+      "sub": "ie0200.txt",
+      "addr": 764,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　迷宮の中の方が涼しいんだな。",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x00330",
+      "sub": "ie0200.txt",
+      "addr": 816,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　地上……",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x0033e",
+      "sub": "ie0200.txt",
+      "addr": 830,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺の指名手配の張り紙がある。",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x00360",
+      "sub": "ie0200.txt",
+      "addr": 864,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　……逃げよう。",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x00386",
+      "sub": "ie0200.txt",
+      "addr": 902,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　まさか、この俺が地上に居るとは思うまい。",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x003b4",
+      "sub": "ie0200.txt",
+      "addr": 948,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　ふふふ……",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x003c4",
+      "sub": "ie0200.txt",
+      "addr": 964,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x003ce",
+      "sub": "ie0200.txt",
+      "addr": 974,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　寂しい。",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x003ee",
+      "sub": "ie0200.txt",
+      "addr": 1006,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　ええっと、ラキアさんに頼まれた買い物はどこで\n　やれば良いのかな。",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x00449",
+      "sub": "ie0200.txt",
+      "addr": 1097,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　昔の仲間が居た。",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x0045f",
+      "sub": "ie0200.txt",
+      "addr": 1119,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　迷惑が掛るだろうから、声は掛けないでおいた。",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x004be",
+      "sub": "ie0200.txt",
+      "addr": 1214,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　日が暮れているな。",
+      "en": ""
+    },
+    {
+      "id": "ie0200.txt:0x004d6",
+      "sub": "ie0200.txt",
+      "addr": 1238,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　帰ろう。",
+      "en": ""
+    }
+  ]
+}

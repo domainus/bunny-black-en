@@ -1,0 +1,438 @@
+{
+  "box_file": "ini18.box",
+  "count": 48,
+  "entries": [
+    {
+      "id": "ini1800.txt:0x0006e",
+      "sub": "ini1800.txt",
+      "addr": 110,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "迎撃は、これで十分だな。",
+      "en": "That's enough intercepting."
+    },
+    {
+      "id": "ini1800.txt:0x000de",
+      "sub": "ini1800.txt",
+      "addr": 222,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x00120",
+      "sub": "ini1800.txt",
+      "addr": 288,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x00162",
+      "sub": "ini1800.txt",
+      "addr": 354,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x001a4",
+      "sub": "ini1800.txt",
+      "addr": 420,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x001e6",
+      "sub": "ini1800.txt",
+      "addr": 486,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x00228",
+      "sub": "ini1800.txt",
+      "addr": 552,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x0026a",
+      "sub": "ini1800.txt",
+      "addr": 618,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x002ac",
+      "sub": "ini1800.txt",
+      "addr": 684,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x002ee",
+      "sub": "ini1800.txt",
+      "addr": 750,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x00330",
+      "sub": "ini1800.txt",
+      "addr": 816,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x00372",
+      "sub": "ini1800.txt",
+      "addr": 882,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x003b4",
+      "sub": "ini1800.txt",
+      "addr": 948,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x003f6",
+      "sub": "ini1800.txt",
+      "addr": 1014,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x00438",
+      "sub": "ini1800.txt",
+      "addr": 1080,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x0047a",
+      "sub": "ini1800.txt",
+      "addr": 1146,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x004bc",
+      "sub": "ini1800.txt",
+      "addr": 1212,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "討伐完了だな。",
+      "en": "Subjugation complete."
+    },
+    {
+      "id": "ini1800.txt:0x00522",
+      "sub": "ini1800.txt",
+      "addr": 1314,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00560",
+      "sub": "ini1800.txt",
+      "addr": 1376,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x0059e",
+      "sub": "ini1800.txt",
+      "addr": 1438,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x005dc",
+      "sub": "ini1800.txt",
+      "addr": 1500,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x0061a",
+      "sub": "ini1800.txt",
+      "addr": 1562,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00658",
+      "sub": "ini1800.txt",
+      "addr": 1624,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00696",
+      "sub": "ini1800.txt",
+      "addr": 1686,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x006d4",
+      "sub": "ini1800.txt",
+      "addr": 1748,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00712",
+      "sub": "ini1800.txt",
+      "addr": 1810,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00750",
+      "sub": "ini1800.txt",
+      "addr": 1872,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x0078e",
+      "sub": "ini1800.txt",
+      "addr": 1934,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x007cc",
+      "sub": "ini1800.txt",
+      "addr": 1996,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x0080a",
+      "sub": "ini1800.txt",
+      "addr": 2058,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00848",
+      "sub": "ini1800.txt",
+      "addr": 2120,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00886",
+      "sub": "ini1800.txt",
+      "addr": 2182,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x008c4",
+      "sub": "ini1800.txt",
+      "addr": 2244,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00902",
+      "sub": "ini1800.txt",
+      "addr": 2306,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00940",
+      "sub": "ini1800.txt",
+      "addr": 2368,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x0097e",
+      "sub": "ini1800.txt",
+      "addr": 2430,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x009bc",
+      "sub": "ini1800.txt",
+      "addr": 2492,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x009fa",
+      "sub": "ini1800.txt",
+      "addr": 2554,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00a38",
+      "sub": "ini1800.txt",
+      "addr": 2616,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00a76",
+      "sub": "ini1800.txt",
+      "addr": 2678,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00ab4",
+      "sub": "ini1800.txt",
+      "addr": 2740,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00af2",
+      "sub": "ini1800.txt",
+      "addr": 2802,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00b30",
+      "sub": "ini1800.txt",
+      "addr": 2864,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00b6e",
+      "sub": "ini1800.txt",
+      "addr": 2926,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00bac",
+      "sub": "ini1800.txt",
+      "addr": 2988,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00bea",
+      "sub": "ini1800.txt",
+      "addr": 3050,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00c28",
+      "sub": "ini1800.txt",
+      "addr": 3112,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    },
+    {
+      "id": "ini1800.txt:0x00c66",
+      "sub": "ini1800.txt",
+      "addr": 3174,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "撃破完了！",
+      "en": "Target eliminated!"
+    }
+  ]
+}

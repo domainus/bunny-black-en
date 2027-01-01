@@ -1,0 +1,4356 @@
+{
+  "box_file": "hh0300.box",
+  "count": 435,
+  "entries": [
+    {
+      "id": "hh0301.txt:0x000ac",
+      "sub": "hh0301.txt",
+      "addr": 172,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ここなら……」",
+      "en": ""
+    },
+    {
+      "id": "hh0301.txt:0x000da",
+      "sub": "hh0301.txt",
+      "addr": 218,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「少しは……大丈夫でしょう」",
+      "en": ""
+    },
+    {
+      "id": "hh0302.txt:0x000ac",
+      "sub": "hh0302.txt",
+      "addr": 172,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「女好きのダークス？」",
+      "en": ""
+    },
+    {
+      "id": "hh0302.txt:0x000e6",
+      "sub": "hh0302.txt",
+      "addr": 230,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "普通の冒険者",
+      "jp": "「ああ。\n　姉ちゃん、綺麗だから気をつけな。\n　見境が無いって話だからな」",
+      "en": ""
+    },
+    {
+      "id": "hh0302.txt:0x00150",
+      "sub": "hh0302.txt",
+      "addr": 336,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「あ、あの……\n　その方とは、どこに行けば会えるのでしょうか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0302.txt:0x001b5",
+      "sub": "hh0302.txt",
+      "addr": 437,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "普通の冒険者",
+      "jp": "「ん？\n　そりゃ、迷宮に潜ってりゃ会えるよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0302.txt:0x00206",
+      "sub": "hh0302.txt",
+      "addr": 518,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "普通の冒険者",
+      "jp": "「まあ、広いから会えるかどうかは運だけどな」",
+      "en": ""
+    },
+    {
+      "id": "hh0302.txt:0x00250",
+      "sub": "hh0302.txt",
+      "addr": 592,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「そうですか。\n　ありがとうございます」",
+      "en": ""
+    },
+    {
+      "id": "hh0303.txt:0x00179",
+      "sub": "hh0303.txt",
+      "addr": 377,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ふふ……ふふははははははははは！」",
+      "en": ""
+    },
+    {
+      "id": "hh0303.txt:0x001bb",
+      "sub": "hh0303.txt",
+      "addr": 443,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「この程度か！\n　この程度で私を倒そうとしたのか！」",
+      "en": ""
+    },
+    {
+      "id": "hh0303.txt:0x0020e",
+      "sub": "hh0303.txt",
+      "addr": 526,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「無駄だ！\n　ふははははははは」",
+      "en": ""
+    },
+    {
+      "id": "hh0303.txt:0x0029a",
+      "sub": "hh0303.txt",
+      "addr": 666,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "恐れる魔物",
+      "jp": "「な、なんだ……あれは？」",
+      "en": ""
+    },
+    {
+      "id": "hh0303.txt:0x002d6",
+      "sub": "hh0303.txt",
+      "addr": 726,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "怯える魔物",
+      "jp": "「わからん……化物だ。\n　逃げた方が良い」",
+      "en": ""
+    },
+    {
+      "id": "hh0303.txt:0x00323",
+      "sub": "hh0303.txt",
+      "addr": 803,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "逃げる魔物",
+      "jp": "「ひぃっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0303.txt:0x00398",
+      "sub": "hh0303.txt",
+      "addr": 920,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "逃げる魔物",
+      "jp": "「あんな化物、俺達じゃどうしようもない」",
+      "en": ""
+    },
+    {
+      "id": "hh0303.txt:0x003e4",
+      "sub": "hh0303.txt",
+      "addr": 996,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "混乱する魔物",
+      "jp": "「誰か、助けてくれぇ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0303.txt:0x00463",
+      "sub": "hh0303.txt",
+      "addr": 1123,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「ははははははっ！\n　塵芥となるがいい！」",
+      "en": ""
+    },
+    {
+      "id": "hh0304.txt:0x00070",
+      "sub": "hh0304.txt",
+      "addr": 112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「なんか、すごく暴れているのが居るんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0304.txt:0x000a9",
+      "sub": "hh0304.txt",
+      "addr": 169,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「その流れは……」",
+      "en": ""
+    },
+    {
+      "id": "hh0304.txt:0x000db",
+      "sub": "hh0304.txt",
+      "addr": 219,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「倒してくれ」",
+      "en": ""
+    },
+    {
+      "id": "hh0304.txt:0x000fa",
+      "sub": "hh0304.txt",
+      "addr": 250,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「俺が行くより、トージョやゴランが行った方が良\n　いんじゃないか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0304.txt:0x0015f",
+      "sub": "hh0304.txt",
+      "addr": 351,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "トージョ",
+      "jp": "「俺やゴランは忙しいんだ。\n　担当地域でもないしな。\n　ラキアに伝えておくから、頼んだぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0304.txt:0x001cc",
+      "sub": "hh0304.txt",
+      "addr": 460,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へいへい」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00035",
+      "sub": "hh0305.txt",
+      "addr": 53,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あれ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00043",
+      "sub": "hh0305.txt",
+      "addr": 67,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　誰も居ない。",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00055",
+      "sub": "hh0305.txt",
+      "addr": 85,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　暴れた感じはあるが……",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x0007e",
+      "sub": "hh0305.txt",
+      "addr": 126,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「この辺りじゃないのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x000e4",
+      "sub": "hh0305.txt",
+      "addr": 228,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「あ、あの……」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00105",
+      "sub": "hh0305.txt",
+      "addr": 261,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「お嬢さん。\n　この辺りで暴れている女が居るって聞いたんだが、\n　知らないか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00175",
+      "sub": "hh0305.txt",
+      "addr": 373,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「え、あ、あの……それは私です」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x001a6",
+      "sub": "hh0305.txt",
+      "addr": 422,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x001cc",
+      "sub": "hh0305.txt",
+      "addr": 460,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「せ、正確にはちょっと違うんですけど……\n　暴れているのは私で間違いありません」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x0022e",
+      "sub": "hh0305.txt",
+      "addr": 558,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x0024b",
+      "sub": "hh0305.txt",
+      "addr": 587,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　大人しそうな娘だが、残念だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x0026d",
+      "sub": "hh0305.txt",
+      "addr": 621,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　だが、考えてみれば一人でこんな場所に居る女が\n　怪しくない筈がない。",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x002b8",
+      "sub": "hh0305.txt",
+      "addr": 696,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は構えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00312",
+      "sub": "hh0305.txt",
+      "addr": 786,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「ま、待ってください。\n　貴方は、そ、その、ダークス様ですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00366",
+      "sub": "hh0305.txt",
+      "addr": 870,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　俺の名前を知っている？",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00382",
+      "sub": "hh0305.txt",
+      "addr": 898,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　誰だ？",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x0038e",
+      "sub": "hh0305.txt",
+      "addr": 910,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　見覚えが無いが……",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x003b3",
+      "sub": "hh0305.txt",
+      "addr": 947,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺に何か用か？」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00411",
+      "sub": "hh0305.txt",
+      "addr": 1041,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「良かった。\n　やっと会えました」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00445",
+      "sub": "hh0305.txt",
+      "addr": 1093,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺を探していたのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x0047b",
+      "sub": "hh0305.txt",
+      "addr": 1147,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アヤカ",
+      "jp": "「はい。\n　お願いがあって……\n　私、アヤカと申します」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x004c6",
+      "sub": "hh0305.txt",
+      "addr": 1222,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x004e1",
+      "sub": "hh0305.txt",
+      "addr": 1249,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　とりあえず、聞く事にした。",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x0050e",
+      "sub": "hh0305.txt",
+      "addr": 1294,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「長いのは困る。\n　要点だけ頼む」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x0057d",
+      "sub": "hh0305.txt",
+      "addr": 1405,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「では、私を抱いてください」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x005aa",
+      "sub": "hh0305.txt",
+      "addr": 1450,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「わかった。\n　すぐに服を脱ぎたまえ」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x0061d",
+      "sub": "hh0305.txt",
+      "addr": 1565,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「あ、い、いえ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00642",
+      "sub": "hh0305.txt",
+      "addr": 1602,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、脱がして欲しいタイプか。\n　よくわかった」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00693",
+      "sub": "hh0305.txt",
+      "addr": 1683,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「ちが、違います。\n　胸を揉まないでください」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x006d3",
+      "sub": "hh0305.txt",
+      "addr": 1747,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……じゃあ、どうしろと？」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x0070d",
+      "sub": "hh0305.txt",
+      "addr": 1805,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「話を省き過ぎました」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00741",
+      "sub": "hh0305.txt",
+      "addr": 1857,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「私の中に悪しき魂が入り込み、私の身体を自由に\n　使って暴れる事があります」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x0079f",
+      "sub": "hh0305.txt",
+      "addr": 1951,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ほう」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x007c5",
+      "sub": "hh0305.txt",
+      "addr": 1989,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アヤカ",
+      "jp": "「その悪しき魂を滅ぼす為には、その……悪しき魂\n　が表に出ている最中に、わ、私の処女を散らす必\n　要があるのです」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x0084a",
+      "sub": "hh0305.txt",
+      "addr": 2122,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……その相手を俺にお願いしに来たと」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x0088e",
+      "sub": "hh0305.txt",
+      "addr": 2190,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「はい」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x008a7",
+      "sub": "hh0305.txt",
+      "addr": 2215,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「抱くのは、悪しき魂が表に出ている時にと」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x008ef",
+      "sub": "hh0305.txt",
+      "addr": 2287,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アヤカ",
+      "jp": "「はい。\n　悪しき魂が表に出ている時は、私の顔に紋様が出\n　ていますので、それで区別してください」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00964",
+      "sub": "hh0305.txt",
+      "addr": 2404,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00983",
+      "sub": "hh0305.txt",
+      "addr": 2435,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は少し頭を整理する。",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x0099f",
+      "sub": "hh0305.txt",
+      "addr": 2463,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "　要は、この女の中で暴れている変なヤツを追っ払\n　うには、そいつが身体を乗っ取っている最中に抱\n　けば良いって事か。",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00a26",
+      "sub": "hh0305.txt",
+      "addr": 2598,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「わかった。\n　確実に抱いてやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00a4d",
+      "sub": "hh0305.txt",
+      "addr": 2637,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　目の前の女に、不満は無い……",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00a7c",
+      "sub": "hh0305.txt",
+      "addr": 2684,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、待て！」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00ad8",
+      "sub": "hh0305.txt",
+      "addr": 2776,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「な、なんですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00afd",
+      "sub": "hh0305.txt",
+      "addr": 2813,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「外見的に、その紋様が出るだけか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00b3f",
+      "sub": "hh0305.txt",
+      "addr": 2879,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「え？\n　あ、はい……」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00b69",
+      "sub": "hh0305.txt",
+      "addr": 2921,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「いやいや、悪い。\n　抱くのが不可能なぐらい、変貌していたらと思っ\n　てな」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00bd5",
+      "sub": "hh0305.txt",
+      "addr": 3029,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「し、失礼ですよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00bf8",
+      "sub": "hh0305.txt",
+      "addr": 3064,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「悪かった。\n　で、その悪しき魂はどうやったら表に出てくるん\n　だ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00c5e",
+      "sub": "hh0305.txt",
+      "addr": 3166,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「色々とありますが、私の意志で出す事も可能です」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00c9f",
+      "sub": "hh0305.txt",
+      "addr": 3231,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ、話が早い」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00cd1",
+      "sub": "hh0305.txt",
+      "addr": 3281,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アヤカ",
+      "jp": "「ですが……\n　その、悪しき魂が表に出る際、周囲に大きな被害\n　を与えます」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00d30",
+      "sub": "hh0305.txt",
+      "addr": 3376,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「周囲に被害？」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00d5e",
+      "sub": "hh0305.txt",
+      "addr": 3422,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「魔法使いの方からは、魔力の暴発と言われました」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00dac",
+      "sub": "hh0305.txt",
+      "addr": 3500,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「今、呼び出すと……その、ダークス様に大きなダ\n　メージがいくと思います」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00e08",
+      "sub": "hh0305.txt",
+      "addr": 3592,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00e30",
+      "sub": "hh0305.txt",
+      "addr": 3632,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「少し離れていてください。\n　その間に呼んでみます」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00e76",
+      "sub": "hh0305.txt",
+      "addr": 3702,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「わかった。\n　他の魔物に犠牲を出さないでくれるか。\n　一応、俺はそっち側だからな」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00eea",
+      "sub": "hh0305.txt",
+      "addr": 3818,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「……わかりました」",
+      "en": ""
+    },
+    {
+      "id": "hh0305.txt:0x00f11",
+      "sub": "hh0305.txt",
+      "addr": 3857,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　俺はアヤカから離れた。",
+      "en": ""
+    },
+    {
+      "id": "hh0306.txt:0x00028",
+      "sub": "hh0306.txt",
+      "addr": 40,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　どれぐらい待てば良いかな？",
+      "en": ""
+    },
+    {
+      "id": "hh0306.txt:0x00048",
+      "sub": "hh0306.txt",
+      "addr": 72,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　考えていると、ドンッと大きな音が聞こえた。",
+      "en": ""
+    },
+    {
+      "id": "hh0306.txt:0x00078",
+      "sub": "hh0306.txt",
+      "addr": 120,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　アヤカの居た方向だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0306.txt:0x00092",
+      "sub": "hh0306.txt",
+      "addr": 146,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　ひょっとして、今の音が悪しき魂の出現時の合図\n　みたいなものか？",
+      "en": ""
+    },
+    {
+      "id": "hh0306.txt:0x000d9",
+      "sub": "hh0306.txt",
+      "addr": 217,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　なるほど。",
+      "en": ""
+    },
+    {
+      "id": "hh0306.txt:0x000e9",
+      "sub": "hh0306.txt",
+      "addr": 233,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　魔力の暴発ね。",
+      "en": ""
+    },
+    {
+      "id": "hh0306.txt:0x000fd",
+      "sub": "hh0306.txt",
+      "addr": 253,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　かなり大きな魔法攻撃のような感じだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0306.txt:0x00127",
+      "sub": "hh0306.txt",
+      "addr": 295,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　近くに居たら大きなダメージを受けていただろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0306.txt:0x0015b",
+      "sub": "hh0306.txt",
+      "addr": 347,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　アヤカの忠告は正しいって事か。",
+      "en": ""
+    },
+    {
+      "id": "hh0306.txt:0x0017f",
+      "sub": "hh0306.txt",
+      "addr": 383,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺はアヤカの居た場所に向かった。",
+      "en": ""
+    },
+    {
+      "id": "hh0307.txt:0x00043",
+      "sub": "hh0307.txt",
+      "addr": 67,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ふはははははは……」",
+      "en": ""
+    },
+    {
+      "id": "hh0307.txt:0x0006a",
+      "sub": "hh0307.txt",
+      "addr": 106,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……予想していた状態より、強そうだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0307.txt:0x00096",
+      "sub": "hh0307.txt",
+      "addr": 150,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　あれが悪しき魂が表に出たアヤカか。",
+      "en": ""
+    },
+    {
+      "id": "hh0307.txt:0x000d8",
+      "sub": "hh0307.txt",
+      "addr": 216,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「はははははははははっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0307.txt:0x000f6",
+      "sub": "hh0307.txt",
+      "addr": 246,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　暴走したアヤカだな。",
+      "en": ""
+    },
+    {
+      "id": "hh0307.txt:0x00110",
+      "sub": "hh0307.txt",
+      "addr": 272,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　よし、暴走アヤカと名付けよう。",
+      "en": ""
+    },
+    {
+      "id": "hh0307.txt:0x00152",
+      "sub": "hh0307.txt",
+      "addr": 338,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「んーー……動く者が居るな」",
+      "en": ""
+    },
+    {
+      "id": "hh0307.txt:0x00172",
+      "sub": "hh0307.txt",
+      "addr": 370,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　目が合った。",
+      "en": ""
+    },
+    {
+      "id": "hh0307.txt:0x00191",
+      "sub": "hh0307.txt",
+      "addr": 401,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あれを抱くのか……」",
+      "en": ""
+    },
+    {
+      "id": "hh0307.txt:0x001ab",
+      "sub": "hh0307.txt",
+      "addr": 427,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　怖い……",
+      "en": ""
+    },
+    {
+      "id": "hh0307.txt:0x001b9",
+      "sub": "hh0307.txt",
+      "addr": 441,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　が……",
+      "en": ""
+    },
+    {
+      "id": "hh0307.txt:0x001c5",
+      "sub": "hh0307.txt",
+      "addr": 453,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺の股間は期待している。",
+      "en": ""
+    },
+    {
+      "id": "hh0307.txt:0x001f0",
+      "sub": "hh0307.txt",
+      "addr": 496,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「守備範囲って事か」",
+      "en": ""
+    },
+    {
+      "id": "hh0307.txt:0x00208",
+      "sub": "hh0307.txt",
+      "addr": 520,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は暴走アヤカに向かった！",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00029",
+      "sub": "hh0308.txt",
+      "addr": 41,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺は暴走アヤカを倒した。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00047",
+      "sub": "hh0308.txt",
+      "addr": 71,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　気を失って倒れている。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00063",
+      "sub": "hh0308.txt",
+      "addr": 99,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　顔には悪しき魂……暴走アヤカが表に出ている証、\n　紋様が顔に出ている。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x000b0",
+      "sub": "hh0308.txt",
+      "addr": 176,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　暴走前のアヤカの話では、この状態で抱けば暴走\n　アヤカは滅ぶという事だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x000ff",
+      "sub": "hh0308.txt",
+      "addr": 255,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　……持って帰る暇は無い。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0011d",
+      "sub": "hh0308.txt",
+      "addr": 285,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　この場で抱く。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00131",
+      "sub": "hh0308.txt",
+      "addr": 305,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺は暴走アヤカの衣服を脱がしに掛った。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0015d",
+      "sub": "hh0308.txt",
+      "addr": 349,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　東方の衣服だが、脱がし方は知っている。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x001ab",
+      "sub": "hh0308.txt",
+      "addr": 427,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　まず、袴を脱がした。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x001c5",
+      "sub": "hh0308.txt",
+      "addr": 453,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　そして上着を捲ってみる。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00205",
+      "sub": "hh0308.txt",
+      "addr": 517,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　変わった下着だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0021b",
+      "sub": "hh0308.txt",
+      "addr": 539,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　だが、これはこれで……",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00237",
+      "sub": "hh0308.txt",
+      "addr": 567,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　色々と触ってみる。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0024f",
+      "sub": "hh0308.txt",
+      "addr": 591,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　ムニムニ……",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00261",
+      "sub": "hh0308.txt",
+      "addr": 609,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　良い弾力だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00291",
+      "sub": "hh0308.txt",
+      "addr": 657,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぅぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x002a1",
+      "sub": "hh0308.txt",
+      "addr": 673,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　っと、起きてしまっては危ない。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x002c5",
+      "sub": "hh0308.txt",
+      "addr": 709,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　気を失って居る間にやらねば……",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x002e9",
+      "sub": "hh0308.txt",
+      "addr": 745,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺は興奮する自分の下半身を意識しながら、さら\n　に脱がした。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0034e",
+      "sub": "hh0308.txt",
+      "addr": 846,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　下から先に。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00360",
+      "sub": "hh0308.txt",
+      "addr": 864,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　おお……",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0036e",
+      "sub": "hh0308.txt",
+      "addr": 878,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　他の女で見慣れてはいるが、飽きる事は無い。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0039e",
+      "sub": "hh0308.txt",
+      "addr": 926,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　いつも俺を興奮させてくれる。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x003c0",
+      "sub": "hh0308.txt",
+      "addr": 960,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　思わず顔を近づけてしまった。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x003e2",
+      "sub": "hh0308.txt",
+      "addr": 994,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　が、今回は時間が無い。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x003fe",
+      "sub": "hh0308.txt",
+      "addr": 1022,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　楽しむよりも行為が先だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0041c",
+      "sub": "hh0308.txt",
+      "addr": 1052,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺はアヤカの胸に巻かれている布を剥いだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0046c",
+      "sub": "hh0308.txt",
+      "addr": 1132,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　意外と大きい。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00480",
+      "sub": "hh0308.txt",
+      "addr": 1152,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　かなりキツく巻いていたのだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x004a6",
+      "sub": "hh0308.txt",
+      "addr": 1190,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　男を知らない女が、無防備に気を失っている。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x004d6",
+      "sub": "hh0308.txt",
+      "addr": 1238,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　その状況がさらに俺を興奮させる。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x004fc",
+      "sub": "hh0308.txt",
+      "addr": 1276,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺は暴走アヤカの足を広げ、股間部に顔を埋めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00570",
+      "sub": "hh0308.txt",
+      "addr": 1392,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00580",
+      "sub": "hh0308.txt",
+      "addr": 1408,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　そして舌を伸ばし、暴走アヤカの陰部を刺激する。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x005d2",
+      "sub": "hh0308.txt",
+      "addr": 1490,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ん…………ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x005ea",
+      "sub": "hh0308.txt",
+      "addr": 1514,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　反応は鈍い。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x005fc",
+      "sub": "hh0308.txt",
+      "addr": 1532,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　まあ、気を失っているのだから当然か。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00626",
+      "sub": "hh0308.txt",
+      "addr": 1574,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺は唾液を擦り付けるように舌を動かし続け、そ\n　してほどよく濡れた所でモノを取り出した。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00692",
+      "sub": "hh0308.txt",
+      "addr": 1682,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0069e",
+      "sub": "hh0308.txt",
+      "addr": 1694,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　一瞬、起こしてやろうかとも思ったが、また暴れ\n　られても困る。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x006e3",
+      "sub": "hh0308.txt",
+      "addr": 1763,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はモノを暴走アヤカの陰部に押し当てた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00711",
+      "sub": "hh0308.txt",
+      "addr": 1809,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　そして、暴走アヤカの腰を掴み、俺は腰に力を込\n　めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0076c",
+      "sub": "hh0308.txt",
+      "addr": 1900,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「うっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0079e",
+      "sub": "hh0308.txt",
+      "addr": 1950,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺のモノがズブズブと暴走アヤカの膣内に潜り込\n　んでいく。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x007df",
+      "sub": "hh0308.txt",
+      "addr": 2015,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　前戯が不十分なので、かなりキツい。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00807",
+      "sub": "hh0308.txt",
+      "addr": 2055,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　膣の濡れも、俺が舌で塗りつけた唾液だけだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00855",
+      "sub": "hh0308.txt",
+      "addr": 2133,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00865",
+      "sub": "hh0308.txt",
+      "addr": 2149,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　痛い。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00871",
+      "sub": "hh0308.txt",
+      "addr": 2161,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　だが、俺はさらに腰に力を入れた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00897",
+      "sub": "hh0308.txt",
+      "addr": 2199,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　この先にある快楽を思えば、多少の苦痛などでは\n　屈したりはしない。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x008e0",
+      "sub": "hh0308.txt",
+      "addr": 2272,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　モノ先が暴走アヤカの処女膜に跳ね返される。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00910",
+      "sub": "hh0308.txt",
+      "addr": 2320,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　かなり膜は広いタイプのようだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00934",
+      "sub": "hh0308.txt",
+      "addr": 2356,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺は暴走アヤカの腰を引き寄せるようにしながら、\n　迎え討つように腰を押し付ける。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x009a9",
+      "sub": "hh0308.txt",
+      "addr": 2473,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ふぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x009bb",
+      "sub": "hh0308.txt",
+      "addr": 2491,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　暴走アヤカが苦しそうな声を上げる。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00a05",
+      "sub": "hh0308.txt",
+      "addr": 2565,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　と、同時に、俺のモノが暴走アヤカの処女膜を貫\n　いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00a60",
+      "sub": "hh0308.txt",
+      "addr": 2656,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぅぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00a70",
+      "sub": "hh0308.txt",
+      "addr": 2672,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　膜を破った後の俺のモノは、その勢いで一気に奥\n　まで突き進む。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00ad3",
+      "sub": "hh0308.txt",
+      "addr": 2771,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00ae3",
+      "sub": "hh0308.txt",
+      "addr": 2787,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺のモノ先が暴走アヤカの膣奥の壁を押した。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00b31",
+      "sub": "hh0308.txt",
+      "addr": 2865,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ふぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00b43",
+      "sub": "hh0308.txt",
+      "addr": 2883,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　気を失っていても、暴走アヤカは苦しそうな声を\n　上げている。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00b86",
+      "sub": "hh0308.txt",
+      "addr": 2950,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　まあ、寝てても痛いものは痛いだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00bce",
+      "sub": "hh0308.txt",
+      "addr": 3022,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぁぅ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00be4",
+      "sub": "hh0308.txt",
+      "addr": 3044,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　会話が出来れば、対策もあるだろうが……",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00c10",
+      "sub": "hh0308.txt",
+      "addr": 3088,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　起こして暴れられたら、また大変だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00c38",
+      "sub": "hh0308.txt",
+      "addr": 3128,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺は言われた通りに、行為を続ける。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00c60",
+      "sub": "hh0308.txt",
+      "addr": 3168,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺は腰をゆっくりと動かした。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00ca0",
+      "sub": "hh0308.txt",
+      "addr": 3232,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00cb0",
+      "sub": "hh0308.txt",
+      "addr": 3248,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　キツいので、モノを引くのはほんの少しだけ。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00ce0",
+      "sub": "hh0308.txt",
+      "addr": 3296,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　即座に突き入れ、暴走アヤカの膣内をほぐすよう\n　に広げる。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00d21",
+      "sub": "hh0308.txt",
+      "addr": 3361,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　しかし、それでも苦痛なのだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00d47",
+      "sub": "hh0308.txt",
+      "addr": 3399,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　暴走アヤカの顔が苦痛に歪んで……",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00dad",
+      "sub": "hh0308.txt",
+      "addr": 3501,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「誰だ！\n　貴様っ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00dc8",
+      "sub": "hh0308.txt",
+      "addr": 3528,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　起きた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00dd6",
+      "sub": "hh0308.txt",
+      "addr": 3542,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　暴れる。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00de4",
+      "sub": "hh0308.txt",
+      "addr": 3556,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　そう思った瞬間、俺は腰の動きを速めていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00e32",
+      "sub": "hh0308.txt",
+      "addr": 3634,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「うぁぁぁぁぁっ！\n　ひっ、ひぁっ、ひぃぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00e6b",
+      "sub": "hh0308.txt",
+      "addr": 3691,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　接合部から鮮血を撒き散らしながら、俺はモノを\n　暴走アヤカの膣内で掻き回し続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00ee2",
+      "sub": "hh0308.txt",
+      "addr": 3810,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぁっ、ぁぁっ、うぁっ、ひぁっ、ひぁぅぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00f14",
+      "sub": "hh0308.txt",
+      "addr": 3860,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　暴走アヤカの身体を抑えつけながら。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00f5a",
+      "sub": "hh0308.txt",
+      "addr": 3930,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「き、貴様っ、うぁ、わ、私を、あっ、滅する……\n　ぁぁっ、ひぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00fa3",
+      "sub": "hh0308.txt",
+      "addr": 4003,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　行為に集中する。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00fd7",
+      "sub": "hh0308.txt",
+      "addr": 4055,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x00fe9",
+      "sub": "hh0308.txt",
+      "addr": 4073,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　暴走アヤカが何かを言っているが、頭に入らない。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0101d",
+      "sub": "hh0308.txt",
+      "addr": 4125,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　ただ、この女の膣内でモノを擦り上げる快楽だけ\n　を求めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0105e",
+      "sub": "hh0308.txt",
+      "addr": 4190,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　頭が白くなっていく。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01078",
+      "sub": "hh0308.txt",
+      "addr": 4216,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　気が付いた時には、俺は全身を震わせて射精をし\n　ていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x010d5",
+      "sub": "hh0308.txt",
+      "addr": 4309,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぁ……え……ぁ……ぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x010f7",
+      "sub": "hh0308.txt",
+      "addr": 4343,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　暴走アヤカの膣奥にモノ先を押し付けるようにし\n　ながら。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01136",
+      "sub": "hh0308.txt",
+      "addr": 4406,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　ドクッドクッと精液を吐き出していた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x011bf",
+      "sub": "hh0308.txt",
+      "addr": 4543,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x011cf",
+      "sub": "hh0308.txt",
+      "addr": 4559,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　暴走アヤカは、混乱したような顔を見せた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x011fd",
+      "sub": "hh0308.txt",
+      "addr": 4605,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺は自分が動きを止めている事に気付いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0122b",
+      "sub": "hh0308.txt",
+      "addr": 4651,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　が、暴走アヤカは暴れない。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0124b",
+      "sub": "hh0308.txt",
+      "addr": 4683,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　そうか。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01266",
+      "sub": "hh0308.txt",
+      "addr": 4710,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「抱けば、悪しき魂は滅するとか言っていたな」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x012d2",
+      "sub": "hh0308.txt",
+      "addr": 4818,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ええ」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x012eb",
+      "sub": "hh0308.txt",
+      "addr": 4843,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「戻ったか」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01315",
+      "sub": "hh0308.txt",
+      "addr": 4885,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「はい。\n　身体は……痛いですけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0134f",
+      "sub": "hh0308.txt",
+      "addr": 4943,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか。\n　これで、一安心だな」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01390",
+      "sub": "hh0308.txt",
+      "addr": 5008,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「ええ。\n　と、でも言うと思いましたか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x013cc",
+      "sub": "hh0308.txt",
+      "addr": 5068,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なに？」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01416",
+      "sub": "hh0308.txt",
+      "addr": 5142,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「ふはははははっ。\n　馬鹿め！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01455",
+      "sub": "hh0308.txt",
+      "addr": 5205,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「私の言葉に惑い、本当に男を誘ったのか。\n　はははははははっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0149a",
+      "sub": "hh0308.txt",
+      "addr": 5274,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　暴走アヤカだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x014ae",
+      "sub": "hh0308.txt",
+      "addr": 5294,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　だが、会話は俺にしていない。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x014d0",
+      "sub": "hh0308.txt",
+      "addr": 5328,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　誰と……",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x014de",
+      "sub": "hh0308.txt",
+      "addr": 5342,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　もう一人のアヤカか。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01516",
+      "sub": "hh0308.txt",
+      "addr": 5398,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「これで、私を縛っていたものが一つ消えた。\n　私の力はさらに強まる」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0157d",
+      "sub": "hh0308.txt",
+      "addr": 5501,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「お前はこれまでの私のように寝ていろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x015c5",
+      "sub": "hh0308.txt",
+      "addr": 5573,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「動けぬ悔しさを抱きながら」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01603",
+      "sub": "hh0308.txt",
+      "addr": 5635,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ふはははははははははっ……\n　え、うぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01636",
+      "sub": "hh0308.txt",
+      "addr": 5686,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺は腰を動かしていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01692",
+      "sub": "hh0308.txt",
+      "addr": 5778,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「な、き、貴様……\n　止めろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x016d3",
+      "sub": "hh0308.txt",
+      "addr": 5843,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「お前は騙されていたんだ。\n　ひっ、ひぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01706",
+      "sub": "hh0308.txt",
+      "addr": 5894,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺は暴走アヤカの腰を強引に浮かせ、自分のモノ\n　を真下に向ける角度で挿入を続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0177d",
+      "sub": "hh0308.txt",
+      "addr": 6013,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぁっ、ぁっ、うぁっ。\n　き、貴様、馬鹿かっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x017ce",
+      "sub": "hh0308.txt",
+      "addr": 6094,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぐぁ……無駄なのだぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01808",
+      "sub": "hh0308.txt",
+      "addr": 6152,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ひぁ、わ、私を抱いても、わ、私は消えん」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01836",
+      "sub": "hh0308.txt",
+      "addr": 6198,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　暴走アヤカが何かを言っている。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01867",
+      "sub": "hh0308.txt",
+      "addr": 6247,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「うるさい」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x018b7",
+      "sub": "hh0308.txt",
+      "addr": 6327,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「な、なにを、ひぁっ、うぁぁぁっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x018ff",
+      "sub": "hh0308.txt",
+      "addr": 6399,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「うぁ、む、無駄だと……\n　あれは私の虚言……ぐぁぁぁぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01951",
+      "sub": "hh0308.txt",
+      "addr": 6481,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「知らん」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0197d",
+      "sub": "hh0308.txt",
+      "addr": 6525,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「え……え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0199c",
+      "sub": "hh0308.txt",
+      "addr": 6556,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「黙っていろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x019ae",
+      "sub": "hh0308.txt",
+      "addr": 6574,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は暴走アヤカの胸を掴む。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x019ec",
+      "sub": "hh0308.txt",
+      "addr": 6636,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「あ、あ、あっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01a11",
+      "sub": "hh0308.txt",
+      "addr": 6673,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ややこしい事は後で考える」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01a4f",
+      "sub": "hh0308.txt",
+      "addr": 6735,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01a5b",
+      "sub": "hh0308.txt",
+      "addr": 6747,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　とりあえず、自分が満足するまで目の前の女で楽\n　しむ。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01a98",
+      "sub": "hh0308.txt",
+      "addr": 6808,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺の心はそう決まっていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01ab8",
+      "sub": "hh0308.txt",
+      "addr": 6840,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺の身体も。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01ae8",
+      "sub": "hh0308.txt",
+      "addr": 6888,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぁぁぁぁぁぁっ！\n　や、やめ、うぁっ、うぁぁぁっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01b25",
+      "sub": "hh0308.txt",
+      "addr": 6949,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺は暴走アヤカの膣内で、延々とモノを動かした。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01b59",
+      "sub": "hh0308.txt",
+      "addr": 7001,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　そして、射精。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01bcc",
+      "sub": "hh0308.txt",
+      "addr": 7116,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぅぁ、ぐぁ……うぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01bea",
+      "sub": "hh0308.txt",
+      "addr": 7146,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　それを繰り返した。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01c20",
+      "sub": "hh0308.txt",
+      "addr": 7200,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ひっ、ひぁ、ひぁ、うぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01c42",
+      "sub": "hh0308.txt",
+      "addr": 7234,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　人間では不可能な回数でも、魔力と生命力を貰っ\n　た俺なら可能だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01ca7",
+      "sub": "hh0308.txt",
+      "addr": 7335,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぁ、ひっ、ひぁ、うぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01ccb",
+      "sub": "hh0308.txt",
+      "addr": 7371,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺の行為に対し、アヤカは動かなかった。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01cf7",
+      "sub": "hh0308.txt",
+      "addr": 7415,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　理由はわからない。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01d0f",
+      "sub": "hh0308.txt",
+      "addr": 7439,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　ひょっとして、滅するのは不可能でも、ある程度\n　は力を弱めていたのかもしれない。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01d66",
+      "sub": "hh0308.txt",
+      "addr": 7526,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　暴走アヤカの中のアヤカが動きを止めてくれてい\n　たのかもしれない。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01daf",
+      "sub": "hh0308.txt",
+      "addr": 7599,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　だが、今の俺には理由などどうでもいい。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01ddb",
+      "sub": "hh0308.txt",
+      "addr": 7643,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　大事なのは、抱き続ける事が出来るかどうかだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01e4d",
+      "sub": "hh0308.txt",
+      "addr": 7757,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「も、もう、やめ、うぁ、うぁ、やめ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01e79",
+      "sub": "hh0308.txt",
+      "addr": 7801,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　そして俺は抱き続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01eb3",
+      "sub": "hh0308.txt",
+      "addr": 7859,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ふぁ、ぁ、んぁ、あっ、あっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01ed9",
+      "sub": "hh0308.txt",
+      "addr": 7897,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　アヤカの膣内に何度も射精を繰り返した。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01f64",
+      "sub": "hh0308.txt",
+      "addr": 8036,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「うぁ、ぁ、ぁぁ……や……やぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01f8c",
+      "sub": "hh0308.txt",
+      "addr": 8076,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　アヤカは何度か気を失ったが、その度に俺の行為\n　で目を覚ましていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x01ff5",
+      "sub": "hh0308.txt",
+      "addr": 8181,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「消える、このままじゃ、うぁ、うぁぅ……\n　いや……ふぁ、ぁ……ぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02044",
+      "sub": "hh0308.txt",
+      "addr": 8260,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　変化があったのは、暴走アヤカが大きく達した後\n　だった。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x020c3",
+      "sub": "hh0308.txt",
+      "addr": 8387,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぁぁぁぁぁぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x020e5",
+      "sub": "hh0308.txt",
+      "addr": 8421,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　ビクビクと全身を震わせながら、快楽によって達\n　した暴走アヤカ。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0212c",
+      "sub": "hh0308.txt",
+      "addr": 8492,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　その暴走アヤカの膣内で、俺は遠慮無く精液を叩\n　きつけた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x021ce",
+      "sub": "hh0308.txt",
+      "addr": 8654,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x021e2",
+      "sub": "hh0308.txt",
+      "addr": 8674,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　変化とは、暴走アヤカが達し果てた後の顔だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02212",
+      "sub": "hh0308.txt",
+      "addr": 8722,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　紋様が消えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02240",
+      "sub": "hh0308.txt",
+      "addr": 8768,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ぅぁ……くぁ……す、すみま……せん」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0226a",
+      "sub": "hh0308.txt",
+      "addr": 8810,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "　そして、元のアヤカらしき者が意識を取り戻し、\n　謝罪を口にした。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x022cb",
+      "sub": "hh0308.txt",
+      "addr": 8907,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ぁ、悪しき魂に……騙され……ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02304",
+      "sub": "hh0308.txt",
+      "addr": 8964,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「説明は後だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02330",
+      "sub": "hh0308.txt",
+      "addr": 9008,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02349",
+      "sub": "hh0308.txt",
+      "addr": 9033,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺はまだ、満足していない」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02383",
+      "sub": "hh0308.txt",
+      "addr": 9091,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「え……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02391",
+      "sub": "hh0308.txt",
+      "addr": 9105,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "　俺は困惑するアヤカの膣内で、モノを激しく動か\n　した。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02429",
+      "sub": "hh0308.txt",
+      "addr": 9257,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x024e3",
+      "sub": "hh0308.txt",
+      "addr": 9443,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02500",
+      "sub": "hh0308.txt",
+      "addr": 9472,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「生きてるか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0252e",
+      "sub": "hh0308.txt",
+      "addr": 9518,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「ふ、不思議と……\n　下半身の感覚が怪しいですけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02578",
+      "sub": "hh0308.txt",
+      "addr": 9592,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「恨みがましい目で俺を見るな。\n　俺は言われた通りに抱いただけだぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x025db",
+      "sub": "hh0308.txt",
+      "addr": 9691,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「むぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x025eb",
+      "sub": "hh0308.txt",
+      "addr": 9707,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　アヤカの身体は洗ってやった。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0261a",
+      "sub": "hh0308.txt",
+      "addr": 9754,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「で、どうなったんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0267e",
+      "sub": "hh0308.txt",
+      "addr": 9854,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「あ、は、はい……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x026b0",
+      "sub": "hh0308.txt",
+      "addr": 9904,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アヤカ",
+      "jp": "「その、抱かれる事……\n　処女を失くす事で力で悪しき魂を滅すると言う話\n　は、悪しき魂の虚言でした」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02734",
+      "sub": "hh0308.txt",
+      "addr": 10036,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アヤカ",
+      "jp": "「悪しき魂は……私の処女を失わせる事でさらに力\n　を手に入れ、私と立場を入れ替えるつもりだった\n　ようです」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x027c0",
+      "sub": "hh0308.txt",
+      "addr": 10176,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アヤカ",
+      "jp": "「ですが……\n　その、ダークス様によって完全に力を失い、私の\n　意識の奥に逃げています」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0282b",
+      "sub": "hh0308.txt",
+      "addr": 10283,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どういう事だ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0285b",
+      "sub": "hh0308.txt",
+      "addr": 10331,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「わかりません」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02889",
+      "sub": "hh0308.txt",
+      "addr": 10377,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「初めて抱かれた時は、確かに悪しき魂の力は増大\n　したのですが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x028ec",
+      "sub": "hh0308.txt",
+      "addr": 10476,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「抱かれ続ける事で、どんどんと力を失っていきま\n　して……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0293a",
+      "sub": "hh0308.txt",
+      "addr": 10554,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ほう」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02960",
+      "sub": "hh0308.txt",
+      "addr": 10592,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「今では完全に怯えています」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0298d",
+      "sub": "hh0308.txt",
+      "addr": 10637,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうなのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x029bb",
+      "sub": "hh0308.txt",
+      "addr": 10683,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「え、ええ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x029e9",
+      "sub": "hh0308.txt",
+      "addr": 10729,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アヤカ",
+      "jp": "「ですが、これで……その、悪しき魂を滅する事は\n　できませんでしたが、監視する事は出来ると思い\n　ます」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02a9f",
+      "sub": "hh0308.txt",
+      "addr": 10911,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ありがとうございます」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02ac8",
+      "sub": "hh0308.txt",
+      "addr": 10952,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか。\n　良かったな」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02b01",
+      "sub": "hh0308.txt",
+      "addr": 11009,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「はい」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02b1a",
+      "sub": "hh0308.txt",
+      "addr": 11034,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「で、報酬の件なんだが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02b54",
+      "sub": "hh0308.txt",
+      "addr": 11092,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02b6d",
+      "sub": "hh0308.txt",
+      "addr": 11117,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「報酬は必要だろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02b9d",
+      "sub": "hh0308.txt",
+      "addr": 11165,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「あ、あれだけ、私の身体を好き勝手にやっておき\n　ながら……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02bed",
+      "sub": "hh0308.txt",
+      "addr": 11245,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そういう依頼だろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02c1f",
+      "sub": "hh0308.txt",
+      "addr": 11295,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「う……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02c3a",
+      "sub": "hh0308.txt",
+      "addr": 11322,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「が。\n　まあ、報酬の件をその時に言わなかった俺も手落\n　ちだしな」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02c9e",
+      "sub": "hh0308.txt",
+      "addr": 11422,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「では」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02cb7",
+      "sub": "hh0308.txt",
+      "addr": 11447,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「一晩で許してやろう」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02ceb",
+      "sub": "hh0308.txt",
+      "addr": 11499,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「……………………え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02d14",
+      "sub": "hh0308.txt",
+      "addr": 11540,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「一晩で許してやると言っているんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02d56",
+      "sub": "hh0308.txt",
+      "addr": 11606,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ま、まだ続けるのですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02d83",
+      "sub": "hh0308.txt",
+      "addr": 11651,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02da9",
+      "sub": "hh0308.txt",
+      "addr": 11689,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「………………………………この私に死ねと？」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02de6",
+      "sub": "hh0308.txt",
+      "addr": 11750,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「死なないって」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02e14",
+      "sub": "hh0308.txt",
+      "addr": 11796,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アヤカ",
+      "jp": "「死にますよ。\n　さっきだって死んでもおかしくない感じだったん\n　ですから」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02e73",
+      "sub": "hh0308.txt",
+      "addr": 11891,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「大丈夫、大丈夫」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02ea3",
+      "sub": "hh0308.txt",
+      "addr": 11939,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「大丈夫じゃありません！」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02ec1",
+      "sub": "hh0308.txt",
+      "addr": 11969,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　断られた。",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02eeb",
+      "sub": "hh0308.txt",
+      "addr": 12011,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「お、恩に報いたい気持ちはありますが、私の身体\n　が限界です」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02f3b",
+      "sub": "hh0308.txt",
+      "addr": 12091,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「むう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02f65",
+      "sub": "hh0308.txt",
+      "addr": 12133,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「その代わり、別の日でしたらお相手しましょう」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02fa4",
+      "sub": "hh0308.txt",
+      "addr": 12196,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「おおっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x02ffa",
+      "sub": "hh0308.txt",
+      "addr": 12282,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ただし、私に勝ってください」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x03029",
+      "sub": "hh0308.txt",
+      "addr": 12329,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0304f",
+      "sub": "hh0308.txt",
+      "addr": 12367,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「冒険者として、迷宮に潜ります」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x03080",
+      "sub": "hh0308.txt",
+      "addr": 12416,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それって……」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x030ae",
+      "sub": "hh0308.txt",
+      "addr": 12462,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「ここに来るまでに、色々とお金が掛りましたので、\n　稼がないといけません」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0310a",
+      "sub": "hh0308.txt",
+      "addr": 12554,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x03132",
+      "sub": "hh0308.txt",
+      "addr": 12594,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「楽しみにしております」",
+      "en": ""
+    },
+    {
+      "id": "hh0308.txt:0x0315b",
+      "sub": "hh0308.txt",
+      "addr": 12635,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お、お手柔らかに」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00067",
+      "sub": "hh0309.txt",
+      "addr": 103,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　俺はアヤカを背後から抱え上げ、その膣内にモノ\n　を挿入していた。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x000c8",
+      "sub": "hh0309.txt",
+      "addr": 200,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「んぁ、ぁ、ふぁん……」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x000f1",
+      "sub": "hh0309.txt",
+      "addr": 241,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「堪えるな」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00101",
+      "sub": "hh0309.txt",
+      "addr": 257,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は動かず、アヤカを上下させる事でモノを膣内\n　で擦り付ける。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00160",
+      "sub": "hh0309.txt",
+      "addr": 352,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「あ、ん、んぁ、んぁん……\n　そう、い、言われても……あっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x001bb",
+      "sub": "hh0309.txt",
+      "addr": 443,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「そ、そんなに足を……ひ、広げないでください」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x001fa",
+      "sub": "hh0309.txt",
+      "addr": 506,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いまさらだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x0020e",
+      "sub": "hh0309.txt",
+      "addr": 526,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　暴走アヤカを抱いた時に、全て見ている。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00254",
+      "sub": "hh0309.txt",
+      "addr": 596,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「か、関係ありません」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x0027b",
+      "sub": "hh0309.txt",
+      "addr": 635,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00289",
+      "sub": "hh0309.txt",
+      "addr": 649,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はアヤカを上下させる動きを速める。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x002ef",
+      "sub": "hh0309.txt",
+      "addr": 751,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「うぁっ、ぁっ、ぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x0031a",
+      "sub": "hh0309.txt",
+      "addr": 794,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「身体は俺を覚えているみたいだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x0035a",
+      "sub": "hh0309.txt",
+      "addr": 858,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ぅぁ……い、言わないで、ふぁ、ぁっ、ぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00399",
+      "sub": "hh0309.txt",
+      "addr": 921,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x003a7",
+      "sub": "hh0309.txt",
+      "addr": 935,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は黙って、黙々とアヤカの身体を上下させ続け\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x003fc",
+      "sub": "hh0309.txt",
+      "addr": 1020,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ふぁ、ぁ、ぁ、うぁん、ん、ふぁ、ぁっ、ゃ」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x0042c",
+      "sub": "hh0309.txt",
+      "addr": 1068,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "　アヤカの甘い声と、俺のモノがアヤカの膣内を前\n　後する音が響く。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00480",
+      "sub": "hh0309.txt",
+      "addr": 1152,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「黙ってやっている方が、エロい気がするが？」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x004ca",
+      "sub": "hh0309.txt",
+      "addr": 1226,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「ぅぁ、そ、そんな、こと、ふぁ、ぁ、ぁ、ぁん、\n　んぁぁ、んぁ、ふぁん、ぁ、ぁぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00527",
+      "sub": "hh0309.txt",
+      "addr": 1319,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　アヤカは行為に集中し始めている。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x0054d",
+      "sub": "hh0309.txt",
+      "addr": 1357,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　俺も余計な事を言わず、行為に集中する事にした。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x0059b",
+      "sub": "hh0309.txt",
+      "addr": 1435,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ふくっ、ぁ、ぁ、くぁん、ん、ぬはぁ、ぁ、ぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x005cd",
+      "sub": "hh0309.txt",
+      "addr": 1485,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　アヤカの膣内の締め付けは単純だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x005f3",
+      "sub": "hh0309.txt",
+      "addr": 1523,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　全体的に締め付けるか、緩めるかだけ。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x0061d",
+      "sub": "hh0309.txt",
+      "addr": 1565,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　そして、アヤカが感じたい時は緩めている。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00665",
+      "sub": "hh0309.txt",
+      "addr": 1637,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ふぁ、ぁん、ん、んぁ、んぁ、んぁう、ふぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00695",
+      "sub": "hh0309.txt",
+      "addr": 1685,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　俺のモノが動きやすいようにだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x006d3",
+      "sub": "hh0309.txt",
+      "addr": 1747,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ふぁん、ぁ、ぁ、ぁ、ぁぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x006f9",
+      "sub": "hh0309.txt",
+      "addr": 1785,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　そして、とある段階で不意に締め付けて来る。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00729",
+      "sub": "hh0309.txt",
+      "addr": 1833,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　合図だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00737",
+      "sub": "hh0309.txt",
+      "addr": 1847,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "　俺はアヤカを上下させるのを止め、自分の腰を跳\n　ねさせてモノを動かす。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x0079e",
+      "sub": "hh0309.txt",
+      "addr": 1950,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ぁ、うぁ、ぁ、ぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x007d4",
+      "sub": "hh0309.txt",
+      "addr": 2004,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ふぁぁぁぁぁぁぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x007fa",
+      "sub": "hh0309.txt",
+      "addr": 2042,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　アヤカが達した。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00810",
+      "sub": "hh0309.txt",
+      "addr": 2064,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　ビクビクビクと全身を震わせているのを感じる。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00842",
+      "sub": "hh0309.txt",
+      "addr": 2114,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "　俺はそれに満足しながら、少し遅れて射精を開始\n　した。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x008da",
+      "sub": "hh0309.txt",
+      "addr": 2266,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ぁ……ぅぁ……ぁぁぁぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x008f8",
+      "sub": "hh0309.txt",
+      "addr": 2296,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "　俺の放った精液を子宮に収め、アヤカは満足そう\n　な顔を見せる。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x0093d",
+      "sub": "hh0309.txt",
+      "addr": 2365,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　そんなアヤカに、俺はキスをして告げる。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00976",
+      "sub": "hh0309.txt",
+      "addr": 2422,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「出て来い」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00986",
+      "sub": "hh0309.txt",
+      "addr": 2438,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　暴走アヤカに言った。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x009e0",
+      "sub": "hh0309.txt",
+      "addr": 2528,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ぁ……んぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x009f6",
+      "sub": "hh0309.txt",
+      "addr": 2550,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　アヤカの顔に紋様が浮かぶ。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00a34",
+      "sub": "hh0309.txt",
+      "addr": 2612,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「……な、なによ」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00a57",
+      "sub": "hh0309.txt",
+      "addr": 2647,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「やるぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00a83",
+      "sub": "hh0309.txt",
+      "addr": 2691,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「う、うう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00aa4",
+      "sub": "hh0309.txt",
+      "addr": 2724,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「優しくしてやるから」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00adc",
+      "sub": "hh0309.txt",
+      "addr": 2780,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ほ、本当だな」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00afd",
+      "sub": "hh0309.txt",
+      "addr": 2813,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00b27",
+      "sub": "hh0309.txt",
+      "addr": 2855,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「て、抵抗しても無駄なのだろう」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00b58",
+      "sub": "hh0309.txt",
+      "addr": 2904,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「その通りだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00b6a",
+      "sub": "hh0309.txt",
+      "addr": 2922,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は腰を動かした。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00bc2",
+      "sub": "hh0309.txt",
+      "addr": 3010,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「ひっ、ぁ、ぁ、ぁ、うぁ、ぁ、ぁぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00bf0",
+      "sub": "hh0309.txt",
+      "addr": 3056,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　俺は暴走アヤカを楽しんだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00c9d",
+      "sub": "hh0309.txt",
+      "addr": 3229,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「相変わらず、凄い体力ですね」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00ccc",
+      "sub": "hh0309.txt",
+      "addr": 3276,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00cf6",
+      "sub": "hh0309.txt",
+      "addr": 3318,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ええ」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00d11",
+      "sub": "hh0309.txt",
+      "addr": 3345,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　アヤカの足は震えていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00d2f",
+      "sub": "hh0309.txt",
+      "addr": 3375,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "　アヤカと暴走アヤカの二人分を、一つの身体で受\n　け止めたのだからそうなるか。",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00d8f",
+      "sub": "hh0309.txt",
+      "addr": 3471,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「暴走アヤカ……\n　悪しき魂とは上手くやっているか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00e12",
+      "sub": "hh0309.txt",
+      "addr": 3602,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アヤカ",
+      "jp": "「はい。\n　……認めたくありませんが、どうも悪しき魂は私\n　の心の一部のようです」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00e77",
+      "sub": "hh0309.txt",
+      "addr": 3703,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「？」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00e9b",
+      "sub": "hh0309.txt",
+      "addr": 3739,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アヤカ",
+      "jp": "「それを認めたくない私が悪しき心を切り離し、そ\n　れに魔力が合わさって自我を持った。\n　……と言う感じらしいです」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00f20",
+      "sub": "hh0309.txt",
+      "addr": 3872,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「へー……\n　そんなのよくわかったな」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00f65",
+      "sub": "hh0309.txt",
+      "addr": 3941,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「ラキアさんでしたか。\n　その方の診察で」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00fa1",
+      "sub": "hh0309.txt",
+      "addr": 4001,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど。\n　ラキアさんがそういうなら間違いは無いだろう」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x00ffc",
+      "sub": "hh0309.txt",
+      "addr": 4092,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「このままだと私にも悪影響があるらしく、一つに\n　なった方が良いと言われました」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x0105e",
+      "sub": "hh0309.txt",
+      "addr": 4190,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「できるのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x0108c",
+      "sub": "hh0309.txt",
+      "addr": 4236,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「元々は一つですし、その……」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x010bb",
+      "sub": "hh0309.txt",
+      "addr": 4283,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x010e1",
+      "sub": "hh0309.txt",
+      "addr": 4321,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「ダークス様に抱かれる事で、融合は始まっている\n　と」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x01129",
+      "sub": "hh0309.txt",
+      "addr": 4393,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どういう事だ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x01159",
+      "sub": "hh0309.txt",
+      "addr": 4441,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「なんでも、ダークス様の持つ魔力が良い方向に働\n　いたとかなんとか」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x011af",
+      "sub": "hh0309.txt",
+      "addr": 4527,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x011bb",
+      "sub": "hh0309.txt",
+      "addr": 4539,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　魔王様の魔力が原因か？",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x011f1",
+      "sub": "hh0309.txt",
+      "addr": 4593,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ともかく、これからもよろしくお願いします」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x0122e",
+      "sub": "hh0309.txt",
+      "addr": 4654,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「それは構わないが……\n　面倒の無いように今度はワザと負けてくれると嬉\n　しいかな」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x012a2",
+      "sub": "hh0309.txt",
+      "addr": 4770,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「勝負は勝負です。\n　全力でやらせてもらいます」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x012e4",
+      "sub": "hh0309.txt",
+      "addr": 4836,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x0130a",
+      "sub": "hh0309.txt",
+      "addr": 4874,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「もう一人の私も、力はかなり弱くなりましたが、\n　手を貸してくれますし、負けませんよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x01372",
+      "sub": "hh0309.txt",
+      "addr": 4978,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「……ふん。\n　今度は、俺の相手を二人分耐えられるだけの体力\n　を用意しておけ」",
+      "en": ""
+    },
+    {
+      "id": "hh0309.txt:0x013e2",
+      "sub": "hh0309.txt",
+      "addr": 5090,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「承知しました」",
+      "en": ""
+    },
+    {
+      "id": "hh0310.txt:0x00081",
+      "sub": "hh0310.txt",
+      "addr": 129,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ぁ、んぁ、んぁん」",
+      "en": ""
+    },
+    {
+      "id": "hh0310.txt:0x000a6",
+      "sub": "hh0310.txt",
+      "addr": 166,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前、慣れてきたよな」",
+      "en": ""
+    },
+    {
+      "id": "hh0310.txt:0x000dc",
+      "sub": "hh0310.txt",
+      "addr": 220,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アヤカ",
+      "jp": "「気のせいです。\n　それよりも、んぁ、ああん」",
+      "en": ""
+    },
+    {
+      "id": "hh0310.txt:0x0010f",
+      "sub": "hh0310.txt",
+      "addr": 271,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "　俺はアヤカの身体を上下させる。",
+      "en": ""
+    },
+    {
+      "id": "hh0310.txt:0x00140",
+      "sub": "hh0310.txt",
+      "addr": 320,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「この体位、結構大変なんだけどな」",
+      "en": ""
+    },
+    {
+      "id": "hh0310.txt:0x00180",
+      "sub": "hh0310.txt",
+      "addr": 384,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「では、やめますか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0310.txt:0x001a7",
+      "sub": "hh0310.txt",
+      "addr": 423,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0310.txt:0x001b3",
+      "sub": "hh0310.txt",
+      "addr": 435,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は根性でアヤカを上下させ続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0311.txt:0x00067",
+      "sub": "hh0311.txt",
+      "addr": 103,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺はアヤカとの行為を楽しんだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0311.txt:0x000a5",
+      "sub": "hh0311.txt",
+      "addr": 165,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「ぁ、ぁぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0311.txt:0x0010e",
+      "sub": "hh0311.txt",
+      "addr": 270,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ずいぶんと融合してきているな」",
+      "en": ""
+    },
+    {
+      "id": "hh0311.txt:0x0017a",
+      "sub": "hh0311.txt",
+      "addr": 378,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「そうですね」",
+      "en": ""
+    },
+    {
+      "id": "hh0311.txt:0x00199",
+      "sub": "hh0311.txt",
+      "addr": 409,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それはそれでちょっと寂しかったり……」",
+      "en": ""
+    },
+    {
+      "id": "hh0311.txt:0x001df",
+      "sub": "hh0311.txt",
+      "addr": 479,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「どちらも、同じ私です」",
+      "en": ""
+    },
+    {
+      "id": "hh0311.txt:0x00208",
+      "sub": "hh0311.txt",
+      "addr": 520,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それはそうなんだろうけどな」",
+      "en": ""
+    },
+    {
+      "id": "hh0311.txt:0x00284",
+      "sub": "hh0311.txt",
+      "addr": 644,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「不満か？」",
+      "en": ""
+    },
+    {
+      "id": "hh0311.txt:0x002a1",
+      "sub": "hh0311.txt",
+      "addr": 673,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……いや、気のせいだった」",
+      "en": ""
+    },
+    {
+      "id": "hh0311.txt:0x002df",
+      "sub": "hh0311.txt",
+      "addr": 735,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "「え？\n　あ、ちょっ、ちょっと待……」",
+      "en": ""
+    },
+    {
+      "id": "hh0311.txt:0x00319",
+      "sub": "hh0311.txt",
+      "addr": 793,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "暴走アヤカ",
+      "jp": "　押し倒す俺だった。",
+      "en": ""
+    }
+  ]
+}

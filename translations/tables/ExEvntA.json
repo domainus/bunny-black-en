@@ -1,0 +1,3458 @@
+{
+  "table": "ExEvntA",
+  "source_files": [
+    "ExEvntA.obj"
+  ],
+  "cols": {
+    "0": "title",
+    "5": "note"
+  },
+  "count": 265,
+  "entries": [
+    {
+      "id": "ExEvntA:title:0000",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活１",
+      "en": "Sex Life with Shia 1"
+    },
+    {
+      "id": "ExEvntA:note:0001",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１１３",
+      "en": "Scene 113"
+    },
+    {
+      "id": "ExEvntA:title:0002",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活２",
+      "en": "Sex Life with Shia 2"
+    },
+    {
+      "id": "ExEvntA:note:0003",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１１４",
+      "en": "Scene 114"
+    },
+    {
+      "id": "ExEvntA:title:0004",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活３",
+      "en": "Sex Life with Shia 3"
+    },
+    {
+      "id": "ExEvntA:note:0005",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１１５",
+      "en": "Scene 115"
+    },
+    {
+      "id": "ExEvntA:title:0006",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活４",
+      "en": "Sex Life with Shia 4"
+    },
+    {
+      "id": "ExEvntA:note:0007",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１１６",
+      "en": "Scene 116"
+    },
+    {
+      "id": "ExEvntA:title:0008",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活５",
+      "en": "Sex Life with Shia 5"
+    },
+    {
+      "id": "ExEvntA:note:0009",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１１７",
+      "en": "Scene 117"
+    },
+    {
+      "id": "ExEvntA:title:0010",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活６",
+      "en": "Sex Life with Shia 6"
+    },
+    {
+      "id": "ExEvntA:note:0011",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１１８",
+      "en": "Scene 118"
+    },
+    {
+      "id": "ExEvntA:title:0012",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活７",
+      "en": "Sex Life with Shia 7"
+    },
+    {
+      "id": "ExEvntA:note:0013",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１１９",
+      "en": "Scene 119"
+    },
+    {
+      "id": "ExEvntA:title:0014",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活８",
+      "en": "Sex Life with Shia 8"
+    },
+    {
+      "id": "ExEvntA:note:0015",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１２０",
+      "en": "Scene 120"
+    },
+    {
+      "id": "ExEvntA:title:0016",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活９",
+      "en": "Sex Life with Shia 9"
+    },
+    {
+      "id": "ExEvntA:note:0017",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１２１",
+      "en": "Scene 121"
+    },
+    {
+      "id": "ExEvntA:title:0018",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活１０",
+      "en": "Sex Life with Shia 10"
+    },
+    {
+      "id": "ExEvntA:note:0019",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１２２",
+      "en": "Scene 122"
+    },
+    {
+      "id": "ExEvntA:title:0020",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活１１",
+      "en": "Sex Life with Shia 11"
+    },
+    {
+      "id": "ExEvntA:note:0021",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１２３",
+      "en": "Scene 123"
+    },
+    {
+      "id": "ExEvntA:title:0022",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活１２",
+      "en": "Sex Life with Shia 12"
+    },
+    {
+      "id": "ExEvntA:note:0023",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１２４",
+      "en": "Scene 124"
+    },
+    {
+      "id": "ExEvntA:title:0024",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活１３",
+      "en": "Sex Life with Shia 13"
+    },
+    {
+      "id": "ExEvntA:note:0025",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１２５",
+      "en": "Scene 125"
+    },
+    {
+      "id": "ExEvntA:title:0026",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活１４",
+      "en": "Sex Life with Shia 14"
+    },
+    {
+      "id": "ExEvntA:note:0027",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１２６",
+      "en": "Scene 126"
+    },
+    {
+      "id": "ExEvntA:title:0028",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活１５",
+      "en": "Sex Life with Shia 15"
+    },
+    {
+      "id": "ExEvntA:note:0029",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１２７",
+      "en": "Scene 127"
+    },
+    {
+      "id": "ExEvntA:title:0030",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活１６",
+      "en": "Sex Life with Shia 16"
+    },
+    {
+      "id": "ExEvntA:note:0031",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１２８",
+      "en": "Scene 128"
+    },
+    {
+      "id": "ExEvntA:title:0032",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとのＨな生活１７",
+      "en": "Sex Life with Shia 17"
+    },
+    {
+      "id": "ExEvntA:note:0033",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１２９",
+      "en": "Scene 129"
+    },
+    {
+      "id": "ExEvntA:title:0034",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "キャス篭絡",
+      "en": "Seducing Cass"
+    },
+    {
+      "id": "ExEvntA:note:0035",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想７",
+      "en": "Scene 7"
+    },
+    {
+      "id": "ExEvntA:title:0036",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "キャス解放",
+      "en": "Freeing Cass"
+    },
+    {
+      "id": "ExEvntA:note:0037",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想８",
+      "en": "Scene 8"
+    },
+    {
+      "id": "ExEvntA:title:0038",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "キャス解放された後",
+      "en": "After Freeing Cass"
+    },
+    {
+      "id": "ExEvntA:note:0039",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想９",
+      "en": "Scene 9"
+    },
+    {
+      "id": "ExEvntA:title:0040",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "キャス達と会話",
+      "en": "Talking with Cass & Friends"
+    },
+    {
+      "id": "ExEvntA:note:0041",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１０",
+      "en": "Scene 10"
+    },
+    {
+      "id": "ExEvntA:title:0042",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "メリル失脚",
+      "en": "Merril's Downfall"
+    },
+    {
+      "id": "ExEvntA:note:0043",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１１",
+      "en": "Scene 11"
+    },
+    {
+      "id": "ExEvntA:title:0044",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "メリルとの日常Ｈ１",
+      "en": "Daily Sex with Merril 1"
+    },
+    {
+      "id": "ExEvntA:note:0045",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１２",
+      "en": "Scene 12"
+    },
+    {
+      "id": "ExEvntA:title:0046",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "メリルとの日常Ｈ２",
+      "en": "Daily Sex with Merril 2"
+    },
+    {
+      "id": "ExEvntA:note:0047",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１３",
+      "en": "Scene 13"
+    },
+    {
+      "id": "ExEvntA:title:0048",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "メリルとの日常Ｈ３",
+      "en": "Daily Sex with Merril 3"
+    },
+    {
+      "id": "ExEvntA:note:0049",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１４",
+      "en": "Scene 14"
+    },
+    {
+      "id": "ExEvntA:title:0050",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "メリルとの日常Ｈ４",
+      "en": "Daily Sex with Merril 4"
+    },
+    {
+      "id": "ExEvntA:note:0051",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１５",
+      "en": "Scene 15"
+    },
+    {
+      "id": "ExEvntA:title:0052",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "アヤカ捕縛",
+      "en": "Capturing Ayaka"
+    },
+    {
+      "id": "ExEvntA:note:0053",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１６",
+      "en": "Scene 16"
+    },
+    {
+      "id": "ExEvntA:title:0054",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "アヤカのその後",
+      "en": "Ayaka Afterward"
+    },
+    {
+      "id": "ExEvntA:note:0055",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１７",
+      "en": "Scene 17"
+    },
+    {
+      "id": "ExEvntA:title:0056",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "アヤカのその後のその後１",
+      "en": "Ayaka Later On 1"
+    },
+    {
+      "id": "ExEvntA:note:0057",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１８",
+      "en": "Scene 18"
+    },
+    {
+      "id": "ExEvntA:title:0058",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "アヤカのその後のその後２",
+      "en": "Ayaka Later On 2"
+    },
+    {
+      "id": "ExEvntA:note:0059",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１９",
+      "en": "Scene 19"
+    },
+    {
+      "id": "ExEvntA:title:0060",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ドロシー捕縛",
+      "en": "Capturing Dorothy"
+    },
+    {
+      "id": "ExEvntA:note:0061",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想２０",
+      "en": "Scene 20"
+    },
+    {
+      "id": "ExEvntA:title:0062",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ドロシー捕縛後",
+      "en": "After Capturing Dorothy"
+    },
+    {
+      "id": "ExEvntA:note:0063",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想２１",
+      "en": "Scene 21"
+    },
+    {
+      "id": "ExEvntA:title:0064",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ドロシー拘束中",
+      "en": "Dorothy in Captivity"
+    },
+    {
+      "id": "ExEvntA:note:0065",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想２２",
+      "en": "Scene 22"
+    },
+    {
+      "id": "ExEvntA:title:0066",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ドロシー解放",
+      "en": "Freeing Dorothy"
+    },
+    {
+      "id": "ExEvntA:note:0067",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想２３",
+      "en": "Scene 23"
+    },
+    {
+      "id": "ExEvntA:title:0068",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "エカテーとＨ",
+      "en": "Sex with Hecate"
+    },
+    {
+      "id": "ExEvntA:note:0069",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想２４",
+      "en": "Scene 24"
+    },
+    {
+      "id": "ExEvntA:title:0070",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "その後のエカテー１",
+      "en": "Hecate Afterward 1"
+    },
+    {
+      "id": "ExEvntA:note:0071",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想２５",
+      "en": "Scene 25"
+    },
+    {
+      "id": "ExEvntA:title:0072",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "その後のエカテー２",
+      "en": "Hecate Afterward 2"
+    },
+    {
+      "id": "ExEvntA:note:0073",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想２６",
+      "en": "Scene 26"
+    },
+    {
+      "id": "ExEvntA:title:0074",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "エカテーと日常Ｈ１",
+      "en": "Daily Sex with Hecate 1"
+    },
+    {
+      "id": "ExEvntA:note:0075",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想２７",
+      "en": "Scene 27"
+    },
+    {
+      "id": "ExEvntA:title:0076",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "エカテーと日常Ｈ２",
+      "en": "Daily Sex with Hecate 2"
+    },
+    {
+      "id": "ExEvntA:note:0077",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想２８",
+      "en": "Scene 28"
+    },
+    {
+      "id": "ExEvntA:title:0078",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "エカテーと日常Ｈ３",
+      "en": "Daily Sex with Hecate 3"
+    },
+    {
+      "id": "ExEvntA:note:0079",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想２９",
+      "en": "Scene 29"
+    },
+    {
+      "id": "ExEvntA:title:0080",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "エカテーとＨ後",
+      "en": "After Sex with Hecate"
+    },
+    {
+      "id": "ExEvntA:note:0081",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想３０",
+      "en": "Scene 30"
+    },
+    {
+      "id": "ExEvntA:title:0082",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "アレシア拘束",
+      "en": "Detaining Alesia"
+    },
+    {
+      "id": "ExEvntA:note:0083",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想３１",
+      "en": "Scene 31"
+    },
+    {
+      "id": "ExEvntA:title:0084",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "マーガレットの横取り",
+      "en": "Margaret's Interception"
+    },
+    {
+      "id": "ExEvntA:note:0085",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想３２",
+      "en": "Scene 32"
+    },
+    {
+      "id": "ExEvntA:title:0086",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "マーガレットに勝利",
+      "en": "Defeating Margaret"
+    },
+    {
+      "id": "ExEvntA:note:0087",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想３３",
+      "en": "Scene 33"
+    },
+    {
+      "id": "ExEvntA:title:0088",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとの再会前",
+      "en": "Before Reuniting with Shia"
+    },
+    {
+      "id": "ExEvntA:note:0089",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想３４",
+      "en": "Scene 34"
+    },
+    {
+      "id": "ExEvntA:title:0090",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "シアとの再会",
+      "en": "Reuniting with Shia"
+    },
+    {
+      "id": "ExEvntA:note:0091",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想３５",
+      "en": "Scene 35"
+    },
+    {
+      "id": "ExEvntA:title:0092",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "アレシア日常Ｈ１",
+      "en": "Daily Sex with Alesia 1"
+    },
+    {
+      "id": "ExEvntA:note:0093",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想３６",
+      "en": "Scene 36"
+    },
+    {
+      "id": "ExEvntA:title:0094",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "アレシア日常Ｈ２",
+      "en": "Daily Sex with Alesia 2"
+    },
+    {
+      "id": "ExEvntA:note:0095",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想３７",
+      "en": "Scene 37"
+    },
+    {
+      "id": "ExEvntA:title:0096",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "紹介",
+      "en": "Introduction"
+    },
+    {
+      "id": "ExEvntA:note:0097",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想３８",
+      "en": "Scene 38"
+    },
+    {
+      "id": "ExEvntA:title:0098",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "アレシア日常Ｈ３",
+      "en": "Daily Sex with Alesia 3"
+    },
+    {
+      "id": "ExEvntA:note:0099",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想３９",
+      "en": "Scene 39"
+    },
+    {
+      "id": "ExEvntA:title:0100",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "アレシア日常Ｈ４",
+      "en": "Daily Sex with Alesia 4"
+    },
+    {
+      "id": "ExEvntA:note:0101",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想４０",
+      "en": "Scene 40"
+    },
+    {
+      "id": "ExEvntA:title:0102",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "アレシア日常Ｈ５",
+      "en": "Daily Sex with Alesia 5"
+    },
+    {
+      "id": "ExEvntA:note:0103",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想４１",
+      "en": "Scene 41"
+    },
+    {
+      "id": "ExEvntA:title:0104",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "マーガレットＨ",
+      "en": "Sex with Margaret"
+    },
+    {
+      "id": "ExEvntA:note:0105",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想４２",
+      "en": "Scene 42"
+    },
+    {
+      "id": "ExEvntA:title:0106",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "戦士娘１",
+      "en": "Warrior Girl 1"
+    },
+    {
+      "id": "ExEvntA:note:0107",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想５１",
+      "en": "Scene 51"
+    },
+    {
+      "id": "ExEvntA:title:0108",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "戦士娘２",
+      "en": "Warrior Girl 2"
+    },
+    {
+      "id": "ExEvntA:note:0109",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想５２",
+      "en": "Scene 52"
+    },
+    {
+      "id": "ExEvntA:title:0110",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "戦士娘３",
+      "en": "Warrior Girl 3"
+    },
+    {
+      "id": "ExEvntA:note:0111",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想５３",
+      "en": "Scene 53"
+    },
+    {
+      "id": "ExEvntA:title:0112",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "侍娘１",
+      "en": "Samurai Girl 1"
+    },
+    {
+      "id": "ExEvntA:note:0113",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想５４",
+      "en": "Scene 54"
+    },
+    {
+      "id": "ExEvntA:title:0114",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "侍娘２",
+      "en": "Samurai Girl 2"
+    },
+    {
+      "id": "ExEvntA:note:0115",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想５５",
+      "en": "Scene 55"
+    },
+    {
+      "id": "ExEvntA:title:0116",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "侍娘３",
+      "en": "Samurai Girl 3"
+    },
+    {
+      "id": "ExEvntA:note:0117",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想５６",
+      "en": "Scene 56"
+    },
+    {
+      "id": "ExEvntA:title:0118",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "騎士娘",
+      "en": "Knight Girl"
+    },
+    {
+      "id": "ExEvntA:note:0119",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想５７",
+      "en": "Scene 57"
+    },
+    {
+      "id": "ExEvntA:title:0120",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "忍者娘",
+      "en": "Ninja Girl"
+    },
+    {
+      "id": "ExEvntA:note:0121",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想５８",
+      "en": "Scene 58"
+    },
+    {
+      "id": "ExEvntA:title:0122",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "魔法使い娘",
+      "en": "Mage Girl"
+    },
+    {
+      "id": "ExEvntA:note:0123",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想５９",
+      "en": "Scene 59"
+    },
+    {
+      "id": "ExEvntA:title:0124",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "神官娘",
+      "en": "Cleric Girl"
+    },
+    {
+      "id": "ExEvntA:note:0125",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想６０",
+      "en": "Scene 60"
+    },
+    {
+      "id": "ExEvntA:title:0126",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "盗賊娘",
+      "en": "Thief Girl"
+    },
+    {
+      "id": "ExEvntA:note:0127",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想６１",
+      "en": "Scene 61"
+    },
+    {
+      "id": "ExEvntA:title:0128",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "魔法戦士娘１",
+      "en": "Spellblade Girl 1"
+    },
+    {
+      "id": "ExEvntA:note:0129",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想６２",
+      "en": "Scene 62"
+    },
+    {
+      "id": "ExEvntA:title:0130",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "魔法戦士娘２",
+      "en": "Spellblade Girl 2"
+    },
+    {
+      "id": "ExEvntA:note:0131",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想６３",
+      "en": "Scene 63"
+    },
+    {
+      "id": "ExEvntA:title:0132",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "神官戦士娘１",
+      "en": "Paladin Girl 1"
+    },
+    {
+      "id": "ExEvntA:note:0133",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想６４",
+      "en": "Scene 64"
+    },
+    {
+      "id": "ExEvntA:title:0134",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "神官戦士娘２",
+      "en": "Paladin Girl 2"
+    },
+    {
+      "id": "ExEvntA:note:0135",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想６５",
+      "en": "Scene 65"
+    },
+    {
+      "id": "ExEvntA:title:0136",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "神官戦士娘３",
+      "en": "Paladin Girl 3"
+    },
+    {
+      "id": "ExEvntA:note:0137",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想６６",
+      "en": "Scene 66"
+    },
+    {
+      "id": "ExEvntA:title:0138",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "巫女１",
+      "en": "Shrine Maiden 1"
+    },
+    {
+      "id": "ExEvntA:note:0139",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想６７",
+      "en": "Scene 67"
+    },
+    {
+      "id": "ExEvntA:title:0140",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "巫女２",
+      "en": "Shrine Maiden 2"
+    },
+    {
+      "id": "ExEvntA:note:0141",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想６８",
+      "en": "Scene 68"
+    },
+    {
+      "id": "ExEvntA:title:0142",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "巫女３",
+      "en": "Shrine Maiden 3"
+    },
+    {
+      "id": "ExEvntA:note:0143",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想６９",
+      "en": "Scene 69"
+    },
+    {
+      "id": "ExEvntA:title:0144",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "学者娘",
+      "en": "Scholar Girl"
+    },
+    {
+      "id": "ExEvntA:note:0145",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想７０",
+      "en": "Scene 70"
+    },
+    {
+      "id": "ExEvntA:title:0146",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "メイド１",
+      "en": "Maid 1"
+    },
+    {
+      "id": "ExEvntA:note:0147",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想７１",
+      "en": "Scene 71"
+    },
+    {
+      "id": "ExEvntA:title:0148",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "メイド２",
+      "en": "Maid 2"
+    },
+    {
+      "id": "ExEvntA:note:0149",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想７２",
+      "en": "Scene 72"
+    },
+    {
+      "id": "ExEvntA:title:0150",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘メイド１",
+      "en": "Battle Maid 1"
+    },
+    {
+      "id": "ExEvntA:note:0151",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想７３",
+      "en": "Scene 73"
+    },
+    {
+      "id": "ExEvntA:title:0152",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘メイド２",
+      "en": "Battle Maid 2"
+    },
+    {
+      "id": "ExEvntA:note:0153",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想７４",
+      "en": "Scene 74"
+    },
+    {
+      "id": "ExEvntA:title:0154",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘メイド３",
+      "en": "Battle Maid 3"
+    },
+    {
+      "id": "ExEvntA:note:0155",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想７５",
+      "en": "Scene 75"
+    },
+    {
+      "id": "ExEvntA:title:0156",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "村娘",
+      "en": "Village Girl"
+    },
+    {
+      "id": "ExEvntA:note:0157",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想７６",
+      "en": "Scene 76"
+    },
+    {
+      "id": "ExEvntA:title:0158",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "悪戯妖精",
+      "en": "Mischievous Fairy"
+    },
+    {
+      "id": "ExEvntA:note:0159",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想７７",
+      "en": "Scene 77"
+    },
+    {
+      "id": "ExEvntA:title:0160",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "悪戯妖精その後",
+      "en": "Mischievous Fairy Afterward"
+    },
+    {
+      "id": "ExEvntA:note:0161",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想７８",
+      "en": "Scene 78"
+    },
+    {
+      "id": "ExEvntA:title:0162",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 2,
+      "jp": "エリザベスＨ後",
+      "en": "After Sex with Elizabeth"
+    },
+    {
+      "id": "ExEvntA:note:0163",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想７９",
+      "en": "Scene 79"
+    },
+    {
+      "id": "ExEvntA:note:0164",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想８０",
+      "en": "Scene 80"
+    },
+    {
+      "id": "ExEvntA:title:0165",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "エリザベスその後",
+      "en": "Elizabeth Afterward"
+    },
+    {
+      "id": "ExEvntA:note:0166",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想８１",
+      "en": "Scene 81"
+    },
+    {
+      "id": "ExEvntA:title:0167",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "カテリアとＨ",
+      "en": "Sex with Kateria"
+    },
+    {
+      "id": "ExEvntA:note:0168",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想８２",
+      "en": "Scene 82"
+    },
+    {
+      "id": "ExEvntA:title:0169",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "カテリアとＨその後１",
+      "en": "After Sex with Kateria 1"
+    },
+    {
+      "id": "ExEvntA:note:0170",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想８３",
+      "en": "Scene 83"
+    },
+    {
+      "id": "ExEvntA:title:0171",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "カテリアとＨその後２",
+      "en": "After Sex with Kateria 2"
+    },
+    {
+      "id": "ExEvntA:note:0172",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想８４",
+      "en": "Scene 84"
+    },
+    {
+      "id": "ExEvntA:title:0173",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "カテリアとＨその後３",
+      "en": "After Sex with Kateria 3"
+    },
+    {
+      "id": "ExEvntA:note:0174",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想８５",
+      "en": "Scene 85"
+    },
+    {
+      "id": "ExEvntA:title:0175",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "リズとＨ",
+      "en": "Sex with Liz"
+    },
+    {
+      "id": "ExEvntA:note:0176",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想８６",
+      "en": "Scene 86"
+    },
+    {
+      "id": "ExEvntA:title:0177",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "リズとＨその後１",
+      "en": "After Sex with Liz 1"
+    },
+    {
+      "id": "ExEvntA:note:0178",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想８７",
+      "en": "Scene 87"
+    },
+    {
+      "id": "ExEvntA:title:0179",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "リズとＨその後２",
+      "en": "After Sex with Liz 2"
+    },
+    {
+      "id": "ExEvntA:note:0180",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想８８",
+      "en": "Scene 88"
+    },
+    {
+      "id": "ExEvntA:title:0181",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ドーラミーアとＨ",
+      "en": "Sex with Doramia"
+    },
+    {
+      "id": "ExEvntA:note:0182",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想８９",
+      "en": "Scene 89"
+    },
+    {
+      "id": "ExEvntA:title:0183",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ドーラミーアに怒るラキアさん",
+      "en": "Rakia Mad at Doramia"
+    },
+    {
+      "id": "ExEvntA:note:0184",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想９０",
+      "en": "Scene 90"
+    },
+    {
+      "id": "ExEvntA:title:0185",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ジュジュとの出会い",
+      "en": "Meeting Juju"
+    },
+    {
+      "id": "ExEvntA:note:0186",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想９１",
+      "en": "Scene 91"
+    },
+    {
+      "id": "ExEvntA:title:0187",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ジュジュとのＨ",
+      "en": "Sex with Juju"
+    },
+    {
+      "id": "ExEvntA:note:0188",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想９２",
+      "en": "Scene 92"
+    },
+    {
+      "id": "ExEvntA:title:0189",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ジュジュとのＨその後",
+      "en": "After Sex with Juju"
+    },
+    {
+      "id": "ExEvntA:note:0190",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想９３",
+      "en": "Scene 93"
+    },
+    {
+      "id": "ExEvntA:title:0191",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "マキとＨ",
+      "en": "Sex with Maki"
+    },
+    {
+      "id": "ExEvntA:note:0192",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想９４",
+      "en": "Scene 94"
+    },
+    {
+      "id": "ExEvntA:title:0193",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "マキとＨその後",
+      "en": "After Sex with Maki"
+    },
+    {
+      "id": "ExEvntA:note:0194",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想９５",
+      "en": "Scene 95"
+    },
+    {
+      "id": "ExEvntA:title:0195",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "マキとリズとＨその後",
+      "en": "After Sex with Maki & Liz"
+    },
+    {
+      "id": "ExEvntA:note:0196",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想９６",
+      "en": "Scene 96"
+    },
+    {
+      "id": "ExEvntA:title:0197",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ロームスの水浴び１",
+      "en": "Lomus Bathing 1"
+    },
+    {
+      "id": "ExEvntA:note:0198",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想９７",
+      "en": "Scene 97"
+    },
+    {
+      "id": "ExEvntA:title:0199",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ロームスの水浴び２",
+      "en": "Lomus Bathing 2"
+    },
+    {
+      "id": "ExEvntA:note:0200",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想９８",
+      "en": "Scene 98"
+    },
+    {
+      "id": "ExEvntA:title:0201",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ロームスの水浴び３",
+      "en": "Lomus Bathing 3"
+    },
+    {
+      "id": "ExEvntA:note:0202",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想９９",
+      "en": "Scene 99"
+    },
+    {
+      "id": "ExEvntA:title:0203",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "温泉",
+      "en": "Hot Spring"
+    },
+    {
+      "id": "ExEvntA:note:0204",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１００",
+      "en": "Scene 100"
+    },
+    {
+      "id": "ExEvntA:title:0205",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "マイケルの本性",
+      "en": "Michael's True Colors"
+    },
+    {
+      "id": "ExEvntA:note:0206",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１０１",
+      "en": "Scene 101"
+    },
+    {
+      "id": "ExEvntA:title:0207",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "メリル陥落",
+      "en": "Merril's Surrender"
+    },
+    {
+      "id": "ExEvntA:note:0208",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１０２",
+      "en": "Scene 102"
+    },
+    {
+      "id": "ExEvntA:title:0209",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "メリル陥落後Ｈ１",
+      "en": "Sex with Broken Merril 1"
+    },
+    {
+      "id": "ExEvntA:note:0210",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１０３",
+      "en": "Scene 103"
+    },
+    {
+      "id": "ExEvntA:title:0211",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "メリル陥落後Ｈ２",
+      "en": "Sex with Broken Merril 2"
+    },
+    {
+      "id": "ExEvntA:note:0212",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１０４",
+      "en": "Scene 104"
+    },
+    {
+      "id": "ExEvntA:title:0213",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "メリル陥落後Ｈ３",
+      "en": "Sex with Broken Merril 3"
+    },
+    {
+      "id": "ExEvntA:note:0214",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１０５",
+      "en": "Scene 105"
+    },
+    {
+      "id": "ExEvntA:title:0215",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ラキアさんと初Ｈ",
+      "en": "First Time with Rakia"
+    },
+    {
+      "id": "ExEvntA:note:0216",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１",
+      "en": "Scene 1"
+    },
+    {
+      "id": "ExEvntA:title:0217",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ラキアと日常Ｈ１",
+      "en": "Daily Sex with Rakia 1"
+    },
+    {
+      "id": "ExEvntA:note:0218",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想２",
+      "en": "Scene 2"
+    },
+    {
+      "id": "ExEvntA:title:0219",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ラキアと日常Ｈ２",
+      "en": "Daily Sex with Rakia 2"
+    },
+    {
+      "id": "ExEvntA:note:0220",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想３",
+      "en": "Scene 3"
+    },
+    {
+      "id": "ExEvntA:title:0221",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ラキアと日常Ｈ３",
+      "en": "Daily Sex with Rakia 3"
+    },
+    {
+      "id": "ExEvntA:note:0222",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想４",
+      "en": "Scene 4"
+    },
+    {
+      "id": "ExEvntA:title:0223",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ラキアと日常Ｈ４",
+      "en": "Daily Sex with Rakia 4"
+    },
+    {
+      "id": "ExEvntA:note:0224",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想５",
+      "en": "Scene 5"
+    },
+    {
+      "id": "ExEvntA:title:0225",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "ラキアと日常Ｈ５",
+      "en": "Daily Sex with Rakia 5"
+    },
+    {
+      "id": "ExEvntA:note:0226",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想６",
+      "en": "Scene 6"
+    },
+    {
+      "id": "ExEvntA:title:0227",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "フォーゼロッテとの密談１",
+      "en": "Secret Talk with Fourzelotte 1"
+    },
+    {
+      "id": "ExEvntA:note:0228",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１０６",
+      "en": "Scene 106"
+    },
+    {
+      "id": "ExEvntA:title:0229",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "フォーゼロッテとの密談２",
+      "en": "Secret Talk with Fourzelotte 2"
+    },
+    {
+      "id": "ExEvntA:note:0230",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１０７",
+      "en": "Scene 107"
+    },
+    {
+      "id": "ExEvntA:title:0231",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "フォーゼロッテ復活準備",
+      "en": "Preparing Fourzelotte's Revival"
+    },
+    {
+      "id": "ExEvntA:note:0232",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１０８",
+      "en": "Scene 108"
+    },
+    {
+      "id": "ExEvntA:title:0233",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "フォーゼロッテとの最後のＨ",
+      "en": "Final Sex with Fourzelotte"
+    },
+    {
+      "id": "ExEvntA:note:0234",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１０９",
+      "en": "Scene 109"
+    },
+    {
+      "id": "ExEvntA:title:0235",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "フォーゼロッテ復活",
+      "en": "Fourzelotte's Revival"
+    },
+    {
+      "id": "ExEvntA:note:0236",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１１０",
+      "en": "Scene 110"
+    },
+    {
+      "id": "ExEvntA:title:0237",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "復権",
+      "en": "Restoration"
+    },
+    {
+      "id": "ExEvntA:note:0238",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１１１",
+      "en": "Scene 111"
+    },
+    {
+      "id": "ExEvntA:title:0239",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "フォーゼロッテと日常Ｈ１",
+      "en": "Daily Sex with Fourzelotte 1"
+    },
+    {
+      "id": "ExEvntA:note:0240",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想４３",
+      "en": "Scene 43"
+    },
+    {
+      "id": "ExEvntA:title:0241",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "フォーゼロッテと日常Ｈ２",
+      "en": "Daily Sex with Fourzelotte 2"
+    },
+    {
+      "id": "ExEvntA:note:0242",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想４４",
+      "en": "Scene 44"
+    },
+    {
+      "id": "ExEvntA:title:0243",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "コゼロッテと日常Ｈ１",
+      "en": "Daily Sex with Cozelotte 1"
+    },
+    {
+      "id": "ExEvntA:note:0244",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想４５",
+      "en": "Scene 45"
+    },
+    {
+      "id": "ExEvntA:title:0245",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "コゼロッテと日常Ｈ２",
+      "en": "Daily Sex with Cozelotte 2"
+    },
+    {
+      "id": "ExEvntA:note:0246",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想４６",
+      "en": "Scene 46"
+    },
+    {
+      "id": "ExEvntA:title:0247",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "コゼロッテと日常Ｈ３",
+      "en": "Daily Sex with Cozelotte 3"
+    },
+    {
+      "id": "ExEvntA:note:0248",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想４７",
+      "en": "Scene 47"
+    },
+    {
+      "id": "ExEvntA:title:0249",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "フォーゼとの会話１",
+      "en": "Chat with Fourze 1"
+    },
+    {
+      "id": "ExEvntA:note:0250",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想４８",
+      "en": "Scene 48"
+    },
+    {
+      "id": "ExEvntA:title:0251",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "フォーゼとの会話２",
+      "en": "Chat with Fourze 2"
+    },
+    {
+      "id": "ExEvntA:note:0252",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想４９",
+      "en": "Scene 49"
+    },
+    {
+      "id": "ExEvntA:title:0253",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "フォーゼとの会話３",
+      "en": "Chat with Fourze 3"
+    },
+    {
+      "id": "ExEvntA:note:0254",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想５０",
+      "en": "Scene 50"
+    },
+    {
+      "id": "ExEvntA:title:0255",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "クヴァル失墜",
+      "en": "Kval's Fall"
+    },
+    {
+      "id": "ExEvntA:note:0256",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１１２",
+      "en": "Scene 112"
+    },
+    {
+      "id": "ExEvntA:title:0257",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "エンディング",
+      "en": "Ending"
+    },
+    {
+      "id": "ExEvntA:note:0258",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１３０",
+      "en": "Scene 130"
+    },
+    {
+      "id": "ExEvntA:title:0259",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "作中作／放課後",
+      "en": "Book Story: After School"
+    },
+    {
+      "id": "ExEvntA:note:0260",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１３２",
+      "en": "Scene 132"
+    },
+    {
+      "id": "ExEvntA:title:0261",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "作中作／責任とってね",
+      "en": "Book Story: Take Responsibility"
+    },
+    {
+      "id": "ExEvntA:note:0262",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１３３",
+      "en": "Scene 133"
+    },
+    {
+      "id": "ExEvntA:title:0263",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "作中作／読書彼女",
+      "en": "Book Story: Bookworm Girlfriend"
+    },
+    {
+      "id": "ExEvntA:note:0264",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntA.obj"
+      ],
+      "count": 1,
+      "jp": "回想１３１",
+      "en": "Scene 131"
+    }
+  ]
+}

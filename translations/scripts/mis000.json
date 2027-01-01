@@ -1,0 +1,42 @@
+{
+  "box_file": "mis000.box",
+  "count": 4,
+  "entries": [
+    {
+      "id": "mis000.txt:0x00054",
+      "sub": "mis000.txt",
+      "addr": 84,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "完璧に綺麗になった。",
+      "en": "Spotlessly clean."
+    },
+    {
+      "id": "mis000.txt:0x00083",
+      "sub": "mis000.txt",
+      "addr": 131,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "綺麗になった。|まあ、これぐらいで十分だろう。",
+      "en": "All cleaned up.|Well, that should be good enough."
+    },
+    {
+      "id": "mis000.txt:0x000c3",
+      "sub": "mis000.txt",
+      "addr": 195,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "綺麗になった。",
+      "en": "All cleaned up."
+    },
+    {
+      "id": "mis000.txt:0x000da",
+      "sub": "mis000.txt",
+      "addr": 218,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "綺麗になった。|気持ちが良い。",
+      "en": "All cleaned up.|Feels great."
+    }
+  ]
+}

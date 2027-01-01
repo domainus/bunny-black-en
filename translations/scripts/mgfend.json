@@ -1,0 +1,2766 @@
+{
+  "box_file": "mgfend.box",
+  "count": 276,
+  "entries": [
+    {
+      "id": "mgfend0.txt:0x0007e",
+      "sub": "mgfend0.txt",
+      "addr": 126,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　月日は流れ。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x000b9",
+      "sub": "mgfend0.txt",
+      "addr": 185,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺は魔王になっていた。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x000f7",
+      "sub": "mgfend0.txt",
+      "addr": 247,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「ふふ……\n　なかなか似合っておるぞ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0012f",
+      "sub": "mgfend0.txt",
+      "addr": 303,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そりゃどうも」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00143",
+      "sub": "mgfend0.txt",
+      "addr": 323,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "　前魔王様……\n　いや、フォーゼロッテは引退を決め、魔王の座か\n　ら退いた。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00195",
+      "sub": "mgfend0.txt",
+      "addr": 405,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "　しかし、迷宮での役割があるので、この迷宮から\n　出る事は出来ないし、その能力ゆえに勝手にウロ\n　ウロされても困る。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0020f",
+      "sub": "mgfend0.txt",
+      "addr": 527,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　引退しても結局は、魔王の間に居るしかなく、そ\n　れゆえに魔王になれる者は限られていた。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00279",
+      "sub": "mgfend0.txt",
+      "addr": 633,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「もうちょっと抵抗してくれても良いんだが……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x002ab",
+      "sub": "mgfend0.txt",
+      "addr": 683,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は目の前に並ぶ幹部達に言う。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x002e9",
+      "sub": "mgfend0.txt",
+      "addr": 745,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「お前なら構わん」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0031b",
+      "sub": "mgfend0.txt",
+      "addr": 795,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00343",
+      "sub": "mgfend0.txt",
+      "addr": 835,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ダーリン、似合ってるわよ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00370",
+      "sub": "mgfend0.txt",
+      "addr": 880,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「はぁ……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00380",
+      "sub": "mgfend0.txt",
+      "addr": 896,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ま、魔王になったとしてもやる事に変わりは無い。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x003b4",
+      "sub": "mgfend0.txt",
+      "addr": 948,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　部下を引き連れ、迷宮に行き、侵入者達を排除す\n　る。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x003ef",
+      "sub": "mgfend0.txt",
+      "addr": 1007,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　そして、女を抱く。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00414",
+      "sub": "mgfend0.txt",
+      "addr": 1044,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「メリル。\n　後は任せるぞ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00471",
+      "sub": "mgfend0.txt",
+      "addr": 1137,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そりゃ、構わないけどね」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0048f",
+      "sub": "mgfend0.txt",
+      "addr": 1167,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺が魔王になった際、メリルは迷宮総長に就任し\n　た。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x004ca",
+      "sub": "mgfend0.txt",
+      "addr": 1226,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　他に人材が居なかったからだ。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x004ec",
+      "sub": "mgfend0.txt",
+      "addr": 1260,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　ゴランやトージョ、エカテーには断られた。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0051a",
+      "sub": "mgfend0.txt",
+      "addr": 1306,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　本人達曰く、力不足だそうだ。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0053c",
+      "sub": "mgfend0.txt",
+      "addr": 1340,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　エカテーに関しては、迷宮総長は忙しくて遊ぶ暇\n　が無くなるから嫌だそうだ。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0058d",
+      "sub": "mgfend0.txt",
+      "addr": 1421,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　まあ、その遊ぶって言うのは俺と接する機会の事\n　らしいので、許してやった。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x005de",
+      "sub": "mgfend0.txt",
+      "addr": 1502,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　結局、ある程度の信頼と能力でメリルになった。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0062a",
+      "sub": "mgfend0.txt",
+      "addr": 1578,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「面倒な仕事、全部、こっちに押し付けるのはどう\n　かと思うんだけど？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00682",
+      "sub": "mgfend0.txt",
+      "addr": 1666,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「頼りにしている」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x006b2",
+      "sub": "mgfend0.txt",
+      "addr": 1714,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「あと、魔王の印を私に預けっぱなしってのもどう\n　かと」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x006fc",
+      "sub": "mgfend0.txt",
+      "addr": 1788,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、自分の給料を上げるぐらいになら勝手に使っ\n　ても良いぞ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0075b",
+      "sub": "mgfend0.txt",
+      "addr": 1883,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「魅力的だけど、やめておくわ。\n　その分、便利に使われそうだし」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x007ad",
+      "sub": "mgfend0.txt",
+      "addr": 1965,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x007bb",
+      "sub": "mgfend0.txt",
+      "addr": 1979,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　メリルの迷宮総長は、予想以上にハマった。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x007e9",
+      "sub": "mgfend0.txt",
+      "addr": 2025,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　元から、幹部になる為の勉強をしていたわけだし、\n　腰の低さで周囲からの妬みも少ない。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00844",
+      "sub": "mgfend0.txt",
+      "addr": 2116,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　能力は多少戦闘力不足ではあるが、それ以外は十\n　分だった。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00885",
+      "sub": "mgfend0.txt",
+      "addr": 2181,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　公平に物事を見て進められるバランス感覚はかな\n　りの物だ。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x008c6",
+      "sub": "mgfend0.txt",
+      "addr": 2246,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　周りのフォローも素直に受けつつ、実質的な迷宮\n　の主だった。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00923",
+      "sub": "mgfend0.txt",
+      "addr": 2339,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ああ、そう言えば生活区から呼び出しがあったわよ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00966",
+      "sub": "mgfend0.txt",
+      "addr": 2406,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お、そうか？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00994",
+      "sub": "mgfend0.txt",
+      "addr": 2452,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「呼び出される魔王ってどうかと思うけど？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x009cf",
+      "sub": "mgfend0.txt",
+      "addr": 2511,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「気にするな。\n　フレンドリーな魔王を目指している」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00a22",
+      "sub": "mgfend0.txt",
+      "addr": 2594,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……はぁ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00a73",
+      "sub": "mgfend0.txt",
+      "addr": 2675,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "「ああ、ダークスさん。\n　深いっ、ふぁ、あ、あぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00ab0",
+      "sub": "mgfend0.txt",
+      "addr": 2736,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　俺はマキの膣内でモノを動かす。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00aec",
+      "sub": "mgfend0.txt",
+      "addr": 2796,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「ダークス、私にも、私にも」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00b28",
+      "sub": "mgfend0.txt",
+      "addr": 2856,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「順番は守りなさい。\n　次は私よ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00b6d",
+      "sub": "mgfend0.txt",
+      "addr": 2925,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "「そうですわ。\n　貴女はさっき、やったばかりではありませんか」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00bc8",
+      "sub": "mgfend0.txt",
+      "addr": 3016,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「でも、でもぉ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00be9",
+      "sub": "mgfend0.txt",
+      "addr": 3049,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「暴れるな」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00bf9",
+      "sub": "mgfend0.txt",
+      "addr": 3065,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は指でリズの陰部を弄ってやる。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00c37",
+      "sub": "mgfend0.txt",
+      "addr": 3127,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「あ、ぁ、うぁ……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00c6b",
+      "sub": "mgfend0.txt",
+      "addr": 3179,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「ああ、ダークス様。\n　ズルいです」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00cb2",
+      "sub": "mgfend0.txt",
+      "addr": 3250,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「私にも」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00ccd",
+      "sub": "mgfend0.txt",
+      "addr": 3277,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ほら、ちゃんと相手してやるから……\n　今はな……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00d06",
+      "sub": "mgfend0.txt",
+      "addr": 3334,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はマキの膣内を激しく掻き回す。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00d44",
+      "sub": "mgfend0.txt",
+      "addr": 3396,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "「あ、あ、あ、あぁぁぁぁっ！\n　ふぁ、ふぁ、くぁん、ぁぁ、ふぁ！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00da3",
+      "sub": "mgfend0.txt",
+      "addr": 3491,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「ふあ、あ、ダークス……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00ddd",
+      "sub": "mgfend0.txt",
+      "addr": 3549,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ああん」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00e09",
+      "sub": "mgfend0.txt",
+      "addr": 3593,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「ん、ぁ、ぁむぁ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00e37",
+      "sub": "mgfend0.txt",
+      "addr": 3639,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ひっ、ぅぁ、あっ……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00e53",
+      "sub": "mgfend0.txt",
+      "addr": 3667,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　俺はマキが達するのが近いのを察し、それに合わ\n　せてさらにモノを動かす。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00eba",
+      "sub": "mgfend0.txt",
+      "addr": 3770,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁっ……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00eca",
+      "sub": "mgfend0.txt",
+      "addr": 3786,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　達する。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00ed8",
+      "sub": "mgfend0.txt",
+      "addr": 3800,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　そう感じた瞬間、俺はモノを深く突き入れ、射精\n　を開始した。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00f33",
+      "sub": "mgfend0.txt",
+      "addr": 3891,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ふぁぁぁぁぁぁぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00f59",
+      "sub": "mgfend0.txt",
+      "addr": 3929,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　ドクンッドクンッドクンッドクンッドクンッ……",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00f8b",
+      "sub": "mgfend0.txt",
+      "addr": 3979,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "　マキの膣内を、俺の精液が汚していく。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00fcd",
+      "sub": "mgfend0.txt",
+      "addr": 4045,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ぁ、ぁぁ……ダークスさん……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x00ff1",
+      "sub": "mgfend0.txt",
+      "addr": 4081,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "　俺は余韻に浸るマキを抱き締めながら、キスをし\n　た。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01048",
+      "sub": "mgfend0.txt",
+      "addr": 4168,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「ダークス様。\n　次は私に……あん」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01071",
+      "sub": "mgfend0.txt",
+      "addr": 4209,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　俺はカテリアの胸を揉んだ。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0109e",
+      "sub": "mgfend0.txt",
+      "addr": 4254,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「準備は出来ているな？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x010d6",
+      "sub": "mgfend0.txt",
+      "addr": 4310,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "カテリア",
+      "jp": "「は、はい。\n　ちゃんと……濡らしておきました。\n　いつでも挿入でき……あああん」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0112e",
+      "sub": "mgfend0.txt",
+      "addr": 4398,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　俺の指がカテリアの膣内に潜り込む。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01156",
+      "sub": "mgfend0.txt",
+      "addr": 4438,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "　十分な濡れだ。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01177",
+      "sub": "mgfend0.txt",
+      "addr": 4471,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よし、こい」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x011a5",
+      "sub": "mgfend0.txt",
+      "addr": 4517,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「はい」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x011b1",
+      "sub": "mgfend0.txt",
+      "addr": 4529,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "　俺はマキやリズ、その他の連中との交流を欠かさ\n　ない。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x011fb",
+      "sub": "mgfend0.txt",
+      "addr": 4603,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なあ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01223",
+      "sub": "mgfend0.txt",
+      "addr": 4643,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「なんですか？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01244",
+      "sub": "mgfend0.txt",
+      "addr": 4676,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「生活区の女なら、誰でも抱いてやると言ったのに\n　メンバーがあまり変わらないのは気のせいか？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x012a7",
+      "sub": "mgfend0.txt",
+      "addr": 4775,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　大体、八人ぐらいで……時々、数人が変化してい\n　る。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x012fe",
+      "sub": "mgfend0.txt",
+      "addr": 4862,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「気のせいです」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0131f",
+      "sub": "mgfend0.txt",
+      "addr": 4895,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01349",
+      "sub": "mgfend0.txt",
+      "addr": 4937,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「あ、ダークス様。\n　あん、ん、んぁん、わ、私の相手を……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01397",
+      "sub": "mgfend0.txt",
+      "addr": 5015,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x013a3",
+      "sub": "mgfend0.txt",
+      "addr": 5027,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は次々と女を相手にしていった。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x013c9",
+      "sub": "mgfend0.txt",
+      "addr": 5065,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x013eb",
+      "sub": "mgfend0.txt",
+      "addr": 5099,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「予選の件、まだダークスさんにバレてませんよね」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0143d",
+      "sub": "mgfend0.txt",
+      "addr": 5181,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "「はい。\n　万全です」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01474",
+      "sub": "mgfend0.txt",
+      "addr": 5236,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「ここに来れるのは予選に勝った者のみ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x014ba",
+      "sub": "mgfend0.txt",
+      "addr": 5306,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「トップエイトが魔王様の寵愛を受けられるのよ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0150a",
+      "sub": "mgfend0.txt",
+      "addr": 5386,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エリザベス",
+      "jp": "「メンバーのほとんどが固定ですけどね。\n　生活区、戦闘力大会となりつつありますし……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0157d",
+      "sub": "mgfend0.txt",
+      "addr": 5501,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「負けない」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x015a9",
+      "sub": "mgfend0.txt",
+      "addr": 5545,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「私としては、タイフルのリズはともかく、マキが\n　常連に居るのが驚きだわ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01610",
+      "sub": "mgfend0.txt",
+      "addr": 5648,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「私はダークスさんとは、長い付き合いですから」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0165e",
+      "sub": "mgfend0.txt",
+      "addr": 5726,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "カテリア",
+      "jp": "「いや、そっちじゃなくて……予選をぶっちぎりで\n　勝ってる事の方に」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x016bf",
+      "sub": "mgfend0.txt",
+      "addr": 5823,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "「一応、鬼族ですから……あ、ダークスさん？\n　なんですか？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01718",
+      "sub": "mgfend0.txt",
+      "addr": 5912,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「え、あ、あうう……角を噛まないでください」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01766",
+      "sub": "mgfend0.txt",
+      "addr": 5990,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「そういえば、怪しい動きがあります」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x017aa",
+      "sub": "mgfend0.txt",
+      "addr": 6058,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「怪しい動き？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x017dc",
+      "sub": "mgfend0.txt",
+      "addr": 6108,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "エリザベス",
+      "jp": "「戦闘力だけでは不公平だから、料理とか愛嬌で選\n　んで欲しいと……\n　なかなかの勢力になりつつあるわ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01864",
+      "sub": "mgfend0.txt",
+      "addr": 6244,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「むう……料理、苦手なのよね」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0189e",
+      "sub": "mgfend0.txt",
+      "addr": 6302,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "「私は得意だからＯＫです。\n　ああ、両方で優勝すれば、二回分かしら」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01905",
+      "sub": "mgfend0.txt",
+      "addr": 6405,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「くっ……この強敵をなんとかしなければ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0194d",
+      "sub": "mgfend0.txt",
+      "addr": 6477,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "カテリア",
+      "jp": "「リズも手強いし……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01985",
+      "sub": "mgfend0.txt",
+      "addr": 6533,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エリザベス",
+      "jp": "「ま、負けません」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x019e0",
+      "sub": "mgfend0.txt",
+      "addr": 6624,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「本当に……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x019ff",
+      "sub": "mgfend0.txt",
+      "addr": 6655,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？\n　なんの話だ？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01a38",
+      "sub": "mgfend0.txt",
+      "addr": 6712,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「負けないって話。\n　あん」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01a59",
+      "sub": "mgfend0.txt",
+      "addr": 6745,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺の私室でエカテーが控えていた。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01a8c",
+      "sub": "mgfend0.txt",
+      "addr": 6796,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「仕事、ちゃんとやれよ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01ae6",
+      "sub": "mgfend0.txt",
+      "addr": 6886,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "エカテー",
+      "jp": "「うん。\n　わかってる。\n　クヴァルみたいな事は、もう嫌だからね」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01b3b",
+      "sub": "mgfend0.txt",
+      "addr": 6971,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ……\n　メリルは裏切ったりはしないだろうけど」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01b90",
+      "sub": "mgfend0.txt",
+      "addr": 7056,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "エカテー",
+      "jp": "「でも、誰もが魔王様……\n　じゃなくて、フォーゼロッテ様の力を奪う方法を\n　知ってしまったわ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01c10",
+      "sub": "mgfend0.txt",
+      "addr": 7184,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「野心を持つのは何処にだって居るわよ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01c47",
+      "sub": "mgfend0.txt",
+      "addr": 7239,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「例えば、お前とか？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01c7d",
+      "sub": "mgfend0.txt",
+      "addr": 7293,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「私はダーリンさえ、傍に居てくれれば十分よ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01cba",
+      "sub": "mgfend0.txt",
+      "addr": 7354,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そりゃ、些細な野望で」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01cf2",
+      "sub": "mgfend0.txt",
+      "addr": 7410,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「大きいと思うけどなぁ。\n　ライバル、多いし」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01d32",
+      "sub": "mgfend0.txt",
+      "addr": 7474,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01d5e",
+      "sub": "mgfend0.txt",
+      "addr": 7518,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "エカテー",
+      "jp": "「そうなのよ。\n　ダーリンが魔王になっちゃったりしたから、さら\n　に激化しちゃって……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01dd8",
+      "sub": "mgfend0.txt",
+      "addr": 7640,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「ああ、そう言えば、ダーリンの命を狙おうとした\n　馬鹿なのがいたから処分しちゃったわよ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01e42",
+      "sub": "mgfend0.txt",
+      "addr": 7746,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前には助けられてるなぁ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01e7e",
+      "sub": "mgfend0.txt",
+      "addr": 7806,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "エカテー",
+      "jp": "「うん。\n　助けてる。\n　だから……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01eb7",
+      "sub": "mgfend0.txt",
+      "addr": 7863,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、これからはお前だけの時間だ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01f01",
+      "sub": "mgfend0.txt",
+      "addr": 7937,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はエカテーを抱き締めた。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01f4a",
+      "sub": "mgfend0.txt",
+      "addr": 8010,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は、迷宮に入るか、女を抱いているかの生活を\n　繰り返していた。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01f91",
+      "sub": "mgfend0.txt",
+      "addr": 8081,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　なかなか忙しい。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x01fa7",
+      "sub": "mgfend0.txt",
+      "addr": 8103,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "　まあ、俺の安全を考え、迷宮には入れないように\n　している動きもチラホラと見えるが、ラキアさん\n　からの仕事の要求は続いている。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02047",
+      "sub": "mgfend0.txt",
+      "addr": 8263,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「迷宮の長である魔王が、迷宮をウロウロするのっ\n　てどう思います？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x020aa",
+      "sub": "mgfend0.txt",
+      "addr": 8362,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「面白いと思います」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x020c2",
+      "sub": "mgfend0.txt",
+      "addr": 8386,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　メリルでは、ラキアさんを止める事は出来ない。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0210e",
+      "sub": "mgfend0.txt",
+      "addr": 8462,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「うう……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0211e",
+      "sub": "mgfend0.txt",
+      "addr": 8478,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　さて……",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02146",
+      "sub": "mgfend0.txt",
+      "addr": 8518,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「どちらへ？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02165",
+      "sub": "mgfend0.txt",
+      "addr": 8549,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、ちょっと部屋へな」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02183",
+      "sub": "mgfend0.txt",
+      "addr": 8579,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺が魔王となった最大の理由は、前魔王であるフォ\n　ーゼロッテの引退だ。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x021d0",
+      "sub": "mgfend0.txt",
+      "addr": 8656,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ではなぜフォーゼロッテは引退を決意したか？",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02200",
+      "sub": "mgfend0.txt",
+      "addr": 8704,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　マイケル動乱の責任を取って？",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02222",
+      "sub": "mgfend0.txt",
+      "addr": 8738,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　違う。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0226d",
+      "sub": "mgfend0.txt",
+      "addr": 8813,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "娘",
+      "jp": "「あ、パパー」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0227f",
+      "sub": "mgfend0.txt",
+      "addr": 8831,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "娘",
+      "jp": "　子供が出来たからだ。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x022a6",
+      "sub": "mgfend0.txt",
+      "addr": 8870,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「コゼロット。\n　元気にしていたか」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x022f1",
+      "sub": "mgfend0.txt",
+      "addr": 8945,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「ふふ。\n　元気盛りで困る」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0231f",
+      "sub": "mgfend0.txt",
+      "addr": 8991,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「膝の上で大人しくしているじゃないか？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0236d",
+      "sub": "mgfend0.txt",
+      "addr": 9069,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「お主が来たからだ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x023a3",
+      "sub": "mgfend0.txt",
+      "addr": 9123,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "コゼロット",
+      "jp": "「えへへー」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x023c0",
+      "sub": "mgfend0.txt",
+      "addr": 9152,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そうかそうか。\n　コゼロットは良い子だな」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02413",
+      "sub": "mgfend0.txt",
+      "addr": 9235,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「しかし、やはりコゼロットの名前はどうなのだ？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02447",
+      "sub": "mgfend0.txt",
+      "addr": 9287,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　この名前にはかなり抵抗された。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0246b",
+      "sub": "mgfend0.txt",
+      "addr": 9323,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　最初は、小さいフォーゼロッテの事であるコゼロッ\n　テと名付けようとしたのだが、それは我のだと怒\n　られた。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x024dd",
+      "sub": "mgfend0.txt",
+      "addr": 9437,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　ならばと、コゼロットと名付けたのだが……",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02518",
+      "sub": "mgfend0.txt",
+      "addr": 9496,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「その件に関しては延々と話し合っただろ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02544",
+      "sub": "mgfend0.txt",
+      "addr": 9540,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ダークス",
+      "jp": "　フォーゼロッテが付けようとした名前は、そりゃ\n　もう愛情タップリだと言うのは理解できるが、大\n　きくなった時にはその名前が原因でグレるんじゃ\n　なかろうかと心配させるようなものばかりだった。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02629",
+      "sub": "mgfend0.txt",
+      "addr": 9769,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "コゼロット",
+      "jp": "「私、自分の名前好きだよー」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02656",
+      "sub": "mgfend0.txt",
+      "addr": 9814,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02664",
+      "sub": "mgfend0.txt",
+      "addr": 9828,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はコゼロットの頭を撫でた。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02686",
+      "sub": "mgfend0.txt",
+      "addr": 9862,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　コゼロットがグレない為にも、フォーゼロッテが\n　付けようとした名前は、永遠に封印だ。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02703",
+      "sub": "mgfend0.txt",
+      "addr": 9987,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「仲が良いのは、良い事なのだが……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02738",
+      "sub": "mgfend0.txt",
+      "addr": 10040,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは。\n　ちゃんとお前も可愛がってやる」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02787",
+      "sub": "mgfend0.txt",
+      "addr": 10119,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "コゼロット",
+      "jp": "「私もー私もー」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x027a8",
+      "sub": "mgfend0.txt",
+      "addr": 10152,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、もちろん。\n　コゼロットも可愛がってやる」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02823",
+      "sub": "mgfend0.txt",
+      "addr": 10275,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「……お前がコゼロットを襲う日が来るかもしれん\n　と思うと、夜も眠れん」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0287d",
+      "sub": "mgfend0.txt",
+      "addr": 10365,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「襲うか！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x028ab",
+      "sub": "mgfend0.txt",
+      "addr": 10411,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "コゼロット",
+      "jp": "「ええ、襲わないの？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x028e7",
+      "sub": "mgfend0.txt",
+      "addr": 10471,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「お、襲う……誰だ！\n　このような言葉を教えたのは！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0292f",
+      "sub": "mgfend0.txt",
+      "addr": 10543,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「お前だ。\n　娘の前で不適切な発言が多過ぎる」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02984",
+      "sub": "mgfend0.txt",
+      "addr": 10628,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「あうう……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x029a3",
+      "sub": "mgfend0.txt",
+      "addr": 10659,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あと、ベタベタし過ぎだ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x029ce",
+      "sub": "mgfend0.txt",
+      "addr": 10702,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「可愛がるのも良いが、厳しさも必要だぞ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02a1c",
+      "sub": "mgfend0.txt",
+      "addr": 10780,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「う、うむ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02a4a",
+      "sub": "mgfend0.txt",
+      "addr": 10826,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "コゼロット",
+      "jp": "「私、厳しいのやだー」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02a71",
+      "sub": "mgfend0.txt",
+      "addr": 10865,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、はいはい。\n　厳しいのはママだけだ。\n　俺は優しいぞー」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02ad5",
+      "sub": "mgfend0.txt",
+      "addr": 10965,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "コゼロット",
+      "jp": "「わーい」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02b05",
+      "sub": "mgfend0.txt",
+      "addr": 11013,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「お主……\n　別室でじっくりと話し合おうではないか」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02b4b",
+      "sub": "mgfend0.txt",
+      "addr": 11083,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02b7b",
+      "sub": "mgfend0.txt",
+      "addr": 11131,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　フォーゼロッテが触れる相手は、俺とコゼロット\n　の二人になった。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02bc2",
+      "sub": "mgfend0.txt",
+      "addr": 11202,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "　俺にベタベタするのは周りの目があるので二人っ\n　きりの時だけだが、コゼロットには遠慮なくベタ\n　ベタできるのが嬉しいらしい。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02c46",
+      "sub": "mgfend0.txt",
+      "addr": 11334,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　まあ、コゼロットの方はベタベタされるのを嫌い、\n　目を離せば逃げ回っているらしいが……",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02ca3",
+      "sub": "mgfend0.txt",
+      "addr": 11427,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　フォーゼロッテは笑う事が多くなった気がする。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02ce2",
+      "sub": "mgfend0.txt",
+      "addr": 11490,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「仕事に戻る。\n　コゼロットの事は任せるぞ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02d35",
+      "sub": "mgfend0.txt",
+      "addr": 11573,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「うむ。\n　任された」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02d50",
+      "sub": "mgfend0.txt",
+      "addr": 11600,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　平穏で刺激的な日々だ。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02d6c",
+      "sub": "mgfend0.txt",
+      "addr": 11628,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　俺はお世辞にも良い育ちをしたとは言えない。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02d9c",
+      "sub": "mgfend0.txt",
+      "addr": 11676,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　だが、冒険者になり、魔王様の部下になり、そし\n　て魔王になれた。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02de3",
+      "sub": "mgfend0.txt",
+      "addr": 11747,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　どこでどう人生が変わるかわからない。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02e0d",
+      "sub": "mgfend0.txt",
+      "addr": 11789,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　しかし、今のこの生活を守りたいと俺は願う。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02e3d",
+      "sub": "mgfend0.txt",
+      "addr": 11837,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　願うが……",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02e4d",
+      "sub": "mgfend0.txt",
+      "addr": 11853,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　願いとは、往々にして破られるものだ。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02edf",
+      "sub": "mgfend0.txt",
+      "addr": 11999,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "報告する悪魔",
+      "jp": "「緊急事態発生！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02f0f",
+      "sub": "mgfend0.txt",
+      "addr": 12047,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「どうなってるの？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02f47",
+      "sub": "mgfend0.txt",
+      "addr": 12103,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "報告する悪魔",
+      "jp": "「要所を突破されました」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02f7d",
+      "sub": "mgfend0.txt",
+      "addr": 12157,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「救援要請」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x02fad",
+      "sub": "mgfend0.txt",
+      "addr": 12205,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "通信する悪魔",
+      "jp": "「駄目です。\n　近くに居るゴラン様、トージョ様の部隊は足止め\n　されてます。\n　他は遠過ぎて間に合いません」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0303a",
+      "sub": "mgfend0.txt",
+      "addr": 12346,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「むうっ。\n　連携が取れているわね」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03083",
+      "sub": "mgfend0.txt",
+      "addr": 12419,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "通信する悪魔",
+      "jp": "「え？\n　あれ？\n　エカテー様の部隊、到着しました！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x030df",
+      "sub": "mgfend0.txt",
+      "addr": 12511,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "通信する悪魔",
+      "jp": "「正門前で交戦開始。\n　正門の死守に徹するとの事です！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0313c",
+      "sub": "mgfend0.txt",
+      "addr": 12604,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "通信する悪魔",
+      "jp": "「だから、持ち場を離れてた事は許して、と言って\n　います」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03195",
+      "sub": "mgfend0.txt",
+      "addr": 12693,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「う……し、仕方が無いと伝えて」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x031d9",
+      "sub": "mgfend0.txt",
+      "addr": 12761,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "通信する悪魔",
+      "jp": "「了解しました」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03207",
+      "sub": "mgfend0.txt",
+      "addr": 12807,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「魔王様は？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03239",
+      "sub": "mgfend0.txt",
+      "addr": 12857,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "報告する悪魔",
+      "jp": "「玉座です」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03263",
+      "sub": "mgfend0.txt",
+      "addr": 12899,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "メリル",
+      "jp": "「退避……いや、逃げないか……\n　守備隊は、所定の位置へ。\n　玉座に近づけるな！\n　手空きの者は正門でエカテー様の援軍に」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03304",
+      "sub": "mgfend0.txt",
+      "addr": 13060,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "報告する悪魔",
+      "jp": "「はっ。\n　え、あれ……なんだ？\n　べ、別働部隊だ！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0335a",
+      "sub": "mgfend0.txt",
+      "addr": 13146,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「なにっ！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0338a",
+      "sub": "mgfend0.txt",
+      "addr": 13194,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "報告する悪魔",
+      "jp": "「魔王の間に入られました！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x033eb",
+      "sub": "mgfend0.txt",
+      "addr": 13291,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「居たな！\n　魔王！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03406",
+      "sub": "mgfend0.txt",
+      "addr": 13318,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　魔王の間に乱入してきた者は、見知った顔だった。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03447",
+      "sub": "mgfend0.txt",
+      "addr": 13383,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……シアか」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03493",
+      "sub": "mgfend0.txt",
+      "addr": 13459,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「そうだ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x034ae",
+      "sub": "mgfend0.txt",
+      "addr": 13486,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「懐かしいな」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x034d8",
+      "sub": "mgfend0.txt",
+      "addr": 13528,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ああ、懐かしい」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x034fb",
+      "sub": "mgfend0.txt",
+      "addr": 13563,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「子供はどうした？\n　無事に産まれたか？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03542",
+      "sub": "mgfend0.txt",
+      "addr": 13634,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「元気に育っている。\n　男の子だ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03576",
+      "sub": "mgfend0.txt",
+      "addr": 13686,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それは何より」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x035a2",
+      "sub": "mgfend0.txt",
+      "addr": 13730,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x035e8",
+      "sub": "mgfend0.txt",
+      "addr": 13800,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「さて……少し言わせて貰おう」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03622",
+      "sub": "mgfend0.txt",
+      "addr": 13858,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "シア",
+      "jp": "「無理矢理に貴様の相手をさせられ、奴隷のような\n　日々を過ごし。\n　家事手伝いを覚えさせられ、慣れたと思った頃に\n　ここは危ないからと放り出された」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x036d5",
+      "sub": "mgfend0.txt",
+      "addr": 14037,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「怒りはあったが、私の身を案じてくれているのだ\n　なと、感謝の気持ちはあった」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03740",
+      "sub": "mgfend0.txt",
+      "addr": 14144,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「しかし！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03768",
+      "sub": "mgfend0.txt",
+      "addr": 14184,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「迷宮での騒動が収まっても、迎えに来ず！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x037ae",
+      "sub": "mgfend0.txt",
+      "addr": 14254,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「あまつさえ、魔王になったと聞いた……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x037f2",
+      "sub": "mgfend0.txt",
+      "addr": 14322,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「驚いた」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03818",
+      "sub": "mgfend0.txt",
+      "addr": 14360,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「本当に驚いた」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03844",
+      "sub": "mgfend0.txt",
+      "addr": 14404,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「自分が、ここまで怒りの感情を冷静にコントロー\n　ルできるのかと驚いた」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0389e",
+      "sub": "mgfend0.txt",
+      "addr": 14494,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あー、シ、シア……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x038d0",
+      "sub": "mgfend0.txt",
+      "addr": 14544,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「私の怒り、受け止めて貰う！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x038ff",
+      "sub": "mgfend0.txt",
+      "addr": 14591,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それ、受け止めたら死ぬよな」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03939",
+      "sub": "mgfend0.txt",
+      "addr": 14649,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「黙れ！\n　行くぞ！」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03954",
+      "sub": "mgfend0.txt",
+      "addr": 14676,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　魔王としての、俺の苦難は続いた。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x039c1",
+      "sub": "mgfend0.txt",
+      "addr": 14785,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　ちなみに。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x039d1",
+      "sub": "mgfend0.txt",
+      "addr": 14801,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　シアを返り討ちにした俺は、息子を見る為に地上\n　にこっそりと移動。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03a5b",
+      "sub": "mgfend0.txt",
+      "addr": 14939,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ふぁ、あ、ああん」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03a8f",
+      "sub": "mgfend0.txt",
+      "addr": 14991,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「お姉様、あぁん」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03abd",
+      "sub": "mgfend0.txt",
+      "addr": 15037,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ふぁ、ぁ、くぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03af7",
+      "sub": "mgfend0.txt",
+      "addr": 15095,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「あん、ん、んあ、んあ、んぁ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03b31",
+      "sub": "mgfend0.txt",
+      "addr": 15153,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「あ、こら、そこは……\n　ダークス、あ、やめ、ふぁん」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03b88",
+      "sub": "mgfend0.txt",
+      "addr": 15240,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「お姉様ばかり、あぁん、ずるい……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03bd2",
+      "sub": "mgfend0.txt",
+      "addr": 15314,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　シアとアレシアの二人を楽しんだ。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03c36",
+      "sub": "mgfend0.txt",
+      "addr": 15414,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「私も子供が欲しいんだけど」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03c6e",
+      "sub": "mgfend0.txt",
+      "addr": 15470,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「と言ってるが……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03c93",
+      "sub": "mgfend0.txt",
+      "addr": 15507,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「出来るまで、やるつもりだが」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03ccd",
+      "sub": "mgfend0.txt",
+      "addr": 15565,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「では、私には二人目か？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03cf8",
+      "sub": "mgfend0.txt",
+      "addr": 15608,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「嫌か？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03d1e",
+      "sub": "mgfend0.txt",
+      "addr": 15646,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「嫌なら、こんな事はしていない」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03d4f",
+      "sub": "mgfend0.txt",
+      "addr": 15695,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「だよな」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03d75",
+      "sub": "mgfend0.txt",
+      "addr": 15733,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ダークス」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03d92",
+      "sub": "mgfend0.txt",
+      "addr": 15762,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03db6",
+      "sub": "mgfend0.txt",
+      "addr": 15798,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「寂しかったんだからな」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03ddf",
+      "sub": "mgfend0.txt",
+      "addr": 15839,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……悪かった」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03e0f",
+      "sub": "mgfend0.txt",
+      "addr": 15887,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「ああん、私も寂しかったです。\n　全然、来なくなっちゃって」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03e68",
+      "sub": "mgfend0.txt",
+      "addr": 15976,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……全然、来なくなった？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03ea4",
+      "sub": "mgfend0.txt",
+      "addr": 16036,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「ええ。\n　前は時々、地上に来て私と……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03eeb",
+      "sub": "mgfend0.txt",
+      "addr": 16107,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "「ほう。\n　初耳だ。\n　詳しく聞かせて貰おうか」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03f2e",
+      "sub": "mgfend0.txt",
+      "addr": 16174,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x03f3a",
+      "sub": "mgfend0.txt",
+      "addr": 16186,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は身の危険を察知し、激しく腰を動かしてシア\n　とアレシアの子宮を俺の精液で満たし続けてやっ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x04040",
+      "sub": "mgfend0.txt",
+      "addr": 16448,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「うー、頭痛い……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0407a",
+      "sub": "mgfend0.txt",
+      "addr": 16506,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「二日酔いかい？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x040aa",
+      "sub": "mgfend0.txt",
+      "addr": 16554,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0410c",
+      "sub": "mgfend0.txt",
+      "addr": 16652,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「探索に出るとわかっていたのに、珍しいですね」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x041c0",
+      "sub": "mgfend0.txt",
+      "addr": 16832,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「ついタダ酒だったから」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x041fe",
+      "sub": "mgfend0.txt",
+      "addr": 16894,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「タダ酒って……\n　ああ、アレシア様の振る舞い酒か」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0428d",
+      "sub": "mgfend0.txt",
+      "addr": 17037,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "アヤカ",
+      "jp": "「しかし……\n　ジョン殿ほどでしたら質の悪いタダ酒ではなく、\n　ちゃんとしたお酒をお飲みになればと思うのです\n　が……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x04396",
+      "sub": "mgfend0.txt",
+      "addr": 17302,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「あははは。\n　無理無理。\n　お金、全部使っちゃったからね」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x043f2",
+      "sub": "mgfend0.txt",
+      "addr": 17394,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x04454",
+      "sub": "mgfend0.txt",
+      "addr": 17492,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「冒険者ってのは、いつ死ぬかわからないんだ。\n　金を貯めても仕方が無いだろ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x04503",
+      "sub": "mgfend0.txt",
+      "addr": 17667,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「そう。\n　だから、ボクも本をたくさん買っちゃって金欠。\n　他のみんなも……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x045af",
+      "sub": "mgfend0.txt",
+      "addr": 17839,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「新しい武具が欲しくて……」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x04625",
+      "sub": "mgfend0.txt",
+      "addr": 17957,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ついつい」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0468d",
+      "sub": "mgfend0.txt",
+      "addr": 18061,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「魔法のアイテムって高いしね」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x046cb",
+      "sub": "mgfend0.txt",
+      "addr": 18123,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「でも、……アヤカは貯めてそうね」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x04747",
+      "sub": "mgfend0.txt",
+      "addr": 18247,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アヤカ",
+      "jp": "「あはは。\n　私は……その、ここに来るまでに迷惑を掛けた方\n　々に送金していますから」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x047f9",
+      "sub": "mgfend0.txt",
+      "addr": 18425,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「へー」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x0485b",
+      "sub": "mgfend0.txt",
+      "addr": 18523,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「ま、揃った事だし……行くか」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x048db",
+      "sub": "mgfend0.txt",
+      "addr": 18651,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「そうだね。\n　今日、アタックする場所はこの辺りで……\n　誰もまだ入った事は無い筈だよ」",
+      "en": ""
+    },
+    {
+      "id": "mgfend0.txt:0x04948",
+      "sub": "mgfend0.txt",
+      "addr": 18760,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "　冒険者は、冒険を続けている。",
+      "en": ""
+    }
+  ]
+}

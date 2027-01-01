@@ -1,0 +1,2589 @@
+{
+  "source": "BunnyDRM.exe",
+  "count": 369,
+  "entries": [
+    {
+      "va": "0x473c1c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "敵の先制攻撃！",
+      "en": "Enemy strikes first!"
+    },
+    {
+      "va": "0x473c2c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "味方の先制攻撃！",
+      "en": "Preemptive strike!"
+    },
+    {
+      "va": "0x47429c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[s4c4e0]入手した金",
+      "en": "[s4c4e0]Money Gained"
+    },
+    {
+      "va": "0x4742b8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[s4e0]%dＢ入手した",
+      "en": "[s4e0]Gained %dB"
+    },
+    {
+      "va": "0x4742d4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "はレベルが",
+      "en": " gained "
+    },
+    {
+      "va": "0x4742e8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "上がった|",
+      "en": " Lv!|"
+    },
+    {
+      "va": "0x4742f4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[s4c4e0]得た経験値",
+      "en": "[s4c4e0]EXP Gained"
+    },
+    {
+      "va": "0x474310",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[s4e0]生存したメンバーは経験値%dを得た",
+      "en": "[s4e0]Surviving members gained %d EXP"
+    },
+    {
+      "va": "0x474340",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[s4c4e0]レベルアップした仲間",
+      "en": "[s4c4e0]Leveled Up"
+    },
+    {
+      "va": "0x4743c0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "を手に入れた|",
+      "en": " obtained!|"
+    },
+    {
+      "va": "0x474404",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[s4c4e0]入手したアイテム",
+      "en": "[s4c4e0]Items Obtained"
+    },
+    {
+      "va": "0x4752d0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "セーブデータの作成に失敗しました。",
+      "en": "Failed to create save data."
+    },
+    {
+      "va": "0x475840",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[rs6]ゲーム開始に必要なファイルがありません。\n再インストールしてください。",
+      "en": "[rs6]Required game files are missing.\nPlease reinstall the game."
+    },
+    {
+      "va": "0x475c10",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ＨＤＤにセーブデータの作成に\n必要な空き容量がありません。\nゲームのデータを保存できない場合があります。",
+      "en": "Not enough free HDD space\nto create save data.\nGame data may fail to save."
+    },
+    {
+      "va": "0x475d3c",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "[b+]転移[b-]",
+      "en": "[b+]Warp[b-]"
+    },
+    {
+      "va": "0x475d54",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "[b+]警報[b-]",
+      "en": "[b+]Alarm[b-]"
+    },
+    {
+      "va": "0x475d6c",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "[b+]硫酸[b-]",
+      "en": "[b+]Acid[b-]"
+    },
+    {
+      "va": "0x475d84",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "[b+]霧[b-]",
+      "en": "[b+]Mist[b-]"
+    },
+    {
+      "va": "0x475d98",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "[b+]闇[b-]",
+      "en": "[b+]Dark[b-]"
+    },
+    {
+      "va": "0x475dac",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "[b+]火炎[b-]",
+      "en": "[b+]Fire[b-]"
+    },
+    {
+      "va": "0x475dc4",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "[b+]電撃[b-]",
+      "en": "[b+]Shock[b-]"
+    },
+    {
+      "va": "0x475ddc",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "[b+]爆破[b-]",
+      "en": "[b+]Blast[b-]"
+    },
+    {
+      "va": "0x475df4",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "の[e0c8]思い込み",
+      "en": "'s [e0c8]Guess"
+    },
+    {
+      "va": "0x475e0c",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "の[c1]考え",
+      "en": "'s [c1]Thought"
+    },
+    {
+      "va": "0x475e1c",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "の[e0c4]直感",
+      "en": "'s [e0c4]Intuition"
+    },
+    {
+      "va": "0x475e30",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "の[c0]予想",
+      "en": "'s [c0]Estimate"
+    },
+    {
+      "va": "0x475e40",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "の[c2]推理",
+      "en": "'s [c2]Deduction"
+    },
+    {
+      "va": "0x475e50",
+      "refs_text": 0,
+      "ptr_table": true,
+      "jp": "の[c3]能力",
+      "en": "'s [c3]Skill"
+    },
+    {
+      "va": "0x476084",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "持",
+      "en": "In"
+    },
+    {
+      "va": "0x476088",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "倉",
+      "en": "St"
+    },
+    {
+      "va": "0x4760cc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "呪",
+      "en": "C"
+    },
+    {
+      "va": "0x4760d0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "壊",
+      "en": "B"
+    },
+    {
+      "va": "0x4760d4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "？",
+      "en": "?"
+    },
+    {
+      "va": "0x4760d8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "装",
+      "en": "E"
+    },
+    {
+      "va": "0x4761a8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "倉庫へ↓",
+      "en": "To Storage ↓"
+    },
+    {
+      "va": "0x4761b4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "倉庫に入った",
+      "en": "Stored in Storage"
+    },
+    {
+      "va": "0x4761c4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "持ち物へ↓",
+      "en": "To Bag ↓"
+    },
+    {
+      "va": "0x4761d0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "持ち物に入った",
+      "en": "Added to Bag"
+    },
+    {
+      "va": "0x4761e0",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "装備",
+      "en": "Equip"
+    },
+    {
+      "va": "0x4761e8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "はずす",
+      "en": "Unequip"
+    },
+    {
+      "va": "0x4761f0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "壊す",
+      "en": "Break"
+    },
+    {
+      "va": "0x4761f8",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "直す",
+      "en": "Repair"
+    },
+    {
+      "va": "0x476210",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "開ける↓",
+      "en": "Open ↓"
+    },
+    {
+      "va": "0x476254",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "無い",
+      "en": "None"
+    },
+    {
+      "va": "0x47628c",
+      "refs_text": 5,
+      "ptr_table": false,
+      "jp": "持ち物ソート",
+      "en": "Sort Bag"
+    },
+    {
+      "va": "0x47629c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "倉庫ソート",
+      "en": "Sort Storage"
+    },
+    {
+      "va": "0x476488",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "地図データをこれ以上登録できません %x",
+      "en": "Cannot register more map data %x"
+    },
+    {
+      "va": "0x4764d8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "dunId = %X 使える敵マスが見つかりません(0,0)を指定します",
+      "en": "dunId = %X No usable enemy tile found; defaulting to (0,0)"
+    },
+    {
+      "va": "0x476540",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "id = %X 移動できる出口が見つかりません。現在位置(%d,%d)を出口とします。",
+      "en": "id = %X No reachable exit found. Using current position (%d,%d) as exit."
+    },
+    {
+      "va": "0x4765b8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "id = %X 移動できる入口が見つかりません。現在位置(%d,%d)を入口とします。",
+      "en": "id = %X No reachable entrance found. Using current position (%d,%d) as entrance."
+    },
+    {
+      "va": "0x476610",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "マップ変更登録数オーバー %X:(%d,%d)%d = %d ",
+      "en": "Map change registry overflow %X:(%d,%d)%d = %d "
+    },
+    {
+      "va": "0x476668",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "type = %d マップ一部変更データ削除",
+      "en": "type = %d Deleted partial map change data"
+    },
+    {
+      "va": "0x476958",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "これ以上任務を受けれません [%d]%s",
+      "en": "Cannot accept any more missions [%d]%s"
+    },
+    {
+      "va": "0x47699c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "新規任務 [%d]%s",
+      "en": "New Mission [%d]%s"
+    },
+    {
+      "va": "0x4769b4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "任務破棄 [%d]%s",
+      "en": "Mission Abandoned [%d]%s"
+    },
+    {
+      "va": "0x4769dc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "開始状態",
+      "en": "Started"
+    },
+    {
+      "va": "0x4769e8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "実行中",
+      "en": "Active"
+    },
+    {
+      "va": "0x4769f0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "成功状態",
+      "en": "Succeeded"
+    },
+    {
+      "va": "0x4769fc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "失敗状態",
+      "en": "Failed"
+    },
+    {
+      "va": "0x476a08",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "状態変化 [%d] %s->%s",
+      "en": "Status Change [%d] %s->%s"
+    },
+    {
+      "va": "0x476a40",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "任務変更 [%d]",
+      "en": "Mission Updated [%d]"
+    },
+    {
+      "va": "0x476a74",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "任務停止 [%d]",
+      "en": "Mission Paused [%d]"
+    },
+    {
+      "va": "0x476a88",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "報酬として%dＢ手に入れた|功績値が%dあがった",
+      "en": "Received %dB as a reward!|Merit increased by %d."
+    },
+    {
+      "va": "0x476c20",
+      "refs_text": 32,
+      "ptr_table": false,
+      "jp": "%s 不正なCtrlNo[%d]",
+      "en": "%s Invalid CtrlNo[%d]"
+    },
+    {
+      "va": "0x476c5c",
+      "refs_text": 4,
+      "ptr_table": false,
+      "jp": "%s 不正なCtrlName[%s]",
+      "en": "%s Invalid CtrlName[%s]"
+    },
+    {
+      "va": "0x476ca0",
+      "refs_text": 4,
+      "ptr_table": false,
+      "jp": "%s 不正なName[%s]",
+      "en": "%s Invalid Name[%s]"
+    },
+    {
+      "va": "0x476d38",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "オートセーブ---------",
+      "en": "Auto-Save---------"
+    },
+    {
+      "va": "0x476d98",
+      "refs_text": 2,
+      "ptr_table": true,
+      "jp": "一部のハードウェアやドライバにおきまして、\n正常なフルスクリーン表示が出来ない可能性がございます。\n念のため、ゲーム中であればセーブしてからOKを押してください。\n(このメッセージは初回のみ出現します)",
+      "en": "Some hardware or drivers may not display\nfullscreen mode properly.\nJust in case, please save your game before clicking OK.\n(This message only appears the first time.)"
+    },
+    {
+      "va": "0x476e8c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "システムデータの読込に失敗しました。",
+      "en": "Failed to load system data."
+    },
+    {
+      "va": "0x476eb8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "システムデータの保存に失敗しました。\n他のプログラムでシステムファイルが使用中の可能性がございます。\nしばらくお待ちになってから、もう一度データをセーブして下さい。",
+      "en": "Failed to save system data.\nAnother program may be using the system file.\nPlease wait a moment and try saving again."
+    },
+    {
+      "va": "0x476f60",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ステータス更新がoffのままのパーティ[%d] = %d",
+      "en": "Party with status update left off [%d] = %d"
+    },
+    {
+      "va": "0x476fd0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ゲームを終了しますか？",
+      "en": "Exit the game?"
+    },
+    {
+      "va": "0x476fe8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "タイトルに戻りますか？",
+      "en": "Return to the title screen?"
+    },
+    {
+      "va": "0x4775b4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "パーティに空きスペースがありません",
+      "en": "No open space in the party."
+    },
+    {
+      "va": "0x4775f8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "%s[%d] dunId = %xに参入",
+      "en": "%s[%d] entered dunId = %x"
+    },
+    {
+      "va": "0x477640",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[%d]不正な移動ルート[%X:%d:%d]が指定された→ランダム化",
+      "en": "[%d] Invalid move route [%X:%d:%d] specified -> randomized"
+    },
+    {
+      "va": "0x477688",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ランダム",
+      "en": "Random"
+    },
+    {
+      "va": "0x47769c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "入口",
+      "en": "Entrance"
+    },
+    {
+      "va": "0x4776a4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "往復",
+      "en": "Patrol"
+    },
+    {
+      "va": "0x477738",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "移動時毒ダメージ",
+      "en": "Movement poison damage"
+    },
+    {
+      "va": "0x477774",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "敵　移動時毒ダメージ",
+      "en": "Enemy movement poison damage"
+    },
+    {
+      "va": "0x4777f4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "%s[%d](%d,%d)目標を%sへ",
+      "en": "%s[%d](%d,%d) set target to %s"
+    },
+    {
+      "va": "0x477838",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "%s[%d](%d,%d)移動できないため目標%sへの変更失敗",
+      "en": "%s[%d](%d,%d) cannot move; failed to change target to %s"
+    },
+    {
+      "va": "0x477878",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[ランダム](%d,%d)",
+      "en": "<Random>(%d,%d)"
+    },
+    {
+      "va": "0x477894",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[出口](%d,%d)",
+      "en": "<Exit>(%d,%d)"
+    },
+    {
+      "va": "0x4778ac",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "[入口](%d,%d)",
+      "en": "<Entrance>(%d,%d)"
+    },
+    {
+      "va": "0x4778c4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[往復](%d,%d)",
+      "en": "<Patrol>(%d,%d)"
+    },
+    {
+      "va": "0x4778dc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[停止](%d,%d)",
+      "en": "<Stop>(%d,%d)"
+    },
+    {
+      "va": "0x4778f4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[ワープ脱出](%d,%d)",
+      "en": "<Warp Escape>(%d,%d)"
+    },
+    {
+      "va": "0x477914",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[%d]目標のイベント化(%d)",
+      "en": "[%d] Converted target to event (%d)"
+    },
+    {
+      "va": "0x477954",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[%d]不正な移動ルート[%X:%d:%d]が指定された",
+      "en": "[%d] Invalid move route [%X:%d:%d] specified"
+    },
+    {
+      "va": "0x477990",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[%d]未設定の移動ルート[%X:%d:%d]が指定された",
+      "en": "[%d] Unset move route [%X:%d:%d] specified"
+    },
+    {
+      "va": "0x477a34",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ターン経過強制目標達成",
+      "en": "Forced target completion by turn limit"
+    },
+    {
+      "va": "0x477a4c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "移動しないターン(%d/%d) (%d,%d,%d)",
+      "en": "Idle turns (%d/%d) (%d,%d,%d)"
+    },
+    {
+      "va": "0x477a84",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "移動しないパーティ",
+      "en": "Stationary party"
+    },
+    {
+      "va": "0x477a98",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "%d/%d)　now(%d,%d,%d)->chk(%d,%d)->trg(%d,%d)",
+      "en": "%d/%d) now(%d,%d,%d)->chk(%d,%d)->trg(%d,%d)"
+    },
+    {
+      "va": "0x477dbc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "●dunId = %x 敵パーティ移動開始",
+      "en": "* dunId = %x Enemy party move start"
+    },
+    {
+      "va": "0x477de8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "・[%d]",
+      "en": "- [%d]"
+    },
+    {
+      "va": "0x477df4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "●dunId = %x 敵パーティ移動終了",
+      "en": "* dunId = %x Enemy party move end"
+    },
+    {
+      "va": "0x477e20",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "type = %d パーティの削除",
+      "en": "type = %d Deleted party"
+    },
+    {
+      "va": "0x477ef4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "パーティ自動消滅",
+      "en": "Party auto-despawned"
+    },
+    {
+      "va": "0x4780a0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "プロローグを見ます。",
+      "en": "Watch the prologue."
+    },
+    {
+      "va": "0x4780b8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ゲームを初めからスタートします。",
+      "en": "Start a new game from the beginning."
+    },
+    {
+      "va": "0x4780dc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ゲームを続きから始めます。",
+      "en": "Continue from saved data."
+    },
+    {
+      "va": "0x4780f8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "オプション画面を呼び出します。",
+      "en": "Open the options menu."
+    },
+    {
+      "va": "0x478118",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "おまけモードです。",
+      "en": "Open Extras mode."
+    },
+    {
+      "va": "0x47812c",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "ゲームを終了します。",
+      "en": "Exit the game."
+    },
+    {
+      "va": "0x478148",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "画面をフルスクリーンにします。|ドライバー、グラフィックカードの種類によっては、|止まってしまうこともあります。|また、ノート型など一部のコンピュータでは|フルスクリーンにできません。",
+      "en": "Switch to fullscreen mode.|Depending on your drivers or graphics card,|the game may freeze.|Fullscreen may also be unavailable|on some laptops and other PCs."
+    },
+    {
+      "va": "0x478204",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "画面をウインドウモードにします。|[c5]＜標準＞",
+      "en": "Switch to windowed mode.|[c5]<Default>"
+    },
+    {
+      "va": "0x478238",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "画面切り替えに|エフェクトを使用します。|[c5]＜標準＞",
+      "en": "Use transition effects|when changing screens.|[c5]<Default>"
+    },
+    {
+      "va": "0x478274",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "画面切り替えに|エフェクトをなるべく使用しません。",
+      "en": "Minimize transition effects|when changing screens."
+    },
+    {
+      "va": "0x4782a8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "メッセージを最速で|表示します。",
+      "en": "Display messages|instantly."
+    },
+    {
+      "va": "0x4782cc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "メッセージを１文字ずつ|速く表示します。",
+      "en": "Display messages|quickly."
+    },
+    {
+      "va": "0x4782f8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "メッセージを１文字ずつ|普通の速度で表示します。|[c5]＜標準＞",
+      "en": "Display messages|at normal speed.|[c5]<Default>"
+    },
+    {
+      "va": "0x47833c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "メッセージを１文字ずつ|少し遅めの速度で表示します。",
+      "en": "Display messages|slightly slowly."
+    },
+    {
+      "va": "0x478374",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "メッセージを１文字ずつ|ゆっくりと表示します。",
+      "en": "Display messages|slowly."
+    },
+    {
+      "va": "0x4783a4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ＢＧＭを再生します。|[c5]＜標準＞",
+      "en": "Enable BGM playback.|[c5]<Default>"
+    },
+    {
+      "va": "0x4783cc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ＢＧＭを再生しません。",
+      "en": "Disable BGM playback."
+    },
+    {
+      "va": "0x4783e4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ＢＧＭの|ボリュームを上げます。|(最大１５)",
+      "en": "Increase BGM|volume.|(Max: 15)"
+    },
+    {
+      "va": "0x478414",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ＢＧＭの|ボリュームを下げます。|(最小０)",
+      "en": "Decrease BGM|volume.|(Min: 0)"
+    },
+    {
+      "va": "0x478444",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "現在のＢＧＭのボリュームです。|最小０～最大１５です。",
+      "en": "Current BGM volume.|Range: 0 to 15."
+    },
+    {
+      "va": "0x47847c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "効果音（ＳＥ）を出します。|[c5]＜標準＞",
+      "en": "Enable sound effects (SE).|[c5]<Default>"
+    },
+    {
+      "va": "0x4784ac",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "効果音（ＳＥ）を出しません。",
+      "en": "Disable sound effects (SE)."
+    },
+    {
+      "va": "0x4784cc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "効果音（ＳＥ）のボリュームを上げます。|(最大１５)",
+      "en": "Increase sound effect (SE) volume.|(Max: 15)"
+    },
+    {
+      "va": "0x478504",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "効果音（ＳＥ）のボリュームを下げます。|(最小０)",
+      "en": "Decrease sound effect (SE) volume.|(Min: 0)"
+    },
+    {
+      "va": "0x478538",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "現在の効果音（ＳＥ）のボリュームです。|最小０～最大１５です。",
+      "en": "Current sound effect (SE) volume.|Range: 0 to 15."
+    },
+    {
+      "va": "0x478578",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "音声を再生します。|[c5]＜標準＞",
+      "en": "Enable voice playback.|[c5]<Default>"
+    },
+    {
+      "va": "0x4785a0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "音声を再生しません。",
+      "en": "Disable voice playback."
+    },
+    {
+      "va": "0x4785b8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "音声のボリュームを上げます。|(最大１５)",
+      "en": "Increase voice volume.|(Max: 15)"
+    },
+    {
+      "va": "0x4785e4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "音声のボリュームを下げます。|(最小０)",
+      "en": "Decrease voice volume.|(Min: 0)"
+    },
+    {
+      "va": "0x478610",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "現在の音声のボリュームです。|最小０～最大１５です。",
+      "en": "Current voice volume.|Range: 0 to 15."
+    },
+    {
+      "va": "0x478648",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "このウインドウを非表示にします。|また、どの表示設定でも|シフトキーを押すことにより|表示させることが可能です。",
+      "en": "Hide this help window.|You can still display it anytime|by holding the Shift key,|regardless of this setting."
+    },
+    {
+      "va": "0x4786c0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "このウインドウが出るまでの時間を|速くします。|また、どの表示設定でも|シフトキーを押すことにより|表示させることが可能です。",
+      "en": "Show this help window|after a short delay.|You can also display it anytime|by holding the Shift key,|regardless of this setting."
+    },
+    {
+      "va": "0x478740",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "このウインドウが出るまでの時間を|通常にします。|また、どの表示設定でも|シフトキーを押すことにより|表示させることが可能です。|[c5]＜標準＞",
+      "en": "Show this help window|after the normal delay.|You can also display it anytime|by holding the Shift key,|regardless of this setting.|[c5]<Default>"
+    },
+    {
+      "va": "0x4787d8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "このウインドウが出るまでの時間を|遅くします。|また、どの表示設定でも|シフトキーを押すことにより|表示させることが可能です。",
+      "en": "Show this help window|after a longer delay.|You can also display it anytime|by holding the Shift key,|regardless of this setting."
+    },
+    {
+      "va": "0x478858",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "メッセージ表示中の右クリックの動作を|メッセージスキップにします。|[c5]＜標準＞",
+      "en": "Set right-click during messages|to skip text.|[c5]<Default>"
+    },
+    {
+      "va": "0x4788b0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "メッセージ表示中の右クリックの動作を|メッセージＯＦＦにします。",
+      "en": "Set right-click during messages|to hide the text box."
+    },
+    {
+      "va": "0x4788f4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "メッセージウインドウの|半透明度をかなり薄くします。",
+      "en": "Set message window|opacity to very light."
+    },
+    {
+      "va": "0x47892c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "メッセージウインドウの|半透明度を薄くします。",
+      "en": "Set message window|opacity to light."
+    },
+    {
+      "va": "0x478960",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "メッセージウインドウの|半透明度を標準にします。|[c5]＜標準＞",
+      "en": "Set message window|opacity to normal.|[c5]<Default>"
+    },
+    {
+      "va": "0x4789a4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "メッセージウインドウの|半透明度を濃くします。",
+      "en": "Set message window|opacity to dark."
+    },
+    {
+      "va": "0x4789d4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "メッセージウインドウの|半透明度をかなり濃くします。",
+      "en": "Set message window|opacity to very dark."
+    },
+    {
+      "va": "0x478a0c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ゲームの演出等を通常に設定します。|[c5]＜標準＞",
+      "en": "Set game effects and speed to normal.|[c5]<Default>"
+    },
+    {
+      "va": "0x478a48",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ゲームの演出等を早めに設定します。|一部の確認メッセージを省略します。",
+      "en": "Set game effects and speed to fast.|Skips some confirmation prompts."
+    },
+    {
+      "va": "0x478a90",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ゲームの演出等を高速に設定します。|ほとんどの確認メッセージを省略します。",
+      "en": "Set game effects and speed to high.|Skips most confirmation prompts."
+    },
+    {
+      "va": "0x478ae0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "３Ｄ画面で補助ライトを使用しません。|画面全体が暗くなります。",
+      "en": "Disable auxiliary lighting in 3D view.|The entire screen becomes darker."
+    },
+    {
+      "va": "0x478b20",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "３Ｄ画面で補助ライトを使用します。|[c5]＜標準＞",
+      "en": "Use auxiliary lighting in 3D view.|[c5]<Default>"
+    },
+    {
+      "va": "0x478b58",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "３Ｄ画面で補助ライトを強めに使用します。|画面全体が明るくなります。",
+      "en": "Use stronger auxiliary lighting in 3D view.|The entire screen becomes brighter."
+    },
+    {
+      "va": "0x478ba0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "３Ｄ画面で補助ライトをかなり強めに使用します。|画面全体がかなり明るくなります。",
+      "en": "Use very strong auxiliary lighting in 3D view.|The entire screen becomes much brighter."
+    },
+    {
+      "va": "0x478bf8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "３Ｄ画面で補助ライトを最大にします。|画面全体が最も明るくなります。",
+      "en": "Maximize auxiliary lighting in 3D view.|The entire screen is at maximum brightness."
+    },
+    {
+      "va": "0x478c40",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "３Ｄ画面での視点移動を最速にします。",
+      "en": "Set 3D camera movement to fastest."
+    },
+    {
+      "va": "0x478c68",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "３Ｄ画面での視点移動を速くします。",
+      "en": "Set 3D camera movement to fast."
+    },
+    {
+      "va": "0x478c8c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "３Ｄ画面での視点移動を少し速くします。",
+      "en": "Set 3D camera movement to slightly fast."
+    },
+    {
+      "va": "0x478cb4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "３Ｄ画面での視点移動を通常の速度にします。|[c5]＜標準＞",
+      "en": "Set 3D camera movement to normal speed.|[c5]<Default>"
+    },
+    {
+      "va": "0x478cf4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "３Ｄ画面での視点移動を遅くします。",
+      "en": "Set 3D camera movement to slow."
+    },
+    {
+      "va": "0x478d18",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "オートセーブを行いません。",
+      "en": "Disable auto-save."
+    },
+    {
+      "va": "0x478d34",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ダンジョン進入、脱出時に|オートセーブを行います。",
+      "en": "Auto-save when entering|or leaving a dungeon."
+    },
+    {
+      "va": "0x478d68",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ダンジョン進入、脱出時や、|戦闘終了時にオートセーブを行います。|[c5]＜標準＞",
+      "en": "Auto-save when entering/leaving|a dungeon or after battles.|[c5]<Default>"
+    },
+    {
+      "va": "0x478dc0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ダンジョン進入、脱出時や、|ダンジョン内で動くたびにオートセーブを行います。",
+      "en": "Auto-save when entering/leaving a dungeon|and on every step inside a dungeon."
+    },
+    {
+      "va": "0x478e10",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "戦闘中にパーティーの隊列が変わった場合でも、|戦闘が終了したら戦闘前の隊列に戻します。|[c5]＜標準＞",
+      "en": "Restore your pre-battle formation|after battle if it changed during combat.|[c5]<Default>"
+    },
+    {
+      "va": "0x478e80",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "戦闘中にパーティーの隊列が変わった場合、|戦闘が終了しても変わった隊列のままにします。",
+      "en": "Keep formation changes made during battle|even after combat ends."
+    },
+    {
+      "va": "0x478ed8",
+      "refs_text": 3,
+      "ptr_table": false,
+      "jp": "タイトルに戻ります。",
+      "en": "Return to the title screen."
+    },
+    {
+      "va": "0x478ef0",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "ゲームに戻ります。",
+      "en": "Return to the game."
+    },
+    {
+      "va": "0x478f04",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "ボタンの割り当てを変更します。",
+      "en": "Change button assignments."
+    },
+    {
+      "va": "0x478f50",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ミッションのリフレッシュ",
+      "en": "Refresh missions"
+    },
+    {
+      "va": "0x478f90",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "地下",
+      "en": "B"
+    },
+    {
+      "va": "0x478f98",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[s4c0f1]%s %s%d階",
+      "en": "[s4c0f1]%s %s%dF"
+    },
+    {
+      "va": "0x4790f0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "これ以上仕事を同時に請けれません。|今引き受けている仕事を終わらせるか、|不要な仕事を破棄してください。",
+      "en": "You cannot accept any more jobs at once.|Finish a current job or|abandon one you don't need."
+    },
+    {
+      "va": "0x47915c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "この仕事を途中でやめます。|よろしいですか？",
+      "en": "Abandon this job?|Are you sure?"
+    },
+    {
+      "va": "0x47919c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "この仕事は途中でやめれません。",
+      "en": "This job cannot be abandoned."
+    },
+    {
+      "va": "0x4793e0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[%d]%s(%d)->??? 失敗",
+      "en": "[%d]%s(%d)->??? Failed"
+    },
+    {
+      "va": "0x479420",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[%d]%s(%d)->%s(%d) 失敗",
+      "en": "[%d]%s(%d)->%s(%d) Failed"
+    },
+    {
+      "va": "0x47944c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[%d]%s(%d)->%s(%d) 失敗 (%s,%s)",
+      "en": "[%d]%s(%d)->%s(%d) Failed (%s,%s)"
+    },
+    {
+      "va": "0x479488",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[%d]%s(%d)->%s(%d) 失敗 floor(%d,%d)",
+      "en": "[%d]%s(%d)->%s(%d) Failed floor(%d,%d)"
+    },
+    {
+      "va": "0x4794d0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[%d]%s(%d)->%s(%d) 失敗 variation(%d,%d)",
+      "en": "[%d]%s(%d)->%s(%d) Failed variation(%d,%d)"
+    },
+    {
+      "va": "0x4794e8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "%s(%d) 失敗 variation(%d,%d)",
+      "en": "%s(%d) Failed variation(%d,%d)"
+    },
+    {
+      "va": "0x479520",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[%d]%s(%d)->%s(%d) %d回",
+      "en": "[%d]%s(%d)->%s(%d) x%d"
+    },
+    {
+      "va": "0x479568",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ロード",
+      "en": "Load"
+    },
+    {
+      "va": "0x47957c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "オートロード",
+      "en": "Auto-Load"
+    },
+    {
+      "va": "0x47958c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "上書きしますか？",
+      "en": "Overwrite this save?"
+    },
+    {
+      "va": "0x4795a0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "セーブしますか？",
+      "en": "Save your game?"
+    },
+    {
+      "va": "0x4795b4",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "ロードしますか？",
+      "en": "Load this save?"
+    },
+    {
+      "va": "0x4795c8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "削除しますか？",
+      "en": "Delete this save?"
+    },
+    {
+      "va": "0x4795d8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "部屋",
+      "en": "Room"
+    },
+    {
+      "va": "0x4795e0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "店",
+      "en": "Shop"
+    },
+    {
+      "va": "0x4795e4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "扉の間",
+      "en": "Hall of Doors"
+    },
+    {
+      "va": "0x4795ec",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "%s(%d階)",
+      "en": "%s(%dF)"
+    },
+    {
+      "va": "0x4795fc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": " 実行中",
+      "en": " Active"
+    },
+    {
+      "va": "0x479608",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": " 達成",
+      "en": " Clear"
+    },
+    {
+      "va": "0x479610",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": " 失敗",
+      "en": " Failed"
+    },
+    {
+      "va": "0x479618",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "%s %s%d階",
+      "en": "%s %s%dF"
+    },
+    {
+      "va": "0x479668",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": " %4d年%2d月%2d日 %2d:%02d      保存回数%6d|",
+      "en": " %4d/%2d/%2d %2d:%02d      Saves%6d|"
+    },
+    {
+      "va": "0x479740",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "\n\n所持金%8d功績%10dスキルＰ%6d格　%10d",
+      "en": "\n\nMoney %8d Merit %10d SP %6d Rank %10d"
+    },
+    {
+      "va": "0x479778",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "全ユニット数%2d",
+      "en": "Total Units %2d"
+    },
+    {
+      "va": "0x4797b0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "現在\n",
+      "en": "Current\n"
+    },
+    {
+      "va": "0x4797c8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": " %4d年%2d月%2d日 %2d:%02d         保存回数%6d|",
+      "en": " %4d/%2d/%2d %2d:%02d         Saves%6d|"
+    },
+    {
+      "va": "0x479830",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "\n所持金  %-8d 功績  %-10d スキルＰ %-8d\n格   %5d/%-5d 全ユニット数  %-2d アイテム数 %-3d\n",
+      "en": "\nMoney %-8d Merit %-10d SP %-8d\nRank %5d/%-5d Units %-2d Items %-3d\n"
+    },
+    {
+      "va": "0x4798c4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": " 中断中|",
+      "en": " Paused|"
+    },
+    {
+      "va": "0x4798d0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": " 実行中|",
+      "en": " Active|"
+    },
+    {
+      "va": "0x4798dc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": " 達成|",
+      "en": " Clear|"
+    },
+    {
+      "va": "0x4798e8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": " 失敗|",
+      "en": " Failed|"
+    },
+    {
+      "va": "0x47a2bc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "%s 不正なUseEtc(%d)",
+      "en": "%s Invalid UseEtc(%d)"
+    },
+    {
+      "va": "0x47a2fc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "スキルの空きが無い %s %s %d",
+      "en": "No open skill slots %s %s %d"
+    },
+    {
+      "va": "0x47a33c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "パーティ",
+      "en": "Party"
+    },
+    {
+      "va": "0x47a350",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "自身と同じ行か列の",
+      "en": "Same row/col as self "
+    },
+    {
+      "va": "0x47a364",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "自身と同じ行の",
+      "en": "Same row as self "
+    },
+    {
+      "va": "0x47a374",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "自身",
+      "en": "Self"
+    },
+    {
+      "va": "0x47a37c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "最前列の",
+      "en": "Front-row "
+    },
+    {
+      "va": "0x47a388",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "一番前の",
+      "en": "Frontmost "
+    },
+    {
+      "va": "0x47a394",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "敵陣地",
+      "en": "Enemy Area"
+    },
+    {
+      "va": "0x47a39c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "味方陣地",
+      "en": "Ally Area"
+    },
+    {
+      "va": "0x47a3a8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "味方",
+      "en": "Ally"
+    },
+    {
+      "va": "0x47a3b0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "フィールド",
+      "en": "Field"
+    },
+    {
+      "va": "0x47a3bc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "空きマス",
+      "en": "Empty Tile"
+    },
+    {
+      "va": "0x47a3c8",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "ユニット",
+      "en": "Unit"
+    },
+    {
+      "va": "0x47a3cc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ット",
+      "en": "Unit"
+    },
+    {
+      "va": "0x47a3d4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "一列（縦）",
+      "en": "1 Col (Vert)"
+    },
+    {
+      "va": "0x47a3e0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "一行（横）",
+      "en": "1 Row (Horiz)"
+    },
+    {
+      "va": "0x47a3ec",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "全体",
+      "en": "All"
+    },
+    {
+      "va": "0x47a3f4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "１箇所",
+      "en": "1 Tile"
+    },
+    {
+      "va": "0x47a3fc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "１体",
+      "en": "1 Target"
+    },
+    {
+      "va": "0x47a404",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "中心",
+      "en": "Center"
+    },
+    {
+      "va": "0x47a4b4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "暗→",
+      "en": "Blind->"
+    },
+    {
+      "va": "0x47a814",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "スキル効果テスト開始",
+      "en": "Skill effect test start"
+    },
+    {
+      "va": "0x47a840",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "%d:%s (%d)に%sを使用",
+      "en": "%d:%s on (%d) used %s"
+    },
+    {
+      "va": "0x47a864",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "追撃 %d->%d (%ddmg)",
+      "en": "Follow-up %d->%d (%ddmg)"
+    },
+    {
+      "va": "0x47a8a0",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "%d:%s 防御",
+      "en": "%d:%s Guard"
+    },
+    {
+      "va": "0x47a8d0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ワープできなかった。|この場所ではワープが出来ないようだ。",
+      "en": "Could not warp.|Warping seems impossible from here."
+    },
+    {
+      "va": "0x47a90c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ワープできなかった。|この場所にはワープが出来ないようだ。",
+      "en": "Could not warp.|Warping seems impossible to that spot."
+    },
+    {
+      "va": "0x47ad7c",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "ファイルを開く",
+      "en": "Open File"
+    },
+    {
+      "va": "0x47ad9c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[k0]サウンドテスト",
+      "en": "[k0]Sound Test"
+    },
+    {
+      "va": "0x47adb4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[k0]ＢＧＭ",
+      "en": "[k0]BGM"
+    },
+    {
+      "va": "0x47adc4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[k0]終了",
+      "en": "[k0]Exit"
+    },
+    {
+      "va": "0x47add4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[k0]Ｏ Ｆ Ｆ",
+      "en": "[k0]O F F"
+    },
+    {
+      "va": "0x47ade8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[k0]ＷＡＶＥ",
+      "en": "[k0]WAVE"
+    },
+    {
+      "va": "0x47ae64",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[k0]トラック",
+      "en": "[k0]Track"
+    },
+    {
+      "va": "0x47ae94",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[k0]＞",
+      "en": "[k0]>"
+    },
+    {
+      "va": "0x47aeb8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[k0]ムービーファイルを再生する。（ポップ）",
+      "en": "[k0]Play movie file (Popup)"
+    },
+    {
+      "va": "0x47aee8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[k0]ムービーファイルを再生する。（フル）",
+      "en": "[k0]Play movie file (Full)"
+    },
+    {
+      "va": "0x47b004",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "からっぽ",
+      "en": "Empty"
+    },
+    {
+      "va": "0x47b058",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "不適切なpos partyIdx=%d name=%s pos=%d",
+      "en": "Invalid pos partyIdx=%d name=%s pos=%d"
+    },
+    {
+      "va": "0x47b0c0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "指定位置にユニットが居ます partyIdx=%d name=%s pos=%d",
+      "en": "Unit already at target pos partyIdx=%d name=%s pos=%d"
+    },
+    {
+      "va": "0x47b118",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "空き場所が見つかりません partyIdx=%d name=%s pos=%d",
+      "en": "No open slot found partyIdx=%d name=%s pos=%d"
+    },
+    {
+      "va": "0x47b168",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "Partyの位置セットに失敗 partyIdx=%d name=%s pos=%d",
+      "en": "Failed to set Party pos partyIdx=%d name=%s pos=%d"
+    },
+    {
+      "va": "0x47b1c8",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "[%d]名前変更 %s->%s",
+      "en": "[%d] Rename %s->%s"
+    },
+    {
+      "va": "0x47b200",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[%d]名前変更d %s->%s",
+      "en": "[%d] Rename d %s->%s"
+    },
+    {
+      "va": "0x47b224",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "不適切なpos %s (%d)%d->(%d)%d",
+      "en": "Invalid pos %s (%d)%d->(%d)%d"
+    },
+    {
+      "va": "0x47b270",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "移動 %s (%d)%d->(%d)%d",
+      "en": "Move %s (%d)%d->(%d)%d"
+    },
+    {
+      "va": "0x47b29c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "入れ替え %s<->%s / (%d)%d<->(%d)%d",
+      "en": "Swap %s<->%s / (%d)%d<->(%d)%d"
+    },
+    {
+      "va": "0x47b504",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[%d]のボイス管理番号は存在しません。",
+      "en": "Voice ID [%d] does not exist."
+    },
+    {
+      "va": "0x47b564",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "監視メモリサイズ %dByte",
+      "en": "Monitored memory size %dByte"
+    },
+    {
+      "va": "0x47b788",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "ＢＯＸが登録できません。個数が[%d]では少なすぎます。",
+      "en": "Cannot register BOX. Count [%d] is too small."
+    },
+    {
+      "va": "0x47b7f8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[%d]不正なポインタを使用しました( %lld , %lld )",
+      "en": "[%d] Used an invalid pointer ( %lld , %lld )"
+    },
+    {
+      "va": "0x47b80c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "タを使用しました( %lld , %lld )",
+      "en": "used an invalid pointer ( %lld , %lld )"
+    },
+    {
+      "va": "0x47b816",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ました( %lld , %lld )",
+      "en": "invalid pointer ( %lld , %lld )"
+    },
+    {
+      "va": "0x47b83c",
+      "refs_text": 24,
+      "ptr_table": false,
+      "jp": "引数エラー",
+      "en": "Argument error"
+    },
+    {
+      "va": "0x47b848",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "CG%d グローバル変数は[%d]まで",
+      "en": "CG%d Global variables max [%d]"
+    },
+    {
+      "va": "0x47b870",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "CL%d ローカル変数は[%d]まで",
+      "en": "CL%d Local variables max [%d]"
+    },
+    {
+      "va": "0x47b898",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "CP%d ポインタ変数は[%d]まで",
+      "en": "CP%d Pointer variables max [%d]"
+    },
+    {
+      "va": "0x47b8c0",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "C%d 変数は[%d]まで",
+      "en": "C%d Variables max [%d]"
+    },
+    {
+      "va": "0x47b8dc",
+      "refs_text": 3,
+      "ptr_table": false,
+      "jp": "FG%d グローバルフラグは[%d]まで",
+      "en": "FG%d Global flags max [%d]"
+    },
+    {
+      "va": "0x47b908",
+      "refs_text": 3,
+      "ptr_table": false,
+      "jp": "FL%d ローカルフラグは[%d]まで",
+      "en": "FL%d Local flags max [%d]"
+    },
+    {
+      "va": "0x47b930",
+      "refs_text": 3,
+      "ptr_table": false,
+      "jp": "F%d フラグは[%d]まで",
+      "en": "F%d Flags max [%d]"
+    },
+    {
+      "va": "0x47b950",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "SG%d グローバル文字列は[%d]まで",
+      "en": "SG%d Global strings max [%d]"
+    },
+    {
+      "va": "0x47b97c",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "SL%d ローカル文字列は[%d]まで",
+      "en": "SL%d Local strings max [%d]"
+    },
+    {
+      "va": "0x47b9a4",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "S%d 文字列は[%d]まで",
+      "en": "S%d Strings max [%d]"
+    },
+    {
+      "va": "0x47b9c4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "(省略)",
+      "en": "(Omitted)"
+    },
+    {
+      "va": "0x47b9f0",
+      "refs_text": 3,
+      "ptr_table": false,
+      "jp": "定数値に値をセットしようとした",
+      "en": "Attempted to assign to a constant"
+    },
+    {
+      "va": "0x47ba4c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "文字列連結で文字列最大長を超えました。",
+      "en": "String concatenation exceeded max length."
+    },
+    {
+      "va": "0x47ba9c",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "０除算が発生",
+      "en": "Division by zero"
+    },
+    {
+      "va": "0x47bb4c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "演算子が途中で切れている",
+      "en": "Operator truncated mid-expression"
+    },
+    {
+      "va": "0x47bb78",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "演算子のスタックサイズが不正",
+      "en": "Invalid operator stack size"
+    },
+    {
+      "va": "0x47bba8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "演算スタックオーバーフロー",
+      "en": "Expression stack overflow"
+    },
+    {
+      "va": "0x47bbd4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "式の答えが不正",
+      "en": "Invalid expression result"
+    },
+    {
+      "va": "0x47bc90",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "error データオーバー",
+      "en": "error Data overflow"
+    },
+    {
+      "va": "0x47bcd8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "@Gosubネストがスタックの上限%dを突破",
+      "en": "@Gosub nesting exceeded stack limit %d"
+    },
+    {
+      "va": "0x47bd9c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "@Gosubより前に@Returnが呼ばれた",
+      "en": "@Return called before @Gosub"
+    },
+    {
+      "va": "0x47bdd8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": ">ファイル読み込み失敗？",
+      "en": ">File load failed?"
+    },
+    {
+      "va": "0x47bdf4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "イベントの再生失敗[%s](%d)",
+      "en": "Event playback failed [%s](%d)"
+    },
+    {
+      "va": "0x47be18",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "エラー",
+      "en": "Error"
+    },
+    {
+      "va": "0x47bee0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "(%d)終了コードが来ていないのにタスクが終了した。",
+      "en": "(%d) Task ended without an exit code."
+    },
+    {
+      "va": "0x47bee8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "終了コードが来ていないのにタスクが終了した。",
+      "en": "Task ended without an exit code."
+    },
+    {
+      "va": "0x47bf18",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "イベント再生エラー",
+      "en": "Event Playback Error"
+    },
+    {
+      "va": "0x47bf50",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "最初の@exitまで読み飛ばします",
+      "en": "Skipping to the first @exit"
+    },
+    {
+      "va": "0x47bf74",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "読み飛ばし完了",
+      "en": "Skip complete"
+    },
+    {
+      "va": "0x47bf84",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "Evnt初期化失敗",
+      "en": "Evnt initialization failed"
+    },
+    {
+      "va": "0x47bffc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "EntryBox(%d)の読み込みに失敗しました。",
+      "en": "Failed to load EntryBox(%d)."
+    },
+    {
+      "va": "0x47c06c",
+      "refs_text": 8,
+      "ptr_table": false,
+      "jp": "ポインタ変数は%d個 :[%d]にアクセス",
+      "en": "%d pointer vars: accessed [%d]"
+    },
+    {
+      "va": "0x47c098",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "    第%d引数 = %d",
+      "en": "    Arg %d = %d"
+    },
+    {
+      "va": "0x47c0b8",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "    第%d引数 : %s = %d",
+      "en": "    Arg %d : %s = %d"
+    },
+    {
+      "va": "0x47c114",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "既読データの書き込みに失敗しました。",
+      "en": "Failed to write read-history data."
+    },
+    {
+      "va": "0x47c194",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "BOXファイルを開く",
+      "en": "Open BOX File"
+    },
+    {
+      "va": "0x47c1cc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[k0]イベント単体再生",
+      "en": "[k0]Single Event Player"
+    },
+    {
+      "va": "0x47c210",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[l5k0s3]参照",
+      "en": "[l5k0s3]Browse"
+    },
+    {
+      "va": "0x47c264",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[l5k0s3]＜",
+      "en": "[l5k0s3]<"
+    },
+    {
+      "va": "0x47c278",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[l5k0s3]＞",
+      "en": "[l5k0s3]>"
+    },
+    {
+      "va": "0x47c28c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[l5k0s3]  再  生  ",
+      "en": "[l5k0s3]  Play  "
+    },
+    {
+      "va": "0x47c2b0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[l5k0s3] 終了 ",
+      "en": "[l5k0s3] Exit "
+    },
+    {
+      "va": "0x47c2cc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[l5k0s3]テスト再生",
+      "en": "[l5k0s3]Test Play"
+    },
+    {
+      "va": "0x47c63c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "%s ファイルが見つかりません。",
+      "en": "%s File not found."
+    },
+    {
+      "va": "0x47c6a0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "？？？？？？？？？？？？",
+      "en": "????????????"
+    },
+    {
+      "va": "0x47cc18",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "「%s」は|呪われているので|装備から外せなくなった。",
+      "en": "\"%s\" is|cursed and|cannot be unequipped!"
+    },
+    {
+      "va": "0x47cc64",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "倉庫へ収納できません。",
+      "en": "Cannot store in Storage."
+    },
+    {
+      "va": "0x47cc7c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "手持ちへ取り出せません。",
+      "en": "Cannot move to Bag."
+    },
+    {
+      "va": "0x47cc98",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "本当に捨ててよろしいですか？",
+      "en": "Really discard this?"
+    },
+    {
+      "va": "0x47cd90",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "外す",
+      "en": "Unequip"
+    },
+    {
+      "va": "0x47cd98",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "使用",
+      "en": "Use"
+    },
+    {
+      "va": "0x47cda0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "倉庫へ",
+      "en": "Store"
+    },
+    {
+      "va": "0x47cda8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "手持ちへ",
+      "en": "Take"
+    },
+    {
+      "va": "0x47cdb4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "開錠",
+      "en": "Unlock"
+    },
+    {
+      "va": "0x47cdbc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "戻る",
+      "en": "Back"
+    },
+    {
+      "va": "0x47d048",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "全てを所持できないので\n倉庫に分散して購入しますか？",
+      "en": "Your bag cannot hold all of these.\nSplit the rest into Storage and buy?"
+    },
+    {
+      "va": "0x47d080",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "全てを倉庫に収納できないので\n手持ちに分散して購入しますか？",
+      "en": "Storage cannot hold all of these.\nSplit the rest into your Bag and buy?"
+    },
+    {
+      "va": "0x47d1b4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "装備しますか？",
+      "en": "Equip this?"
+    },
+    {
+      "va": "0x47d2cc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "装備中ですが|売却しますか？",
+      "en": "This is equipped.|Sell it anyway?"
+    },
+    {
+      "va": "0x47db80",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "名前を変更してください。",
+      "en": "Please enter a new name."
+    },
+    {
+      "va": "0x47db9c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "「%s」を|解雇(削除)してもよろしいですか？",
+      "en": "Dismiss (delete)|\"%s\"?"
+    },
+    {
+      "va": "0x47dd54",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "引き継ぐメンバーは|これでよろしいですか？",
+      "en": "Carry over these|party members?"
+    },
+    {
+      "va": "0x47dd80",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "「ダークス」の|格が足りません。|配置を変更してください。",
+      "en": "\"Darkus\" does not have|enough Rank.|Please change your formation."
+    },
+    {
+      "va": "0x47ddc0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "「ダークス」は|必ずリザーブ以外に配置しなければなりません。|配置を変更してください。",
+      "en": "\"Darkus\" cannot|be placed in Reserve.|Please change your formation."
+    },
+    {
+      "va": "0x47de18",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "未配置のユニットが存在します。|必ず全てのユニットを配置してください。",
+      "en": "Some units are unplaced.|Please place all units."
+    },
+    {
+      "va": "0x47e074",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "全てのアイテムを表示します。",
+      "en": "Show all items."
+    },
+    {
+      "va": "0x47e094",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "武器のみを表示します。",
+      "en": "Show weapons only."
+    },
+    {
+      "va": "0x47e0ac",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "防具のみを表示します。",
+      "en": "Show armor only."
+    },
+    {
+      "va": "0x47e0c4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "アイテムのみを表示します。",
+      "en": "Show items only."
+    },
+    {
+      "va": "0x47e0e0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "重要なアイテムのみ表示します。",
+      "en": "Show key items only."
+    },
+    {
+      "va": "0x47e100",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "未鑑定、破損、宝箱等のみを表示します。",
+      "en": "Show unidentified, broken, chests, etc. only."
+    },
+    {
+      "va": "0x47e128",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ユニットの配置を変更します。",
+      "en": "Change unit formation."
+    },
+    {
+      "va": "0x47e148",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "新しくユニットを雇用したり、|契約の切れたユニットを再雇用したりできます。",
+      "en": "Hire new units or|re-hire expired ones."
+    },
+    {
+      "va": "0x47e198",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "全ユニットを一覧で見ます。|解雇を行ったり、名称の変更もできます。",
+      "en": "View all units in a list.|You can also dismiss or rename them."
+    },
+    {
+      "va": "0x47e2ec",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "無し",
+      "en": "None"
+    },
+    {
+      "va": "0x47e4a8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "宝箱。",
+      "en": "A treasure chest."
+    },
+    {
+      "va": "0x47e4b0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "わからない。",
+      "en": "No idea."
+    },
+    {
+      "va": "0x47e4c0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "うーん。",
+      "en": "Hmm..."
+    },
+    {
+      "va": "0x47e4cc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "壊れている。",
+      "en": "It's broken."
+    },
+    {
+      "va": "0x47e4dc",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "このままじゃ駄目だな。",
+      "en": "Useless like this."
+    },
+    {
+      "va": "0x47e6f4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "単一の対象",
+      "en": "Single Target"
+    },
+    {
+      "va": "0x47e700",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "対象とその周囲",
+      "en": "Target & Nearby"
+    },
+    {
+      "va": "0x47e710",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "範囲全体",
+      "en": "Entire Area"
+    },
+    {
+      "va": "0x47e91c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "終了",
+      "en": "Exit"
+    },
+    {
+      "va": "0x47e924",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "背景変更",
+      "en": "Change BG"
+    },
+    {
+      "va": "0x47e930",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "読み込み",
+      "en": "Load"
+    },
+    {
+      "va": "0x47e93c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "全消去",
+      "en": "Clear All"
+    },
+    {
+      "va": "0x47ea80",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[s3k0]全　体",
+      "en": "[s3k0]All"
+    },
+    {
+      "va": "0x47ea94",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[s3k0]ＢＧのみ",
+      "en": "[s3k0]BG Only"
+    },
+    {
+      "va": "0x47eaac",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[s3k0]表情変換",
+      "en": "[s3k0]Expression"
+    },
+    {
+      "va": "0x47eac4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[s3k0]キャラ消し",
+      "en": "[s3k0]Hide Char"
+    },
+    {
+      "va": "0x47eb14",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[s6k0]終了",
+      "en": "[s6k0]Exit"
+    },
+    {
+      "va": "0x47eb40",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "箱の中は空っぽだった。",
+      "en": "The chest was empty."
+    },
+    {
+      "va": "0x47eb58",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[u]爆破の罠で、近隣に迷惑を掛けた。|[c4]%dＢ[c7]の損害を出した。",
+      "en": "[u]A Blast trap disturbed the neighbors.|Incurred [c4]%dB[c7] in damages."
+    },
+    {
+      "va": "0x47eba8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[u]電撃の罠で、近隣に迷惑を掛けた。|[c4]%dＢ[c7]の損害を出した。",
+      "en": "[u]A Shock trap disturbed the neighbors.|Incurred [c4]%dB[c7] in damages."
+    },
+    {
+      "va": "0x47ebf8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[u]闇の罠で、近隣に迷惑を掛けた。|[c4]%dＢ[c7]の損害を出した。",
+      "en": "[u]A Dark trap disturbed the neighbors.|Incurred [c4]%dB[c7] in damages."
+    },
+    {
+      "va": "0x47ec48",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[u]硫酸の罠で、近隣に迷惑を掛けた。|[c4]%dＢ[c7]の損害を出した。",
+      "en": "[u]An Acid trap disturbed the neighbors.|Incurred [c4]%dB[c7] in damages."
+    },
+    {
+      "va": "0x47ec98",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[u]霧の罠で、近隣に迷惑を掛けた。|[c4]%dＢ[c7]の損害を出した。",
+      "en": "[u]A Mist trap disturbed the neighbors.|Incurred [c4]%dB[c7] in damages."
+    },
+    {
+      "va": "0x47ece8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[u]火炎の罠で、ボヤ騒ぎを起こした。|[c4]%dＢ[c7]の損害を出した。",
+      "en": "[u]A Fire trap caused a minor blaze.|Incurred [c4]%dB[c7] in damages."
+    },
+    {
+      "va": "0x47ed38",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[u]警報の騒音被害で、|[c4]%dＢ[c7]の損害を出した。",
+      "en": "[u]An Alarm trap caused a noise complaint.|Incurred [c4]%dB[c7] in damages."
+    },
+    {
+      "va": "0x47ed7c",
+      "refs_text": 2,
+      "ptr_table": false,
+      "jp": "謎の罠が作動した。",
+      "en": "A mysterious trap triggered!"
+    },
+    {
+      "va": "0x47ed90",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "|足りない分は魔王様が支払ってくれた。",
+      "en": "|Lady Demon Lord covered the rest."
+    },
+    {
+      "va": "0x47edb8",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[u]爆破の罠が作動した。",
+      "en": "[u]A Blast trap triggered!"
+    },
+    {
+      "va": "0x47edd4",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[u]電撃の罠が作動した。",
+      "en": "[u]A Shock trap triggered!"
+    },
+    {
+      "va": "0x47edf0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[u]闇の罠が作動した。",
+      "en": "[u]A Dark trap triggered!"
+    },
+    {
+      "va": "0x47ee0c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[u]硫酸の罠が作動した。",
+      "en": "[u]An Acid trap triggered!"
+    },
+    {
+      "va": "0x47ee28",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[u]霧の罠が作動した。",
+      "en": "[u]A Mist trap triggered!"
+    },
+    {
+      "va": "0x47ee44",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[u]火炎の罠が作動した。",
+      "en": "[u]A Fire trap triggered!"
+    },
+    {
+      "va": "0x47ee60",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "[u]警報の罠が作動した。",
+      "en": "[u]An Alarm trap triggered!"
+    },
+    {
+      "va": "0x47ee7c",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "ワープの罠が発動！|宝箱はどこかへ飛んでいった。",
+      "en": "A Warp trap triggered!|The chest vanished somewhere."
+    },
+    {
+      "va": "0x47eeb0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "罠は掛かっていなかった。",
+      "en": "There was no trap."
+    },
+    {
+      "va": "0x47eee0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "罠を解除した。",
+      "en": "Disarmed the trap."
+    },
+    {
+      "va": "0x47eef0",
+      "refs_text": 1,
+      "ptr_table": false,
+      "jp": "罠は発動しなかった。",
+      "en": "The trap did not trigger."
+    }
+  ]
+}

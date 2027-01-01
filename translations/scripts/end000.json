@@ -1,0 +1,46 @@
+{
+  "box_file": "end000.box",
+  "count": 4,
+  "entries": [
+    {
+      "id": "end000.txt:0x0000a",
+      "sub": "end000.txt",
+      "addr": 10,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　まさか、こんな所で終わるとは……",
+      "en": ""
+    },
+    {
+      "id": "end000.txt:0x00030",
+      "sub": "end000.txt",
+      "addr": 48,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　ゲームオーバー",
+      "en": ""
+    },
+    {
+      "id": "end001.txt:0x0000a",
+      "sub": "end001.txt",
+      "addr": 10,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　しまった……",
+      "en": ""
+    },
+    {
+      "id": "end001.txt:0x0001c",
+      "sub": "end001.txt",
+      "addr": 28,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　ゲームオーバー",
+      "en": ""
+    }
+  ]
+}

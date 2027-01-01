@@ -1,0 +1,3364 @@
+{
+  "box_file": "ini01.box",
+  "count": 338,
+  "entries": [
+    {
+      "id": "ini0100.txt:0x00044",
+      "sub": "ini0100.txt",
+      "addr": 68,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "階級が“上兵”になった。",
+      "en": "Promoted to \"Senior Soldier.\""
+    },
+    {
+      "id": "ini0100.txt:0x00072",
+      "sub": "ini0100.txt",
+      "addr": 114,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "格が少し上がった。",
+      "en": "Your Rank rose slightly."
+    },
+    {
+      "id": "ini0100.txt:0x000b4",
+      "sub": "ini0100.txt",
+      "addr": 180,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "階級が“優兵”になった。",
+      "en": "Promoted to \"Elite Soldier.\""
+    },
+    {
+      "id": "ini0100.txt:0x000e2",
+      "sub": "ini0100.txt",
+      "addr": 226,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "格が少し上がった。",
+      "en": "Your Rank rose slightly."
+    },
+    {
+      "id": "ini0100.txt:0x00124",
+      "sub": "ini0100.txt",
+      "addr": 292,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "階級が“小隊長”になった。",
+      "en": "Promoted to \"Squad Leader.\""
+    },
+    {
+      "id": "ini0100.txt:0x00154",
+      "sub": "ini0100.txt",
+      "addr": 340,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "格が少し上がった。",
+      "en": "Your Rank rose slightly."
+    },
+    {
+      "id": "ini0100.txt:0x00196",
+      "sub": "ini0100.txt",
+      "addr": 406,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "階級が“上小隊長”になった。",
+      "en": "Promoted to \"Senior Squad Leader.\""
+    },
+    {
+      "id": "ini0100.txt:0x001c8",
+      "sub": "ini0100.txt",
+      "addr": 456,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "格が少し上がった。",
+      "en": "Your Rank rose slightly."
+    },
+    {
+      "id": "ini0100.txt:0x00219",
+      "sub": "ini0100.txt",
+      "addr": 537,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "階級が“優小隊長”になった。",
+      "en": "Promoted to \"Elite Squad Leader.\""
+    },
+    {
+      "id": "ini0100.txt:0x0024b",
+      "sub": "ini0100.txt",
+      "addr": 587,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "格が少し上がった。",
+      "en": "Your Rank rose slightly."
+    },
+    {
+      "id": "ini0100.txt:0x0028d",
+      "sub": "ini0100.txt",
+      "addr": 653,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "階級が“階層長補佐”になった。",
+      "en": "Promoted to \"Deputy Floor Chief.\""
+    },
+    {
+      "id": "ini0100.txt:0x002c1",
+      "sub": "ini0100.txt",
+      "addr": 705,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "格が少し上がった。",
+      "en": "Your Rank rose slightly."
+    },
+    {
+      "id": "ini0100.txt:0x00303",
+      "sub": "ini0100.txt",
+      "addr": 771,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "階級が“階層長”になった。",
+      "en": "Promoted to \"Floor Chief.\""
+    },
+    {
+      "id": "ini0100.txt:0x00333",
+      "sub": "ini0100.txt",
+      "addr": 819,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "格が少し上がった。",
+      "en": "Your Rank rose slightly."
+    },
+    {
+      "id": "ini0100.txt:0x00375",
+      "sub": "ini0100.txt",
+      "addr": 885,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "階級が“迷宮長補佐”になった。",
+      "en": "Promoted to \"Deputy Dungeon Master.\""
+    },
+    {
+      "id": "ini0100.txt:0x003a9",
+      "sub": "ini0100.txt",
+      "addr": 937,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "格が少し上がった。",
+      "en": "Your Rank rose slightly."
+    },
+    {
+      "id": "ini0100.txt:0x003eb",
+      "sub": "ini0100.txt",
+      "addr": 1003,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "階級が“迷宮長”になった。",
+      "en": "Promoted to \"Dungeon Master.\""
+    },
+    {
+      "id": "ini0100.txt:0x0041b",
+      "sub": "ini0100.txt",
+      "addr": 1051,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "格が少し上がった。",
+      "en": "Your Rank rose slightly."
+    },
+    {
+      "id": "ini0100.txt:0x0045d",
+      "sub": "ini0100.txt",
+      "addr": 1117,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "階級が“迷宮総長”になった。|これ以上は無理だろう。",
+      "en": "Promoted to \"Grand Dungeon Master.\"|Hard to go any higher than this."
+    },
+    {
+      "id": "ini0100.txt:0x004a7",
+      "sub": "ini0100.txt",
+      "addr": 1191,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "格が少し上がった。",
+      "en": "Your Rank rose slightly."
+    },
+    {
+      "id": "ini0100.txt:0x004e9",
+      "sub": "ini0100.txt",
+      "addr": 1257,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "階級が“王”になった。|尊敬された。",
+      "en": "Promoted to \"King.\"|Everyone looks up to you."
+    },
+    {
+      "id": "ini0100.txt:0x00523",
+      "sub": "ini0100.txt",
+      "addr": 1315,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "格が少し上がった。",
+      "en": "Your Rank rose slightly."
+    },
+    {
+      "id": "ini0101.txt:0x00624",
+      "sub": "ini0101.txt",
+      "addr": 1572,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なかなか似合っているな」",
+      "en": "\"Looks pretty good on you.\""
+    },
+    {
+      "id": "ini0101.txt:0x00688",
+      "sub": "ini0101.txt",
+      "addr": 1672,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「煩い」",
+      "en": "\"Shut up.\""
+    },
+    {
+      "id": "ini0101.txt:0x00694",
+      "sub": "ini0101.txt",
+      "addr": 1684,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　メリルの用意した服を着こなすシア。",
+      "en": "Shia wears the clothes Merril got for her."
+    },
+    {
+      "id": "ini0101.txt:0x006bc",
+      "sub": "ini0101.txt",
+      "addr": 1724,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "　服はこの部屋に来た次の日ぐらいに用意されたの\n　だが、シアは魔族が用意した服という事でかなり\n　抵抗をしていた。",
+      "en": "They arrived the day after she moved in, though Shia resisted hard at first since demons provided them."
+    },
+    {
+      "id": "ini0101.txt:0x00734",
+      "sub": "ini0101.txt",
+      "addr": 1844,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　しかし、服は地上から取り寄せた物だとの説明で、\n　着る事を納得した。",
+      "en": "Once we explained they were brought in from the surface, though, she agreed to wear them."
+    },
+    {
+      "id": "ini0101.txt:0x0077f",
+      "sub": "ini0101.txt",
+      "addr": 1919,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　第一、裸では、部屋の外に出られない。",
+      "en": "Besides, she couldn't leave the room naked."
+    },
+    {
+      "id": "ini0101.txt:0x007b6",
+      "sub": "ini0101.txt",
+      "addr": 1974,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「少しづつ、ここの生活にも慣れろ」",
+      "en": "\"Try getting used to life here, little by little.\""
+    },
+    {
+      "id": "ini0101.txt:0x007f4",
+      "sub": "ini0101.txt",
+      "addr": 2036,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「別に屈したわけじゃないからな」",
+      "en": "\"Don't think I've given in or anything.\""
+    },
+    {
+      "id": "ini0101.txt:0x00825",
+      "sub": "ini0101.txt",
+      "addr": 2085,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「わかっている。\n　が、生活はしなきゃいけないだろ」",
+      "en": "\"I know. Still gotta live your life, though.\""
+    },
+    {
+      "id": "ini0101.txt:0x0086d",
+      "sub": "ini0101.txt",
+      "addr": 2157,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　これまで、シアの面倒は全て俺が見ていた。",
+      "en": "Up until now, I'd been taking care of everything for Shia."
+    },
+    {
+      "id": "ini0101.txt:0x0089b",
+      "sub": "ini0101.txt",
+      "addr": 2203,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　だが、それでは俺の負担が大きい。",
+      "en": "But that put a heavy load on me."
+    },
+    {
+      "id": "ini0101.txt:0x008c1",
+      "sub": "ini0101.txt",
+      "addr": 2241,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　また、俺の仕事も忙しくなり、帰ってこれない日\n　も増えた。",
+      "en": "My work was getting busier too, with more days I couldn't make it home."
+    },
+    {
+      "id": "ini0101.txt:0x00902",
+      "sub": "ini0101.txt",
+      "addr": 2306,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "　これまで、俺が帰ってこれない日などのシアの世\n　話は、ラキアさんにお願いして手配して貰った女\n　魔族や隣人の魔族に頼んでいた。",
+      "en": "On days I was away, I'd asked female demons Rakia arranged or our demon neighbors to look after her."
+    },
+    {
+      "id": "ini0101.txt:0x00988",
+      "sub": "ini0101.txt",
+      "addr": 2440,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　シアはそれが気に入らず、自分からやると言い出\n　した。",
+      "en": "Shia hated that, so she finally offered to handle things herself."
+    },
+    {
+      "id": "ini0101.txt:0x009c5",
+      "sub": "ini0101.txt",
+      "addr": 2501,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　悪い事じゃない。",
+      "en": "Not a bad turn of events."
+    },
+    {
+      "id": "ini0101.txt:0x009e8",
+      "sub": "ini0101.txt",
+      "addr": 2536,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、まずはラキアさんの店から案内するか」",
+      "en": "\"Alright, let's start by showing you Rakia's shop.\""
+    },
+    {
+      "id": "ini0101.txt:0x00a60",
+      "sub": "ini0101.txt",
+      "addr": 2656,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ふん」",
+      "en": "\"Hmph.\""
+    },
+    {
+      "id": "ini0101.txt:0x00a7b",
+      "sub": "ini0101.txt",
+      "addr": 2683,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　俺はシアにこの部屋の外での生活を教えた。",
+      "en": "I showed Shia how daily life works outside this room."
+    },
+    {
+      "id": "ini0101.txt:0x00abd",
+      "sub": "ini0101.txt",
+      "addr": 2749,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　計算違いはあらゆる事で、よくある。",
+      "en": "Miscalculations happen all the time in life."
+    },
+    {
+      "id": "ini0101.txt:0x00ae5",
+      "sub": "ini0101.txt",
+      "addr": 2789,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　主な原因は、思い込みだろう。",
+      "en": "Usually because of dumb assumptions."
+    },
+    {
+      "id": "ini0101.txt:0x00b07",
+      "sub": "ini0101.txt",
+      "addr": 2823,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　何事も確認はすべきだ。",
+      "en": "You should always double-check everything."
+    },
+    {
+      "id": "ini0101.txt:0x00b23",
+      "sub": "ini0101.txt",
+      "addr": 2851,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　反省。",
+      "en": "Lesson learned."
+    },
+    {
+      "id": "ini0101.txt:0x00b2f",
+      "sub": "ini0101.txt",
+      "addr": 2863,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　そして、今回の計算違いは……",
+      "en": "And my miscalculation this time was..."
+    },
+    {
+      "id": "ini0101.txt:0x00b51",
+      "sub": "ini0101.txt",
+      "addr": 2897,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　身の回りの世話をさせようと思ったシアが、まるっ\n　きり家事が出来なかった事だ。",
+      "en": "Expecting Shia to take care of me, only to find she can't do a lick of housework."
+    },
+    {
+      "id": "ini0101.txt:0x00bb3",
+      "sub": "ini0101.txt",
+      "addr": 2995,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「これまで、よく生活できてこれたな」",
+      "en": "\"How the hell did you even survive until now?\""
+    },
+    {
+      "id": "ini0101.txt:0x00c21",
+      "sub": "ini0101.txt",
+      "addr": 3105,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「う、煩い！」",
+      "en": "\"Sh-Shut up!\""
+    },
+    {
+      "id": "ini0101.txt:0x00c42",
+      "sub": "ini0101.txt",
+      "addr": 3138,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "　最初は、襲った俺に対する抵抗で何もしないのだ\n　と思っていたが、そうでは無いとわかった時の俺\n　の絶望感は筆舌に尽くし難い。",
+      "en": "At first I thought she refused to help out of spite for raping her. Learning the truth broke my spirit."
+    },
+    {
+      "id": "ini0101.txt:0x00cc6",
+      "sub": "ini0101.txt",
+      "addr": 3270,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　まさか、生活無能力者だったとは。",
+      "en": "I never dreamed she was completely helpless at daily life."
+    },
+    {
+      "id": "ini0101.txt:0x00cec",
+      "sub": "ini0101.txt",
+      "addr": 3308,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　ちなみに、掃除、洗濯、食事の用意は、全て俺が\n　やっている。",
+      "en": "For the record, I do all the cleaning, laundry, and cooking myself."
+    },
+    {
+      "id": "ini0101.txt:0x00d3c",
+      "sub": "ini0101.txt",
+      "addr": 3388,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ほら、飯の準備が出来たぞ」",
+      "en": "\"Come on, dinner's ready.\""
+    },
+    {
+      "id": "ini0101.txt:0x00da2",
+      "sub": "ini0101.txt",
+      "addr": 3490,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「い、頂きます」",
+      "en": "\"Th-Thank you for the food.\""
+    },
+    {
+      "id": "ini0101.txt:0x00dc3",
+      "sub": "ini0101.txt",
+      "addr": 3523,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「今度、料理も教えてやる」",
+      "en": "\"I'll teach you how to cook next time.\""
+    },
+    {
+      "id": "ini0101.txt:0x00df9",
+      "sub": "ini0101.txt",
+      "addr": 3577,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「が、頑張る」",
+      "en": "\"I-I'll try my best.\""
+    },
+    {
+      "id": "ini0101.txt:0x00e73",
+      "sub": "ini0101.txt",
+      "addr": 3699,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「おかえり」",
+      "en": "\"Welcome back.\""
+    },
+    {
+      "id": "ini0101.txt:0x00e90",
+      "sub": "ini0101.txt",
+      "addr": 3728,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ」",
+      "en": "\"Yeah.\""
+    },
+    {
+      "id": "ini0101.txt:0x00eb4",
+      "sub": "ini0101.txt",
+      "addr": 3764,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「どうした？」",
+      "en": "\"What's wrong?\""
+    },
+    {
+      "id": "ini0101.txt:0x00ed3",
+      "sub": "ini0101.txt",
+      "addr": 3795,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、迎えられるとは思わなかったからな」",
+      "en": "\"Nothing, just didn't expect a welcome home.\""
+    },
+    {
+      "id": "ini0101.txt:0x00f47",
+      "sub": "ini0101.txt",
+      "addr": 3911,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「ふん。\n　挨拶は基本だ」",
+      "en": "\"Hmph. Basic greetings are common courtesy.\""
+    },
+    {
+      "id": "ini0101.txt:0x00f73",
+      "sub": "ini0101.txt",
+      "addr": 3955,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうだけどな」",
+      "en": "\"True enough.\""
+    },
+    {
+      "id": "ini0101.txt:0x00f9f",
+      "sub": "ini0101.txt",
+      "addr": 3999,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……なんだ？」",
+      "en": "\"...What?\""
+    },
+    {
+      "id": "ini0101.txt:0x00fc0",
+      "sub": "ini0101.txt",
+      "addr": 4032,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「逃げようとは思わないのか？」",
+      "en": "\"Don't you ever think about running away?\""
+    },
+    {
+      "id": "ini0101.txt:0x00ffa",
+      "sub": "ini0101.txt",
+      "addr": 4090,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「…………逃げた方が良いのか？」",
+      "en": "\"......Would you prefer it if I did?\""
+    },
+    {
+      "id": "ini0101.txt:0x0102b",
+      "sub": "ini0101.txt",
+      "addr": 4139,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「手放す気は無いがな」",
+      "en": "\"Not that I plan to let you go.\""
+    },
+    {
+      "id": "ini0101.txt:0x01045",
+      "sub": "ini0101.txt",
+      "addr": 4165,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　正直、ここのセキュリティでは逃げようと思えば\n　いつでも逃げられる。",
+      "en": "Honestly, with the security around here, she could bolt whenever she wanted."
+    },
+    {
+      "id": "ini0101.txt:0x010a8",
+      "sub": "ini0101.txt",
+      "addr": 4264,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "「周りは魔物だらけだ。\n　装備も何も無い状態で、あの迷宮を抜けようとは\n　思わない」",
+      "en": "\"This place is swarming with monsters. I'm not dumb enough to brave that dungeon without gear.\""
+    },
+    {
+      "id": "ini0101.txt:0x0110f",
+      "sub": "ini0101.txt",
+      "addr": 4367,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": "\"I see.\""
+    },
+    {
+      "id": "ini0101.txt:0x0112c",
+      "sub": "ini0101.txt",
+      "addr": 4396,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　ここに来たばかりのシアなら、素っ裸でもここよ\n　りマシだと言って逃げただろう。",
+      "en": "When she first got here, she would've bolted butt-naked claiming anything beat staying with me."
+    },
+    {
+      "id": "ini0101.txt:0x011c7",
+      "sub": "ini0101.txt",
+      "addr": 4551,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「なんだ。\n　その笑みは」",
+      "en": "\"What's with that smirk?\""
+    },
+    {
+      "id": "ini0101.txt:0x011f3",
+      "sub": "ini0101.txt",
+      "addr": 4595,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「気にするな」",
+      "en": "\"Don't worry about it.\""
+    },
+    {
+      "id": "ini0101.txt:0x01214",
+      "sub": "ini0101.txt",
+      "addr": 4628,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はシアの用意していたイマイチな味の料理を楽\n　しむ事にした。",
+      "en": "I sat down to enjoy the mediocre meal Shia had cooked."
+    },
+    {
+      "id": "ini0101.txt:0x0127a",
+      "sub": "ini0101.txt",
+      "addr": 4730,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「隣近所とは上手くやっているのか？」",
+      "en": "\"Getting along with the neighbors?\""
+    },
+    {
+      "id": "ini0101.txt:0x012e8",
+      "sub": "ini0101.txt",
+      "addr": 4840,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「それなりに」",
+      "en": "\"Well enough.\""
+    },
+    {
+      "id": "ini0101.txt:0x01307",
+      "sub": "ini0101.txt",
+      "addr": 4871,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": "\"Good to hear.\""
+    },
+    {
+      "id": "ini0101.txt:0x01324",
+      "sub": "ini0101.txt",
+      "addr": 4900,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　喧嘩しなければ、まあ良しとするか。",
+      "en": "As long as she's not picking fights, I'll call it a win."
+    },
+    {
+      "id": "ini0101.txt:0x01392",
+      "sub": "ini0101.txt",
+      "addr": 5010,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……実はな、少し戸惑っている」",
+      "en": "\"...Honestly, I'm a little thrown off.\""
+    },
+    {
+      "id": "ini0101.txt:0x013c3",
+      "sub": "ini0101.txt",
+      "addr": 5059,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": "\"Hm?\""
+    },
+    {
+      "id": "ini0101.txt:0x013e7",
+      "sub": "ini0101.txt",
+      "addr": 5095,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「周りが魔物でも、あまり支障が無いからな」",
+      "en": "\"Living surrounded by monsters hasn't been nearly as hard as I expected.\""
+    },
+    {
+      "id": "ini0101.txt:0x01422",
+      "sub": "ini0101.txt",
+      "addr": 5154,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、俺も最初はそうだった」",
+      "en": "\"Yeah, felt the same way at first.\""
+    },
+    {
+      "id": "ini0101.txt:0x0145c",
+      "sub": "ini0101.txt",
+      "addr": 5212,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……お前の評判は良いようだ」",
+      "en": "\"...People seem to think pretty highly of you.\""
+    },
+    {
+      "id": "ini0101.txt:0x0148b",
+      "sub": "ini0101.txt",
+      "addr": 5259,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ふふふ。\n　町内活動もちゃんとやっているからな」",
+      "en": "\"Heh heh heh. Because I do my neighborhood duties right.\""
+    },
+    {
+      "id": "ini0101.txt:0x014da",
+      "sub": "ini0101.txt",
+      "addr": 5338,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「町内活動？」",
+      "en": "\"Neighborhood duties?\""
+    },
+    {
+      "id": "ini0101.txt:0x014f9",
+      "sub": "ini0101.txt",
+      "addr": 5369,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ダークス",
+      "jp": "「共用通路やゴミ置き場の清掃。\n　防犯設備の保守確認。\n　親睦会の開催などなど。\n　詳しくは回覧板を読め」",
+      "en": "\"Cleaning shared halls and trash areas, checking defenses, block parties... Read the circular for details.\""
+    },
+    {
+      "id": "ini0101.txt:0x015b0",
+      "sub": "ini0101.txt",
+      "addr": 5552,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……私も、それをやっていいのか？」",
+      "en": "\"...Would it be alright if I joined in too?\""
+    },
+    {
+      "id": "ini0101.txt:0x015e5",
+      "sub": "ini0101.txt",
+      "addr": 5605,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「構わないが……」",
+      "en": "\"Sure, I don't mind, but...\""
+    },
+    {
+      "id": "ini0101.txt:0x01613",
+      "sub": "ini0101.txt",
+      "addr": 5651,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「なんだ？」",
+      "en": "\"What?\""
+    },
+    {
+      "id": "ini0101.txt:0x01630",
+      "sub": "ini0101.txt",
+      "addr": 5680,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ここでの生活に溶け込んで来たなぁと思ってな」",
+      "en": "\"Just thinking you've really settled into life down here.\""
+    },
+    {
+      "id": "ini0101.txt:0x0167a",
+      "sub": "ini0101.txt",
+      "addr": 5754,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「わ、話題が合わなくて困るんだ」",
+      "en": "\"I-It's just awkward when I can't follow the neighbors' small talk!\""
+    },
+    {
+      "id": "ini0101.txt:0x01706",
+      "sub": "ini0101.txt",
+      "addr": 5894,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「お願いがある」",
+      "en": "\"I have a request.\""
+    },
+    {
+      "id": "ini0101.txt:0x01727",
+      "sub": "ini0101.txt",
+      "addr": 5927,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ？」",
+      "en": "\"What is it?\""
+    },
+    {
+      "id": "ini0101.txt:0x0174f",
+      "sub": "ini0101.txt",
+      "addr": 5967,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「朝、私の股間に向かって挨拶するのは止めて欲し\n　い」",
+      "en": "\"I want you to stop saying good morning to my crotch.\""
+    },
+    {
+      "id": "ini0101.txt:0x017a2",
+      "sub": "ini0101.txt",
+      "addr": 6050,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「朝の挨拶は……顔を見てするべきだ」",
+      "en": "\"When you greet someone in the morning... you should look them in the face.\""
+    },
+    {
+      "id": "ini0101.txt:0x017d7",
+      "sub": "ini0101.txt",
+      "addr": 6103,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そう言ってもな……」",
+      "en": "\"Easy for you to say...\""
+    },
+    {
+      "id": "ini0101.txt:0x01800",
+      "sub": "ini0101.txt",
+      "addr": 6144,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　最初は顔を見て挨拶していたが、シアは完全に無\n　視した。",
+      "en": "I used to greet her face-to-face, and she completely ignored me."
+    },
+    {
+      "id": "ini0101.txt:0x0183f",
+      "sub": "ini0101.txt",
+      "addr": 6207,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ダークス",
+      "jp": "　まあ、襲ってきた相手と挨拶もしたくない気持ち\n　もわかるので、俺は執拗には続けず、お世話になっ\n　ている股間に一方的に挨拶するようになった事か\n　ら始まった習慣だ。",
+      "en": "I figured she didn't want to talk to the guy who jumped her, so I started greeting her pussy instead."
+    },
+    {
+      "id": "ini0101.txt:0x01932",
+      "sub": "ini0101.txt",
+      "addr": 6450,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「私も……ちゃんと挨拶するから」",
+      "en": "\"I'll... greet you properly too, okay?\""
+    },
+    {
+      "id": "ini0101.txt:0x01963",
+      "sub": "ini0101.txt",
+      "addr": 6499,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「わかった」",
+      "en": "\"Got it.\""
+    },
+    {
+      "id": "ini0101.txt:0x0198b",
+      "sub": "ini0101.txt",
+      "addr": 6539,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「あと、目覚めのキスも……」",
+      "en": "\"And for wake-up kisses too...\""
+    },
+    {
+      "id": "ini0101.txt:0x019c3",
+      "sub": "ini0101.txt",
+      "addr": 6595,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「お尻にではなく、唇か頬にするべきだと思う」",
+      "en": "\"You should kiss my lips or cheek, not my ass.\""
+    },
+    {
+      "id": "ini0101.txt:0x01a00",
+      "sub": "ini0101.txt",
+      "addr": 6656,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……了解」",
+      "en": "\"...Roger that.\""
+    },
+    {
+      "id": "ini0101.txt:0x01a1f",
+      "sub": "ini0101.txt",
+      "addr": 6687,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は朝の挨拶をやり直し、シアの頬にキスをした。",
+      "en": "I redid my morning greeting and kissed Shia on the cheek."
+    },
+    {
+      "id": "ini0101.txt:0x01a99",
+      "sub": "ini0101.txt",
+      "addr": 6809,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "「う、受け入れたワケじゃないから、誤解しないよ\n　うに。\n　一般的な挨拶に改善したかっただけよ」",
+      "en": "\"D-Don't get the wrong idea! I haven't accepted this--I just wanted normal greetings!\""
+    },
+    {
+      "id": "ini0101.txt:0x01b17",
+      "sub": "ini0101.txt",
+      "addr": 6935,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「ご、強引にお尻にキスされるより、全然、こっち\n　の方がマシだし……」",
+      "en": "\"B-Besides, this is way better than getting my ass kissed by force...\""
+    },
+    {
+      "id": "ini0101.txt:0x01b6f",
+      "sub": "ini0101.txt",
+      "addr": 7023,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは。\n　わかっている」",
+      "en": "\"Hahaha. I know, I know.\""
+    },
+    {
+      "id": "ini0101.txt:0x01bf8",
+      "sub": "ini0101.txt",
+      "addr": 7160,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「おかえり。\n　買い物はすませておいた」",
+      "en": "\"Welcome back. I finished the shopping.\""
+    },
+    {
+      "id": "ini0101.txt:0x01c32",
+      "sub": "ini0101.txt",
+      "addr": 7218,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「おう」",
+      "en": "\"Hey.\""
+    },
+    {
+      "id": "ini0101.txt:0x01c4d",
+      "sub": "ini0101.txt",
+      "addr": 7245,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　シアは出来る範囲で、生活に協力的になった。",
+      "en": "Shia started pitching in around the house as best she could."
+    },
+    {
+      "id": "ini0101.txt:0x01c7d",
+      "sub": "ini0101.txt",
+      "addr": 7293,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺の性欲を処理するだけの生活よりはマシと思っ\n　たのだろう。",
+      "en": "Guess she figured it beat spending all day just servicing my sex drive."
+    },
+    {
+      "id": "ini0101.txt:0x01cc0",
+      "sub": "ini0101.txt",
+      "addr": 7360,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　掃除、洗濯、料理と一応、前向きに努力を見せて\n　くれている。",
+      "en": "Cleaning, laundry, cooking--she's at least putting in an honest effort."
+    },
+    {
+      "id": "ini0101.txt:0x01d03",
+      "sub": "ini0101.txt",
+      "addr": 7427,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　まだ、結果は伴っていないが……喜ばしい事だ。",
+      "en": "The results aren't quite there yet, but it's a welcome change."
+    },
+    {
+      "id": "ini0101.txt:0x01d35",
+      "sub": "ini0101.txt",
+      "addr": 7477,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　今のところは、買い物が一番の仕事になっている。",
+      "en": "For now, grocery shopping is her main job."
+    },
+    {
+      "id": "ini0101.txt:0x01daf",
+      "sub": "ini0101.txt",
+      "addr": 7599,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「あ、買い忘れがあった！\n　買ってくる！」",
+      "en": "\"Oh, I forgot to buy something! I'll go grab it!\""
+    },
+    {
+      "id": "ini0101.txt:0x01deb",
+      "sub": "ini0101.txt",
+      "addr": 7659,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": "\"...\""
+    },
+    {
+      "id": "ini0101.txt:0x01e06",
+      "sub": "ini0101.txt",
+      "addr": 7686,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　まあ、頑張っている。",
+      "en": "Well, she's trying."
+    },
+    {
+      "id": "ini0101.txt:0x01e79",
+      "sub": "ini0101.txt",
+      "addr": 7801,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「どうよ」",
+      "en": "\"Well?\""
+    },
+    {
+      "id": "ini0101.txt:0x01e94",
+      "sub": "ini0101.txt",
+      "addr": 7828,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": "\"...\""
+    },
+    {
+      "id": "ini0101.txt:0x01eb8",
+      "sub": "ini0101.txt",
+      "addr": 7864,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「どうよ」",
+      "en": "\"Well?\""
+    },
+    {
+      "id": "ini0101.txt:0x01ed5",
+      "sub": "ini0101.txt",
+      "addr": 7893,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　部屋が掃除されていた。",
+      "en": "The room had been cleaned."
+    },
+    {
+      "id": "ini0101.txt:0x01ef1",
+      "sub": "ini0101.txt",
+      "addr": 7921,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　……",
+      "en": "..."
+    },
+    {
+      "id": "ini0101.txt:0x01f08",
+      "sub": "ini0101.txt",
+      "addr": 7944,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「が、頑張ったな」",
+      "en": "\"Y-You worked hard.\""
+    },
+    {
+      "id": "ini0101.txt:0x01f64",
+      "sub": "ini0101.txt",
+      "addr": 8036,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「うん」",
+      "en": "\"Yeah!\""
+    },
+    {
+      "id": "ini0101.txt:0x01f7d",
+      "sub": "ini0101.txt",
+      "addr": 8061,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「次は雑巾の絞り方を教えてやるから、もっと頑張\n　れ」",
+      "en": "\"Next time I'll teach you how to wring out a rag, so keep at it.\""
+    },
+    {
+      "id": "ini0101.txt:0x01fd0",
+      "sub": "ini0101.txt",
+      "addr": 8144,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「う、うん」",
+      "en": "\"O-Okay.\""
+    },
+    {
+      "id": "ini0101.txt:0x01fef",
+      "sub": "ini0101.txt",
+      "addr": 8175,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　俺は多少、シットリする椅子に座りながら、シア\n　の頭を撫でてやった。",
+      "en": "Sitting on a noticeably damp chair, I patted Shia on the head."
+    },
+    {
+      "id": "ini0101.txt:0x02093",
+      "sub": "ini0101.txt",
+      "addr": 8339,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「どうかな？」",
+      "en": "\"How is it?\""
+    },
+    {
+      "id": "ini0101.txt:0x020b4",
+      "sub": "ini0101.txt",
+      "addr": 8372,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　俺はシアの用意した料理を一口、食べた。",
+      "en": "I took a bite of the meal Shia had made."
+    },
+    {
+      "id": "ini0101.txt:0x020ed",
+      "sub": "ini0101.txt",
+      "addr": 8429,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……………………駄目だ」",
+      "en": "\"............Nope. No good.\""
+    },
+    {
+      "id": "ini0101.txt:0x02151",
+      "sub": "ini0101.txt",
+      "addr": 8529,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「卵を産んでくれたニワトリさん。\n　無駄にして、ごめんなさい」",
+      "en": "\"Mr. Chicken who laid those eggs... I'm sorry I wasted them.\""
+    },
+    {
+      "id": "ini0101.txt:0x021a1",
+      "sub": "ini0101.txt",
+      "addr": 8609,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、無駄にはしない。\n　頑張って食うけどな」",
+      "en": "\"No, I won't waste it. I'll force it down somehow.\""
+    },
+    {
+      "id": "ini0101.txt:0x021ee",
+      "sub": "ini0101.txt",
+      "addr": 8686,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「それは……\n　食えないほどではないという事だな！」",
+      "en": "\"Wait... that means it's at least edible!\""
+    },
+    {
+      "id": "ini0101.txt:0x02234",
+      "sub": "ini0101.txt",
+      "addr": 8756,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「食べる側に努力を求める料理は失敗作だと思うぞ」",
+      "en": "\"Any dish that takes sheer willpower to eat is a failure.\""
+    },
+    {
+      "id": "ini0101.txt:0x02280",
+      "sub": "ini0101.txt",
+      "addr": 8832,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「うう」",
+      "en": "\"Urgh...\""
+    },
+    {
+      "id": "ini0101.txt:0x02299",
+      "sub": "ini0101.txt",
+      "addr": 8857,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ほれ、俺が作るから見てろ」",
+      "en": "\"Come on, watch me cook this time.\""
+    },
+    {
+      "id": "ini0101.txt:0x022d1",
+      "sub": "ini0101.txt",
+      "addr": 8913,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「う、うん」",
+      "en": "\"O-Okay.\""
+    },
+    {
+      "id": "ini0101.txt:0x02349",
+      "sub": "ini0101.txt",
+      "addr": 9033,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「買い物に行ってくる。\n　何か必要な物はある？」",
+      "en": "\"I'm heading out to shop. Need anything?\""
+    },
+    {
+      "id": "ini0101.txt:0x0238b",
+      "sub": "ini0101.txt",
+      "addr": 9099,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「アワビを買ってきてくれ。\n　あと、キノコ」",
+      "en": "\"Buy me some abalone. Oh, and mushrooms.\""
+    },
+    {
+      "id": "ini0101.txt:0x023d4",
+      "sub": "ini0101.txt",
+      "addr": 9172,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「注文に悪意を感じるが……、私の気のせいだろう\n　か？」",
+      "en": "\"I sense malice in that order... or is it just my imagination?\""
+    },
+    {
+      "id": "ini0101.txt:0x0241e",
+      "sub": "ini0101.txt",
+      "addr": 9246,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「気のせいだ。\n　新しい料理に使う」",
+      "en": "\"Your imagination. It's for a new recipe.\""
+    },
+    {
+      "id": "ini0101.txt:0x0245f",
+      "sub": "ini0101.txt",
+      "addr": 9311,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「承知した」",
+      "en": "\"Understood.\""
+    },
+    {
+      "id": "ini0101.txt:0x0247e",
+      "sub": "ini0101.txt",
+      "addr": 9342,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　シアは買い物に出かけた。",
+      "en": "Shia headed out to shop."
+    },
+    {
+      "id": "ini0101.txt:0x024a9",
+      "sub": "ini0101.txt",
+      "addr": 9385,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「さて、アワビとキノコを使った料理を考えなけれ\n　ば……」",
+      "en": "\"Now, I'd better come up with a recipe using abalone and mushrooms...\""
+    },
+    {
+      "id": "ini0101.txt:0x02541",
+      "sub": "ini0101.txt",
+      "addr": 9537,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「うーむ、料理は奥が深い」",
+      "en": "\"Hmm, cooking is a deep art.\""
+    },
+    {
+      "id": "ini0101.txt:0x0256c",
+      "sub": "ini0101.txt",
+      "addr": 9580,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、深いなぁ」",
+      "en": "\"Yeah, real deep.\""
+    },
+    {
+      "id": "ini0101.txt:0x02591",
+      "sub": "ini0101.txt",
+      "addr": 9617,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　なぜ、食べれる物が材料で、食べられない物が出\n　来るんだろう。",
+      "en": "How do you start with edible ingredients and end up with something inedible?"
+    },
+    {
+      "id": "ini0101.txt:0x025e3",
+      "sub": "ini0101.txt",
+      "addr": 9699,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「頑張っても食べられない」",
+      "en": "\"I can't eat this even if I try.\""
+    },
+    {
+      "id": "ini0101.txt:0x02647",
+      "sub": "ini0101.txt",
+      "addr": 9799,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「食材に関わった色々な方、ごめんなさい」",
+      "en": "\"To everyone involved in producing these ingredients, I am truly sorry.\""
+    },
+    {
+      "id": "ini0101.txt:0x02680",
+      "sub": "ini0101.txt",
+      "addr": 9856,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「その色々な方の中に、一口食べただけで顔色が露\n　骨に変化した俺は含まれているのだろうか？」",
+      "en": "\"Does 'everyone' include me, the guy who turned green after one bite?\""
+    },
+    {
+      "id": "ini0101.txt:0x026f9",
+      "sub": "ini0101.txt",
+      "addr": 9977,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「気にしない、気にしない」",
+      "en": "\"Don't sweat the small stuff!\""
+    },
+    {
+      "id": "ini0101.txt:0x02724",
+      "sub": "ini0101.txt",
+      "addr": 10020,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「気にするわっ！」",
+      "en": "\"I'm gonna sweat it!\""
+    },
+    {
+      "id": "ini0101.txt:0x027a2",
+      "sub": "ini0101.txt",
+      "addr": 10146,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「包丁の扱いは、かなり上手くなったと思うわ」",
+      "en": "\"I think I've gotten pretty good with a kitchen knife.\""
+    },
+    {
+      "id": "ini0101.txt:0x027df",
+      "sub": "ini0101.txt",
+      "addr": 10207,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「確かにな」",
+      "en": "\"You sure have.\""
+    },
+    {
+      "id": "ini0101.txt:0x02807",
+      "sub": "ini0101.txt",
+      "addr": 10247,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ふふふふ……」",
+      "en": "\"Hehehehe...\""
+    },
+    {
+      "id": "ini0101.txt:0x02828",
+      "sub": "ini0101.txt",
+      "addr": 10280,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「それが料理の味に影響すれば、言う事は無いんだ\n　が……」",
+      "en": "\"If only that actually improved the flavor...\""
+    },
+    {
+      "id": "ini0101.txt:0x028ad",
+      "sub": "ini0101.txt",
+      "addr": 10413,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "「おかしいわね。\n　包丁の使い方で味が変わるって本には書いてあっ\n　たのに……」",
+      "en": "\"Strange. The book claimed knife technique changes the taste...\""
+    },
+    {
+      "id": "ini0101.txt:0x02910",
+      "sub": "ini0101.txt",
+      "addr": 10512,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それ以前の問題がまだまだあるからじゃないか」",
+      "en": "\"Maybe because you've got way bigger problems before we get to that.\""
+    },
+    {
+      "id": "ini0101.txt:0x0295a",
+      "sub": "ini0101.txt",
+      "addr": 10586,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……先は長いわね」",
+      "en": "\"...Still a long road ahead, huh?\""
+    },
+    {
+      "id": "ini0101.txt:0x0297f",
+      "sub": "ini0101.txt",
+      "addr": 10623,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それが自覚できただけでも進歩だ」",
+      "en": "\"Just realizing that is progress.\""
+    },
+    {
+      "id": "ini0101.txt:0x029c8",
+      "sub": "ini0101.txt",
+      "addr": 10696,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はシアの作った料理を食べる。",
+      "en": "I ate the meal Shia made."
+    },
+    {
+      "id": "ini0101.txt:0x029ec",
+      "sub": "ini0101.txt",
+      "addr": 10732,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　……悪くは無い。",
+      "en": "...Not bad at all."
+    },
+    {
+      "id": "ini0101.txt:0x02a0f",
+      "sub": "ini0101.txt",
+      "addr": 10767,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「料理、上手くなったな」",
+      "en": "\"Your cooking's gotten good.\""
+    },
+    {
+      "id": "ini0101.txt:0x02a71",
+      "sub": "ini0101.txt",
+      "addr": 10865,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「頑張ったからね」",
+      "en": "\"I worked hard at it.\""
+    },
+    {
+      "id": "ini0101.txt:0x02a94",
+      "sub": "ini0101.txt",
+      "addr": 10900,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、頑張った」",
+      "en": "\"Yeah, you really did.\""
+    },
+    {
+      "id": "ini0101.txt:0x02ab9",
+      "sub": "ini0101.txt",
+      "addr": 10937,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　最初の頃は、確実に俺の腹にダメージを与えてい\n　たからな。",
+      "en": "Early on, her meals did guaranteed damage to my stomach."
+    },
+    {
+      "id": "ini0101.txt:0x02afa",
+      "sub": "ini0101.txt",
+      "addr": 11002,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　涙が出る成長だ。",
+      "en": "Enough growth to bring a tear to my eye."
+    },
+    {
+      "id": "ini0101.txt:0x02b1d",
+      "sub": "ini0101.txt",
+      "addr": 11037,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「次は……料理のレパートリーを増やす事だな」",
+      "en": "\"Next up... expanding your repertoire.\""
+    },
+    {
+      "id": "ini0101.txt:0x02b4d",
+      "sub": "ini0101.txt",
+      "addr": 11085,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　シアが作れる料理は、まだ三つぐらいしかない。",
+      "en": "Shia still only knows how to make about three dishes."
+    },
+    {
+      "id": "ini0101.txt:0x02b7f",
+      "sub": "ini0101.txt",
+      "addr": 11135,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ここしばらくは、この三つが延々と出されている。",
+      "en": "For a while now, she's been serving the same three on endless repeat."
+    },
+    {
+      "id": "ini0101.txt:0x02bb3",
+      "sub": "ini0101.txt",
+      "addr": 11187,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　そろそろ、飽きた。",
+      "en": "I'm starting to get sick of them."
+    },
+    {
+      "id": "ini0101.txt:0x02c11",
+      "sub": "ini0101.txt",
+      "addr": 11281,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「あはは……\n　頑張る」",
+      "en": "\"Ahaha... I'll do my best.\""
+    },
+    {
+      "id": "ini0101.txt:0x02c51",
+      "sub": "ini0101.txt",
+      "addr": 11345,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　洗濯物。",
+      "en": "Laundry."
+    },
+    {
+      "id": "ini0101.txt:0x02c5f",
+      "sub": "ini0101.txt",
+      "addr": 11359,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　共同の洗い場があり、そこで洗った後、室内で干\n　して乾かす。",
+      "en": "There's a shared washroom where we scrub our clothes, then hang them indoors to dry."
+    },
+    {
+      "id": "ini0101.txt:0x02ce8",
+      "sub": "ini0101.txt",
+      "addr": 11496,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「日に当てたい」",
+      "en": "\"I want to dry them in the sun.\""
+    },
+    {
+      "id": "ini0101.txt:0x02d09",
+      "sub": "ini0101.txt",
+      "addr": 11529,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「気持ちはわかる。\n　ラキアさんに言って、なんとかして貰おう」",
+      "en": "\"I feel you. Let's ask Rakia if she can work something out.\""
+    },
+    {
+      "id": "ini0101.txt:0x02d59",
+      "sub": "ini0101.txt",
+      "addr": 11609,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「が、その前に……」",
+      "en": "\"Though before that...\""
+    },
+    {
+      "id": "ini0101.txt:0x02d89",
+      "sub": "ini0101.txt",
+      "addr": 11657,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ん？」",
+      "en": "\"Hm?\""
+    },
+    {
+      "id": "ini0101.txt:0x02da2",
+      "sub": "ini0101.txt",
+      "addr": 11682,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「もうちょっと洗濯、上手くなろうな」",
+      "en": "\"Let's get a bit better at washing them first.\""
+    },
+    {
+      "id": "ini0101.txt:0x02dd9",
+      "sub": "ini0101.txt",
+      "addr": 11737,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はまだ汚れている衣類を、洗い直しに行った。",
+      "en": "I went back to rewash the still-dirty clothes."
+    },
+    {
+      "id": "ini0101.txt:0x02e2c",
+      "sub": "ini0101.txt",
+      "addr": 11820,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「力を入れれば良いってもんじゃないぞ」",
+      "en": "\"Scrubbing harder isn't the answer, alright?\""
+    },
+    {
+      "id": "ini0101.txt:0x02e9c",
+      "sub": "ini0101.txt",
+      "addr": 11932,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「わかっている」",
+      "en": "\"I know.\""
+    },
+    {
+      "id": "ini0101.txt:0x02ebd",
+      "sub": "ini0101.txt",
+      "addr": 11965,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「水の量にも注意だ」",
+      "en": "\"Watch how much water you use too.\""
+    },
+    {
+      "id": "ini0101.txt:0x02eed",
+      "sub": "ini0101.txt",
+      "addr": 12013,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「勉強したから大丈夫だ」",
+      "en": "\"I studied up, so I've got this.\""
+    },
+    {
+      "id": "ini0101.txt:0x02f16",
+      "sub": "ini0101.txt",
+      "addr": 12054,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よし、行ってこい！」",
+      "en": "\"Alright, go get 'em!\""
+    },
+    {
+      "id": "ini0101.txt:0x02f48",
+      "sub": "ini0101.txt",
+      "addr": 12104,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「行ってくる！」",
+      "en": "\"I'm off!\""
+    },
+    {
+      "id": "ini0101.txt:0x02f6b",
+      "sub": "ini0101.txt",
+      "addr": 12139,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　シアは洗濯に行った。",
+      "en": "Shia went to do the laundry."
+    },
+    {
+      "id": "ini0101.txt:0x02f85",
+      "sub": "ini0101.txt",
+      "addr": 12165,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　……",
+      "en": "..."
+    },
+    {
+      "id": "ini0101.txt:0x02f8f",
+      "sub": "ini0101.txt",
+      "addr": 12175,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　その後、全身を濡らしながらシアは帰ってきた。",
+      "en": "Later, Shia came back soaked from head to toe."
+    },
+    {
+      "id": "ini0101.txt:0x02fc1",
+      "sub": "ini0101.txt",
+      "addr": 12225,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　ものすっごく悲しそうな顔をしていたので、何も\n　聞けなかった。",
+      "en": "She looked so ridiculously sad that I couldn't bring myself to ask what happened."
+    },
+    {
+      "id": "ini0101.txt:0x0305f",
+      "sub": "ini0101.txt",
+      "addr": 12383,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「相談だが……」",
+      "en": "\"Can I ask you something...?\""
+    },
+    {
+      "id": "ini0101.txt:0x03080",
+      "sub": "ini0101.txt",
+      "addr": 12416,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ？」",
+      "en": "\"What is it?\""
+    },
+    {
+      "id": "ini0101.txt:0x030a8",
+      "sub": "ini0101.txt",
+      "addr": 12456,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「洗濯ってしないと駄目なのかな？」",
+      "en": "\"Do we really have to do laundry?\""
+    },
+    {
+      "id": "ini0101.txt:0x030dd",
+      "sub": "ini0101.txt",
+      "addr": 12509,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　シアは洗濯が苦手だ。",
+      "en": "Shia is terrible at laundry."
+    },
+    {
+      "id": "ini0101.txt:0x0313d",
+      "sub": "ini0101.txt",
+      "addr": 12605,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「別に毎日、違う服を着る必要も無いだろう」",
+      "en": "\"It's not like we need fresh clothes every single day.\""
+    },
+    {
+      "id": "ini0101.txt:0x03183",
+      "sub": "ini0101.txt",
+      "addr": 12675,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「洗濯する事で生地も痛むし、いっそしない方が正\n　解だと思う」",
+      "en": "\"Washing wears out the fabric anyway, so skipping it is probably smarter.\""
+    },
+    {
+      "id": "ini0101.txt:0x031d3",
+      "sub": "ini0101.txt",
+      "addr": 12755,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「弱点は見つめろ」",
+      "en": "\"Face your weaknesses.\""
+    },
+    {
+      "id": "ini0101.txt:0x03201",
+      "sub": "ini0101.txt",
+      "addr": 12801,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「うう……」",
+      "en": "\"Urgh...\""
+    },
+    {
+      "id": "ini0101.txt:0x0321e",
+      "sub": "ini0101.txt",
+      "addr": 12830,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「洗濯はする。\n　着ている物は毎日換えろ。\n　下着は特にだ」",
+      "en": "\"We're doing laundry. Change your clothes daily. Especially underwear.\""
+    },
+    {
+      "id": "ini0101.txt:0x0326f",
+      "sub": "ini0101.txt",
+      "addr": 12911,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　地下迷宮内での衛生は、実は大事だ。",
+      "en": "Hygiene inside an underground dungeon is actually pretty important."
+    },
+    {
+      "id": "ini0101.txt:0x03297",
+      "sub": "ini0101.txt",
+      "addr": 12951,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　匂いが出始めたら、終わりな事もある。",
+      "en": "Once a place starts to stink, it's all over."
+    },
+    {
+      "id": "ini0101.txt:0x032c1",
+      "sub": "ini0101.txt",
+      "addr": 12993,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　だから、風呂が各部屋に設置されたりしているの\n　だろう。",
+      "en": "That's probably why every room down here comes with its own bath."
+    },
+    {
+      "id": "ini0101.txt:0x03346",
+      "sub": "ini0101.txt",
+      "addr": 13126,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「わ、わかった……」",
+      "en": "\"F-Fine...\""
+    },
+    {
+      "id": "ini0101.txt:0x0336b",
+      "sub": "ini0101.txt",
+      "addr": 13163,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「早く上手くなれ。\n　いつまでも、お前の下着を俺に洗わすな。\n　変な事をし始めるぞ」",
+      "en": "\"Hurry up and get good at it. Make me keep washing your panties, and I'll start doing weird stuff to them.\""
+    },
+    {
+      "id": "ini0101.txt:0x033dd",
+      "sub": "ini0101.txt",
+      "addr": 13277,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「変な事って？」",
+      "en": "\"Weird stuff like what?\""
+    },
+    {
+      "id": "ini0101.txt:0x033fe",
+      "sub": "ini0101.txt",
+      "addr": 13310,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「大事な部分に穴を開ける」",
+      "en": "\"Cutting a hole right in the important spot.\""
+    },
+    {
+      "id": "ini0101.txt:0x03434",
+      "sub": "ini0101.txt",
+      "addr": 13364,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「……せ、洗濯。\n　頑張る」",
+      "en": "\"...L-Laundry. I'll try harder.\""
+    },
+    {
+      "id": "ini0101.txt:0x034bd",
+      "sub": "ini0101.txt",
+      "addr": 13501,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「それなりに洗濯ができるようになった」",
+      "en": "\"I can do laundry decently now.\""
+    },
+    {
+      "id": "ini0101.txt:0x034f6",
+      "sub": "ini0101.txt",
+      "addr": 13558,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　シアがどうだと言わんばかりに胸を張った。",
+      "en": "Shia puffed out her chest as if to say 'beat that.'"
+    },
+    {
+      "id": "ini0101.txt:0x03524",
+      "sub": "ini0101.txt",
+      "addr": 13604,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　一応、ちゃんと出来ている。",
+      "en": "She actually did a proper job of it."
+    },
+    {
+      "id": "ini0101.txt:0x03544",
+      "sub": "ini0101.txt",
+      "addr": 13636,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　干して、乾燥した洗濯物を取り込む所まで。",
+      "en": "All the way from hanging it up to taking it down dry."
+    },
+    {
+      "id": "ini0101.txt:0x0357f",
+      "sub": "ini0101.txt",
+      "addr": 13695,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よしよし」",
+      "en": "\"Good girl, good girl.\""
+    },
+    {
+      "id": "ini0101.txt:0x0358f",
+      "sub": "ini0101.txt",
+      "addr": 13711,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　涙が零れそうだ。",
+      "en": "I might actually cry."
+    },
+    {
+      "id": "ini0101.txt:0x035a5",
+      "sub": "ini0101.txt",
+      "addr": 13733,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はシアの頭を撫でてやる。",
+      "en": "I patted Shia on the head."
+    },
+    {
+      "id": "ini0101.txt:0x0360b",
+      "sub": "ini0101.txt",
+      "addr": 13835,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「回数をこなしたからな」",
+      "en": "\"Practice makes perfect, after all.\""
+    },
+    {
+      "id": "ini0101.txt:0x03634",
+      "sub": "ini0101.txt",
+      "addr": 13876,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、次はお前の下着以外の洗濯も頑張っても\n　らうぞ」",
+      "en": "\"Alright, next you can try washing stuff besides your own underwear.\""
+    },
+    {
+      "id": "ini0101.txt:0x0368b",
+      "sub": "ini0101.txt",
+      "addr": 13963,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ふ、服はまだ難度が高い」",
+      "en": "\"C-Clothes are still high difficulty.\""
+    },
+    {
+      "id": "ini0101.txt:0x03711",
+      "sub": "ini0101.txt",
+      "addr": 14097,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「毎日、掃除をする必要ってあるのだろうか」",
+      "en": "\"Is it really necessary to clean every single day?\""
+    },
+    {
+      "id": "ini0101.txt:0x0374c",
+      "sub": "ini0101.txt",
+      "addr": 14156,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": "\"...\""
+    },
+    {
+      "id": "ini0101.txt:0x03770",
+      "sub": "ini0101.txt",
+      "addr": 14192,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「あるのだろうか。\n　いや、ない！」",
+      "en": "\"Is it? No, it is not!\""
+    },
+    {
+      "id": "ini0101.txt:0x037a6",
+      "sub": "ini0101.txt",
+      "addr": 14246,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よしよし」",
+      "en": "\"There, there.\""
+    },
+    {
+      "id": "ini0101.txt:0x037c5",
+      "sub": "ini0101.txt",
+      "addr": 14277,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はシアの頭を撫でた後、叩いてやった。",
+      "en": "I patted Shia's head, then smacked it."
+    },
+    {
+      "id": "ini0101.txt:0x03837",
+      "sub": "ini0101.txt",
+      "addr": 14391,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「あうう……」",
+      "en": "\"Ow...\""
+    },
+    {
+      "id": "ini0101.txt:0x03856",
+      "sub": "ini0101.txt",
+      "addr": 14422,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「エロい事で色々と汚すから、部屋の掃除は毎日キ\n　チッとするんだ。\n　ダニが湧いたら、痒いぞ」",
+      "en": "\"We make plenty of messes fucking around, so clean daily. Dust mites itch like hell.\""
+    },
+    {
+      "id": "ini0101.txt:0x038c7",
+      "sub": "ini0101.txt",
+      "addr": 14535,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「それから、ゴミ箱の位置はここ！\n　雑巾の絞り方はこう！\n　掃除は上から下にが基本！」",
+      "en": "\"Trash can goes here! Wring the rag like this! And always clean top to bottom!\""
+    },
+    {
+      "id": "ini0101.txt:0x0393b",
+      "sub": "ini0101.txt",
+      "addr": 14651,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「うう……\n　意外としっかりやってるのね」",
+      "en": "\"Urgh... You're surprisingly strict about this.\""
+    },
+    {
+      "id": "ini0101.txt:0x03977",
+      "sub": "ini0101.txt",
+      "addr": 14711,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「孤児院育ちだからな。\n　叩き込まれた」",
+      "en": "\"Grew up in an orphanage. Had it drilled into me.\""
+    },
+    {
+      "id": "ini0101.txt:0x039bc",
+      "sub": "ini0101.txt",
+      "addr": 14780,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……そうなんだ」",
+      "en": "\"...I see.\""
+    },
+    {
+      "id": "ini0101.txt:0x039df",
+      "sub": "ini0101.txt",
+      "addr": 14815,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「特に気にしてないから、重く受け止めるな。\n　それに、今時、孤児院育ちなんざ山のように居る\n　だろ」",
+      "en": "\"Don't get all heavy about it, I don't care. Tons of folks grew up in orphanages these days.\""
+    },
+    {
+      "id": "ini0101.txt:0x03a56",
+      "sub": "ini0101.txt",
+      "addr": 14934,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そんな事を気にするより、掃除の腕を嘆け」",
+      "en": "\"Instead of worrying about that, worry about your awful cleaning skills.\""
+    },
+    {
+      "id": "ini0101.txt:0x03a9c",
+      "sub": "ini0101.txt",
+      "addr": 15004,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「そ、そうね。\n　……頑張る」",
+      "en": "\"R-Right. ...I'll do my best.\""
+    },
+    {
+      "id": "ini0101.txt:0x03aef",
+      "sub": "ini0101.txt",
+      "addr": 15087,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「掃除をする箇所をエリア分けする」",
+      "en": "\"Divide the cleaning into zones.\""
+    },
+    {
+      "id": "ini0101.txt:0x03b5b",
+      "sub": "ini0101.txt",
+      "addr": 15195,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「エリア分け？」",
+      "en": "\"Zones?\""
+    },
+    {
+      "id": "ini0101.txt:0x03b7c",
+      "sub": "ini0101.txt",
+      "addr": 15228,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そう」",
+      "en": "\"Yeah.\""
+    },
+    {
+      "id": "ini0101.txt:0x03b95",
+      "sub": "ini0101.txt",
+      "addr": 15253,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「毎日掃除する場所、二～三日に一回掃除する場所、\n　一週間に一回掃除する場所みたいに」",
+      "en": "\"Spots you clean daily, spots every two or three days, and spots once a week.\""
+    },
+    {
+      "id": "ini0101.txt:0x03c08",
+      "sub": "ini0101.txt",
+      "addr": 15368,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ふむふむ」",
+      "en": "\"Mm-hmm.\""
+    },
+    {
+      "id": "ini0101.txt:0x03c25",
+      "sub": "ini0101.txt",
+      "addr": 15397,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そして、例えば、壁、ベッド、テーブル、椅子、\n　床……のように実行する順番を決める」",
+      "en": "\"Then set an order--say, walls, bed, table, chairs, floor.\""
+    },
+    {
+      "id": "ini0101.txt:0x03c98",
+      "sub": "ini0101.txt",
+      "addr": 15512,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「順番を……」",
+      "en": "\"An order...\""
+    },
+    {
+      "id": "ini0101.txt:0x03cb7",
+      "sub": "ini0101.txt",
+      "addr": 15543,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「わかったな」",
+      "en": "\"Got it?\""
+    },
+    {
+      "id": "ini0101.txt:0x03ce1",
+      "sub": "ini0101.txt",
+      "addr": 15585,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「わかったけど……\n　これだけ予習したら、掃除した気にならない？」",
+      "en": "\"Got it, but... after planning this much, don't you already feel like we cleaned?\""
+    },
+    {
+      "id": "ini0101.txt:0x03d35",
+      "sub": "ini0101.txt",
+      "addr": 15669,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「………………」",
+      "en": "\".........\""
+    },
+    {
+      "id": "ini0101.txt:0x03d8f",
+      "sub": "ini0101.txt",
+      "addr": 15759,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「こ、怖い顔で睨まないで……」",
+      "en": "\"D-Don't glare at me like that...\""
+    },
+    {
+      "id": "ini0101.txt:0x03e19",
+      "sub": "ini0101.txt",
+      "addr": 15897,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "「うん。\n　文句が出ないレベルの掃除が出来るようになった\n　かな」",
+      "en": "\"Yeah. Think I can finally clean well enough that nobody'll complain.\""
+    },
+    {
+      "id": "ini0101.txt:0x03e6e",
+      "sub": "ini0101.txt",
+      "addr": 15982,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……そうだな」",
+      "en": "\"...Looks like it.\""
+    },
+    {
+      "id": "ini0101.txt:0x03e91",
+      "sub": "ini0101.txt",
+      "addr": 16017,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はシアの頭を撫でてやる。",
+      "en": "I patted Shia on the head."
+    },
+    {
+      "id": "ini0101.txt:0x03ef7",
+      "sub": "ini0101.txt",
+      "addr": 16119,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ふふふ……」",
+      "en": "\"Heh heh heh...\""
+    },
+    {
+      "id": "ini0101.txt:0x03f18",
+      "sub": "ini0101.txt",
+      "addr": 16152,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　そして握り締める。",
+      "en": "Then I squeezed it tight."
+    },
+    {
+      "id": "ini0101.txt:0x03f76",
+      "sub": "ini0101.txt",
+      "addr": 16246,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「あうううっ」",
+      "en": "\"Owww!\""
+    },
+    {
+      "id": "ini0101.txt:0x03f95",
+      "sub": "ini0101.txt",
+      "addr": 16277,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ゴミは部屋に溜めず、回収日にちゃんと出せと言っ\n　ただろう」",
+      "en": "\"Didn't I tell you to take the trash out on collection day instead of letting it pile up?\""
+    },
+    {
+      "id": "ini0101.txt:0x03ff0",
+      "sub": "ini0101.txt",
+      "addr": 16368,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「ご、ごめんなさい……ちょっとサボってしまいま\n　した」",
+      "en": "\"I-I'm sorry... I slacked off a little.\""
+    },
+    {
+      "id": "ini0101.txt:0x0405d",
+      "sub": "ini0101.txt",
+      "addr": 16477,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「家事は……それなりに出来るようになったな」",
+      "en": "\"You've gotten pretty decent at housework.\""
+    },
+    {
+      "id": "ini0101.txt:0x040d3",
+      "sub": "ini0101.txt",
+      "addr": 16595,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「ふん。\n　あれだけやらされればな」",
+      "en": "\"Hmph. After all the drilling you put me through.\""
+    },
+    {
+      "id": "ini0101.txt:0x04109",
+      "sub": "ini0101.txt",
+      "addr": 16649,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「苦労が実った」",
+      "en": "\"All that hard work paid off.\""
+    },
+    {
+      "id": "ini0101.txt:0x04135",
+      "sub": "ini0101.txt",
+      "addr": 16693,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「苦労したのは私だ」",
+      "en": "\"I'm the one who did the hard work!\""
+    },
+    {
+      "id": "ini0101.txt:0x0415a",
+      "sub": "ini0101.txt",
+      "addr": 16730,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「おいおい、何も知らないお前に、一から教えたの\n　は誰だ」",
+      "en": "\"Hey now, who taught your clueless ass everything from scratch?\""
+    },
+    {
+      "id": "ini0101.txt:0x041b1",
+      "sub": "ini0101.txt",
+      "addr": 16817,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "「あ、あは……怖いから、その顔、怖いから……\n　ごめんなさい。\n　苦労させてごめんなさい」",
+      "en": "\"A-Aha... Scary, that look is scary... I'm sorry. Sorry for all the trouble!\""
+    },
+    {
+      "id": "ini0101.txt:0x04220",
+      "sub": "ini0101.txt",
+      "addr": 16928,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　ともかく、家事はまかせられるようになって、一\n　安心だ。",
+      "en": "Either way, it's a relief I can finally leave the chores to her."
+    },
+    {
+      "id": "ini0101.txt:0x042b8",
+      "sub": "ini0101.txt",
+      "addr": 17080,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「どうした？」",
+      "en": "\"What's up?\""
+    },
+    {
+      "id": "ini0101.txt:0x042d7",
+      "sub": "ini0101.txt",
+      "addr": 17111,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、家事はそろそろ俺以上の腕になっているな\n　と思って」",
+      "en": "\"Just thinking you're getting better at housework than me now.\""
+    },
+    {
+      "id": "ini0101.txt:0x04330",
+      "sub": "ini0101.txt",
+      "addr": 17200,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「そうか……\n　まだまだだと思うけどな」",
+      "en": "\"Really...? I still have a ways to go, though.\""
+    },
+    {
+      "id": "ini0101.txt:0x0436a",
+      "sub": "ini0101.txt",
+      "addr": 17258,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、勝てるのは料理のレパートリーぐらいだ。\n　成長したな」",
+      "en": "\"Nah, the only edge I've got left is recipe variety. You've come a long way.\""
+    },
+    {
+      "id": "ini0101.txt:0x043c5",
+      "sub": "ini0101.txt",
+      "addr": 17349,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「まあ、ずっとやっているからな」",
+      "en": "\"Well, I've been at it nonstop.\""
+    },
+    {
+      "id": "ini0101.txt:0x043f6",
+      "sub": "ini0101.txt",
+      "addr": 17398,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「助かっている」",
+      "en": "\"You're a huge help.\""
+    },
+    {
+      "id": "ini0101.txt:0x04450",
+      "sub": "ini0101.txt",
+      "addr": 17488,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ふ、ふん」",
+      "en": "\"H-Hmph.\""
+    },
+    {
+      "id": "ini0101.txt:0x0446f",
+      "sub": "ini0101.txt",
+      "addr": 17519,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　その日の料理はちょっと豪華だった。",
+      "en": "Dinner that evening was a little fancier than usual."
+    },
+    {
+      "id": "ini0101.txt:0x044f0",
+      "sub": "ini0101.txt",
+      "addr": 17648,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「お前の居ない間、ラキアさんの店で働いても良い\n　か？」",
+      "en": "\"While you're away, can I work at Rakia's shop?\""
+    },
+    {
+      "id": "ini0101.txt:0x0453a",
+      "sub": "ini0101.txt",
+      "addr": 17722,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？\n　ラキアさんの店で働く？」",
+      "en": "\"Hm? Work at Rakia's shop?\""
+    },
+    {
+      "id": "ini0101.txt:0x04579",
+      "sub": "ini0101.txt",
+      "addr": 17785,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "「うむ。\n　ラキアさんに誘われていてな。\n　一応、家事の勉強にもなるらしいし……」",
+      "en": "\"Mm. Rakia invited me. Said it'd be good practice for housekeeping too...\""
+    },
+    {
+      "id": "ini0101.txt:0x045de",
+      "sub": "ini0101.txt",
+      "addr": 17886,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前がやりたいなら、応援しよう」",
+      "en": "\"If it's what you want, I'm all for it.\""
+    },
+    {
+      "id": "ini0101.txt:0x0461c",
+      "sub": "ini0101.txt",
+      "addr": 17948,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「そうか。\n　ありがとう」",
+      "en": "\"Really? Thank you.\""
+    },
+    {
+      "id": "ini0101.txt:0x04648",
+      "sub": "ini0101.txt",
+      "addr": 17992,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさんに迷惑を掛けないようにな」",
+      "en": "\"Just don't cause Rakia any trouble.\""
+    },
+    {
+      "id": "ini0101.txt:0x0468a",
+      "sub": "ini0101.txt",
+      "addr": 18058,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「わかっている」",
+      "en": "\"I know.\""
+    },
+    {
+      "id": "ini0101.txt:0x04706",
+      "sub": "ini0101.txt",
+      "addr": 18182,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「お帰り」",
+      "en": "\"Welcome back.\""
+    },
+    {
+      "id": "ini0101.txt:0x04721",
+      "sub": "ini0101.txt",
+      "addr": 18209,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「おう。\n　……ん？\n　ラキアさんの店での給仕は良いのか？」",
+      "en": "\"Hey. ...Wait, shouldn't you be waitressing at Rakia's shop?\""
+    },
+    {
+      "id": "ini0101.txt:0x0477b",
+      "sub": "ini0101.txt",
+      "addr": 18299,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「お前が帰ってきたら、上がって良いと言われてい\n　る」",
+      "en": "\"She told me I can clock out whenever you get home.\""
+    },
+    {
+      "id": "ini0101.txt:0x047c3",
+      "sub": "ini0101.txt",
+      "addr": 18371,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そんなので大丈夫なのか？」",
+      "en": "\"Is she really okay with that?\""
+    },
+    {
+      "id": "ini0101.txt:0x047fb",
+      "sub": "ini0101.txt",
+      "addr": 18427,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "「その代わり、賃金は驚くほど安い。\n　まあ、勉強させて貰ってお金まで貰えるのだ。\n　文句は無い」",
+      "en": "\"The pay is shockingly low in exchange. Still, getting paid to learn--I can't complain.\""
+    },
+    {
+      "id": "ini0101.txt:0x0486e",
+      "sub": "ini0101.txt",
+      "addr": 18542,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど」",
+      "en": "\"Makes sense.\""
+    },
+    {
+      "id": "ini0101.txt:0x0488b",
+      "sub": "ini0101.txt",
+      "addr": 18571,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「しかし、それだと俺はお前が働いている所を見れ\n　ないという事になるな」",
+      "en": "\"That means I never get to see you working there, though.\""
+    },
+    {
+      "id": "ini0101.txt:0x048f0",
+      "sub": "ini0101.txt",
+      "addr": 18672,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「見たいのか？」",
+      "en": "\"You want to see?\""
+    },
+    {
+      "id": "ini0101.txt:0x04911",
+      "sub": "ini0101.txt",
+      "addr": 18705,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「興味はある」",
+      "en": "\"I'm curious.\""
+    },
+    {
+      "id": "ini0101.txt:0x04969",
+      "sub": "ini0101.txt",
+      "addr": 18793,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「うーむ……\n　その……なんだ……」",
+      "en": "\"Hmm... Well, uh...\""
+    },
+    {
+      "id": "ini0101.txt:0x049aa",
+      "sub": "ini0101.txt",
+      "addr": 18858,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「できれば、見ないで欲しい……」",
+      "en": "\"I'd rather you didn't, if possible...\""
+    },
+    {
+      "id": "ini0101.txt:0x049db",
+      "sub": "ini0101.txt",
+      "addr": 18907,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうしてだ？」",
+      "en": "\"Why?\""
+    },
+    {
+      "id": "ini0101.txt:0x04a07",
+      "sub": "ini0101.txt",
+      "addr": 18951,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「不甲斐ない話だが、失敗ばかりしているんだ」",
+      "en": "\"It's embarrassing, but I keep messing up.\""
+    },
+    {
+      "id": "ini0101.txt:0x04a44",
+      "sub": "ini0101.txt",
+      "addr": 19012,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なかなか正直でよろしい」",
+      "en": "\"Hey, points for honesty.\""
+    },
+    {
+      "id": "ini0101.txt:0x04aca",
+      "sub": "ini0101.txt",
+      "addr": 19146,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "「そう言えば……\n　ラキアさんが、私の事をお前の恋人だと思ってい\n　るらしい」",
+      "en": "\"By the way... it seems Rakia thinks I'm your lover.\""
+    },
+    {
+      "id": "ini0101.txt:0x04b2b",
+      "sub": "ini0101.txt",
+      "addr": 19243,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、そうみたいだな」",
+      "en": "\"Yeah, sounds like it.\""
+    },
+    {
+      "id": "ini0101.txt:0x04b5f",
+      "sub": "ini0101.txt",
+      "addr": 19295,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「そうみたいだなって……\n　訂正しなかったのか？」",
+      "en": "\"'Sounds like it'... You didn't correct her?\""
+    },
+    {
+      "id": "ini0101.txt:0x04ba3",
+      "sub": "ini0101.txt",
+      "addr": 19363,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「面倒だから、別に良いかと思って。\n　なんだったら、お前の方から訂正しても良いぞ」",
+      "en": "\"Seemed like a hassle, so I left it alone. Feel free to correct her yourself if you want.\""
+    },
+    {
+      "id": "ini0101.txt:0x04c12",
+      "sub": "ini0101.txt",
+      "addr": 19474,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「わかった。\n　が……どう言えば良い？」",
+      "en": "\"Fine. Though... what would I even call myself?\""
+    },
+    {
+      "id": "ini0101.txt:0x04c4c",
+      "sub": "ini0101.txt",
+      "addr": 19532,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「性奴隷、肉奴隷、穴奴隷……\n　好きなように言えば良いんじゃないか？」",
+      "en": "\"Sex slave, meat slave, fuckhole... Call yourself whatever you like.\""
+    },
+    {
+      "id": "ini0101.txt:0x04cdd",
+      "sub": "ini0101.txt",
+      "addr": 19677,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……い、今のままで良い」",
+      "en": "\"...L-Leaving it as is is fine.\""
+    },
+    {
+      "id": "ini0101.txt:0x04d63",
+      "sub": "ini0101.txt",
+      "addr": 19811,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「そういえば、ラキアさんがお前の事を褒めていた\n　ぞ」",
+      "en": "\"By the way, Rakia was praising you earlier.\""
+    },
+    {
+      "id": "ini0101.txt:0x04dab",
+      "sub": "ini0101.txt",
+      "addr": 19883,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": "\"Hm?\""
+    },
+    {
+      "id": "ini0101.txt:0x04dcf",
+      "sub": "ini0101.txt",
+      "addr": 19919,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「真面目でよく働くと」",
+      "en": "\"Said you're earnest and a hard worker.\""
+    },
+    {
+      "id": "ini0101.txt:0x04df6",
+      "sub": "ini0101.txt",
+      "addr": 19958,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「リップサービスだろ。\n　まだまだだ」",
+      "en": "\"Just lip service. I've still got a long way to go.\""
+    },
+    {
+      "id": "ini0101.txt:0x04e39",
+      "sub": "ini0101.txt",
+      "addr": 20025,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「……そうか。\n　しかし、かなり信頼されているように思える」",
+      "en": "\"...Maybe. Still, it seems she trusts you quite a bit.\""
+    },
+    {
+      "id": "ini0101.txt:0x04e87",
+      "sub": "ini0101.txt",
+      "addr": 20103,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか？」",
+      "en": "\"Think so?\""
+    },
+    {
+      "id": "ini0101.txt:0x04eaf",
+      "sub": "ini0101.txt",
+      "addr": 20143,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「見ていればわかる」",
+      "en": "\"Anyone watching can tell.\""
+    },
+    {
+      "id": "ini0101.txt:0x04ed4",
+      "sub": "ini0101.txt",
+      "addr": 20180,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ほう」",
+      "en": "\"Oh?\""
+    },
+    {
+      "id": "ini0101.txt:0x04ef8",
+      "sub": "ini0101.txt",
+      "addr": 20216,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ただのスケベな男なのにな」",
+      "en": "\"Even though you're just a massive pervert.\""
+    },
+    {
+      "id": "ini0101.txt:0x04f25",
+      "sub": "ini0101.txt",
+      "addr": 20261,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは。\n　否定はしない」",
+      "en": "\"Hahaha. Won't deny that.\""
+    },
+    {
+      "id": "ini0101.txt:0x04f55",
+      "sub": "ini0101.txt",
+      "addr": 20309,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　それを証明するように、俺はシアが悶絶するほど\n　胸を揉んでやった。",
+      "en": "To prove her right, I groped Shia's tits until she squirmed."
+    },
+    {
+      "id": "ini0101.txt:0x04fbf",
+      "sub": "ini0101.txt",
+      "addr": 20415,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「シア。\n　……剣を持たないか？」",
+      "en": "\"Shia. ...Ever think about picking up a sword again?\""
+    },
+    {
+      "id": "ini0101.txt:0x0502c",
+      "sub": "ini0101.txt",
+      "addr": 20524,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ん？」",
+      "en": "\"Hm?\""
+    },
+    {
+      "id": "ini0101.txt:0x05045",
+      "sub": "ini0101.txt",
+      "addr": 20549,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ダークス",
+      "jp": "「どうやって倒されたかは知らないが、魔王の間に\n　運ばれるぐらいの場所にまで到達できる冒険者な\n　んだろ？\n　戦力として数えたい」",
+      "en": "\"Not sure how you got beaten, but you made it far enough to reach the Demon Lord's chamber. I could use your strength.\""
+    },
+    {
+      "id": "ini0101.txt:0x050dd",
+      "sub": "ini0101.txt",
+      "addr": 20701,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺と違って、弱くもなっていないだろうしな。",
+      "en": "Unlike me, she probably hasn't lost her edge either."
+    },
+    {
+      "id": "ini0101.txt:0x05153",
+      "sub": "ini0101.txt",
+      "addr": 20819,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「魔王の手先になり、人間相手に戦えと言うのか？」",
+      "en": "\"You want me to become the Demon Lord's lackey and fight humans?\""
+    },
+    {
+      "id": "ini0101.txt:0x05194",
+      "sub": "ini0101.txt",
+      "addr": 20884,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうだ」",
+      "en": "\"Yeah.\""
+    },
+    {
+      "id": "ini0101.txt:0x051ba",
+      "sub": "ini0101.txt",
+      "addr": 20922,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……断る」",
+      "en": "\"...I refuse.\""
+    },
+    {
+      "id": "ini0101.txt:0x051d9",
+      "sub": "ini0101.txt",
+      "addr": 20953,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　その言葉にはハッキリとした拒絶が見て取れる。",
+      "en": "Her answer carried unmistakable rejection."
+    },
+    {
+      "id": "ini0101.txt:0x05251",
+      "sub": "ini0101.txt",
+      "addr": 21073,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「私はお前のように割り切って、魔王側……いや、\n　魔族側にはつけない」",
+      "en": "\"I can't just compartmentalize like you and side with the Demon Lord--with demons.\""
+    },
+    {
+      "id": "ini0101.txt:0x052a9",
+      "sub": "ini0101.txt",
+      "addr": 21161,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……そうか」",
+      "en": "\"...I see.\""
+    },
+    {
+      "id": "ini0101.txt:0x052ca",
+      "sub": "ini0101.txt",
+      "addr": 21194,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　ずいぶん、ここでの生活に慣れたからいけると思っ\n　たが……",
+      "en": "She'd gotten so used to life here, I thought she might say yes..."
+    },
+    {
+      "id": "ini0101.txt:0x05351",
+      "sub": "ini0101.txt",
+      "addr": 21329,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "「心の優しい魔物や、話のわかる魔物が居るのは認\n　めよう。\n　しかし、人間を襲う魔物も居るのも事実だ」",
+      "en": "\"I'll admit there are kind, reasonable monsters here. But plenty of monsters still attack humans.\""
+    },
+    {
+      "id": "ini0101.txt:0x053d5",
+      "sub": "ini0101.txt",
+      "addr": 21461,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「そのような魔物に利する事は……\n　いや、人間に害なす事は出来ない」",
+      "en": "\"I can't help monsters like that--no, I simply cannot bring harm to humans.\""
+    },
+    {
+      "id": "ini0101.txt:0x05436",
+      "sub": "ini0101.txt",
+      "addr": 21558,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「こればかりは、お前がどれほど私を脅しても無理\n　だ」",
+      "en": "\"No matter how much you threaten me, I won't budge on this.\""
+    },
+    {
+      "id": "ini0101.txt:0x0547e",
+      "sub": "ini0101.txt",
+      "addr": 21630,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「むう……」",
+      "en": "\"Urgh...\""
+    },
+    {
+      "id": "ini0101.txt:0x0549d",
+      "sub": "ini0101.txt",
+      "addr": 21661,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　嫌がっている者を無理矢理、引っ張っていっても\n　戦力にはならない。",
+      "en": "Dragging someone reluctant into battle won't make them an asset."
+    },
+    {
+      "id": "ini0101.txt:0x054e6",
+      "sub": "ini0101.txt",
+      "addr": 21734,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　逆に危機を呼び込む。",
+      "en": "If anything, it'd get us killed."
+    },
+    {
+      "id": "ini0101.txt:0x0550d",
+      "sub": "ini0101.txt",
+      "addr": 21773,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「悪かった。\n　この話は聞かなかった事にしてくれ」",
+      "en": "\"My bad. Forget I ever brought it up.\""
+    },
+    {
+      "id": "ini0101.txt:0x0558a",
+      "sub": "ini0101.txt",
+      "addr": 21898,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「……うむ。\n　が……その……これは独り言だが……」",
+      "en": "\"...Mm. Though... just thinking out loud here...\""
+    },
+    {
+      "id": "ini0101.txt:0x055d0",
+      "sub": "ini0101.txt",
+      "addr": 21968,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": "\"Hm?\""
+    },
+    {
+      "id": "ini0101.txt:0x055f4",
+      "sub": "ini0101.txt",
+      "addr": 22004,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「ここでの生活で、魔物だからという理由で攻撃す\n　る事にはためらいを覚えるようになった」",
+      "en": "\"Living here has made me hesitate to attack a monster just for being a monster.\""
+    },
+    {
+      "id": "ini0101.txt:0x05669",
+      "sub": "ini0101.txt",
+      "addr": 22121,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「魔物の味方にはなれないが、敵にもならない」",
+      "en": "\"I can't be their ally, but I won't be their enemy either.\""
+    },
+    {
+      "id": "ini0101.txt:0x056a6",
+      "sub": "ini0101.txt",
+      "addr": 22182,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……お前は良いヤツだ」",
+      "en": "\"...You're a good person, you know that?\""
+    },
+    {
+      "id": "ini0101.txt:0x056d1",
+      "sub": "ini0101.txt",
+      "addr": 22225,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はシアの胸を揉んでやった。",
+      "en": "I gave Shia's breasts a fondle."
+    },
+    {
+      "id": "ini0101.txt:0x05739",
+      "sub": "ini0101.txt",
+      "addr": 22329,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「こういった時は、頭を撫でるとかじゃないのか？」",
+      "en": "\"Isn't this the part where you pat my head instead?\""
+    },
+    {
+      "id": "ini0101.txt:0x0577a",
+      "sub": "ini0101.txt",
+      "addr": 22394,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「気にするな」",
+      "en": "\"Don't sweat it.\""
+    },
+    {
+      "id": "ini0101.txt:0x057bc",
+      "sub": "ini0101.txt",
+      "addr": 22460,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……そういや、お前は俺の装備に触らないな」",
+      "en": "\"...Come to think of it, you never touch my gear.\""
+    },
+    {
+      "id": "ini0101.txt:0x05832",
+      "sub": "ini0101.txt",
+      "addr": 22578,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「触ったら、手入れを考えてしまうだろ」",
+      "en": "\"If I touched it, I'd end up wanting to maintain it.\""
+    },
+    {
+      "id": "ini0101.txt:0x05869",
+      "sub": "ini0101.txt",
+      "addr": 22633,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いいじゃないか。\n　俺が楽になる」",
+      "en": "\"What's wrong with that? Saves me the trouble.\""
+    },
+    {
+      "id": "ini0101.txt:0x058aa",
+      "sub": "ini0101.txt",
+      "addr": 22698,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「人間を攻撃する為の武具の手入れはできない」",
+      "en": "\"I can't maintain weapons meant for attacking humans.\""
+    },
+    {
+      "id": "ini0101.txt:0x058e7",
+      "sub": "ini0101.txt",
+      "addr": 22759,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……なるほど」",
+      "en": "\"...Fair enough.\""
+    },
+    {
+      "id": "ini0101.txt:0x0590a",
+      "sub": "ini0101.txt",
+      "addr": 22794,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　妨害しないだけ、譲歩と言うヤツだろうか。",
+      "en": "Guess not sabotaging them is her version of a compromise."
+    },
+    {
+      "id": "ini0101.txt:0x0597e",
+      "sub": "ini0101.txt",
+      "addr": 22910,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "「ふん。\n　さっさと風呂に入って体を洗え。\n　その間に料理を作っておく」",
+      "en": "\"Hmph. Hurry up and take a bath. I'll make dinner while you wash up.\""
+    },
+    {
+      "id": "ini0101.txt:0x059d9",
+      "sub": "ini0101.txt",
+      "addr": 23001,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、わかったが……\n　俺に飯を食わせるのは良いのか？」",
+      "en": "\"Sure, got it, but... you're okay with feeding me?\""
+    },
+    {
+      "id": "ini0101.txt:0x05a30",
+      "sub": "ini0101.txt",
+      "addr": 23088,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「別に人間を攻撃する為だけに生きているわけじゃ\n　ないだろ」",
+      "en": "\"You don't live solely to attack humans, do you?\""
+    },
+    {
+      "id": "ini0101.txt:0x05a7e",
+      "sub": "ini0101.txt",
+      "addr": 23166,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……そうだな。\n　変な事を聞いた」",
+      "en": "\"...True. Stupid question.\""
+    }
+  ]
+}

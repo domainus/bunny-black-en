@@ -1,0 +1,294 @@
+{
+  "box_file": "cmddun.box",
+  "count": 32,
+  "entries": [
+    {
+      "id": "cmddun.txt:0x00036",
+      "sub": "cmddun.txt",
+      "addr": 54,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "登り階段がある。|しかし、今の俺には関係無い。|この階での仕事を頑張ろう。",
+      "en": "Stairs going up.|Doesn't concern me right now, though.|Let's focus on my job on this floor."
+    },
+    {
+      "id": "cmddun.txt:0x000ad",
+      "sub": "cmddun.txt",
+      "addr": 173,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "降り階段がある。|しかし、今の俺には関係無い。|この階での仕事を頑張ろう。",
+      "en": "Stairs going down.|Doesn't concern me right now, though.|Let's focus on my job on this floor."
+    },
+    {
+      "id": "cmddun.txt:0x00140",
+      "sub": "cmddun.txt",
+      "addr": 320,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "登り階段がある。|しかし、今の俺には関係無い。|この階での仕事を頑張ろう。",
+      "en": "Stairs going up.|Doesn't concern me right now, though.|Let's focus on my job on this floor."
+    },
+    {
+      "id": "cmddun.txt:0x001a5",
+      "sub": "cmddun.txt",
+      "addr": 421,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "降り階段がある。|しかし、今の俺には関係無い。|この階での仕事を頑張ろう。",
+      "en": "Stairs going down.|Doesn't concern me right now, though.|Let's focus on my job on this floor."
+    },
+    {
+      "id": "cmddun.txt:0x0023a",
+      "sub": "cmddun.txt",
+      "addr": 570,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "落とし穴だ！",
+      "en": "It's a pitfall!"
+    },
+    {
+      "id": "cmddun.txt:0x0024f",
+      "sub": "cmddun.txt",
+      "addr": 591,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "落とし穴だったが、問題無かった。",
+      "en": "It was a pitfall, but no harm done."
+    },
+    {
+      "id": "cmddun.txt:0x002ba",
+      "sub": "cmddun.txt",
+      "addr": 698,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "落石だ！",
+      "en": "Falling rocks!"
+    },
+    {
+      "id": "cmddun.txt:0x002cb",
+      "sub": "cmddun.txt",
+      "addr": 715,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "落石だったが、問題無かった。",
+      "en": "Falling rocks, but no harm done."
+    },
+    {
+      "id": "cmddun.txt:0x00332",
+      "sub": "cmddun.txt",
+      "addr": 818,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "電流だ！",
+      "en": "Electric shock!"
+    },
+    {
+      "id": "cmddun.txt:0x00343",
+      "sub": "cmddun.txt",
+      "addr": 835,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "電流だったが、問題無かった。",
+      "en": "An electric trap, but no harm done."
+    },
+    {
+      "id": "cmddun.txt:0x003aa",
+      "sub": "cmddun.txt",
+      "addr": 938,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "炎だ！",
+      "en": "Flames!"
+    },
+    {
+      "id": "cmddun.txt:0x003b9",
+      "sub": "cmddun.txt",
+      "addr": 953,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "炎だったが、問題無かった。",
+      "en": "A flame trap, but no harm done."
+    },
+    {
+      "id": "cmddun.txt:0x0041e",
+      "sub": "cmddun.txt",
+      "addr": 1054,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "霧が出てきた……",
+      "en": "Fog is rolling in..."
+    },
+    {
+      "id": "cmddun.txt:0x00437",
+      "sub": "cmddun.txt",
+      "addr": 1079,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "霧が出てきた気がしたが、問題無かった。",
+      "en": "Thought fog rolled in, but no harm done."
+    },
+    {
+      "id": "cmddun.txt:0x004a8",
+      "sub": "cmddun.txt",
+      "addr": 1192,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "暗くなった……",
+      "en": "It went dark..."
+    },
+    {
+      "id": "cmddun.txt:0x004bf",
+      "sub": "cmddun.txt",
+      "addr": 1215,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "暗くなった気がしたが、問題無かった。",
+      "en": "Thought it went dark, but no harm done."
+    },
+    {
+      "id": "cmddun.txt:0x0052e",
+      "sub": "cmddun.txt",
+      "addr": 1326,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ん？|なんだ……",
+      "en": "Hm?|What was that..."
+    },
+    {
+      "id": "cmddun.txt:0x00547",
+      "sub": "cmddun.txt",
+      "addr": 1351,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "なにかあった気がしたが、問題無かった。",
+      "en": "Thought something triggered, but no harm done."
+    },
+    {
+      "id": "cmddun.txt:0x00593",
+      "sub": "cmddun.txt",
+      "addr": 1427,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "泉だ。|その水で生命力が回復した。",
+      "en": "A spring.|Drinking its water restored HP."
+    },
+    {
+      "id": "cmddun.txt:0x005db",
+      "sub": "cmddun.txt",
+      "addr": 1499,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "不思議な光を浴びた。|スキル回数が回復した。",
+      "en": "Bathed in a mysterious light.|Skill uses restored."
+    },
+    {
+      "id": "cmddun.txt:0x00824",
+      "sub": "cmddun.txt",
+      "addr": 2084,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "何か仕掛けがある。|しかし、今の俺には関係無い。|この階での仕事を頑張ろう。",
+      "en": "There's some kind of mechanism here.|Doesn't concern me right now, though.|Let's focus on my job on this floor."
+    },
+    {
+      "id": "cmddun.txt:0x0089d",
+      "sub": "cmddun.txt",
+      "addr": 2205,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "何か仕掛けがある。|しかし、今の俺には関係無い。|この階での仕事を頑張ろう。",
+      "en": "There's some kind of mechanism here.|Doesn't concern me right now, though.|Let's focus on my job on this floor."
+    },
+    {
+      "id": "cmddun.txt:0x0097c",
+      "sub": "cmddun.txt",
+      "addr": 2428,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "しまった、アイテムを失った！",
+      "en": "Damn it, lost an item!"
+    },
+    {
+      "id": "cmddun.txt:0x009a1",
+      "sub": "cmddun.txt",
+      "addr": 2465,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "何か仕掛けがあったが、無事だった。",
+      "en": "Triggered a mechanism, but we're fine."
+    },
+    {
+      "id": "cmddun.txt:0x00a0e",
+      "sub": "cmddun.txt",
+      "addr": 2574,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "しまった、警報を鳴らしてしまった！",
+      "en": "Damn it, I tripped the alarm!"
+    },
+    {
+      "id": "cmddun.txt:0x00a39",
+      "sub": "cmddun.txt",
+      "addr": 2617,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "何か仕掛けがあったが、無事だった。",
+      "en": "Triggered a mechanism, but we're fine."
+    },
+    {
+      "id": "cmddun.txt:0x00ecd",
+      "sub": "cmddun.txt",
+      "addr": 3789,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "これをあと四回か。",
+      "en": "Four more times to go."
+    },
+    {
+      "id": "cmddun.txt:0x00ef4",
+      "sub": "cmddun.txt",
+      "addr": 3828,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "三回目っと。",
+      "en": "That's three."
+    },
+    {
+      "id": "cmddun.txt:0x00f15",
+      "sub": "cmddun.txt",
+      "addr": 3861,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "よし、五回やったぞ。|完了だな。",
+      "en": "Alright, that's five times.|Job's done."
+    },
+    {
+      "id": "cmddun.txt:0x00f83",
+      "sub": "cmddun.txt",
+      "addr": 3971,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "これをあと四回か。",
+      "en": "Four more times to go."
+    },
+    {
+      "id": "cmddun.txt:0x00faa",
+      "sub": "cmddun.txt",
+      "addr": 4010,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "三回目っと。",
+      "en": "That's three."
+    },
+    {
+      "id": "cmddun.txt:0x00fcb",
+      "sub": "cmddun.txt",
+      "addr": 4043,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "よし、五回やったぞ。|完了だな。",
+      "en": "Alright, that's five times.|Job's done."
+    }
+  ]
+}

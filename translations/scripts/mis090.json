@@ -1,0 +1,440 @@
+{
+  "box_file": "mis090.box",
+  "count": 44,
+  "entries": [
+    {
+      "id": "mis090.txt:0x001c1",
+      "sub": "mis090.txt",
+      "addr": 449,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "配達先の魔物",
+      "jp": "「お前が仕事を受けた人間か？」",
+      "en": "\"You the human who took the job?\""
+    },
+    {
+      "id": "mis090.txt:0x001f0",
+      "sub": "mis090.txt",
+      "addr": 496,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ。\n　お前は？」",
+      "en": "\"Yeah. And who are you?\""
+    },
+    {
+      "id": "mis090.txt:0x00227",
+      "sub": "mis090.txt",
+      "addr": 551,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "モンエイ",
+      "jp": "「俺はモンエイのキィ」",
+      "en": "\"I'm Key the Gatekeeper.\""
+    },
+    {
+      "id": "mis090.txt:0x00263",
+      "sub": "mis090.txt",
+      "addr": 611,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「それほど年は取ってないんだが、周りはキィ爺さ\n　んと呼んでいる」",
+      "en": "\"I'm not even that old, yet everyone calls me Old Man Key.\""
+    },
+    {
+      "id": "mis090.txt:0x002cc",
+      "sub": "mis090.txt",
+      "addr": 716,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「だから、キィ兄さんと呼ぶ事を許してやろう」",
+      "en": "\"So I'll allow you to call me Big Bro Key instead.\""
+    },
+    {
+      "id": "mis090.txt:0x00309",
+      "sub": "mis090.txt",
+      "addr": 777,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": "\"...\""
+    },
+    {
+      "id": "mis090.txt:0x00337",
+      "sub": "mis090.txt",
+      "addr": 823,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「冗談だ。\n　そんな顔をするな」",
+      "en": "\"Just joking. Don't give me that look.\""
+    },
+    {
+      "id": "mis090.txt:0x00369",
+      "sub": "mis090.txt",
+      "addr": 873,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、唐突だったからな」",
+      "en": "\"Nah, it just came out of nowhere.\""
+    },
+    {
+      "id": "mis090.txt:0x003a9",
+      "sub": "mis090.txt",
+      "addr": 937,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「唐突？\n　名乗ったぞ」",
+      "en": "\"Out of nowhere? I introduced myself.\""
+    },
+    {
+      "id": "mis090.txt:0x003d3",
+      "sub": "mis090.txt",
+      "addr": 979,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「話がだ」",
+      "en": "\"I meant the joke.\""
+    },
+    {
+      "id": "mis090.txt:0x00403",
+      "sub": "mis090.txt",
+      "addr": 1027,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「難しいものだ……\n　まあ良い。\n　荷物は？」",
+      "en": "\"Tough crowd... Never mind that. Where's the package?\""
+    },
+    {
+      "id": "mis090.txt:0x00444",
+      "sub": "mis090.txt",
+      "addr": 1092,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ここにある」",
+      "en": "\"Right here.\""
+    },
+    {
+      "id": "mis090.txt:0x00478",
+      "sub": "mis090.txt",
+      "addr": 1144,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「うむ。\n　確かに受け取った。\n　ごくろう」",
+      "en": "\"Mm. Received in full. Good work.\""
+    },
+    {
+      "id": "mis090.txt:0x004aa",
+      "sub": "mis090.txt",
+      "addr": 1194,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "配達、完了だ！",
+      "en": "Delivery complete!"
+    },
+    {
+      "id": "mis090.txt:0x00512",
+      "sub": "mis090.txt",
+      "addr": 1298,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「おっと、居た居た」",
+      "en": "\"Aha, there you are.\""
+    },
+    {
+      "id": "mis090.txt:0x0054c",
+      "sub": "mis090.txt",
+      "addr": 1356,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「ん？\n　おう、ごくろう」",
+      "en": "\"Hm? Oh, good work.\""
+    },
+    {
+      "id": "mis090.txt:0x00578",
+      "sub": "mis090.txt",
+      "addr": 1400,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あんまり動きまわらないで欲しいな」",
+      "en": "\"Wish you wouldn't wander around so much.\""
+    },
+    {
+      "id": "mis090.txt:0x005c2",
+      "sub": "mis090.txt",
+      "addr": 1474,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「ははは。\n　無茶を言うな」",
+      "en": "\"Hahaha. Don't ask the impossible.\""
+    },
+    {
+      "id": "mis090.txt:0x005e3",
+      "sub": "mis090.txt",
+      "addr": 1507,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "配達、完了だ！",
+      "en": "Delivery complete!"
+    },
+    {
+      "id": "mis090.txt:0x00660",
+      "sub": "mis090.txt",
+      "addr": 1632,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「配達ごくろう」",
+      "en": "\"Thanks for the delivery.\""
+    },
+    {
+      "id": "mis090.txt:0x00681",
+      "sub": "mis090.txt",
+      "addr": 1665,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「おう。\n　……ちょっと良いか？」",
+      "en": "\"Sure. ...Hey, got a second?\""
+    },
+    {
+      "id": "mis090.txt:0x006ca",
+      "sub": "mis090.txt",
+      "addr": 1738,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「なんだ？」",
+      "en": "\"What is it?\""
+    },
+    {
+      "id": "mis090.txt:0x006e7",
+      "sub": "mis090.txt",
+      "addr": 1767,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「この程度の荷物、自分で取りに来れば良いんじゃ\n　ないか？」",
+      "en": "\"Couldn't you just pick up a small package like this yourself?\""
+    },
+    {
+      "id": "mis090.txt:0x0074a",
+      "sub": "mis090.txt",
+      "addr": 1866,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「俺は生活区が好かん」",
+      "en": "\"I can't stand the Living Quarters.\""
+    },
+    {
+      "id": "mis090.txt:0x00786",
+      "sub": "mis090.txt",
+      "addr": 1926,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「それに、あの怖い女とは顔をあわせたくない」",
+      "en": "\"Besides, I don't want to run into that scary woman.\""
+    },
+    {
+      "id": "mis090.txt:0x007c3",
+      "sub": "mis090.txt",
+      "addr": 1987,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「怖い女？\n　ああ、魔王様の事か」",
+      "en": "\"Scary woman? Oh, you mean Lady Demon Lord.\""
+    },
+    {
+      "id": "mis090.txt:0x0080c",
+      "sub": "mis090.txt",
+      "addr": 2060,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「魔王様も怖いが、王座から離れないから別に気に\n　したりはしない」",
+      "en": "\"Lady Demon Lord is scary too, sure, but she never leaves her throne, so I don't mind.\""
+    },
+    {
+      "id": "mis090.txt:0x00860",
+      "sub": "mis090.txt",
+      "addr": 2144,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、誰だ？」",
+      "en": "\"Then who?\""
+    },
+    {
+      "id": "mis090.txt:0x00898",
+      "sub": "mis090.txt",
+      "addr": 2200,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「ラキアだ」",
+      "en": "\"Rakia.\""
+    },
+    {
+      "id": "mis090.txt:0x008ca",
+      "sub": "mis090.txt",
+      "addr": 2250,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「今は商売に縛られているが、気まぐれで殺されて\n　はかなわん」",
+      "en": "\"She's tied down running her shop now, but I'd rather not get killed on a whim.\""
+    },
+    {
+      "id": "mis090.txt:0x0091a",
+      "sub": "mis090.txt",
+      "addr": 2330,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさんが怖いのはわかるが、気まぐれで殺す\n　ような人か？」",
+      "en": "\"I get that Rakia's intimidating, but is she really the type to kill on a whim?\""
+    },
+    {
+      "id": "mis090.txt:0x00981",
+      "sub": "mis090.txt",
+      "addr": 2433,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「あれで、昔はちょっとした有名人だぞ」",
+      "en": "\"She used to be quite the celebrity back in the day, you know.\""
+    },
+    {
+      "id": "mis090.txt:0x009b8",
+      "sub": "mis090.txt",
+      "addr": 2488,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": "\"...\""
+    },
+    {
+      "id": "mis090.txt:0x009e6",
+      "sub": "mis090.txt",
+      "addr": 2534,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「聞くか？」",
+      "en": "\"Wanna hear about it?\""
+    },
+    {
+      "id": "mis090.txt:0x00a03",
+      "sub": "mis090.txt",
+      "addr": 2563,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、怖いから遠慮する」",
+      "en": "\"No thanks, sounds too scary. I'll pass.\""
+    },
+    {
+      "id": "mis090.txt:0x00a21",
+      "sub": "mis090.txt",
+      "addr": 2593,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "配達、完了だ！",
+      "en": "Delivery complete!"
+    },
+    {
+      "id": "mis090.txt:0x00a89",
+      "sub": "mis090.txt",
+      "addr": 2697,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「待ち合わせ場所を決めないか。\n　出来れば、扉の近くに」",
+      "en": "\"Can't we agree on a meeting spot? Near a door, preferably.\""
+    },
+    {
+      "id": "mis090.txt:0x00ae8",
+      "sub": "mis090.txt",
+      "addr": 2792,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "モンエイのキィ",
+      "jp": "「それだとお前に頼む意味がなくなる」",
+      "en": "\"That would defeat the whole point of hiring you.\""
+    },
+    {
+      "id": "mis090.txt:0x00b1d",
+      "sub": "mis090.txt",
+      "addr": 2845,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「むう……確かに」",
+      "en": "\"Urgh... Fair enough.\""
+    },
+    {
+      "id": "mis090.txt:0x00b33",
+      "sub": "mis090.txt",
+      "addr": 2867,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "配達、完了だ！",
+      "en": "Delivery complete!"
+    },
+    {
+      "id": "mis090.txt:0x00bae",
+      "sub": "mis090.txt",
+      "addr": 2990,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "配達先の魔物",
+      "jp": "「配達、ご苦労。\n　また頼む」",
+      "en": "\"Good work on the delivery. I'll count on you again.\""
+    },
+    {
+      "id": "mis090.txt:0x00bde",
+      "sub": "mis090.txt",
+      "addr": 3038,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「おう」",
+      "en": "\"Yeah.\""
+    },
+    {
+      "id": "mis090.txt:0x00bea",
+      "sub": "mis090.txt",
+      "addr": 3050,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "配達、完了だ！",
+      "en": "Delivery complete!"
+    },
+    {
+      "id": "mis090.txt:0x00da0",
+      "sub": "mis090.txt",
+      "addr": 3488,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "配達、完了。|感謝された。",
+      "en": "Delivery complete.|They thanked me."
+    }
+  ]
+}

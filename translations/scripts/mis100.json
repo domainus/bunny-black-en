@@ -1,0 +1,201 @@
+{
+  "box_file": "mis100.box",
+  "count": 20,
+  "entries": [
+    {
+      "id": "mis100.txt:0x00116",
+      "sub": "mis100.txt",
+      "addr": 278,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "通達が遅いと怒られた！",
+      "en": "Got chewed out for delivering the notice late!"
+    },
+    {
+      "id": "mis100.txt:0x00193",
+      "sub": "mis100.txt",
+      "addr": 403,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「確かに伝えたぞ」",
+      "en": "\"Message delivered loud and clear.\""
+    },
+    {
+      "id": "mis100.txt:0x001c9",
+      "sub": "mis100.txt",
+      "addr": 457,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "通達先の魔物",
+      "jp": "「ウォール……ご苦労様」",
+      "en": "\"Wall... good work.\""
+    },
+    {
+      "id": "mis100.txt:0x001e5",
+      "sub": "mis100.txt",
+      "addr": 485,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "通達、完了だ！",
+      "en": "Notice delivered!"
+    },
+    {
+      "id": "mis100.txt:0x00260",
+      "sub": "mis100.txt",
+      "addr": 608,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "通達先の魔物",
+      "jp": "「伝令か」",
+      "en": "\"A messenger, huh?\""
+    },
+    {
+      "id": "mis100.txt:0x0027b",
+      "sub": "mis100.txt",
+      "addr": 635,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、確かに伝えたぞ」",
+      "en": "\"Yeah. Consider the message delivered.\""
+    },
+    {
+      "id": "mis100.txt:0x002b7",
+      "sub": "mis100.txt",
+      "addr": 695,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "通達先の魔物",
+      "jp": "「うむ。\n　ご苦労」",
+      "en": "\"Mm. Good work.\""
+    },
+    {
+      "id": "mis100.txt:0x002d0",
+      "sub": "mis100.txt",
+      "addr": 720,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "通達、完了だ！",
+      "en": "Notice delivered!"
+    },
+    {
+      "id": "mis100.txt:0x0034b",
+      "sub": "mis100.txt",
+      "addr": 843,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "通達先の魔物",
+      "jp": "「最近、侵入者がうっとおしい」",
+      "en": "\"Intruders have been a real nuisance lately.\""
+    },
+    {
+      "id": "mis100.txt:0x0037a",
+      "sub": "mis100.txt",
+      "addr": 890,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「みたいだな」",
+      "en": "\"Seems that way.\""
+    },
+    {
+      "id": "mis100.txt:0x003ac",
+      "sub": "mis100.txt",
+      "addr": 940,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "通達先の魔物",
+      "jp": "「まったく……どうにかならんものか」",
+      "en": "\"Honestly... can't something be done about them?\""
+    },
+    {
+      "id": "mis100.txt:0x003e1",
+      "sub": "mis100.txt",
+      "addr": 993,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よろこんでいる連中も居るけどな」",
+      "en": "\"Some folks around here actually enjoy it, though.\""
+    },
+    {
+      "id": "mis100.txt:0x00427",
+      "sub": "mis100.txt",
+      "addr": 1063,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "通達先の魔物",
+      "jp": "「暴れられればそれで十分な連中はな」",
+      "en": "\"Sure, the ones who only care about raising hell.\""
+    },
+    {
+      "id": "mis100.txt:0x0046f",
+      "sub": "mis100.txt",
+      "addr": 1135,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "通達先の魔物",
+      "jp": "「ワシは静かに暮らしたいんだ」",
+      "en": "\"Me, I just want to live in peace.\""
+    },
+    {
+      "id": "mis100.txt:0x0049e",
+      "sub": "mis100.txt",
+      "addr": 1182,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「なら、生活区に居つく事だな。\n　悪く無いぞ」",
+      "en": "\"Then move into the Living Quarters. It's not bad there.\""
+    },
+    {
+      "id": "mis100.txt:0x004f1",
+      "sub": "mis100.txt",
+      "addr": 1265,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "通達先の魔物",
+      "jp": "「うーむ。\n　ワシ、火事を起こしやすいからなぁ」",
+      "en": "\"Hmm... Problem is, I tend to start fires pretty easily.\""
+    },
+    {
+      "id": "mis100.txt:0x00533",
+      "sub": "mis100.txt",
+      "addr": 1331,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……悪かった。\n　できるだけ排除しよう」",
+      "en": "\"...My bad. I'll clear out as many intruders as I can.\""
+    },
+    {
+      "id": "mis100.txt:0x00582",
+      "sub": "mis100.txt",
+      "addr": 1410,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "通達先の魔物",
+      "jp": "「頼んだぞ」",
+      "en": "\"I'm counting on you.\""
+    },
+    {
+      "id": "mis100.txt:0x00592",
+      "sub": "mis100.txt",
+      "addr": 1426,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "通達、完了だ！",
+      "en": "Notice delivered!"
+    },
+    {
+      "id": "mis100.txt:0x00748",
+      "sub": "mis100.txt",
+      "addr": 1864,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "通達、完了！|感謝された。",
+      "en": "Notice delivered!|They thanked me."
+    }
+  ]
+}

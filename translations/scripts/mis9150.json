@@ -1,0 +1,25 @@
+{
+  "box_file": "mis9150.box",
+  "count": 2,
+  "entries": [
+    {
+      "id": "mis9153.txt:0x00041",
+      "sub": "mis9153.txt",
+      "addr": 65,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　アヤカか……\n　倒して抱いてやろう。",
+      "en": "Ayaka, huh... I'll beat her and fuck her."
+    },
+    {
+      "id": "mis9154.txt:0x00015",
+      "sub": "mis9154.txt",
+      "addr": 21,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "一度、離れなければいけないんだったな。",
+      "en": "Right, I'm supposed to pull back once first."
+    }
+  ]
+}

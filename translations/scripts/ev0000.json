@@ -1,0 +1,3896 @@
+{
+  "box_file": "ev0000.box",
+  "count": 389,
+  "entries": [
+    {
+      "id": "ev0001.txt:0x00027",
+      "sub": "ev0001.txt",
+      "addr": 39,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　さて、仕事を引き受けたは良いが……",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0004f",
+      "sub": "ev0001.txt",
+      "addr": 79,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　考えてみれば俺、道を知らないんだよな。",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x000c3",
+      "sub": "ev0001.txt",
+      "addr": 195,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「お困りですか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x000e6",
+      "sub": "ev0001.txt",
+      "addr": 230,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「え？\n　あ、ああ。\n　よくわかったな」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0012e",
+      "sub": "ev0001.txt",
+      "addr": 302,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「長くやっていますとね。\n　こちらです」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0015b",
+      "sub": "ev0001.txt",
+      "addr": 347,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　？",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0019f",
+      "sub": "ev0001.txt",
+      "addr": 415,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　俺はラキアさんに案内され、奇妙な場所へ連れて\n　来られた。",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x001ed",
+      "sub": "ev0001.txt",
+      "addr": 493,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ここは？」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x001fd",
+      "sub": "ev0001.txt",
+      "addr": 509,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　扉だらけの部屋……部屋というには広すぎる。",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0022d",
+      "sub": "ev0001.txt",
+      "addr": 557,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　扉だらけの空間だな。",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0028f",
+      "sub": "ev0001.txt",
+      "addr": 655,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「この場所は“移動の間”と呼ばれています。\n　そして、たくさんある扉は“移動の扉”。\n　そのままの名前ですね」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00310",
+      "sub": "ev0001.txt",
+      "addr": 784,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「その名前から察するに……」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0034a",
+      "sub": "ev0001.txt",
+      "addr": 842,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　フォーゼロッテ宮……ダークス様達が“魔王の森”\n　と呼んでいる地下迷宮群の各地に移動できる扉で\n　す」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x003d0",
+      "sub": "ev0001.txt",
+      "addr": 976,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「おおっ！\n　便利なものがあるな！」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00413",
+      "sub": "ev0001.txt",
+      "addr": 1043,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「いえ、実はそれほど便利じゃないんですよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0044e",
+      "sub": "ev0001.txt",
+      "addr": 1102,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00474",
+      "sub": "ev0001.txt",
+      "addr": 1140,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「基本的に、ほとんどの扉が一方通行なんです」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x004b1",
+      "sub": "ev0001.txt",
+      "addr": 1201,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「一方通行？」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x004dd",
+      "sub": "ev0001.txt",
+      "addr": 1245,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　向こうからこちらに来る事が出来てしまうと、簡\n　単に侵入者を許してしまいますから」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0054e",
+      "sub": "ev0001.txt",
+      "addr": 1358,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そうだな。\n　なるほど」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00587",
+      "sub": "ev0001.txt",
+      "addr": 1415,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ですので、一方通行に調整されています」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x005c0",
+      "sub": "ev0001.txt",
+      "addr": 1472,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、行きは良いけど、帰りは自力で帰って来\n　いという事だな」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00621",
+      "sub": "ev0001.txt",
+      "addr": 1569,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「そうなのですが……\n　そうならないように、各地に帰還専用の扉が用意\n　されています」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0068a",
+      "sub": "ev0001.txt",
+      "addr": 1674,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「帰還専用の扉？」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x006ba",
+      "sub": "ev0001.txt",
+      "addr": 1722,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　専用のアイテムを所持し、特定の呪文を唱える事\n　で解放される扉です」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0071d",
+      "sub": "ev0001.txt",
+      "addr": 1821,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へー」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00743",
+      "sub": "ev0001.txt",
+      "addr": 1859,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「帰還専用の扉は各地にありますが、出てくる先は\n　一箇所で……」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x007a2",
+      "sub": "ev0001.txt",
+      "addr": 1954,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「あちらの部屋になります」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x007c0",
+      "sub": "ev0001.txt",
+      "addr": 1984,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんが、一際大きな扉を指差した。",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00806",
+      "sub": "ev0001.txt",
+      "addr": 2054,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「あの扉は“移動の扉”ではなく、普通の扉です。\n　向こう側に大きな部屋があります」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0086a",
+      "sub": "ev0001.txt",
+      "addr": 2154,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「大きな部屋？」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00898",
+      "sub": "ev0001.txt",
+      "addr": 2200,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　選び抜かれた精鋭によって守られた部屋です」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x008e0",
+      "sub": "ev0001.txt",
+      "addr": 2272,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……万が一の侵入者に対してだな？」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00922",
+      "sub": "ev0001.txt",
+      "addr": 2338,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　部屋にも仕掛けが多数ありますので、通行の際は\n　注意してくださいね」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00985",
+      "sub": "ev0001.txt",
+      "addr": 2437,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「注意と言われても……」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x009bb",
+      "sub": "ev0001.txt",
+      "addr": 2491,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「変な事さえしなければ、大丈夫です」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x009f0",
+      "sub": "ev0001.txt",
+      "addr": 2544,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あはは」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00a18",
+      "sub": "ev0001.txt",
+      "addr": 2584,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「どの扉がどこに行くかは、案内看板や案内人を頼っ\n　てください」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00a77",
+      "sub": "ev0001.txt",
+      "addr": 2679,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「初めて行く場所には注意ですよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00ab5",
+      "sub": "ev0001.txt",
+      "addr": 2741,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「大抵の場合、こちらの扉から行った場所と、帰還\n　専用の扉は近い場所にありますが、場所によって\n　は離れている場合もありますから」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00b57",
+      "sub": "ev0001.txt",
+      "addr": 2903,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「仕事も大事ですけど、慣れるまでは帰還ルートを\n　確認しておくのを忘れないようにしてくださいね」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00bc9",
+      "sub": "ev0001.txt",
+      "addr": 3017,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「そうだな。\n　わかった。\n　ありがとう」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00c13",
+      "sub": "ev0001.txt",
+      "addr": 3091,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「いえいえ。\n　あ、あと……これをどうぞ」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00c51",
+      "sub": "ev0001.txt",
+      "addr": 3153,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんは、小さな護符らしき物を差し出した。",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00c92",
+      "sub": "ev0001.txt",
+      "addr": 3218,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お守り？」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00cea",
+      "sub": "ev0001.txt",
+      "addr": 3306,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「いえ。\n　通信装置です」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00d23",
+      "sub": "ev0001.txt",
+      "addr": 3363,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「これで、迷宮内のどこに居ても私に連絡が出来ま\n　す」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00d6b",
+      "sub": "ev0001.txt",
+      "addr": 3435,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「おおっ！\n　これも便利だな」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00d9d",
+      "sub": "ev0001.txt",
+      "addr": 3485,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　魔物側は、こんな物まで持っているのか。",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00dc9",
+      "sub": "ev0001.txt",
+      "addr": 3529,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　……素直に感心する。",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00df0",
+      "sub": "ev0001.txt",
+      "addr": 3568,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「危ない時は、これで助けを呼べって事だな」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00e66",
+      "sub": "ev0001.txt",
+      "addr": 3686,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「いえ、違います」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00e89",
+      "sub": "ev0001.txt",
+      "addr": 3721,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00eaf",
+      "sub": "ev0001.txt",
+      "addr": 3759,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「地下迷宮内で、私に依頼がある際、ご使用くださ\n　い」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00ef7",
+      "sub": "ev0001.txt",
+      "addr": 3831,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「だから、危ない時に……」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00f2f",
+      "sub": "ev0001.txt",
+      "addr": 3887,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「残念ながら、我がギュンギュスカー商会はあらゆ\n　る戦闘行為には加われません」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00f9c",
+      "sub": "ev0001.txt",
+      "addr": 3996,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「これは我が商会のルールでして、破れません」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x00fd9",
+      "sub": "ev0001.txt",
+      "addr": 4057,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01003",
+      "sub": "ev0001.txt",
+      "addr": 4099,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ラキア",
+      "jp": "「もちろん、自身が襲われた時などはその範囲外で\n　すが……\n　我々は戦うよりも逃げる事を優先しますので、ど\n　うかご理解ください」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01099",
+      "sub": "ev0001.txt",
+      "addr": 4249,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、依頼って何を依頼するんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x010c3",
+      "sub": "ev0001.txt",
+      "addr": 4291,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　地下迷宮内で救援以外に頼む事ってなんだ？",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0110b",
+      "sub": "ev0001.txt",
+      "addr": 4363,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「主に荷物の配達、回収なのですが……」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01142",
+      "sub": "ev0001.txt",
+      "addr": 4418,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、なるほど！」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01169",
+      "sub": "ev0001.txt",
+      "addr": 4457,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　アイテムなどを配達してくれるなら、地下迷宮内\n　での活動もグンと楽になる。",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01202",
+      "sub": "ev0001.txt",
+      "addr": 4610,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ラキア",
+      "jp": "「残念ながら、非常に高額な金額設定となっており\n　まして……\n　申し訳ありませんが、今のダークス様ではお支払\n　いは不可能です」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01296",
+      "sub": "ev0001.txt",
+      "addr": 4758,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……え？」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x012c0",
+      "sub": "ev0001.txt",
+      "addr": 4800,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「命の危険がある場所に出向くワケですので」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x012fb",
+      "sub": "ev0001.txt",
+      "addr": 4859,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「む、むう……確かに」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01315",
+      "sub": "ev0001.txt",
+      "addr": 4885,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　冒険者をアイテムの配達に使うと考えても、高額\n　を要求される。",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01367",
+      "sub": "ev0001.txt",
+      "addr": 4967,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、何を頼むんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0139f",
+      "sub": "ev0001.txt",
+      "addr": 5023,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「特別に、ダークス様に限って、とあるモノの運搬\n　に関しては魔王様が肩代わりしても良いとのお言\n　葉がありまして」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01424",
+      "sub": "ev0001.txt",
+      "addr": 5156,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「とあるモノの運搬？」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01458",
+      "sub": "ev0001.txt",
+      "addr": 5208,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「女性です」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01475",
+      "sub": "ev0001.txt",
+      "addr": 5237,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01490",
+      "sub": "ev0001.txt",
+      "addr": 5264,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　魔王は俺の身体に叩き込まれた魔力を吐き出す為\n　にシアをくれたが、足りないという事か？",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x014ed",
+      "sub": "ev0001.txt",
+      "addr": 5357,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　確かに、シアを抱いただけで大丈夫だと言われた\n　覚えは無い。",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01530",
+      "sub": "ev0001.txt",
+      "addr": 5424,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　これからも女を定期的に抱く必要があるのか……",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01562",
+      "sub": "ev0001.txt",
+      "addr": 5474,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　まあ、そんな理由が無くても抱くけど。",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x015d4",
+      "sub": "ev0001.txt",
+      "addr": 5588,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ラキア",
+      "jp": "「倒した侵入者で、気に入った方が居ましたらご連\n　絡ください。\n　私の手の者が丁重に保護し、地下牢に収容致しま\n　す」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0166b",
+      "sub": "ev0001.txt",
+      "addr": 5739,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「収容中のお世話はお任せください。\n　負傷しているでしょうから、治療も行います」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x016da",
+      "sub": "ev0001.txt",
+      "addr": 5850,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ダークス様には、気が向いた時にでもお越し頂き、\n　お相手して頂ければと思います」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0173e",
+      "sub": "ev0001.txt",
+      "addr": 5950,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ありがたい事だ」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0176e",
+      "sub": "ev0001.txt",
+      "addr": 5998,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「ただし、ダークス様が倒した方のみです。\n　倒す前や、他の魔物が倒した場合は取り扱いませ\n　んので、ご注意ください」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x017f5",
+      "sub": "ev0001.txt",
+      "addr": 6133,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「厳しいな」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0181f",
+      "sub": "ev0001.txt",
+      "addr": 6175,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ふふ。\n　魔王様は、甘やかすなとも仰せられましたので」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01869",
+      "sub": "ev0001.txt",
+      "addr": 6249,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「むう……\n　俺が止めを刺さなくても、俺のチームが倒した場\n　合はＯＫだよな」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x018d7",
+      "sub": "ev0001.txt",
+      "addr": 6359,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「そうですね……構いません」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01904",
+      "sub": "ev0001.txt",
+      "addr": 6404,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「了解した」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0192e",
+      "sub": "ev0001.txt",
+      "addr": 6446,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「っと、先に申しておかなければルール違反ですね」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x0196f",
+      "sub": "ev0001.txt",
+      "addr": 6511,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01995",
+      "sub": "ev0001.txt",
+      "addr": 6549,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「収容先の使用料は別料金になりますので、ご用意\n　ください」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x019e3",
+      "sub": "ev0001.txt",
+      "addr": 6627,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01a09",
+      "sub": "ev0001.txt",
+      "addr": 6665,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「魔王様は、甘やかすなとも仰せられましたので」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01a48",
+      "sub": "ev0001.txt",
+      "addr": 6728,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ぬう」",
+      "en": ""
+    },
+    {
+      "id": "ev0001.txt:0x01a6e",
+      "sub": "ev0001.txt",
+      "addr": 6766,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「では、頑張ってください。\n　これからもギュンギュスカー商会をよろしくお願\n　いします」",
+      "en": ""
+    },
+    {
+      "id": "ev0002.txt:0x00027",
+      "sub": "ev0002.txt",
+      "addr": 39,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "",
+      "jp": "　この魔王の森は、地下深くにある魔王様が居る迷\n　宮、通称“魔王の城”の上に、多数の迷宮が乗っ\n　ている形で構成されている。",
+      "en": ""
+    },
+    {
+      "id": "ev0002.txt:0x000a9",
+      "sub": "ev0002.txt",
+      "addr": 169,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　地上から、“魔王の城”へ向かうには、幾つかの\n　迷宮を越えなければならない。",
+      "en": ""
+    },
+    {
+      "id": "ev0002.txt:0x000fc",
+      "sub": "ev0002.txt",
+      "addr": 252,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　そのルートは複雑怪奇で、正しく覚えている者は\n　ほとんど存在しないだろう。",
+      "en": ""
+    },
+    {
+      "id": "ev0002.txt:0x0014d",
+      "sub": "ev0002.txt",
+      "addr": 333,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　俺が以前、魔王様の前に行けたのはかなり幸運に\n　助けられたようだ。",
+      "en": ""
+    },
+    {
+      "id": "ev0002.txt:0x001a3",
+      "sub": "ev0002.txt",
+      "addr": 419,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「しかし……\n　なんの為に存在するのかな。\n　この場所？」",
+      "en": ""
+    },
+    {
+      "id": "ev0003.txt:0x0002d",
+      "sub": "ev0003.txt",
+      "addr": 45,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　ふう……",
+      "en": ""
+    },
+    {
+      "id": "ev0003.txt:0x0003b",
+      "sub": "ev0003.txt",
+      "addr": 59,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　今日もよく働いた。",
+      "en": ""
+    },
+    {
+      "id": "ev0003.txt:0x0009b",
+      "sub": "ev0003.txt",
+      "addr": 155,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ご苦労様です」",
+      "en": ""
+    },
+    {
+      "id": "ev0003.txt:0x000be",
+      "sub": "ev0003.txt",
+      "addr": 190,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　俺はラキアさんが出してくれた酒を飲みながら少\n　し考える。",
+      "en": ""
+    },
+    {
+      "id": "ev0003.txt:0x000ff",
+      "sub": "ev0003.txt",
+      "addr": 255,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　広大な“魔王の森”には、多数の魔物が存在する。",
+      "en": ""
+    },
+    {
+      "id": "ev0003.txt:0x00133",
+      "sub": "ev0003.txt",
+      "addr": 307,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　それらの全てが魔王様の配下かと言えば、違うら\n　しい。",
+      "en": ""
+    },
+    {
+      "id": "ev0003.txt:0x00170",
+      "sub": "ev0003.txt",
+      "addr": 368,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "　流れ者のような魔物も居れば、誰かの部下的な立\n　場で魔王様の命令を直接受け付けない者、露骨に\n　魔王様に対抗する者も居るらしい。",
+      "en": ""
+    },
+    {
+      "id": "ev0003.txt:0x001f8",
+      "sub": "ev0003.txt",
+      "addr": 504,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　と言っても、魔王様の力は圧倒的で、直接対峙す\n　るとなれば逆らう者は居ないとの事だ。",
+      "en": ""
+    },
+    {
+      "id": "ev0003.txt:0x00253",
+      "sub": "ev0003.txt",
+      "addr": 595,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　つまり、この地の支配者は魔王様で間違いは無い。",
+      "en": ""
+    },
+    {
+      "id": "ev0003.txt:0x00287",
+      "sub": "ev0003.txt",
+      "addr": 647,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　間違いは無いが、魔王様は積極的に支配をしよう\n　とはしていない。",
+      "en": ""
+    },
+    {
+      "id": "ev0003.txt:0x002ce",
+      "sub": "ev0003.txt",
+      "addr": 718,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　重要な場所にのみ配下を送り込み、後は各地の自\n　治に任せているらしい。",
+      "en": ""
+    },
+    {
+      "id": "ev0003.txt:0x0031b",
+      "sub": "ev0003.txt",
+      "addr": 795,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　だから、“魔王の森”とはいえ場所によっては敵\n　対する魔物も存在する。",
+      "en": ""
+    },
+    {
+      "id": "ev0003.txt:0x00368",
+      "sub": "ev0003.txt",
+      "addr": 872,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　……ややこしいな。",
+      "en": ""
+    },
+    {
+      "id": "ev0003.txt:0x00380",
+      "sub": "ev0003.txt",
+      "addr": 896,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　侵入者だけを敵視すれば良いわけじゃないのか。",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00034",
+      "sub": "ev0004.txt",
+      "addr": 52,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさん。\n　魔王様の配下の組織図って、どうなっているのか\n　な？」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x000ca",
+      "sub": "ev0004.txt",
+      "addr": 202,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「え？\n　あ、はい」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x000fd",
+      "sub": "ev0004.txt",
+      "addr": 253,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「ちょっと待ってくださいね。\n　そんな事を聞く人って居ませんでしたから、用意\n　が……はい、出来ました」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x0017a",
+      "sub": "ev0004.txt",
+      "addr": 378,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんは、黒板を持ってきた。",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x001da",
+      "sub": "ev0004.txt",
+      "addr": 474,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「まず、魔王様が頂点です」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00232",
+      "sub": "ev0004.txt",
+      "addr": 562,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「その下に幹部が並びます」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00250",
+      "sub": "ev0004.txt",
+      "addr": 592,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんは、魔王様と書いた文字の下に幹部と\n　書いた。",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x0029c",
+      "sub": "ev0004.txt",
+      "addr": 668,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「幹部？」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x002c4",
+      "sub": "ev0004.txt",
+      "addr": 708,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　大勢の魔物を従え、各地……“魔王の森”の要所\n　ですね。\n　それを支配している部下です」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00349",
+      "sub": "ev0004.txt",
+      "addr": 841,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「人間で言うなら、将軍と呼ばれるポジションでしょ\n　うか」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x003c2",
+      "sub": "ev0004.txt",
+      "addr": 962,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ですので、この下に大勢の魔物がつきます」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x0040a",
+      "sub": "ev0004.txt",
+      "addr": 1034,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「この大勢の魔物の中でも、色々と階級や分類があ\n　りますが、大きく分けてこんな感じになります」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x0047a",
+      "sub": "ev0004.txt",
+      "addr": 1146,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へー」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x004c0",
+      "sub": "ev0004.txt",
+      "addr": 1216,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「そして、忘れてはいけないのが、魔王様直参の配\n　下です」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x004ff",
+      "sub": "ev0004.txt",
+      "addr": 1279,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんは、魔王様の斜め下に線を延ばす。",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00569",
+      "sub": "ev0004.txt",
+      "addr": 1385,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「これは、魔王様の直接的な部下ですね。\n　ダークス様やメリル様もここに所属しています」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x005d1",
+      "sub": "ev0004.txt",
+      "addr": 1489,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x005fb",
+      "sub": "ev0004.txt",
+      "addr": 1531,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「立場的には、幹部の下、幹部の部下の上のポジショ\n　ンになりますが……」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00662",
+      "sub": "ev0004.txt",
+      "addr": 1634,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「幹部の部下への命令などはできませんので、ご注\n　意ください」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x006b2",
+      "sub": "ev0004.txt",
+      "addr": 1714,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へー」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x006f8",
+      "sub": "ev0004.txt",
+      "addr": 1784,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「後は……配下外魔物が居ます」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00727",
+      "sub": "ev0004.txt",
+      "addr": 1831,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「配下外？」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00751",
+      "sub": "ev0004.txt",
+      "addr": 1873,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「なんでもかんでも配下にしているワケではありま\n　せんので」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x007ac",
+      "sub": "ev0004.txt",
+      "addr": 1964,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「魔王様やその幹部の配下ではない者達は、全てこ\n　こに所属します」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x0080d",
+      "sub": "ev0004.txt",
+      "addr": 2061,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ダークス様が雇っている魔物達も、ここの所属に\n　なりますね」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x0085d",
+      "sub": "ev0004.txt",
+      "addr": 2141,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうなのか」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00889",
+      "sub": "ev0004.txt",
+      "addr": 2185,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　お金で契約し、部下になり、運良くその雇い主が\n　偉くなれば直参の配下になる希望がでますので」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00904",
+      "sub": "ev0004.txt",
+      "addr": 2308,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あー……なるほど」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00929",
+      "sub": "ev0004.txt",
+      "addr": 2345,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「て事は、魔王様の配下になりたがる魔物って多い\n　のか」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00980",
+      "sub": "ev0004.txt",
+      "addr": 2432,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「そうですね」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x009b2",
+      "sub": "ev0004.txt",
+      "addr": 2482,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　そうか……",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x009c2",
+      "sub": "ev0004.txt",
+      "addr": 2498,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　そう考えると、配下にスカウトされた俺って、そ\n　れなりに幸運なポジションなのだろうか？",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00a67",
+      "sub": "ev0004.txt",
+      "addr": 2663,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「幸運ですよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00a86",
+      "sub": "ev0004.txt",
+      "addr": 2694,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00aac",
+      "sub": "ev0004.txt",
+      "addr": 2732,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「心が読めるワケではありません。\n　経験からの推測です」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00af6",
+      "sub": "ev0004.txt",
+      "addr": 2806,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あ、あはは」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00b22",
+      "sub": "ev0004.txt",
+      "addr": 2850,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ともかく、偉くなりたいダークス様が目指すのは\n　この幹部です」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00b81",
+      "sub": "ev0004.txt",
+      "addr": 2945,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「その為には、この直参配下の中での地位を高める\n　事が大事です」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00be0",
+      "sub": "ev0004.txt",
+      "addr": 3040,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「道は険しいですが、頑張ってくださいね」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00c19",
+      "sub": "ev0004.txt",
+      "addr": 3097,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「え？\n　あ、そ、そうだな」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00c82",
+      "sub": "ev0004.txt",
+      "addr": 3202,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「そして、偉くなったとしても、ダークス様はギュ\n　ンギュスカー商会と末永くお付き合いしてくれる\n　と信じております」",
+      "en": ""
+    },
+    {
+      "id": "ev0004.txt:0x00d09",
+      "sub": "ev0004.txt",
+      "addr": 3337,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あはは」",
+      "en": ""
+    },
+    {
+      "id": "ev0005.txt:0x0006e",
+      "sub": "ev0005.txt",
+      "addr": 110,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ダークス様。\n　こちら、恋人さんにどうぞ」",
+      "en": ""
+    },
+    {
+      "id": "ev0005.txt:0x000ae",
+      "sub": "ev0005.txt",
+      "addr": 174,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんが、俺にお菓子の入ったカゴを渡して\n　くれた。",
+      "en": ""
+    },
+    {
+      "id": "ev0005.txt:0x000ed",
+      "sub": "ev0005.txt",
+      "addr": 237,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　美味そうだ。",
+      "en": ""
+    },
+    {
+      "id": "ev0005.txt:0x000ff",
+      "sub": "ev0005.txt",
+      "addr": 255,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　美味そうだが……",
+      "en": ""
+    },
+    {
+      "id": "ev0005.txt:0x00122",
+      "sub": "ev0005.txt",
+      "addr": 290,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「恋人さん？」",
+      "en": ""
+    },
+    {
+      "id": "ev0005.txt:0x0017c",
+      "sub": "ev0005.txt",
+      "addr": 380,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ダークス様が一緒に住まわれている方です」",
+      "en": ""
+    },
+    {
+      "id": "ev0005.txt:0x001b7",
+      "sub": "ev0005.txt",
+      "addr": 439,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、シアか」",
+      "en": ""
+    },
+    {
+      "id": "ev0005.txt:0x001da",
+      "sub": "ev0005.txt",
+      "addr": 474,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　アレを恋人呼ばわりすると、睨まれそうだが……",
+      "en": ""
+    },
+    {
+      "id": "ev0005.txt:0x0020c",
+      "sub": "ev0005.txt",
+      "addr": 524,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　まあ、別に誤解を解く必要は無いか。",
+      "en": ""
+    },
+    {
+      "id": "ev0005.txt:0x00241",
+      "sub": "ev0005.txt",
+      "addr": 577,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「悪いな。\n　……あれ？\n　でも、よく知っていたな」",
+      "en": ""
+    },
+    {
+      "id": "ev0005.txt:0x002c3",
+      "sub": "ev0005.txt",
+      "addr": 707,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「商売人は、情報が命ですから」",
+      "en": ""
+    },
+    {
+      "id": "ev0005.txt:0x002ff",
+      "sub": "ev0005.txt",
+      "addr": 767,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「でも、会った事はありませんから、今度、紹介し\n　てくださいね」",
+      "en": ""
+    },
+    {
+      "id": "ev0005.txt:0x00351",
+      "sub": "ev0005.txt",
+      "addr": 849,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「わかった」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x0006e",
+      "sub": "ev0006.txt",
+      "addr": 110,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「調子はどう？」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x0008f",
+      "sub": "ev0006.txt",
+      "addr": 143,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「適当にやってるよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x000c1",
+      "sub": "ev0006.txt",
+      "addr": 193,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「適当じゃなくて、必死にやりなさいよ。\n　どこも人手が足りないんだから」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x0011b",
+      "sub": "ev0006.txt",
+      "addr": 283,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そう言われてもな……」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x001b9",
+      "sub": "ev0006.txt",
+      "addr": 441,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ダークス様は、頑張ってますよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x001f7",
+      "sub": "ev0006.txt",
+      "addr": 503,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「ラキアさん。\n　あまり甘やかさないでください。\n　確実に調子に乗りますよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00263",
+      "sub": "ev0006.txt",
+      "addr": 611,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「ふふ。\n　でも、無理して倒れられても困るでしょ。\n　出来る事をコツコツとね」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x002d1",
+      "sub": "ev0006.txt",
+      "addr": 721,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そうですけど」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x002f2",
+      "sub": "ev0006.txt",
+      "addr": 754,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「まあまあ。\n　適当にやってるけど、サボってるワケじゃないか\n　ら怒るな」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x0035c",
+      "sub": "ev0006.txt",
+      "addr": 860,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……そうなのですか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00387",
+      "sub": "ev0006.txt",
+      "addr": 903,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　メリルは俺にではなく、ラキアさんに聞きやがっ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x0040a",
+      "sub": "ev0006.txt",
+      "addr": 1034,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ラキア",
+      "jp": "「ふふ。\n　そうですね……\n　仕事はほどほどですけど、友人をたくさん作って\n　いるみたいですね」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x004f3",
+      "sub": "ev0006.txt",
+      "addr": 1267,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「友人？\n　遊んでるの？」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x0051f",
+      "sub": "ev0006.txt",
+      "addr": 1311,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「違うって。\n　ここだと俺は新参者になるんだから、必要に迫ら\n　れてだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x0057c",
+      "sub": "ev0006.txt",
+      "addr": 1404,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　まるっきりゼロからやっていかなければならない\n　のだ。",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x005b9",
+      "sub": "ev0006.txt",
+      "addr": 1465,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　いざと言う時に頼りに出来る者は多く欲しい。",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00631",
+      "sub": "ev0006.txt",
+      "addr": 1585,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「私やラキアさんが居るでしょ」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00660",
+      "sub": "ev0006.txt",
+      "addr": 1632,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「お前やラキアさんに、生活関係の細々した事を聞\n　いても良いのか？\n　二人共、それなりに忙しいんだろ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x006e8",
+      "sub": "ev0006.txt",
+      "addr": 1768,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00701",
+      "sub": "ev0006.txt",
+      "addr": 1793,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「俺は職場の新参者なだけじゃなくて、生活コミュ\n　ニティでも新参者になるからな。\n　微妙に常識とか違うから、修正しているんだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x0079f",
+      "sub": "ev0006.txt",
+      "addr": 1951,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「へー……雑そうに見えて、色々と考えているのね」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x007e0",
+      "sub": "ev0006.txt",
+      "addr": 2016,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ダークス",
+      "jp": "「これぐらいできないと世の中、渡っていけないだ\n　ろ。\n　ともかく、仕事も大事だが、生きていくには生活\n　コミュニティへの溶け込みも欠かせない」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x008f9",
+      "sub": "ev0006.txt",
+      "addr": 2297,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「それで、仕事は適当に……と言う事です」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x0096d",
+      "sub": "ev0006.txt",
+      "addr": 2413,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "メリル",
+      "jp": "「なるほど。\n　わかりました。\n　とりあえず、サボっているわけではないという事\n　ですね」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x009e8",
+      "sub": "ev0006.txt",
+      "addr": 2536,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「はい」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00a10",
+      "sub": "ev0006.txt",
+      "addr": 2576,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ま、いつまでも下っ端でいるつもりは無いから、\n　時期を見て励むよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00aa1",
+      "sub": "ev0006.txt",
+      "addr": 2721,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「はいはい。\n　わかったわ」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00acf",
+      "sub": "ev0006.txt",
+      "addr": 2767,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……俺に対する扱いがぞんざいだな」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00b11",
+      "sub": "ev0006.txt",
+      "addr": 2833,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「丁寧にする理由が無いからね」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00b40",
+      "sub": "ev0006.txt",
+      "addr": 2880,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……さっさと追い抜いてやる」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00b7c",
+      "sub": "ev0006.txt",
+      "addr": 2940,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「やれるもんならやってみなさい」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00baf",
+      "sub": "ev0006.txt",
+      "addr": 2991,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルはそう言って、席を離れた。",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00be2",
+      "sub": "ev0006.txt",
+      "addr": 3042,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「ちなみにですが……\n　最初にラキアさんを紹介されたのには感謝してい\n　るんですよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00c84",
+      "sub": "ev0006.txt",
+      "addr": 3204,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「あら」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00c90",
+      "sub": "ev0006.txt",
+      "addr": 3216,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　地域のボスや、コミュニティの頂点に顔が利くの\n　は非常にありがたい。",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00cf5",
+      "sub": "ev0006.txt",
+      "addr": 3317,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ふふ。\n　では、私の方からも一言」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00d2b",
+      "sub": "ev0006.txt",
+      "addr": 3371,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00d51",
+      "sub": "ev0006.txt",
+      "addr": 3409,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「恋人さんとイチャイチャするのは良いですけど、\n　部屋以外の場所では考えてください。\n　ご近所さんから相談されてますよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00ddc",
+      "sub": "ev0006.txt",
+      "addr": 3548,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00dea",
+      "sub": "ev0006.txt",
+      "addr": 3562,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　心当たりがある。",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00e0d",
+      "sub": "ev0006.txt",
+      "addr": 3597,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「気をつける」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00e39",
+      "sub": "ev0006.txt",
+      "addr": 3641,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「その手の施設が必要でしたら格安で貸し出します\n　ので、おっしゃってくださいね。\n　色々とできますよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0006.txt:0x00eb2",
+      "sub": "ev0006.txt",
+      "addr": 3762,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは。\n　パンフレット、あるだけ貰おう」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x0004e",
+      "sub": "ev0007.txt",
+      "addr": 78,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「メリルか。\n　どうしたんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x0008d",
+      "sub": "ev0007.txt",
+      "addr": 141,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「階級に関して、教えに来たのよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x000be",
+      "sub": "ev0007.txt",
+      "addr": 190,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「階級？」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x000e6",
+      "sub": "ev0007.txt",
+      "addr": 230,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「人間の世界にもあるでしょう。\n　そんな不思議な顔をしないでよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00138",
+      "sub": "ev0007.txt",
+      "addr": 312,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「いやいや……\n　階級ぐらいは知ってるけどな。\n　俺は魔王様の命令を聞けば良いんじゃないのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x001b8",
+      "sub": "ev0007.txt",
+      "addr": 440,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「確かに、私や貴方は魔王様直参の配下だから、魔\n　王様の命令だけを聞けば良いんだけどね。\n　世の中はそれだけじゃいかないでしょ」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x0024b",
+      "sub": "ev0007.txt",
+      "addr": 587,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「面倒だなぁ」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00277",
+      "sub": "ev0007.txt",
+      "addr": 631,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「私もよ。\n　ほら、聞きなさい」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x002a9",
+      "sub": "ev0007.txt",
+      "addr": 681,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へいへい」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x002d3",
+      "sub": "ev0007.txt",
+      "addr": 723,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「ごほん。\n　まず、最初に注意」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00312",
+      "sub": "ev0007.txt",
+      "addr": 786,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「階級と言っても、色々な人が勝手に作ったりして\n　いるので、他の場所でも通用するとは思わないよ\n　うに」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x0038d",
+      "sub": "ev0007.txt",
+      "addr": 909,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「え？\n　そうなのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x003c4",
+      "sub": "ev0007.txt",
+      "addr": 964,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「魔界では、部下が一人も居ない最高司令官が数千\n　を越えて存在するわ」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x0041c",
+      "sub": "ev0007.txt",
+      "addr": 1052,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00428",
+      "sub": "ev0007.txt",
+      "addr": 1064,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　箔を欲しがるのは、人も魔族も同じか。",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x0046c",
+      "sub": "ev0007.txt",
+      "addr": 1132,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「魔界全てで通用するのは、大魔王様が与えてくれ\n　る階級だけど……こっちの話をすると長くなるか\n　ら割愛するわ」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x004fc",
+      "sub": "ev0007.txt",
+      "addr": 1276,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「とりあえず。\n　これから説明するのはこのフォーゼロッテ宮で通\n　用する階級の話ね」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00563",
+      "sub": "ev0007.txt",
+      "addr": 1379,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「了解」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x005b7",
+      "sub": "ev0007.txt",
+      "addr": 1463,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「ここでは、魔王様を頂点として、ピラミッド状の\n　構成がなされているわ」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00604",
+      "sub": "ev0007.txt",
+      "addr": 1540,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　まあ、大体はそうだな。",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x0063a",
+      "sub": "ev0007.txt",
+      "addr": 1594,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「上から……王、迷宮総長、迷宮長、迷宮長補佐、\n　階層長、階層長補佐、小隊長、兵になるわ」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x006d3",
+      "sub": "ev0007.txt",
+      "addr": 1747,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「階層長は大隊長、階層長補佐は中隊長と呼ばれる\n　事もあるわ」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00723",
+      "sub": "ev0007.txt",
+      "addr": 1827,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど。\n　しかし……階級と言うより、役職な気がするが？」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00780",
+      "sub": "ev0007.txt",
+      "addr": 1920,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「そうなんだけどね。\n　ほとんどがその役職に当てられているから、間違\n　いじゃないわよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x007eb",
+      "sub": "ev0007.txt",
+      "addr": 2027,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へー」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00811",
+      "sub": "ev0007.txt",
+      "addr": 2065,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「でも、私や貴方は、魔王様直参だから、中隊長、\n　小隊長になっても、実際に中隊や小隊を率いるわ\n　けじゃないから注意ね」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x0089c",
+      "sub": "ev0007.txt",
+      "addr": 2204,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうなのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x008ea",
+      "sub": "ev0007.txt",
+      "addr": 2282,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「ええ。\n　ちなみに、私は階層長補佐。\n　貴方は、兵よ」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00935",
+      "sub": "ev0007.txt",
+      "addr": 2357,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「うーむ」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x0095d",
+      "sub": "ev0007.txt",
+      "addr": 2397,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「なに？」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00978",
+      "sub": "ev0007.txt",
+      "addr": 2424,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いまいち、お前が凄いのか凄くないのかわからな\n　い」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x009ed",
+      "sub": "ev0007.txt",
+      "addr": 2541,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「私と貴方の間にある小隊長だけど、ここを詳しく\n　言うと、優小隊長、上小隊長、小隊長、の三つに\n　分けられるわ」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00a7d",
+      "sub": "ev0007.txt",
+      "addr": 2685,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「あと、貴方の居る兵も三つ。\n　優兵、上兵、兵ね」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00ace",
+      "sub": "ev0007.txt",
+      "addr": 2766,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「貴方は一番下の兵」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00b00",
+      "sub": "ev0007.txt",
+      "addr": 2816,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「だから、貴方が私に並びたかったら、六つ階級を\n　上げる必要があるの」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00b58",
+      "sub": "ev0007.txt",
+      "addr": 2904,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「おおっ、そう聞くとなんだか凄くみえるな」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00ba0",
+      "sub": "ev0007.txt",
+      "addr": 2976,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "メリル",
+      "jp": "「みえるんじゃなくて、実際に凄いのよ。\n　本当なら、貴方の世話なんかもっと下の連中がす\n　る事なのに、私が指名されたから仕方なくやって\n　いるのよ！」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00c4a",
+      "sub": "ev0007.txt",
+      "addr": 3146,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは。\n　文句は魔王様に言ってくれ」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00c91",
+      "sub": "ev0007.txt",
+      "addr": 3217,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ううう……」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00ceb",
+      "sub": "ev0007.txt",
+      "addr": 3307,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「とりあえず、覚えたわね」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00d16",
+      "sub": "ev0007.txt",
+      "addr": 3350,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「な、なんとか……」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00d48",
+      "sub": "ev0007.txt",
+      "addr": 3400,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「ちなみに、前にラキアさんが説明したと思うけど、\n　幹部って呼ばれる方達は、迷宮長補佐以上の階級\n　を持つ方達の事だからね」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00dd7",
+      "sub": "ev0007.txt",
+      "addr": 3543,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「迷宮長補佐以上。\n　じゃあ、お前は……」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00e20",
+      "sub": "ev0007.txt",
+      "addr": 3616,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「幹部だったら、貴方の相手なんかしてないわよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00e5f",
+      "sub": "ev0007.txt",
+      "addr": 3679,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あはは」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00e87",
+      "sub": "ev0007.txt",
+      "addr": 3719,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「わからなかったら、また説明するけど……\n　できるだけちゃんと覚えなさい」",
+      "en": ""
+    },
+    {
+      "id": "ev0007.txt:0x00ee3",
+      "sub": "ev0007.txt",
+      "addr": 3811,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「わかった」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x00061",
+      "sub": "ev0008.txt",
+      "addr": 97,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「メリル」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x00089",
+      "sub": "ev0008.txt",
+      "addr": 137,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「なに？」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x000a4",
+      "sub": "ev0008.txt",
+      "addr": 164,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「前に聞いた階級の話だけどな」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x000e0",
+      "sub": "ev0008.txt",
+      "addr": 224,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「何かあったの？」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x00103",
+      "sub": "ev0008.txt",
+      "addr": 259,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、一番上の王は、魔王様だろ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x00145",
+      "sub": "ev0008.txt",
+      "addr": 325,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そうよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x00160",
+      "sub": "ev0008.txt",
+      "addr": 352,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「その次の迷宮総長ってのは、魔王様の次に偉いん\n　じゃないのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x001c1",
+      "sub": "ev0008.txt",
+      "addr": 449,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「当たり前でしょ」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x001e4",
+      "sub": "ev0008.txt",
+      "addr": 484,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺、会った事が無いけど、どこに居るんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x0022e",
+      "sub": "ev0008.txt",
+      "addr": 558,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「迷宮総長は、今は空席なのよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x0025d",
+      "sub": "ev0008.txt",
+      "addr": 605,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「空席？」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x002b3",
+      "sub": "ev0008.txt",
+      "addr": 691,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「ええ。\n　前はクヴァル様が居たんだけど……」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x002f3",
+      "sub": "ev0008.txt",
+      "addr": 755,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「死んだのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x00321",
+      "sub": "ev0008.txt",
+      "addr": 801,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「出世したのよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x00342",
+      "sub": "ev0008.txt",
+      "addr": 834,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「出世？」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x0035f",
+      "sub": "ev0008.txt",
+      "addr": 863,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　しかし、その上は王だが……？",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x003c9",
+      "sub": "ev0008.txt",
+      "addr": 969,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「クヴァル様は魔王の一人に列せられ、私達の魔王\n　様の元を離れたの」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x0041f",
+      "sub": "ev0008.txt",
+      "addr": 1055,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x00449",
+      "sub": "ev0008.txt",
+      "addr": 1097,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「で、本来なら迷宮長の誰かが迷宮総長になる筈な\n　んだけど、魔王様が特に指名しなかったので空席\n　のままなの」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x004d7",
+      "sub": "ev0008.txt",
+      "addr": 1239,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「迷宮総長の仕事は、迷宮長達が分担して担当して\n　いるわ」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x00523",
+      "sub": "ev0008.txt",
+      "addr": 1315,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へー」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x00549",
+      "sub": "ev0008.txt",
+      "addr": 1353,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「その迷宮長も、ここしばらくの人間の侵攻で、数\n　を減らしちゃって、残った迷宮長が四苦八苦して\n　いるのよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x005c8",
+      "sub": "ev0008.txt",
+      "addr": 1480,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「大変だな」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x005f2",
+      "sub": "ev0008.txt",
+      "addr": 1522,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「大変なのよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x00611",
+      "sub": "ev0008.txt",
+      "addr": 1553,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「俺を睨むな。\n　今は仲間だろ」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x00650",
+      "sub": "ev0008.txt",
+      "addr": 1616,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「うう……」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x0066d",
+      "sub": "ev0008.txt",
+      "addr": 1645,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは」",
+      "en": ""
+    },
+    {
+      "id": "ev0008.txt:0x0068a",
+      "sub": "ev0008.txt",
+      "addr": 1674,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　噛み付かれる前に退散した。",
+      "en": ""
+    },
+    {
+      "id": "ev0009.txt:0x00034",
+      "sub": "ev0009.txt",
+      "addr": 52,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「メリルから階級の説明を受けたんだけど、ラキア\n　さんは階級を持ってないのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0009.txt:0x000d1",
+      "sub": "ev0009.txt",
+      "addr": 209,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ええ、私は一般扱いですから」",
+      "en": ""
+    },
+    {
+      "id": "ev0009.txt:0x0010d",
+      "sub": "ev0009.txt",
+      "addr": 269,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ですが、ギュンギュスカー商会から、階級は中佐。\n　役職は連隊長補佐と特別大隊長を頂いています」",
+      "en": ""
+    },
+    {
+      "id": "ev0009.txt:0x0017f",
+      "sub": "ev0009.txt",
+      "addr": 383,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「へー……\n　それって、ここでの階級だと……」",
+      "en": ""
+    },
+    {
+      "id": "ev0009.txt:0x001cc",
+      "sub": "ev0009.txt",
+      "addr": 460,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「迷宮長補佐、相当になりますね」",
+      "en": ""
+    },
+    {
+      "id": "ev0009.txt:0x001fd",
+      "sub": "ev0009.txt",
+      "addr": 509,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「迷宮長補佐……\n　って事は、ラキアさんよりも上の人が他にもたく\n　さん居るって事だよな」",
+      "en": ""
+    },
+    {
+      "id": "ev0009.txt:0x00277",
+      "sub": "ev0009.txt",
+      "addr": 631,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「もちろんです」",
+      "en": ""
+    },
+    {
+      "id": "ev0009.txt:0x00298",
+      "sub": "ev0009.txt",
+      "addr": 664,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……魔界って、広いなぁ」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x00034",
+      "sub": "ev0010.txt",
+      "addr": 52,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そういや……この宝箱ってさ」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x00056",
+      "sub": "ev0010.txt",
+      "addr": 86,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　片手で抱えられるサイズの宝箱。",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x0007a",
+      "sub": "ev0010.txt",
+      "addr": 122,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　開け方を自由に設定できる鍵があり、罠も仕掛け\n　られる。",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x000b9",
+      "sub": "ev0010.txt",
+      "addr": 185,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　箱よりも大きな物品を納められ、納めた物品の重\n　さを感じさせない。",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x00102",
+      "sub": "ev0010.txt",
+      "addr": 258,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "　三つまでしか入らないと言う事と、箱自体がそれ\n　なりに重いという欠点はあるが、なかなか便利な\n　代物だ。",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x00172",
+      "sub": "ev0010.txt",
+      "addr": 370,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　冒険者なら、一つは持ち歩いている。",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x0019a",
+      "sub": "ev0010.txt",
+      "addr": 410,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　この宝箱は魔法の品で、生産されているワケじゃ\n　ない。",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x001d7",
+      "sub": "ev0010.txt",
+      "addr": 471,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　地下迷宮から魔物が持っているのを分捕った物だ。",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x00218",
+      "sub": "ev0010.txt",
+      "addr": 536,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさんが、関わってたりするのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x0028c",
+      "sub": "ev0010.txt",
+      "addr": 652,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「どうしてそう思うんですか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x002bb",
+      "sub": "ev0010.txt",
+      "addr": 699,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや……なんとなく」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x002ef",
+      "sub": "ev0010.txt",
+      "addr": 751,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「正解です」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x0030c",
+      "sub": "ev0010.txt",
+      "addr": 780,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x00332",
+      "sub": "ev0010.txt",
+      "addr": 818,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「関わってますよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x00355",
+      "sub": "ev0010.txt",
+      "addr": 853,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうなのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x00383",
+      "sub": "ev0010.txt",
+      "addr": 899,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　昔、魔物間でアイテムを輸送する為にと用意した\n　ものです」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x003e9",
+      "sub": "ev0010.txt",
+      "addr": 1001,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「まさか、侵入者に奪われ、活用されるとは思いま\n　せんでしたが……」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x0043f",
+      "sub": "ev0010.txt",
+      "addr": 1087,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へー」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x0045a",
+      "sub": "ev0010.txt",
+      "addr": 1114,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　なんとなく思っただけだが、本当に関わっていた\n　のか。",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x004a4",
+      "sub": "ev0010.txt",
+      "addr": 1188,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、この宝箱の開錠って……」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x00512",
+      "sub": "ev0010.txt",
+      "addr": 1298,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「流石に私でも簡単には開けられません」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x00556",
+      "sub": "ev0010.txt",
+      "addr": 1366,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「ですが、開け方の全てのパターンを知っています\n　ので、時間を頂ければいつかは開ける事が可能で\n　す」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x005cf",
+      "sub": "ev0010.txt",
+      "addr": 1487,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「総当りしているって事か」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x00607",
+      "sub": "ev0010.txt",
+      "addr": 1543,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　当然、手間が掛っていますので、それなりのお値\n　段を頂いているわけです」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x0066e",
+      "sub": "ev0010.txt",
+      "addr": 1646,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど。\n　疑って悪かった」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x006a2",
+      "sub": "ev0010.txt",
+      "addr": 1698,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　てっきり、楽して儲けているのかと思ってしまっ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x00725",
+      "sub": "ev0010.txt",
+      "addr": 1829,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「いえいえ。\n　ちなみに、この開錠サービス」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x00770",
+      "sub": "ev0010.txt",
+      "addr": 1904,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「開け方を忘れた方用でして……\n　ダークス様のように、他者から奪った物を開ける\n　事は想定していませんでした」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x007f1",
+      "sub": "ev0010.txt",
+      "addr": 2033,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは」",
+      "en": ""
+    },
+    {
+      "id": "ev0010.txt:0x00819",
+      "sub": "ev0010.txt",
+      "addr": 2073,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「世の中、どうなるかわかりませんね」",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x00028",
+      "sub": "ev0011.txt",
+      "addr": 40,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　うん。",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x00034",
+      "sub": "ev0011.txt",
+      "addr": 52,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　妙な感じだ。",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x00046",
+      "sub": "ev0011.txt",
+      "addr": 70,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　前は魔物を倒す為にここに来ていたのに、今は魔\n　物を守る為にここに来ている。",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x00099",
+      "sub": "ev0011.txt",
+      "addr": 153,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x000a3",
+      "sub": "ev0011.txt",
+      "addr": 163,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　まあ、なるようになるか。",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x000c1",
+      "sub": "ev0011.txt",
+      "addr": 193,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　さて……",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x000cf",
+      "sub": "ev0011.txt",
+      "addr": 207,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　迷宮を歩く際に大事な事はいくつかある。",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x000fb",
+      "sub": "ev0011.txt",
+      "addr": 251,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　体力、帰り道、装備の確認。",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x0011b",
+      "sub": "ev0011.txt",
+      "addr": 283,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　油断すれば死ぬ場所だと言う事を忘れてはいけな\n　い。",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x00156",
+      "sub": "ev0011.txt",
+      "addr": 342,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　だから、迷宮内で休憩する時も油断はしない。",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x00186",
+      "sub": "ev0011.txt",
+      "addr": 390,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　……あれ？",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x00196",
+      "sub": "ev0011.txt",
+      "addr": 406,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　冒険者が迷宮内での休憩をする場合、安全を確保\n　する為に様々な手段を講じる。",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x001e9",
+      "sub": "ev0011.txt",
+      "addr": 489,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　もっともポピュラーなのは、魔物避けの結界だ。",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x0021b",
+      "sub": "ev0011.txt",
+      "addr": 539,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　魔物を寄せ付けず、大きく動かなければ気配すら\n　消してくれる優れものだ。",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x0026a",
+      "sub": "ev0011.txt",
+      "addr": 618,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　が……",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x00276",
+      "sub": "ev0011.txt",
+      "addr": 630,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　魔王の手先となった俺が、魔物避けを使うわけに\n　もいかない。",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x002b9",
+      "sub": "ev0011.txt",
+      "addr": 697,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　ちなみに、ある程度の知力のある魔物が使う、人\n　間避けの結界も存在するが……",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x0030c",
+      "sub": "ev0011.txt",
+      "addr": 780,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　使った俺が避けられてしまう。",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x0032e",
+      "sub": "ev0011.txt",
+      "addr": 814,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　どうしたものか……",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x0038e",
+      "sub": "ev0011.txt",
+      "addr": 910,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「はい。\n　新型結界」",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x003b6",
+      "sub": "ev0011.txt",
+      "addr": 950,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x0040a",
+      "sub": "ev0011.txt",
+      "addr": 1034,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「多分、困るだろうと思って」",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x00437",
+      "sub": "ev0011.txt",
+      "addr": 1079,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そ、そうか、悪いな」",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x0046b",
+      "sub": "ev0011.txt",
+      "addr": 1131,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「この新型は、結界を張った時に中に居ないと役に\n　立たないから注意してね」",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x004c7",
+      "sub": "ev0011.txt",
+      "addr": 1223,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「おう」",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x004e2",
+      "sub": "ev0011.txt",
+      "addr": 1250,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　これを渡す為に、わざわざ来てくれたのか？",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x00510",
+      "sub": "ev0011.txt",
+      "addr": 1296,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x0051a",
+      "sub": "ev0011.txt",
+      "addr": 1306,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　感謝しておこう。",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x00530",
+      "sub": "ev0011.txt",
+      "addr": 1328,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　これで、休憩が出来るか。",
+      "en": ""
+    },
+    {
+      "id": "ev0011.txt:0x0054e",
+      "sub": "ev0011.txt",
+      "addr": 1358,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　よし、仕事を頑張ろう。",
+      "en": ""
+    },
+    {
+      "id": "ev0012.txt:0x00061",
+      "sub": "ev0012.txt",
+      "addr": 97,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そういや、俺。\n　別に地上に行っても良いんだよな？」",
+      "en": ""
+    },
+    {
+      "id": "ev0012.txt:0x000b6",
+      "sub": "ev0012.txt",
+      "addr": 182,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ええ、構わないって聞いてるわ」",
+      "en": ""
+    },
+    {
+      "id": "ev0012.txt:0x000e7",
+      "sub": "ev0012.txt",
+      "addr": 231,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "ev0012.txt:0x0010f",
+      "sub": "ev0012.txt",
+      "addr": 271,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「だけど、あまりこの迷宮から離れない方が良いっ\n　て言ってたわ」",
+      "en": ""
+    },
+    {
+      "id": "ev0012.txt:0x00161",
+      "sub": "ev0012.txt",
+      "addr": 353,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんでだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0012.txt:0x0018d",
+      "sub": "ev0012.txt",
+      "addr": 397,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「さあ？\n　私はそう言われただけだから」",
+      "en": ""
+    },
+    {
+      "id": "ev0012.txt:0x001c9",
+      "sub": "ev0012.txt",
+      "addr": 457,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　よくわからないが……",
+      "en": ""
+    },
+    {
+      "id": "ev0012.txt:0x001e3",
+      "sub": "ev0012.txt",
+      "addr": 483,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　従った方が良いよな。",
+      "en": ""
+    },
+    {
+      "id": "ev0013.txt:0x00027",
+      "sub": "ev0013.txt",
+      "addr": 39,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "",
+      "jp": "　さて……\n　俺はここで仕事を貰い、装備や仲間を揃えるんだっ\n　たよな。",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x00014",
+      "sub": "ev0014.txt",
+      "addr": 20,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　ん……",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x0006a",
+      "sub": "ev0014.txt",
+      "addr": 106,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「おや……貴方は……\n　ダークスさん……ですか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x000ae",
+      "sub": "ev0014.txt",
+      "addr": 174,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、そうだ。\n　久しぶりだな」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x000f1",
+      "sub": "ev0014.txt",
+      "addr": 241,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「雰囲気が変わりましたね」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x0011c",
+      "sub": "ev0014.txt",
+      "addr": 284,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ちょっとあってな」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x00150",
+      "sub": "ev0014.txt",
+      "addr": 336,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「ははは。\n　男子、何日か会わなければですか」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x00190",
+      "sub": "ev0014.txt",
+      "addr": 400,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そんなところだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x001c2",
+      "sub": "ev0014.txt",
+      "addr": 450,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「ん？\n　そういえば……」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x001fd",
+      "sub": "ev0014.txt",
+      "addr": 509,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「ダークスさんは死んだと聞きましたが……\n　それに、その周りの魔物は……」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x00259",
+      "sub": "ev0014.txt",
+      "addr": 601,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「いやー……魔王の前まで行ったんだけど、ボコボ\n　コにされてな。\n　なんやかんやで、今じゃ魔王様の手先だ」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x002e5",
+      "sub": "ev0014.txt",
+      "addr": 741,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「それはまた……面白い事になってますねぇ」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x00320",
+      "sub": "ev0014.txt",
+      "addr": 800,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「だろ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x0034a",
+      "sub": "ev0014.txt",
+      "addr": 842,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「そして、魔王は女ですか」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x00375",
+      "sub": "ev0014.txt",
+      "addr": 885,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？\n　どうしてだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x003ae",
+      "sub": "ev0014.txt",
+      "addr": 942,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "タツマキ",
+      "jp": "「貴方が素直に手先になっているんだから、そうに\n　違いない。\n　間違ってましたか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x00415",
+      "sub": "ev0014.txt",
+      "addr": 1045,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「間違ってない」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x00445",
+      "sub": "ev0014.txt",
+      "addr": 1093,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「ふふ。\n　斬るのが楽しみですね」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x00479",
+      "sub": "ev0014.txt",
+      "addr": 1145,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「怖いなぁ」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x004d3",
+      "sub": "ev0014.txt",
+      "addr": 1235,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「いえいえ……\n　怖い思いをするのはこれからですよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x0051b",
+      "sub": "ev0014.txt",
+      "addr": 1307,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "　……構えやがった。",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x00540",
+      "sub": "ev0014.txt",
+      "addr": 1344,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あー……悪い」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x00554",
+      "sub": "ev0014.txt",
+      "addr": 1364,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　昔の俺ならともかく、今の俺では勝ち目が無い。",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x00586",
+      "sub": "ev0014.txt",
+      "addr": 1414,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺の周囲に居る連中では、一蹴されてしまうだろ\n　うし……",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x005d2",
+      "sub": "ev0014.txt",
+      "addr": 1490,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「今は逃げる！」",
+      "en": ""
+    },
+    {
+      "id": "ev0014.txt:0x005e6",
+      "sub": "ev0014.txt",
+      "addr": 1510,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は恥も外聞もなく、全力で逃げた。",
+      "en": ""
+    }
+  ]
+}

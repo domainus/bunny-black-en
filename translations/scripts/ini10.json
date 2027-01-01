@@ -1,0 +1,231 @@
+{
+  "box_file": "ini10.box",
+  "count": 25,
+  "entries": [
+    {
+      "id": "ini1000.txt:0x0012d",
+      "sub": "ini1000.txt",
+      "addr": 301,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "妖精を捕まえた侵入者はっと……",
+      "en": "Now where's the intruder who caught the fairy..."
+    },
+    {
+      "id": "ini1000.txt:0x00166",
+      "sub": "ini1000.txt",
+      "addr": 358,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "妖精を捕まえた侵入者はっと……",
+      "en": "Now where's the intruder who caught the fairy..."
+    },
+    {
+      "id": "ini1000.txt:0x001df",
+      "sub": "ini1000.txt",
+      "addr": 479,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ドロシーを捕まえてやる。",
+      "en": "Time to catch Dorothy."
+    },
+    {
+      "id": "ini1000.txt:0x00212",
+      "sub": "ini1000.txt",
+      "addr": 530,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "掃除、頑張ろう。",
+      "en": "Let's get this cleaning done."
+    },
+    {
+      "id": "ini1000.txt:0x00246",
+      "sub": "ini1000.txt",
+      "addr": 582,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "偵察か……まあ、適当に歩けば良いか。",
+      "en": "Recon, huh... Guess I'll just walk around."
+    },
+    {
+      "id": "ini1000.txt:0x002ba",
+      "sub": "ini1000.txt",
+      "addr": 698,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "×印の場所に行けば良いんだよな。",
+      "en": "Just gotta head to the X mark, right?"
+    },
+    {
+      "id": "ini1000.txt:0x00319",
+      "sub": "ini1000.txt",
+      "addr": 793,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "星が書かれた部屋を守る。",
+      "en": "Defend the room marked with a star."
+    },
+    {
+      "id": "ini1000.txt:0x00351",
+      "sub": "ini1000.txt",
+      "addr": 849,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "Ａが書かれた部屋を守る。",
+      "en": "Defend the room marked with an A."
+    },
+    {
+      "id": "ini1000.txt:0x0039b",
+      "sub": "ini1000.txt",
+      "addr": 923,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "近付く敵は叩きのめす！",
+      "en": "Any enemy who gets close gets smashed!"
+    },
+    {
+      "id": "ini1000.txt:0x003cc",
+      "sub": "ini1000.txt",
+      "addr": 972,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "さて、ターゲットはどこに居るかな……",
+      "en": "Now, where's the target hiding..."
+    },
+    {
+      "id": "ini1000.txt:0x0040b",
+      "sub": "ini1000.txt",
+      "addr": 1035,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "どこに居るのかな。",
+      "en": "Where could they be?"
+    },
+    {
+      "id": "ini1000.txt:0x00438",
+      "sub": "ini1000.txt",
+      "addr": 1080,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "この階から、敵を一掃する。",
+      "en": "Wipe out every enemy on this floor."
+    },
+    {
+      "id": "ini1000.txt:0x0046d",
+      "sub": "ini1000.txt",
+      "addr": 1133,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "配達先はっと……",
+      "en": "Let's find the recipient..."
+    },
+    {
+      "id": "ini1000.txt:0x00498",
+      "sub": "ini1000.txt",
+      "addr": 1176,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "通達か……|大事な連絡らしいから、速く届けないと失敗になるな。",
+      "en": "A notice, huh...|It's urgent, so if I'm too slow I'll fail."
+    },
+    {
+      "id": "ini1000.txt:0x00508",
+      "sub": "ini1000.txt",
+      "addr": 1288,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "簡単に手に入れば良いが……",
+      "en": "Hope I can get it easily..."
+    },
+    {
+      "id": "ini1000.txt:0x0053d",
+      "sub": "ini1000.txt",
+      "addr": 1341,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "教えるのって、苦手なんだよな。",
+      "en": "Man, I'm no good at teaching."
+    },
+    {
+      "id": "ini1000.txt:0x00576",
+      "sub": "ini1000.txt",
+      "addr": 1398,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ついて来い。",
+      "en": "Follow me."
+    },
+    {
+      "id": "ini1000.txt:0x0059d",
+      "sub": "ini1000.txt",
+      "addr": 1437,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "地図か……四割程度で良いんだよな。",
+      "en": "Mapping, huh... About 40% should do it."
+    },
+    {
+      "id": "ini1000.txt:0x005da",
+      "sub": "ini1000.txt",
+      "addr": 1498,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "罠に引っかかるのか……|気が重いなぁ。",
+      "en": "Walking into traps on purpose...|What a drag."
+    },
+    {
+      "id": "ini1000.txt:0x0061b",
+      "sub": "ini1000.txt",
+      "addr": 1563,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "誰も通さないぞ！",
+      "en": "Nobody gets past me!"
+    },
+    {
+      "id": "ini1000.txt:0x00646",
+      "sub": "ini1000.txt",
+      "addr": 1606,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "謎解き、苦手なんだよなぁ。",
+      "en": "I really suck at puzzles."
+    },
+    {
+      "id": "ini1000.txt:0x006b1",
+      "sub": "ini1000.txt",
+      "addr": 1713,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "魔王様を元に戻す！",
+      "en": "Time to turn Lady Demon Lord back to normal!"
+    },
+    {
+      "id": "ini1000.txt:0x006cc",
+      "sub": "ini1000.txt",
+      "addr": 1740,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "動かす装置はどこだ？",
+      "en": "Where's the device I need to activate?"
+    },
+    {
+      "id": "ini1000.txt:0x006fb",
+      "sub": "ini1000.txt",
+      "addr": 1787,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "頑張ろう。",
+      "en": "Let's do this."
+    },
+    {
+      "id": "ini1000.txt:0x00726",
+      "sub": "ini1000.txt",
+      "addr": 1830,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "噂を流してやるぜ！",
+      "en": "Time to spread some rumors!"
+    }
+  ]
+}

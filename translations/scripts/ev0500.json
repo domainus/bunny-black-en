@@ -1,0 +1,915 @@
+{
+  "box_file": "ev0500.box",
+  "count": 91,
+  "entries": [
+    {
+      "id": "ev0501.txt:0x00070",
+      "sub": "ev0501.txt",
+      "addr": 112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アリトン",
+      "jp": "「ん……お前が噂の新入りか」",
+      "en": ""
+    },
+    {
+      "id": "ev0501.txt:0x0009d",
+      "sub": "ev0501.txt",
+      "addr": 157,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「誰だ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0501.txt:0x000c3",
+      "sub": "ev0501.txt",
+      "addr": 195,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドゴ",
+      "jp": "「俺はアリトンのドゴ。\n　門番をやっている」",
+      "en": ""
+    },
+    {
+      "id": "ev0501.txt:0x00101",
+      "sub": "ev0501.txt",
+      "addr": 257,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「へぇ。\n　じゃあ、強いのか」",
+      "en": ""
+    },
+    {
+      "id": "ev0501.txt:0x0013c",
+      "sub": "ev0501.txt",
+      "addr": 316,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ドゴ",
+      "jp": "「ははは。\n　強いのは他に居る。\n　俺は下っ端だ」",
+      "en": ""
+    },
+    {
+      "id": "ev0501.txt:0x00181",
+      "sub": "ev0501.txt",
+      "addr": 385,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「正直だな」",
+      "en": ""
+    },
+    {
+      "id": "ev0501.txt:0x001a9",
+      "sub": "ev0501.txt",
+      "addr": 425,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「見栄を張って、危険な目に合わされても困るしな」",
+      "en": ""
+    },
+    {
+      "id": "ev0501.txt:0x001f5",
+      "sub": "ev0501.txt",
+      "addr": 501,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ドゴ",
+      "jp": "「ま。\n　無事に戻って良かった。\n　が、家に帰るまでは油断するなよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0501.txt:0x0024c",
+      "sub": "ev0501.txt",
+      "addr": 588,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「わかった」",
+      "en": ""
+    },
+    {
+      "id": "ev0502.txt:0x0006c",
+      "sub": "ev0502.txt",
+      "addr": 108,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「仕事か？」",
+      "en": ""
+    },
+    {
+      "id": "ev0502.txt:0x00089",
+      "sub": "ev0502.txt",
+      "addr": 137,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "ev0502.txt:0x000ad",
+      "sub": "ev0502.txt",
+      "addr": 173,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「気をつけろよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0503.txt:0x0006c",
+      "sub": "ev0503.txt",
+      "addr": 108,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「生きて戻ってきたな」",
+      "en": ""
+    },
+    {
+      "id": "ev0503.txt:0x00093",
+      "sub": "ev0503.txt",
+      "addr": 147,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうそう死んだりはしないさ」",
+      "en": ""
+    },
+    {
+      "id": "ev0503.txt:0x000cd",
+      "sub": "ev0503.txt",
+      "addr": 205,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ドゴ",
+      "jp": "「そうか？\n　お前みたいに弱そうなのは、すぐに死ぬと思って\n　いたんだがな」",
+      "en": ""
+    },
+    {
+      "id": "ev0503.txt:0x0012c",
+      "sub": "ev0503.txt",
+      "addr": 300,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「弱そうか……\n　確かに俺は力は失ったが、経験はある。\n　なに、もう少ししたらわかるさ」",
+      "en": ""
+    },
+    {
+      "id": "ev0503.txt:0x001a2",
+      "sub": "ev0503.txt",
+      "addr": 418,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「ははは、期待しているよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0504.txt:0x0006c",
+      "sub": "ev0504.txt",
+      "addr": 108,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「掃除、好きだな」",
+      "en": ""
+    },
+    {
+      "id": "ev0504.txt:0x0008f",
+      "sub": "ev0504.txt",
+      "addr": 143,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「危険が少ない上に金になるからな」",
+      "en": ""
+    },
+    {
+      "id": "ev0504.txt:0x000cd",
+      "sub": "ev0504.txt",
+      "addr": 205,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドゴ",
+      "jp": "「なるほど。\n　頑張ってくれ」",
+      "en": ""
+    },
+    {
+      "id": "ev0505.txt:0x0006c",
+      "sub": "ev0505.txt",
+      "addr": 108,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「ラキアさんに会いたい……」",
+      "en": ""
+    },
+    {
+      "id": "ev0505.txt:0x00099",
+      "sub": "ev0505.txt",
+      "addr": 153,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「店に行けば良いだろう？」",
+      "en": ""
+    },
+    {
+      "id": "ev0505.txt:0x000cf",
+      "sub": "ev0505.txt",
+      "addr": 207,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「俺、ここから離れられないんだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0505.txt:0x00100",
+      "sub": "ev0505.txt",
+      "addr": 256,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、門番か」",
+      "en": ""
+    },
+    {
+      "id": "ev0505.txt:0x0012c",
+      "sub": "ev0505.txt",
+      "addr": 300,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「ラキアさん、迷宮に入らないからなぁ」",
+      "en": ""
+    },
+    {
+      "id": "ev0505.txt:0x0016e",
+      "sub": "ev0505.txt",
+      "addr": 366,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「ああ、ラキアさんに会いたい……」",
+      "en": ""
+    },
+    {
+      "id": "ev0505.txt:0x001a1",
+      "sub": "ev0505.txt",
+      "addr": 417,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev0505.txt:0x001ad",
+      "sub": "ev0505.txt",
+      "addr": 429,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　多分、金を払うと言えば来てくれると思うが……",
+      "en": ""
+    },
+    {
+      "id": "ev0505.txt:0x001df",
+      "sub": "ev0505.txt",
+      "addr": 479,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　言わないでおいた。",
+      "en": ""
+    },
+    {
+      "id": "ev0506.txt:0x0006c",
+      "sub": "ev0506.txt",
+      "addr": 108,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「もうベテランだな」",
+      "en": ""
+    },
+    {
+      "id": "ev0506.txt:0x00091",
+      "sub": "ev0506.txt",
+      "addr": 145,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「まだまだだ。\n　が、まあ……ここに戻ってくる事にも慣れた」",
+      "en": ""
+    },
+    {
+      "id": "ev0506.txt:0x000d2",
+      "sub": "ev0506.txt",
+      "addr": 210,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　最初の頃は、時々、地上に帰ろうとしてしまった\n　からな。",
+      "en": ""
+    },
+    {
+      "id": "ev0506.txt:0x0011e",
+      "sub": "ev0506.txt",
+      "addr": 286,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「門番、ごくろう。\n　じゃあな」",
+      "en": ""
+    },
+    {
+      "id": "ev0506.txt:0x0015b",
+      "sub": "ev0506.txt",
+      "addr": 347,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「おう」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x0006c",
+      "sub": "ev0507.txt",
+      "addr": 108,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドゴ",
+      "jp": "「地下迷宮の説明をしてやるぞ。\n　聞くか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x000aa",
+      "sub": "ev0507.txt",
+      "addr": 170,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？\n　どうしたんだ？\n　急に？」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x000ec",
+      "sub": "ev0507.txt",
+      "addr": 236,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「サービスの一環で、新しく始めたんだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x00123",
+      "sub": "ev0507.txt",
+      "addr": 291,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へー」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x00147",
+      "sub": "ev0507.txt",
+      "addr": 327,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「で、聞くか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x00168",
+      "sub": "ev0507.txt",
+      "addr": 360,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうだな」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x00178",
+      "sub": "ev0507.txt",
+      "addr": 376,
+      "op": "0x3d",
+      "speaker_jp": "",
+      "jp": "聞く",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x001ac",
+      "sub": "ev0507.txt",
+      "addr": 428,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「これでも、そこそこの冒険者だったんだ。\n　大丈夫だよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x00201",
+      "sub": "ev0507.txt",
+      "addr": 513,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドゴ",
+      "jp": "「そう言うと思っていた。\n　ま、こっちは楽だから構わないぞ」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x00264",
+      "sub": "ev0507.txt",
+      "addr": 612,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「聞かせて貰おう」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x00292",
+      "sub": "ev0507.txt",
+      "addr": 658,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「うむ」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x002b6",
+      "sub": "ev0507.txt",
+      "addr": 694,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドゴ",
+      "jp": "「まず、迷宮は色々とあるが……\n　主な迷宮は八つ」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x00305",
+      "sub": "ev0507.txt",
+      "addr": 773,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ドゴ",
+      "jp": "「銅魔の穴。\n　魔窟園。\n　禍根の地下迷宮」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x0034f",
+      "sub": "ev0507.txt",
+      "addr": 847,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「この三つは中心部に近く、巨大な迷宮だ」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x00393",
+      "sub": "ev0507.txt",
+      "addr": 915,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドゴ",
+      "jp": "「当然、侵入者の数も多いが……\n　その力は様々だ」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x003e2",
+      "sub": "ev0507.txt",
+      "addr": 994,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「銅魔の穴が比較的、弱いかな」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x0041c",
+      "sub": "ev0507.txt",
+      "addr": 1052,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ドゴ",
+      "jp": "「嵐の塔は……\n　ああ、塔って名前だけど、地上には出ていない。\n　地下に埋まった塔だ」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x00490",
+      "sub": "ev0507.txt",
+      "addr": 1168,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「重要施設が多いから、良く掃除の仕事が発生する」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x004dc",
+      "sub": "ev0507.txt",
+      "addr": 1244,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドゴ",
+      "jp": "「魔王の宮。\n　これはその名の通り、魔王様の居る宮殿だ」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x00531",
+      "sub": "ev0507.txt",
+      "addr": 1329,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドゴ",
+      "jp": "「ここにまで到達する侵入者は猛者だから、注意し\n　ろよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x00586",
+      "sub": "ev0507.txt",
+      "addr": 1414,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ドゴ",
+      "jp": "「氷林窟。\n　炎山洞。\n　千樹庭」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x005c6",
+      "sub": "ev0507.txt",
+      "addr": 1478,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドゴ",
+      "jp": "「この三つは、それぞれ氷、火、樹木と迷宮に特徴\n　があるから入ったらすぐに判ると思う」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x00639",
+      "sub": "ev0507.txt",
+      "addr": 1593,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ドゴ",
+      "jp": "「配下外魔物と呼ばれる連中が多く居るから、敵対\n　する魔物が居るかもしれない。\n　注意しろ」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x006b3",
+      "sub": "ev0507.txt",
+      "addr": 1715,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「とまあ、こんな感じだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x006dc",
+      "sub": "ev0507.txt",
+      "addr": 1756,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ずいぶん、ざっくりした説明だな」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x0071a",
+      "sub": "ev0507.txt",
+      "addr": 1818,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「細かく聞きたかったのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x00747",
+      "sub": "ev0507.txt",
+      "addr": 1863,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あー、いや、別にそうじゃないけど」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x00787",
+      "sub": "ev0507.txt",
+      "addr": 1927,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「なら問題無し」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x007b3",
+      "sub": "ev0507.txt",
+      "addr": 1971,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「仕事、頑張れよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0507.txt:0x007d6",
+      "sub": "ev0507.txt",
+      "addr": 2006,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お、おう」",
+      "en": ""
+    },
+    {
+      "id": "ev0508.txt:0x0006c",
+      "sub": "ev0508.txt",
+      "addr": 108,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ドゴ",
+      "jp": "「ゴラン様が銅魔の穴。\n　トージョ様が魔窟園。\n　エカテー様が禍根の地下迷宮を主に管理している\n　んだぜ」",
+      "en": ""
+    },
+    {
+      "id": "ev0508.txt:0x000ea",
+      "sub": "ev0508.txt",
+      "addr": 234,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へー」",
+      "en": ""
+    },
+    {
+      "id": "ev0509.txt:0x0006c",
+      "sub": "ev0509.txt",
+      "addr": 108,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドゴ",
+      "jp": "「銅魔の穴だが……\n　どうして銅魔の穴って言うか知ってるか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0509.txt:0x000bc",
+      "sub": "ev0509.txt",
+      "addr": 188,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、知らないな」",
+      "en": ""
+    },
+    {
+      "id": "ev0509.txt:0x000ec",
+      "sub": "ev0509.txt",
+      "addr": 236,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドゴ",
+      "jp": "「ふふふ。\n　実は俺も知らない」",
+      "en": ""
+    },
+    {
+      "id": "ev0509.txt:0x0011e",
+      "sub": "ev0509.txt",
+      "addr": 286,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、振るなよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0509.txt:0x0014e",
+      "sub": "ev0509.txt",
+      "addr": 334,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドゴ",
+      "jp": "「いや、門番連中で話題になっててな。\n　知ってるかなぁと」",
+      "en": ""
+    },
+    {
+      "id": "ev0510.txt:0x0006c",
+      "sub": "ev0510.txt",
+      "addr": 108,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「銅魔の穴の由来がわかったぜ」",
+      "en": ""
+    },
+    {
+      "id": "ev0510.txt:0x0009b",
+      "sub": "ev0510.txt",
+      "addr": 155,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだったんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0510.txt:0x000cb",
+      "sub": "ev0510.txt",
+      "addr": 203,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「銅魔って種族が掘った場所に出来たかららしい」",
+      "en": ""
+    },
+    {
+      "id": "ev0510.txt:0x0010a",
+      "sub": "ev0510.txt",
+      "addr": 266,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「素直な理由だな」",
+      "en": ""
+    },
+    {
+      "id": "ev0510.txt:0x00138",
+      "sub": "ev0510.txt",
+      "addr": 312,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「まあ、ヒネる必要も無いからな」",
+      "en": ""
+    },
+    {
+      "id": "ev0510.txt:0x00169",
+      "sub": "ev0510.txt",
+      "addr": 361,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「確かに」",
+      "en": ""
+    },
+    {
+      "id": "ev0511.txt:0x0006c",
+      "sub": "ev0511.txt",
+      "addr": 108,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「よっ」",
+      "en": ""
+    },
+    {
+      "id": "ev0511.txt:0x00085",
+      "sub": "ev0511.txt",
+      "addr": 133,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？\n　元気だな。\n　何か良い事でもあったか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0511.txt:0x000d5",
+      "sub": "ev0511.txt",
+      "addr": 213,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「ああ、ちょっと実家に帰っていてな」",
+      "en": ""
+    },
+    {
+      "id": "ev0511.txt:0x0010a",
+      "sub": "ev0511.txt",
+      "addr": 266,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それが元気の源か？」",
+      "en": ""
+    },
+    {
+      "id": "ev0511.txt:0x0013c",
+      "sub": "ev0511.txt",
+      "addr": 316,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「幼馴染が美人になっていた」",
+      "en": ""
+    },
+    {
+      "id": "ev0511.txt:0x00169",
+      "sub": "ev0511.txt",
+      "addr": 361,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど」",
+      "en": ""
+    },
+    {
+      "id": "ev0511.txt:0x00191",
+      "sub": "ev0511.txt",
+      "addr": 401,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドゴ",
+      "jp": "「その幼馴染……\n　昔、俺の嫁になるって言ってたんだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0511.txt:0x001d9",
+      "sub": "ev0511.txt",
+      "addr": 473,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そ、そりゃ、良かったな」",
+      "en": ""
+    },
+    {
+      "id": "ev0512.txt:0x0006c",
+      "sub": "ev0512.txt",
+      "addr": 108,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「よー……」",
+      "en": ""
+    },
+    {
+      "id": "ev0512.txt:0x00089",
+      "sub": "ev0512.txt",
+      "addr": 137,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？\n　元気無いな？」",
+      "en": ""
+    },
+    {
+      "id": "ev0512.txt:0x000be",
+      "sub": "ev0512.txt",
+      "addr": 190,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドゴ",
+      "jp": "「そーかー」",
+      "en": ""
+    },
+    {
+      "id": "ev0512.txt:0x000db",
+      "sub": "ev0512.txt",
+      "addr": 219,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「見るからに元気が無いぞ。\n　何かあったのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0512.txt:0x00128",
+      "sub": "ev0512.txt",
+      "addr": 296,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドゴ",
+      "jp": "「前に言ってた幼馴染……\n　今度、結婚するって」",
+      "en": ""
+    },
+    {
+      "id": "ev0512.txt:0x0016a",
+      "sub": "ev0512.txt",
+      "addr": 362,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……………………すまん。\n　力になれそうに無い」",
+      "en": ""
+    }
+  ]
+}

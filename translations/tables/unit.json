@@ -1,0 +1,4438 @@
+{
+  "table": "unit",
+  "source_files": [
+    "unit.obj"
+  ],
+  "cols": {
+    "2": "name",
+    "134": "bio",
+    "135": "trait_desc"
+  },
+  "count": 316,
+  "entries": [
+    {
+      "id": "unit:name:0000",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ダークス",
+      "en": "Darkus",
+      "context": "ダークス"
+    },
+    {
+      "id": "unit:bio:0001",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "元冒険者。|装備さえあれば、どこでも戦える。",
+      "en": "Former adventurer.|As long as he has gear, he can fight anywhere.",
+      "context": "ダークス"
+    },
+    {
+      "id": "unit:name:0002",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 7,
+      "jp": "戦士",
+      "en": "Warrior",
+      "context": "男戦士Ａ"
+    },
+    {
+      "id": "unit:bio:0003",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 7,
+      "jp": "戦う者。|前列向き。|攻撃よりも防御重視。",
+      "en": "A fighter.|Suited for the front row.|Focuses on defense over offense.",
+      "context": "男戦士Ａ"
+    },
+    {
+      "id": "unit:trait_desc:0004",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 10,
+      "jp": "『戦闘防御／横』|戦闘中、自分の居る横ラインの防御力を強化する。",
+      "en": "[Battle Defense / Row]|In battle, boosts Defense for allies in the same horizontal row.",
+      "context": "男戦士Ａ"
+    },
+    {
+      "id": "unit:name:0005",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "侍",
+      "en": "Samurai",
+      "context": "男侍Ａ"
+    },
+    {
+      "id": "unit:bio:0006",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "東方の戦士。|前列向き。|防御よりも攻撃重視。",
+      "en": "An Eastern warrior.|Suited for the front row.|Focuses on offense over defense.",
+      "context": "男侍Ａ"
+    },
+    {
+      "id": "unit:trait_desc:0007",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 10,
+      "jp": "『戦闘支援／横』|戦闘中、自分の居る横ラインの攻撃力を強化する。",
+      "en": "[Battle Support / Row]|In battle, boosts Attack for allies in the same horizontal row.",
+      "context": "男侍Ａ"
+    },
+    {
+      "id": "unit:name:0008",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "騎士",
+      "en": "Knight",
+      "context": "男騎士Ａ"
+    },
+    {
+      "id": "unit:bio:0009",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "西方の戦士。|前列向き。|バランスは良い。",
+      "en": "A Western warrior.|Suited for the front row.|Well-balanced stats.",
+      "context": "男騎士Ａ"
+    },
+    {
+      "id": "unit:trait_desc:0010",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 14,
+      "jp": "『戦闘防御／縦』|戦闘中、自分の居る縦ラインの防御力を強化する。",
+      "en": "[Battle Defense / Col]|In battle, boosts Defense for allies in the same vertical column.",
+      "context": "男騎士Ａ"
+    },
+    {
+      "id": "unit:name:0011",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "忍者",
+      "en": "Ninja",
+      "context": "男忍者Ａ"
+    },
+    {
+      "id": "unit:bio:0012",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "東方の密偵。|どこでも戦える。|使いやすい。",
+      "en": "An Eastern spy.|Can fight anywhere.|Easy to use.",
+      "context": "男忍者Ａ"
+    },
+    {
+      "id": "unit:trait_desc:0013",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 11,
+      "jp": "『奇襲歩き』|戦闘発生時、敵を奇襲しやすくなる。",
+      "en": "[Ambush Stride]|Increases the chance of ambushing enemies at the start of battle.",
+      "context": "男忍者Ａ"
+    },
+    {
+      "id": "unit:name:0014",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "魔法使い",
+      "en": "Mage",
+      "context": "男魔法使いＡ"
+    },
+    {
+      "id": "unit:bio:0015",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "魔法を操る者。|後列向き。|火力の要。",
+      "en": "A wielder of magic.|Suited for the back row.|The core of your firepower.",
+      "context": "男魔法使いＡ"
+    },
+    {
+      "id": "unit:trait_desc:0016",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 8,
+      "jp": "『魔法支援／横』|戦闘中、自分の居る横ラインの魔法攻撃力を強化。",
+      "en": "[Magic Support / Row]|In battle, boosts Magic Attack for allies in the same horizontal row.",
+      "context": "男魔法使いＡ"
+    },
+    {
+      "id": "unit:name:0017",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 7,
+      "jp": "神官",
+      "en": "Cleric",
+      "context": "男神官Ａ"
+    },
+    {
+      "id": "unit:bio:0018",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 7,
+      "jp": "神に仕える者。|後列向き。|回復魔法が使える。",
+      "en": "A servant of the gods.|Suited for the back row.|Can cast healing magic.",
+      "context": "男神官Ａ"
+    },
+    {
+      "id": "unit:trait_desc:0019",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 12,
+      "jp": "『魔法防御／縦』|戦闘中、自分の居る縦ラインの魔法防御力を強化。",
+      "en": "[Magic Defense / Col]|In battle, boosts Magic Defense for allies in the same vertical column.",
+      "context": "男神官Ａ"
+    },
+    {
+      "id": "unit:name:0020",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "盗賊",
+      "en": "Thief",
+      "context": "男盗賊Ａ"
+    },
+    {
+      "id": "unit:bio:0021",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "盗む者。|どこでも戦える。|犯罪者ではなく、探索する者と考えてください。",
+      "en": "One who steals.|Can fight anywhere.|Please think of them as scouts, not criminals.",
+      "context": "男盗賊Ａ"
+    },
+    {
+      "id": "unit:trait_desc:0022",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 10,
+      "jp": "『看破』|迷宮侵入時、出口の扉の位置を表示する。",
+      "en": "[See Through]|Reveals the exit door's location when entering a dungeon.",
+      "context": "男盗賊Ａ"
+    },
+    {
+      "id": "unit:name:0023",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "魔法戦士",
+      "en": "Spellblade",
+      "context": "男魔法戦士Ａ"
+    },
+    {
+      "id": "unit:bio:0024",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "魔法を扱う戦士。|どこでも戦えるが、前列向き。|攻撃力は高いですよ。",
+      "en": "A warrior who wields magic.|Can fight anywhere, but prefers the front row.|Boasts high Attack power.",
+      "context": "男魔法戦士Ａ"
+    },
+    {
+      "id": "unit:trait_desc:0025",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 7,
+      "jp": "『魔法支援／縦』|戦闘中、自分の居る縦ラインの魔法攻撃力を強化。",
+      "en": "[Magic Support / Col]|In battle, boosts Magic Attack for allies in the same vertical column.",
+      "context": "男魔法戦士Ａ"
+    },
+    {
+      "id": "unit:name:0026",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "神官戦士",
+      "en": "Paladin",
+      "context": "男神官戦士Ａ"
+    },
+    {
+      "id": "unit:bio:0027",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "神に仕える戦士。|どこでも戦えるが、前列向き。|自分で回復しながら戦い続けます。",
+      "en": "A warrior serving the gods.|Can fight anywhere, but prefers the front row.|Keeps fighting while healing themselves.",
+      "context": "男神官戦士Ａ"
+    },
+    {
+      "id": "unit:trait_desc:0028",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 7,
+      "jp": "『巧技対策』|戦闘中、敵全員のクリティカル率ＤＯＷＮ。",
+      "en": "[Crit Guard]|In battle, lowers all enemies' Critical rate.",
+      "context": "男神官戦士Ａ"
+    },
+    {
+      "id": "unit:name:0029",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "巫女",
+      "en": "Shrine Maiden",
+      "context": "巫女Ａ"
+    },
+    {
+      "id": "unit:bio:0030",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "東方の神官。|どこでも戦えるが、後列向き。|意外と万能。",
+      "en": "An Eastern priestess.|Can fight anywhere, but prefers the back row.|Surprisingly versatile.",
+      "context": "巫女Ａ"
+    },
+    {
+      "id": "unit:trait_desc:0031",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 7,
+      "jp": "『察知』|地図に、敵の居場所表示を行う。（ダークスから一定範囲のみ）",
+      "en": "[Sense]|Displays enemy locations on the map. (Within a set range around Darkus)",
+      "context": "巫女Ａ"
+    },
+    {
+      "id": "unit:name:0032",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 7,
+      "jp": "学者",
+      "en": "Scholar",
+      "context": "男学者Ａ"
+    },
+    {
+      "id": "unit:bio:0033",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "学ぶ者。|後列向き。|戦える魔法使いとでも思ってくれたまえ。",
+      "en": "A seeker of knowledge.|Suited for the back row.|Think of me as a Mage who can fight, if you will.",
+      "context": "男学者Ａ"
+    },
+    {
+      "id": "unit:trait_desc:0034",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 10,
+      "jp": "『地図』|地図に、ダークスの位置と方向を表示する。",
+      "en": "[Map]|Displays Darkus's position and direction on the map.",
+      "context": "男学者Ａ"
+    },
+    {
+      "id": "unit:bio:0035",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "学ぶ者。|後列向き。|戦える魔法使いとでも思ってください。",
+      "en": "A seeker of knowledge.|Suited for the back row.|Please think of me as a Mage who can fight.",
+      "context": "女学者Ａ"
+    },
+    {
+      "id": "unit:name:0036",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "メイド",
+      "en": "Maid",
+      "context": "メイドＡ"
+    },
+    {
+      "id": "unit:bio:0037",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "メイド。|どこでも戦えるが、後列向き。|迷宮よりも屋敷で働きたいです。",
+      "en": "A maid.|Can fight anywhere, but prefers the back row.|I'd rather work in a mansion than a dungeon.",
+      "context": "メイドＡ"
+    },
+    {
+      "id": "unit:trait_desc:0038",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 7,
+      "jp": "『庇護対象』|戦闘中、自分の行動番に仲間が攻撃対象を追撃してくれる。",
+      "en": "[Protected]|In battle, allies follow up against your target on your turn.",
+      "context": "メイドＡ"
+    },
+    {
+      "id": "unit:name:0039",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "戦闘メイド",
+      "en": "Battle Maid",
+      "context": "戦闘メイドＡ"
+    },
+    {
+      "id": "unit:bio:0040",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "戦うメイド。|前列向き。|戦闘特化なので、家事はイマイチ苦手です。",
+      "en": "A fighting maid.|Suited for the front row.|Built for combat, so housework isn't really my forte.",
+      "context": "戦闘メイドＡ"
+    },
+    {
+      "id": "unit:trait_desc:0041",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "『自動攻撃／単』|戦闘中、自分の行動番に本来の行動とは別に敵一体にダメージを与える。",
+      "en": "[Auto-Attack / Single]|In battle, deals extra damage to one enemy on your turn in addition to your action.",
+      "context": "戦闘メイドＡ"
+    },
+    {
+      "id": "unit:name:0042",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 12,
+      "jp": "兵士",
+      "en": "Soldier",
+      "context": "男剣兵士Ａ"
+    },
+    {
+      "id": "unit:bio:0043",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 12,
+      "jp": "トライリース王国の兵士。|前列向き。|迷宮探索の為の特殊な訓練を受けました。",
+      "en": "A soldier of the Kingdom of Trylease.|Suited for the front row.|Specially trained for dungeon exploration.",
+      "context": "男剣兵士Ａ"
+    },
+    {
+      "id": "unit:trait_desc:0044",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 11,
+      "jp": "『戦闘防御／前』|戦闘中、前列の防御力を強化する。",
+      "en": "[Battle Defense / Front]|In battle, boosts Defense for the front row.",
+      "context": "男剣兵士Ａ"
+    },
+    {
+      "id": "unit:trait_desc:0045",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "『戦闘支援／前』|戦闘中、前列の直接攻撃力を強化する。",
+      "en": "[Battle Support / Front]|In battle, boosts melee Attack for the front row.",
+      "context": "男槍兵士Ａ"
+    },
+    {
+      "id": "unit:name:0046",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "村人",
+      "en": "Villager",
+      "context": "村人Ａ"
+    },
+    {
+      "id": "unit:bio:0047",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "村人の集まり。|前列向き。|一人一人は弱くても、群れたら強い筈！",
+      "en": "A band of villagers.|Suited for the front row.|Weak alone, sure, but together we gotta be strong!",
+      "context": "村人Ａ"
+    },
+    {
+      "id": "unit:trait_desc:0048",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "『なし』|特に何も無い。",
+      "en": "[None]|Nothing in particular.",
+      "context": "村人Ａ"
+    },
+    {
+      "id": "unit:name:0049",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "サキュー",
+      "en": "Succu",
+      "context": "サキューＡ"
+    },
+    {
+      "id": "unit:bio:0050",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "淫魔。|どこでも戦える。|痴女ではありません。",
+      "en": "A succubus.|Can fight anywhere.|Not a pervert.",
+      "context": "サキューＡ"
+    },
+    {
+      "id": "unit:trait_desc:0051",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "『地図』|ＭＡＰに主人公の位置と方角を表示してくれる。",
+      "en": "[Map]|Displays the protagonist's position and facing on the MAP.",
+      "context": "サキューＡ"
+    },
+    {
+      "id": "unit:name:0052",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "ロームス",
+      "en": "Lomus",
+      "context": "ロームスＡ"
+    },
+    {
+      "id": "unit:bio:0053",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "鉄の魔獣に乗った悪魔。|どこでも戦えるが、どちらかと言えば前列向き。|上がロッちゃん、下がロックン。",
+      "en": "A demon riding an iron beast.|Can fight anywhere, leaning front row.|Lot-chan on top, Lokun on the bottom.",
+      "context": "ロームスＡ"
+    },
+    {
+      "id": "unit:name:0054",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "ウォール",
+      "en": "Wall",
+      "context": "ウォールＡ"
+    },
+    {
+      "id": "unit:bio:0055",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "岩の魔物。|前列向き。|意外とのんびり屋さん。",
+      "en": "A rock monster.|Suited for the front row.|Surprisingly laid-back.",
+      "context": "ウォールＡ"
+    },
+    {
+      "id": "unit:trait_desc:0056",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "『看破』|迷宮侵入時、出口の扉や階段の位置を表示する。",
+      "en": "[See Through]|Reveals the exit door and stairs when entering a dungeon.",
+      "context": "ウォールＡ"
+    },
+    {
+      "id": "unit:name:0057",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "魔鬼",
+      "en": "Demon Oni",
+      "context": "魔鬼Ａ"
+    },
+    {
+      "id": "unit:bio:0058",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "魔界の鬼族。|どこでも戦える。|角があります。",
+      "en": "Oni clan of the Demon Realm.|Can fight anywhere.|Has horns.",
+      "context": "魔鬼Ａ"
+    },
+    {
+      "id": "unit:trait_desc:0059",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "『巧技の才』|戦闘中、自身のクリティカル率ＵＰ。",
+      "en": "[Crit Talent]|In battle, raises own Critical rate.",
+      "context": "魔鬼Ａ"
+    },
+    {
+      "id": "unit:name:0060",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "アリトン",
+      "en": "Ariton",
+      "context": "アリトンＡ"
+    },
+    {
+      "id": "unit:bio:0061",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "蟻の魔物。|前列向き。|壁としては頼りない。",
+      "en": "An ant monster.|Suited for the front row.|Not very reliable as a tank.",
+      "context": "アリトンＡ"
+    },
+    {
+      "id": "unit:name:0062",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "ノーホ",
+      "en": "Noho",
+      "context": "ノーホＡ"
+    },
+    {
+      "id": "unit:bio:0063",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "巨人。|前列向き。|壁として頼れる。",
+      "en": "A giant.|Suited for the front row.|A reliable tank.",
+      "context": "ノーホＡ"
+    },
+    {
+      "id": "unit:name:0064",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "フライングカーグ",
+      "en": "Flying Garg",
+      "context": "フライングカーグＡ"
+    },
+    {
+      "id": "unit:bio:0065",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "魚の魔物。|後列向き。|魚だって根性で飛べる。",
+      "en": "A fish monster.|Suited for the back row.|Even a fish can fly with enough guts.",
+      "context": "フライングカーグＡ"
+    },
+    {
+      "id": "unit:name:0066",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "スリーアイ",
+      "en": "Three-Eye",
+      "context": "スリーアイＡ"
+    },
+    {
+      "id": "unit:bio:0067",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "魔界のお嬢様。|どこでも戦える。|私の目は弱点を見抜きますの。",
+      "en": "A noble lady of the Demon Realm.|Can fight anywhere.|My eyes see right through weak points.",
+      "context": "スリーアイＡ"
+    },
+    {
+      "id": "unit:trait_desc:0068",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "『必殺の才』|戦闘中、自身の必殺率ＵＰします。",
+      "en": "[Lethal Talent]|In battle, raises own Lethal Strike rate.",
+      "context": "スリーアイＡ"
+    },
+    {
+      "id": "unit:name:0069",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "リフリ",
+      "en": "Leafli",
+      "context": "リフリＡ"
+    },
+    {
+      "id": "unit:bio:0070",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "植物の魔物。|後列向き。|攻撃力は意外と高い。",
+      "en": "A plant monster.|Suited for the back row.|Surprisingly high Attack power.",
+      "context": "リフリＡ"
+    },
+    {
+      "id": "unit:trait_desc:0071",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 5,
+      "jp": "『自動回復／単』|戦闘中、自分の行動番に本来の行動とは別に味方一体の体力を少し回復させる。",
+      "en": "[Auto-Heal / Single]|In battle, slightly heals one ally's HP on your turn in addition to your action.",
+      "context": "リフリＡ"
+    },
+    {
+      "id": "unit:name:0072",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "ラッド",
+      "en": "Radd",
+      "context": "ラッドＡ"
+    },
+    {
+      "id": "unit:bio:0073",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "鼠の魔物。|どこでも戦える。|しかし、弱い。",
+      "en": "A rat monster.|Can fight anywhere.|Weak, though.",
+      "context": "ラッドＡ"
+    },
+    {
+      "id": "unit:trait_desc:0074",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "『幸運』|移動時、罠によるダメージが半減。",
+      "en": "[Luck]|Halves damage taken from traps while exploring.",
+      "context": "ラッドＡ"
+    },
+    {
+      "id": "unit:name:0075",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "タイフル",
+      "en": "Taiful",
+      "context": "タイフルＡ"
+    },
+    {
+      "id": "unit:bio:0076",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "魔界の獣族。|前列向き。|魔界のエリート一族です。",
+      "en": "Beast clan of the Demon Realm.|Suited for the front row.|An elite clan of the Demon Realm.",
+      "context": "タイフルＡ"
+    },
+    {
+      "id": "unit:name:0077",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "ドーラ",
+      "en": "Dora",
+      "context": "ドーラＡ"
+    },
+    {
+      "id": "unit:bio:0078",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "粘体の魔物。|後列向き。|趣味はベトでベトベトする事です。",
+      "en": "A slime monster.|Suited for the back row.|Hobby: getting all slimy with Betos.",
+      "context": "ドーラＡ"
+    },
+    {
+      "id": "unit:name:0079",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "チャミ",
+      "en": "Chami",
+      "context": "チャミＡ"
+    },
+    {
+      "id": "unit:bio:0080",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "妖精。|後列向き。|回復魔法が使える。",
+      "en": "A fairy.|Suited for the back row.|Can cast healing magic.",
+      "context": "チャミＡ"
+    },
+    {
+      "id": "unit:name:0081",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "シュシュ",
+      "en": "Shushu",
+      "context": "シュシュＡ"
+    },
+    {
+      "id": "unit:bio:0082",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "火の魔物。|後列向き。|炎山洞に行く時はお供に。",
+      "en": "A fire monster.|Suited for the back row.|Bring along when heading into Flame Peak Cavern.",
+      "context": "シュシュＡ"
+    },
+    {
+      "id": "unit:trait_desc:0083",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 5,
+      "jp": "『火壁防御』|炎山洞のダメージから、味方全員を守る。",
+      "en": "[Firewall Guard]|Protects all allies from environmental damage in Flame Peak Cavern.",
+      "context": "シュシュＡ"
+    },
+    {
+      "id": "unit:name:0084",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "モンエイ",
+      "en": "Gatekeeper",
+      "context": "モンエイＡ"
+    },
+    {
+      "id": "unit:bio:0085",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "猿の魔物。|どこでも戦える。|リザーブに居させるのが便利か？",
+      "en": "A monkey monster.|Can fight anywhere.|Handy to keep in Reserve?",
+      "context": "モンエイＡ"
+    },
+    {
+      "id": "unit:trait_desc:0086",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 5,
+      "jp": "『戦闘支援／縦』|戦闘中、自分の居る縦ラインの攻撃力を強化する。",
+      "en": "[Battle Support / Col]|In battle, boosts Attack for allies in the same vertical column.",
+      "context": "モンエイＡ"
+    },
+    {
+      "id": "unit:name:0087",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "フロッグメン",
+      "en": "Frogmen",
+      "context": "フロッグメンＡ"
+    },
+    {
+      "id": "unit:bio:0088",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "蛙の魔物。|どこでも戦える。|逃げ道の案内は任せろ！",
+      "en": "A frog monster.|Can fight anywhere.|Leave the escape route to me!",
+      "context": "フロッグメンＡ"
+    },
+    {
+      "id": "unit:trait_desc:0089",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 5,
+      "jp": "『逃走補佐』|戦闘中、逃走しやすくなります。",
+      "en": "[Escape Aid]|Makes it easier to flee from battle.",
+      "context": "フロッグメンＡ"
+    },
+    {
+      "id": "unit:name:0090",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "ガルフ",
+      "en": "Garuf",
+      "context": "ガルフＡ"
+    },
+    {
+      "id": "unit:bio:0091",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "二つ首の獣の魔物。|どこでも戦える。|右と左で役割が違ったりする。",
+      "en": "A two-headed beast monster.|Can fight anywhere.|The left and right heads have different roles.",
+      "context": "ガルフＡ"
+    },
+    {
+      "id": "unit:trait_desc:0092",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "『戦闘支援／全』|戦闘中、味方全員の直接攻撃力を強化する。",
+      "en": "[Battle Support / All]|In battle, boosts melee Attack for all allies.",
+      "context": "ガルフＡ"
+    },
+    {
+      "id": "unit:name:0093",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "ウルフ",
+      "en": "Wolf",
+      "context": "ウルフ"
+    },
+    {
+      "id": "unit:bio:0094",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "狼の魔物。|前列向き。|犬では決してない。",
+      "en": "A wolf monster.|Suited for the front row.|Definitely not a dog.",
+      "context": "ウルフ"
+    },
+    {
+      "id": "unit:trait_desc:0095",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "『罠発見』|移動時、罠が見える。",
+      "en": "[Trap Detection]|Reveals traps while exploring.",
+      "context": "ウルフ"
+    },
+    {
+      "id": "unit:name:0096",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "クマン",
+      "en": "Kuman",
+      "context": "クマン"
+    },
+    {
+      "id": "unit:bio:0097",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "熊の魔物。|前列向き。|熊の怖さは攻撃力よりも防御力。",
+      "en": "A bear monster.|Suited for the front row.|What makes a bear scary is its defense, not its offense.",
+      "context": "クマン"
+    },
+    {
+      "id": "unit:name:0098",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "ブーブ",
+      "en": "Buubu",
+      "context": "ブーブ"
+    },
+    {
+      "id": "unit:bio:0099",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "豚の魔物。|どこでも戦える。|雑魚扱いはやめてくれ。",
+      "en": "A pig monster.|Can fight anywhere.|Stop treating me like small fry.",
+      "context": "ブーブ"
+    },
+    {
+      "id": "unit:name:0100",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "ドリツル",
+      "en": "Dorituru",
+      "context": "ドリツル"
+    },
+    {
+      "id": "unit:bio:0101",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "攻撃的な植物の蔓の魔物。どこでも戦える。|植物はしぶといのさ。",
+      "en": "An aggressive vine monster. Can fight anywhere.|Plants are stubborn things.",
+      "context": "ドリツル"
+    },
+    {
+      "id": "unit:trait_desc:0102",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "『生命力強』|戦闘中ダウン時、1/3の確率で、生命力１で復活。",
+      "en": "[Tenacity]|When knocked out in battle, 1/3 chance to revive with 1 HP.",
+      "context": "ドリツル"
+    },
+    {
+      "id": "unit:name:0103",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "ツルル",
+      "en": "Tsururu",
+      "context": "ツルル"
+    },
+    {
+      "id": "unit:bio:0104",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "守備的な植物の蔓の魔物。どこでも戦える。|植物は粘り強いのさ。",
+      "en": "A defensive vine monster. Can fight anywhere.|Plants never give up easily.",
+      "context": "ツルル"
+    },
+    {
+      "id": "unit:name:0105",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "ホネ",
+      "en": "Hone",
+      "context": "ホネ"
+    },
+    {
+      "id": "unit:bio:0106",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "骸骨の魔物。|前列向き。|スリムなボディが自慢さ。",
+      "en": "A skeleton monster.|Suited for the front row.|Proud of its slim figure.",
+      "context": "ホネ"
+    },
+    {
+      "id": "unit:trait_desc:0107",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 5,
+      "jp": "『盾』|戦闘中、瀕死の味方がダメージを受ける時、一定確率でそのダメージを肩代わりする。",
+      "en": "[Shield]|In battle, has a chance to absorb damage meant for a critically wounded ally.",
+      "context": "ホネ"
+    },
+    {
+      "id": "unit:name:0108",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "フニ",
+      "en": "Funi",
+      "context": "フニ"
+    },
+    {
+      "id": "unit:bio:0109",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "ゾンビ。|前列向き。|夏場は嫌われる。",
+      "en": "A zombie.|Suited for the front row.|Unpopular in the summer.",
+      "context": "フニ"
+    },
+    {
+      "id": "unit:trait_desc:0110",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "『身代わり』|戦闘中、味方がダウンする際、代わりにダウンする。",
+      "en": "[Sacrifice]|In battle, takes the knockout in place of an ally who would go down.",
+      "context": "フニ"
+    },
+    {
+      "id": "unit:name:0111",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "ガンゾ",
+      "en": "Ganzo",
+      "context": "ガンゾ"
+    },
+    {
+      "id": "unit:bio:0112",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "彫刻の魔物。|前列向き。|回復魔法が使える。|室内調度品としても活躍。",
+      "en": "A statue monster.|Suited for the front row.|Can cast healing magic.|Doubles as interior decor.",
+      "context": "ガンゾ"
+    },
+    {
+      "id": "unit:name:0113",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "トットリー",
+      "en": "Tottory",
+      "context": "トットリー"
+    },
+    {
+      "id": "unit:bio:0114",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "鳥の魔物。|後列向き。|迷宮内でも飛べるぜ。",
+      "en": "A bird monster.|Suited for the back row.|Can fly even inside a dungeon.",
+      "context": "トットリー"
+    },
+    {
+      "id": "unit:name:0115",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "ミラリン",
+      "en": "Mirarin",
+      "context": "ミラリン"
+    },
+    {
+      "id": "unit:bio:0116",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "鏡の魔物。|後列向き。|小心者で用心深い。",
+      "en": "A mirror monster.|Suited for the back row.|Timid and cautious.",
+      "context": "ミラリン"
+    },
+    {
+      "id": "unit:trait_desc:0117",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 5,
+      "jp": "『奇襲用心』|戦闘発生時、敵に奇襲され難くなる。",
+      "en": "[Ambush Guard]|Reduces the chance of being ambushed by enemies at the start of battle.",
+      "context": "ミラリン"
+    },
+    {
+      "id": "unit:name:0118",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "ズンバラ",
+      "en": "Zunbara",
+      "context": "ズンバラ"
+    },
+    {
+      "id": "unit:bio:0119",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "剣の魔物。|前列向き。|隙あらば斬るスタイル。",
+      "en": "A sword monster.|Suited for the front row.|Slashes at the slightest opening.",
+      "context": "ズンバラ"
+    },
+    {
+      "id": "unit:name:0120",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ベト",
+      "en": "Beto",
+      "context": "ベト"
+    },
+    {
+      "id": "unit:bio:0121",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 6,
+      "jp": "粘体生物。|前列向き。|雑魚と侮るなかれ、意外な活躍をするかもしれない。",
+      "en": "A gelatinous creature.|Suited for the front row.|Don't write it off as weak--it might surprise you.",
+      "context": "ベト"
+    },
+    {
+      "id": "unit:name:0122",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ブルーベト",
+      "en": "Blue Beto",
+      "context": "ベト青"
+    },
+    {
+      "id": "unit:name:0123",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "レッドベト",
+      "en": "Red Beto",
+      "context": "ベト赤"
+    },
+    {
+      "id": "unit:name:0124",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "イエローベト",
+      "en": "Yellow Beto",
+      "context": "ベト黄"
+    },
+    {
+      "id": "unit:trait_desc:0125",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 5,
+      "jp": "『挑発』|戦闘中、前列に居る際にのみ発揮。敵の攻撃を受けやすい。",
+      "en": "[Taunt]|Active only in the front row during battle. Draws enemy attacks.",
+      "context": "ベト黄"
+    },
+    {
+      "id": "unit:name:0126",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ブラックベト",
+      "en": "Black Beto",
+      "context": "ベト黒"
+    },
+    {
+      "id": "unit:name:0127",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ホワイトベト",
+      "en": "White Beto",
+      "context": "ベト白"
+    },
+    {
+      "id": "unit:trait_desc:0128",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "『学習』|戦闘終了時、得られる経験値が増える。",
+      "en": "[Study]|Increases EXP gained after battle.",
+      "context": "ベト白"
+    },
+    {
+      "id": "unit:name:0129",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ナメッド",
+      "en": "Nameddo",
+      "context": "ナメッド"
+    },
+    {
+      "id": "unit:bio:0130",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ナメクジの魔物。|前列向き。|身代わりで活躍？",
+      "en": "A slug monster.|Suited for the front row.|Handy as a meat shield?",
+      "context": "ナメッド"
+    },
+    {
+      "id": "unit:name:0131",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "モエルモン",
+      "en": "Moelmon",
+      "context": "モエルモン"
+    },
+    {
+      "id": "unit:bio:0132",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "古木の魔物。|後列向き。|火の魔法が得意だが……古木が火を扱うってどうなんだろう。",
+      "en": "An ancient tree monster.|Suited for the back row.|Great with fire magic... though an old tree playing with fire seems questionable.",
+      "context": "モエルモン"
+    },
+    {
+      "id": "unit:name:0133",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "暗黒騎士",
+      "en": "Dark Knight",
+      "context": "暗黒騎士"
+    },
+    {
+      "id": "unit:bio:0134",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "魔界の騎士。|前列向き。|全てを切り刻む。",
+      "en": "A knight of the Demon Realm.|Suited for the front row.|Carves up everything in its path.",
+      "context": "暗黒騎士"
+    },
+    {
+      "id": "unit:name:0135",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ダークマン",
+      "en": "Darkman",
+      "context": "ダークマン"
+    },
+    {
+      "id": "unit:bio:0136",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "影の魔物。|前列向き。|影は薄い。",
+      "en": "A shadow monster.|Suited for the front row.|Hardly leaves an impression.",
+      "context": "ダークマン"
+    },
+    {
+      "id": "unit:name:0137",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ダークマジシャン",
+      "en": "Dark Magician",
+      "context": "ダークマジシャン"
+    },
+    {
+      "id": "unit:bio:0138",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "魔界の魔法使い。|後列向き。|直接攻撃には弱いかな。",
+      "en": "A mage of the Demon Realm.|Suited for the back row.|A bit fragile against direct hits.",
+      "context": "ダークマジシャン"
+    },
+    {
+      "id": "unit:name:0139",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ファニードラ",
+      "en": "Funnydra",
+      "context": "ファニードラ"
+    },
+    {
+      "id": "unit:bio:0140",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "竜人。|前列向き。|竜人って呼ばれてるけど、竜族じゃないよ。",
+      "en": "A dragonkin.|Suited for the front row.|Called dragonkin, sure, but not actually a dragon.",
+      "context": "ファニードラ"
+    },
+    {
+      "id": "unit:trait_desc:0141",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "『強欲』|戦闘終了時、得られる金が増える。",
+      "en": "[Greed]|Increases money gained after battle.",
+      "context": "ファニードラ"
+    },
+    {
+      "id": "unit:name:0142",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "イモモ",
+      "en": "Imomo",
+      "context": "イモモ"
+    },
+    {
+      "id": "unit:bio:0143",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "イモムシの魔物。|前列向き。|いつ、蝶になれるのか……",
+      "en": "A caterpillar monster.|Suited for the front row.|When will it ever become a butterfly...",
+      "context": "イモモ"
+    },
+    {
+      "id": "unit:name:0144",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "ミックス",
+      "en": "Mix",
+      "context": "ミックス"
+    },
+    {
+      "id": "unit:bio:0145",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "合成獣。|どこでも戦える。|使いやすい。",
+      "en": "A chimera.|Can fight anywhere.|Easy to use.",
+      "context": "ミックス"
+    },
+    {
+      "id": "unit:trait_desc:0146",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 5,
+      "jp": "『魔法防御／全』|戦闘中、味方全員の魔法防御力を強化する。",
+      "en": "[Magic Defense / All]|In battle, boosts Magic Defense for all allies.",
+      "context": "ミックス"
+    },
+    {
+      "id": "unit:name:0147",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "ファットデビル",
+      "en": "Fat Devil",
+      "context": "ファットデビル"
+    },
+    {
+      "id": "unit:bio:0148",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "太った悪魔。|どこでも戦える。|見かけによらず、万能。",
+      "en": "A fat devil.|Can fight anywhere.|Contrary to appearances, an all-rounder.",
+      "context": "ファットデビル"
+    },
+    {
+      "id": "unit:name:0149",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ハラミボディ",
+      "en": "Harami Body",
+      "context": "ハラミボディ"
+    },
+    {
+      "id": "unit:bio:0150",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "牛の魔物。|どこでも戦える。|頼ってくれて良いぜ。",
+      "en": "A bull monster.|Can fight anywhere.|You can count on me.",
+      "context": "ハラミボディ"
+    },
+    {
+      "id": "unit:name:0151",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "ハンマースィング",
+      "en": "Hammer Swing",
+      "context": "ハンマースィング"
+    },
+    {
+      "id": "unit:bio:0152",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "巨人。|前列向き。|攻守に頼れる。",
+      "en": "A giant.|Suited for the front row.|Dependable on both offense and defense.",
+      "context": "ハンマースィング"
+    },
+    {
+      "id": "unit:trait_desc:0153",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "『巧技誘発』|戦闘中、味方全員のクリティカル率ＵＰ。",
+      "en": "[Crit Aura]|In battle, raises all allies' Critical rate.",
+      "context": "ハンマースィング"
+    },
+    {
+      "id": "unit:name:0154",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "漆黒騎士",
+      "en": "Jet-Black Knight",
+      "context": "漆黒騎士"
+    },
+    {
+      "id": "unit:bio:0155",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "漆黒の騎士。|どこでも戦えるが、前列向き。|かなり強い。",
+      "en": "A knight in jet-black armor.|Can fight anywhere, but prefers the front row.|Formidably strong.",
+      "context": "漆黒騎士"
+    },
+    {
+      "id": "unit:trait_desc:0156",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "『自動攻撃／複』|戦闘中、自分の行動番に本来の行動とは別に敵複数にダメージを与える。",
+      "en": "[Auto-Attack / Multi]|In battle, deals extra damage to multiple enemies on your turn in addition to your action.",
+      "context": "漆黒騎士"
+    },
+    {
+      "id": "unit:name:0157",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "暗黒球",
+      "en": "Dark Orb",
+      "context": "小暗黒球"
+    },
+    {
+      "id": "unit:bio:0158",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "暗黒の球。|どこでも戦える。|ただでは死なない。",
+      "en": "A sphere of darkness.|Can fight anywhere.|Refuses to go down for free.",
+      "context": "小暗黒球"
+    },
+    {
+      "id": "unit:trait_desc:0159",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "『自爆』|戦闘中、ダウンした際に敵にダメージを与える。",
+      "en": "[Self-Destruct]|In battle, damages enemies when knocked out.",
+      "context": "小暗黒球"
+    },
+    {
+      "id": "unit:name:0160",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "大暗黒球",
+      "en": "Great Dark Orb",
+      "context": "大暗黒球"
+    },
+    {
+      "id": "unit:bio:0161",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "大きな暗黒の球。|どこでも戦える。|普段はのんびり。",
+      "en": "A giant sphere of darkness.|Can fight anywhere.|Usually pretty mellow.",
+      "context": "大暗黒球"
+    },
+    {
+      "id": "unit:name:0162",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "炎の精霊",
+      "en": "Fire Spirit",
+      "context": "炎の精霊"
+    },
+    {
+      "id": "unit:bio:0163",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "炎の精霊。|どこでも戦えるが、どちらかと言えば後列向き。|寒い場所は苦手だ！",
+      "en": "A spirit of fire.|Can fight anywhere, leaning back row.|Hates cold places!",
+      "context": "炎の精霊"
+    },
+    {
+      "id": "unit:name:0164",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "氷の精霊",
+      "en": "Ice Spirit",
+      "context": "氷の精霊"
+    },
+    {
+      "id": "unit:bio:0165",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "氷の精霊。|どこでも戦えるが、どちらかと言えば後列向き。|暑い場所は苦手だ！",
+      "en": "A spirit of ice.|Can fight anywhere, leaning back row.|Hates hot places!",
+      "context": "氷の精霊"
+    },
+    {
+      "id": "unit:trait_desc:0166",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "『滑り止め』|移動時、氷床に惑わされずに移動できるようになる。",
+      "en": "[Non-Slip]|Lets you walk across ice floors without slipping.",
+      "context": "氷の精霊"
+    },
+    {
+      "id": "unit:name:0167",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "白ヘビ様",
+      "en": "Lady White Snake",
+      "context": "白ヘビ様"
+    },
+    {
+      "id": "unit:bio:0168",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "白蛇使い。|後列向き。|魔法の攻撃力はハンパ無いぞ！",
+      "en": "A white snake charmer.|Suited for the back row.|Her magic firepower is unreal!",
+      "context": "白ヘビ様"
+    },
+    {
+      "id": "unit:trait_desc:0169",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "『必殺対策』|戦闘中、敵全員の必殺率ＤＯＷＮ。",
+      "en": "[Lethal Guard]|In battle, lowers all enemies' Lethal Strike rate.",
+      "context": "白ヘビ様"
+    },
+    {
+      "id": "unit:name:0170",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "冥土さん",
+      "en": "Underworld Maid",
+      "context": "冥土さん"
+    },
+    {
+      "id": "unit:bio:0171",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "冥土で働くメイド。|どこでも戦えるが、どちらかと言えば後列向き。|家事が得意。",
+      "en": "A maid who works in the underworld.|Can fight anywhere, leaning back row.|Great at housework.",
+      "context": "冥土さん"
+    },
+    {
+      "id": "unit:trait_desc:0172",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "『魔法防御／横』|戦闘中、自分の居る横ラインの魔法防御力を強化。",
+      "en": "[Magic Defense / Row]|In battle, boosts Magic Defense for allies in the same horizontal row.",
+      "context": "冥土さん"
+    },
+    {
+      "id": "unit:name:0173",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ホーンちゃん",
+      "en": "Horn-chan",
+      "context": "ホーンちゃん"
+    },
+    {
+      "id": "unit:bio:0174",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "魔界の指揮官。|前列向き。|頑張り屋さんだ！",
+      "en": "A Demon Realm commander.|Suited for the front row.|A real hard worker!",
+      "context": "ホーンちゃん"
+    },
+    {
+      "id": "unit:name:0175",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "レイリン",
+      "en": "Reilin",
+      "context": "レイリン"
+    },
+    {
+      "id": "unit:bio:0176",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "堕天使。|どこでも戦える。|魔界に居ても美しさは変わらない。",
+      "en": "A fallen angel.|Can fight anywhere.|Even in the Demon Realm, her beauty never fades.",
+      "context": "レイリン"
+    },
+    {
+      "id": "unit:name:0177",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "トウフ君",
+      "en": "Tofu-kun",
+      "context": "トウフ君"
+    },
+    {
+      "id": "unit:bio:0178",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "トウフの魔物。|前列向き。|トウフを舐めるなよ！",
+      "en": "A tofu monster.|Suited for the front row.|Don't underestimate tofu!",
+      "context": "トウフ君"
+    },
+    {
+      "id": "unit:name:0179",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "マジョリティアーム",
+      "en": "Majority Arm",
+      "context": "マジョリティアーム"
+    },
+    {
+      "id": "unit:bio:0180",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "多腕の悪魔。",
+      "en": "A many-armed demon.",
+      "context": "マジョリティアーム"
+    },
+    {
+      "id": "unit:trait_desc:0181",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 30,
+      "jp": "存在が特殊なのだよ！",
+      "en": "Its very existence is special!",
+      "context": "マジョリティアーム"
+    },
+    {
+      "id": "unit:name:0182",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "赤腕マジョリティ",
+      "en": "Red-Arm Majority",
+      "context": "マジョリティアーム赤"
+    },
+    {
+      "id": "unit:name:0183",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "紫腕マジョリティ",
+      "en": "Purple-Arm Majority",
+      "context": "マジョリティアーム紫"
+    },
+    {
+      "id": "unit:name:0184",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "黒腕マジョリティ",
+      "en": "Black-Arm Majority",
+      "context": "マジョリティアーム黒"
+    },
+    {
+      "id": "unit:name:0185",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ドライアト",
+      "en": "Dryat",
+      "context": "ドライアラト"
+    },
+    {
+      "id": "unit:bio:0186",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "植物の元締め的な悪魔。",
+      "en": "A demon who acts as the boss of plant monsters.",
+      "context": "ドライアラト"
+    },
+    {
+      "id": "unit:name:0187",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ベチャ",
+      "en": "Becha",
+      "context": "ベチャ"
+    },
+    {
+      "id": "unit:bio:0188",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "巨大なベト。|ベトもここまで成長すると侮れなくなる。",
+      "en": "A giant Beto.|Once a Beto grows this big, you can't take it lightly.",
+      "context": "ベチャ"
+    },
+    {
+      "id": "unit:name:0189",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ブルーベチャ",
+      "en": "Blue Becha",
+      "context": "青ベチャ"
+    },
+    {
+      "id": "unit:name:0190",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "レッドベチャ",
+      "en": "Red Becha",
+      "context": "赤ベチャ"
+    },
+    {
+      "id": "unit:name:0191",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ブラックベチャ",
+      "en": "Black Becha",
+      "context": "黒ベチャ"
+    },
+    {
+      "id": "unit:name:0192",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "フランデルク",
+      "en": "Frandelk",
+      "context": "フランデルク"
+    },
+    {
+      "id": "unit:bio:0193",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "機械悪魔。",
+      "en": "A mechanical demon.",
+      "context": "フランデルク"
+    },
+    {
+      "id": "unit:name:0194",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ファイアクークーデン",
+      "en": "Fire Kukuden",
+      "context": "ファイアクークーデン"
+    },
+    {
+      "id": "unit:bio:0195",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "炎の魔神。",
+      "en": "A demon god of flame.",
+      "context": "ファイアクークーデン"
+    },
+    {
+      "id": "unit:name:0196",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "アイスクークーデン",
+      "en": "Ice Kukuden",
+      "context": "アイスクークーデン"
+    },
+    {
+      "id": "unit:bio:0197",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "氷の魔神。",
+      "en": "A demon god of ice.",
+      "context": "アイスクークーデン"
+    },
+    {
+      "id": "unit:name:0198",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "プク",
+      "en": "Puku",
+      "context": "プク"
+    },
+    {
+      "id": "unit:bio:0199",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "幽鬼。",
+      "en": "A spectral fiend.",
+      "context": "プク"
+    },
+    {
+      "id": "unit:name:0200",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "イエロープク",
+      "en": "Yellow Puku",
+      "context": "黄プク"
+    },
+    {
+      "id": "unit:name:0201",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ブラッディプク",
+      "en": "Bloody Puku",
+      "context": "赤黒プク"
+    },
+    {
+      "id": "unit:name:0202",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "オトー",
+      "en": "Oto",
+      "context": "オトー"
+    },
+    {
+      "id": "unit:bio:0203",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "タコの悪魔。|水のある場所では強いのだが、迷宮内では……",
+      "en": "An octopus demon.|Strong around water, though inside a dungeon...",
+      "context": "オトー"
+    },
+    {
+      "id": "unit:name:0204",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "シーオトー",
+      "en": "Sea Oto",
+      "context": "青オトー"
+    },
+    {
+      "id": "unit:name:0205",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "マシュン",
+      "en": "Mashun",
+      "context": "マシュン"
+    },
+    {
+      "id": "unit:bio:0206",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "キノコの悪魔。|環境が合うのか、迷宮内では強かったりする。",
+      "en": "A mushroom demon.|Perhaps the climate suits it, as it's surprisingly strong in dungeons.",
+      "context": "マシュン"
+    },
+    {
+      "id": "unit:name:0207",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "苔生すマシュン",
+      "en": "Mossy Mashun",
+      "context": "茶マシュン"
+    },
+    {
+      "id": "unit:name:0208",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ゴツン",
+      "en": "Gotsun",
+      "context": "ゴツン"
+    },
+    {
+      "id": "unit:bio:0209",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "岩魔神。",
+      "en": "A rock demon god.",
+      "context": "ゴツン"
+    },
+    {
+      "id": "unit:name:0210",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "鋼鉄のゴツン",
+      "en": "Steel Gotsun",
+      "context": "黒ゴツン"
+    },
+    {
+      "id": "unit:name:0211",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "飛竜",
+      "en": "Wyvern",
+      "context": "レッサードラゴン紫"
+    },
+    {
+      "id": "unit:bio:0212",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 4,
+      "jp": "飛竜。|劣化竜と言われるが、それでもかなり強い。",
+      "en": "A wyvern.|Called a lesser dragon, yet still quite formidable.",
+      "context": "レッサードラゴン紫"
+    },
+    {
+      "id": "unit:name:0213",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "赤飛竜",
+      "en": "Red Wyvern",
+      "context": "レッサードラゴン赤"
+    },
+    {
+      "id": "unit:name:0214",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "緑飛竜",
+      "en": "Green Wyvern",
+      "context": "レッサードラゴン緑"
+    },
+    {
+      "id": "unit:name:0215",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "黒飛竜",
+      "en": "Black Wyvern",
+      "context": "レッサードラゴン黒"
+    },
+    {
+      "id": "unit:name:0216",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "火炎竜",
+      "en": "Flame Dragon",
+      "context": "ドラゴン赤"
+    },
+    {
+      "id": "unit:bio:0217",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 5,
+      "jp": "竜。|最強の種族の一つ。",
+      "en": "A dragon.|One of the strongest races.",
+      "context": "ドラゴン赤"
+    },
+    {
+      "id": "unit:name:0218",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "魔王竜",
+      "en": "Demon Lord Dragon",
+      "context": "ドラゴン紫"
+    },
+    {
+      "id": "unit:name:0219",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "地砕竜",
+      "en": "Earthshaker Dragon",
+      "context": "ドラゴン黄土"
+    },
+    {
+      "id": "unit:name:0220",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "古代竜",
+      "en": "Ancient Dragon",
+      "context": "ドラゴン白"
+    },
+    {
+      "id": "unit:name:0221",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "暗黒竜",
+      "en": "Dark Dragon",
+      "context": "ドラゴン黒"
+    },
+    {
+      "id": "unit:name:0222",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "混血竜",
+      "en": "Hybrid Dragon",
+      "context": "ドラゴン金"
+    },
+    {
+      "id": "unit:bio:0223",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "竜。|最強の種族の一つ。|古代竜の血が実は強い。",
+      "en": "A dragon.|One of the strongest races.|Ancient Dragon blood runs strong in it.",
+      "context": "ドラゴン金"
+    },
+    {
+      "id": "unit:name:0224",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "セリス",
+      "en": "Celes",
+      "context": "セリス"
+    },
+    {
+      "id": "unit:bio:0225",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "魔法使い。|万能。|魔法使い協会から派遣されてきました。",
+      "en": "A Mage.|All-rounder.|Dispatched by the Mages' Association.",
+      "context": "セリス"
+    },
+    {
+      "id": "unit:trait_desc:0226",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "『魔法支援／全』|戦闘中、味方全員の魔法攻撃力を強化する。",
+      "en": "[Magic Support / All]|In battle, boosts Magic Attack for all allies.",
+      "context": "セリス"
+    },
+    {
+      "id": "unit:name:0227",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "イエル",
+      "en": "Iel",
+      "context": "イエル"
+    },
+    {
+      "id": "unit:bio:0228",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "魔法使い。|後列向き。|セリスの付き添いです。",
+      "en": "A Mage.|Suited for the back row.|Celes's attendant.",
+      "context": "イエル"
+    },
+    {
+      "id": "unit:name:0229",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "水玄衆",
+      "en": "Suigen Clan",
+      "context": "水玄衆"
+    },
+    {
+      "id": "unit:bio:0230",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "忍者。|万能。|東方の一流派です。",
+      "en": "A Ninja.|All-rounder.|An Eastern shinobi school.",
+      "context": "水玄衆"
+    },
+    {
+      "id": "unit:trait_desc:0231",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "『戦闘防御／全』|戦闘中、味方全員の防御力を強化する。",
+      "en": "[Battle Defense / All]|In battle, boosts Defense for all allies.",
+      "context": "水玄衆"
+    },
+    {
+      "id": "unit:name:0232",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "夜月衆",
+      "en": "Yozuki Clan",
+      "context": "夜月衆"
+    },
+    {
+      "id": "unit:name:0233",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "メリル",
+      "en": "Merril",
+      "context": "メリル"
+    },
+    {
+      "id": "unit:bio:0234",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "魔王様の部下。|後列向き。|やる気と実力のバランスが……",
+      "en": "Lady Demon Lord's underling.|Suited for the back row.|Her enthusiasm and actual skill are a bit out of balance...",
+      "context": "メリル"
+    },
+    {
+      "id": "unit:name:0235",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "エカテー",
+      "en": "Hecate",
+      "context": "エカテー"
+    },
+    {
+      "id": "unit:bio:0236",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "魔王様の部下。|どこでも戦えるが、前列向き。|本気、出しちゃうぞ。",
+      "en": "Lady Demon Lord's underling.|Can fight anywhere, but prefers the front row.|Time to get serious!",
+      "context": "エカテー"
+    },
+    {
+      "id": "unit:name:0237",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ゴラン",
+      "en": "Goran",
+      "context": "ゴラン"
+    },
+    {
+      "id": "unit:bio:0238",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "魔王様の部下。|前列向き。|鬼族の一員。",
+      "en": "Lady Demon Lord's underling.|Suited for the front row.|A member of the Oni clan.",
+      "context": "ゴラン"
+    },
+    {
+      "id": "unit:name:0239",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "トージョ",
+      "en": "Toujou",
+      "context": "トージョ"
+    },
+    {
+      "id": "unit:bio:0240",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "魔王様の部下。|どこでも戦えるが、後列向き。|頑張ります。",
+      "en": "Lady Demon Lord's underling.|Can fight anywhere, but prefers the back row.|I'll do my best.",
+      "context": "トージョ"
+    },
+    {
+      "id": "unit:trait_desc:0241",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "『死亡擬態』|戦闘中、ダウン判定時、1/5の確率で、戦闘勝利後、復活する。",
+      "en": "[Feign Death]|When knocked out in battle, 1/5 chance to revive after winning the fight.",
+      "context": "トージョ"
+    },
+    {
+      "id": "unit:name:0242",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "フォーゼロッテ",
+      "en": "Fourzelotte",
+      "context": "フォーゼロッテ"
+    },
+    {
+      "id": "unit:bio:0243",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "魔王様。|どこでも戦えるが、後列向き。|かなり強いです。",
+      "en": "Lady Demon Lord.|Can fight anywhere, but prefers the back row.|Very strong.",
+      "context": "フォーゼロッテ"
+    },
+    {
+      "id": "unit:trait_desc:0244",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 3,
+      "jp": "特殊過ぎて説明できません。",
+      "en": "Too special to explain.",
+      "context": "フォーゼロッテ"
+    },
+    {
+      "id": "unit:name:0245",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "コゼロッテ",
+      "en": "Cozelotte",
+      "context": "コゼロッテ"
+    },
+    {
+      "id": "unit:name:0246",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "クヴァル",
+      "en": "Kval",
+      "context": "クヴァル"
+    },
+    {
+      "id": "unit:bio:0247",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "魔王。|万能。|マイケルと呼んであげると喜ぶ。",
+      "en": "A Demon Lord.|All-rounder.|Gets happy if you call him Michael.",
+      "context": "クヴァル"
+    },
+    {
+      "id": "unit:name:0248",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ジョン",
+      "en": "John",
+      "context": "ジョン"
+    },
+    {
+      "id": "unit:bio:0249",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "神官戦士。|前列向き。|世の中、お金だ！",
+      "en": "A Paladin.|Suited for the front row.|Money makes the world go round!",
+      "context": "ジョン"
+    },
+    {
+      "id": "unit:name:0250",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "タツマキ",
+      "en": "Tatsumaki",
+      "context": "タツマキ"
+    },
+    {
+      "id": "unit:bio:0251",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "侍。|前列向き。|強い人を斬るのが趣味。",
+      "en": "A Samurai.|Suited for the front row.|Hobby: cutting down strong opponents.",
+      "context": "タツマキ"
+    },
+    {
+      "id": "unit:name:0252",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ロジャーマルコ",
+      "en": "Roger Marco",
+      "context": "ロジャーマルコ"
+    },
+    {
+      "id": "unit:bio:0253",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "学者。|後列向き。|読書さえ出来れば幸せさ。",
+      "en": "A Scholar.|Suited for the back row.|Give him a book to read and he's happy.",
+      "context": "ロジャーマルコ"
+    },
+    {
+      "id": "unit:name:0254",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "キャス",
+      "en": "Cass",
+      "context": "キャス"
+    },
+    {
+      "id": "unit:bio:0255",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "戦士。|前列向き。|ダークス、殺す！",
+      "en": "A Warrior.|Suited for the front row.|Kill Darkus!",
+      "context": "キャス"
+    },
+    {
+      "id": "unit:name:0256",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ドロシー",
+      "en": "Dorothy",
+      "context": "ドロシー"
+    },
+    {
+      "id": "unit:bio:0257",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "魔法使い。|後列向き。|危なくなったら逃げる！",
+      "en": "A Mage.|Suited for the back row.|Run away the second things get dicey!",
+      "context": "ドロシー"
+    },
+    {
+      "id": "unit:name:0258",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "アヤカ",
+      "en": "Ayaka",
+      "context": "アヤカ"
+    },
+    {
+      "id": "unit:bio:0259",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "巫女。|どこでも戦えるが、後列向き。|暴走時の行為を反省中。",
+      "en": "A Shrine Maiden.|Can fight anywhere, but prefers the back row.|Reflecting on what she did while berserk.",
+      "context": "アヤカ"
+    },
+    {
+      "id": "unit:bio:0260",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "巫女。|どこでも戦えるが、前列向き。|全てを滅ぼす！",
+      "en": "A Shrine Maiden.|Can fight anywhere, but prefers the front row.|Destroy everything!",
+      "context": "暴走アヤカ"
+    },
+    {
+      "id": "unit:name:0261",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ヒィア",
+      "en": "Fia",
+      "context": "キャス仲間盗賊"
+    },
+    {
+      "id": "unit:bio:0262",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "盗賊。|後列向き。|キャス隊長の為に！",
+      "en": "A Thief.|Suited for the back row.|For Captain Cass!",
+      "context": "キャス仲間盗賊"
+    },
+    {
+      "id": "unit:name:0263",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ルーシー",
+      "en": "Lucy",
+      "context": "キャス仲間戦士"
+    },
+    {
+      "id": "unit:bio:0264",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "戦士。|前列向き。|キャス隊長を守る！",
+      "en": "A Warrior.|Suited for the front row.|Protect Captain Cass!",
+      "context": "キャス仲間戦士"
+    },
+    {
+      "id": "unit:name:0265",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "エマ",
+      "en": "Emma",
+      "context": "キャス仲間魔法使い"
+    },
+    {
+      "id": "unit:bio:0266",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "魔法使い。|後列向き。|キャス隊長についていきます！",
+      "en": "A Mage.|Suited for the back row.|Right behind you, Captain Cass!",
+      "context": "キャス仲間魔法使い"
+    },
+    {
+      "id": "unit:name:0267",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "マーガレット",
+      "en": "Margaret",
+      "context": "マーガレット"
+    },
+    {
+      "id": "unit:bio:0268",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "アリシアの護衛。|",
+      "en": "Alesia's bodyguard.|",
+      "context": "マーガレット"
+    },
+    {
+      "id": "unit:name:0269",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "影サキュー",
+      "en": "Shadow Succu",
+      "context": "部下サキュー"
+    },
+    {
+      "id": "unit:bio:0270",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "淫魔。|前列向き。|痴女ではありません。",
+      "en": "A succubus.|Suited for the front row.|Not a pervert.",
+      "context": "部下サキュー"
+    },
+    {
+      "id": "unit:name:0271",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "漆黒マジシャン",
+      "en": "Jet-Black Magician",
+      "context": "部下マジシャン"
+    },
+    {
+      "id": "unit:name:0272",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ロースボディ",
+      "en": "Loin Body",
+      "context": "部下ハラミ"
+    },
+    {
+      "id": "unit:name:0273",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "ミラリンリン",
+      "en": "Mirarinrin",
+      "context": "部下ミラリン"
+    },
+    {
+      "id": "unit:name:0274",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "アリドン",
+      "en": "Aridon",
+      "context": "部下アリトン"
+    },
+    {
+      "id": "unit:name:0275",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "スカイカーグ",
+      "en": "Sky Garg",
+      "context": "部下カーグ"
+    },
+    {
+      "id": "unit:name:0276",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "闇ガルフ",
+      "en": "Dark Garuf",
+      "context": "部下ガルフ"
+    },
+    {
+      "id": "unit:name:0277",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮クマン",
+      "en": "Decoy Kuman",
+      "context": "囮クマン"
+    },
+    {
+      "id": "unit:bio:0278",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮として呼ばれたクマン。|普通のクマンよりも強いかも。",
+      "en": "A Kuman summoned as a decoy.|Might be stronger than a normal Kuman.",
+      "context": "囮クマン"
+    },
+    {
+      "id": "unit:trait_desc:0279",
+      "field": "trait_desc",
+      "cols": [
+        135
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 22,
+      "jp": "囮に能力は無い！",
+      "en": "Decoys don't get abilities!",
+      "context": "囮クマン"
+    },
+    {
+      "id": "unit:name:0280",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮アリトン",
+      "en": "Decoy Ariton",
+      "context": "囮アリトン"
+    },
+    {
+      "id": "unit:bio:0281",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮として呼ばれたアリトン。|頑張る！",
+      "en": "An Ariton summoned as a decoy.|Doing its best!",
+      "context": "囮アリトン"
+    },
+    {
+      "id": "unit:name:0282",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "囮ミラリン",
+      "en": "Decoy Mirarin",
+      "context": "囮ミラリン"
+    },
+    {
+      "id": "unit:bio:0283",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "囮として呼ばれたミラリン。|どこからでも攻撃するぞ！",
+      "en": "A Mirarin summoned as a decoy.|Attacks from anywhere!",
+      "context": "囮ミラリン"
+    },
+    {
+      "id": "unit:name:0284",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "囮ズンバラ",
+      "en": "Decoy Zunbara",
+      "context": "囮ズンバラ"
+    },
+    {
+      "id": "unit:bio:0285",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "囮として呼ばれたズンバラ。|後列から攻撃できないんです。",
+      "en": "A Zunbara summoned as a decoy.|Can't attack from the back row.",
+      "context": "囮ズンバラ"
+    },
+    {
+      "id": "unit:name:0286",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "囮ミックス",
+      "en": "Decoy Mix",
+      "context": "囮ミックス"
+    },
+    {
+      "id": "unit:bio:0287",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "囮として呼ばれたミックス。|魔法を使うぞ！",
+      "en": "A Mix summoned as a decoy.|Uses magic!",
+      "context": "囮ミックス"
+    },
+    {
+      "id": "unit:name:0288",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "囮ファット",
+      "en": "Decoy Fat Devil",
+      "context": "囮ファット"
+    },
+    {
+      "id": "unit:bio:0289",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "囮として呼ばれたファットデビル。|まさに万能！",
+      "en": "A Fat Devil summoned as a decoy.|A true all-rounder!",
+      "context": "囮ファット"
+    },
+    {
+      "id": "unit:name:0290",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮ハラミ",
+      "en": "Decoy Harami",
+      "context": "囮ハラミ"
+    },
+    {
+      "id": "unit:bio:0291",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮として呼ばれたハラミボディ。|どこからでも攻撃するぞ！",
+      "en": "A Harami Body summoned as a decoy.|Attacks from anywhere!",
+      "context": "囮ハラミ"
+    },
+    {
+      "id": "unit:name:0292",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮ハンマー",
+      "en": "Decoy Hammer",
+      "context": "囮ハンマー"
+    },
+    {
+      "id": "unit:bio:0293",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮として呼ばれたハンマースィング。|囮のクセに攻撃力は高いけど……|後列じゃ攻撃できません。",
+      "en": "A Hammer Swing summoned as a decoy.|High Attack for a decoy, though...|Can't attack from the back row.",
+      "context": "囮ハンマー"
+    },
+    {
+      "id": "unit:name:0294",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮魔法使い",
+      "en": "Decoy Mage",
+      "context": "囮魔法使い"
+    },
+    {
+      "id": "unit:bio:0295",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮として呼ばれた魔法使い。|かなり強いのだが、身近にもっと強いのが居るので霞んでいる。",
+      "en": "A Mage summoned as a decoy.|Quite strong, but overshadowed by someone even stronger nearby.",
+      "context": "囮魔法使い"
+    },
+    {
+      "id": "unit:name:0296",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "最強の囮",
+      "en": "Strongest Decoy",
+      "context": "最強の囮"
+    },
+    {
+      "id": "unit:bio:0297",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "囮として呼ばれた最強魔法使い。|魔法が半端ないです。",
+      "en": "The strongest Mage summoned as a decoy.|Its magic is off the charts.",
+      "context": "最強の囮"
+    },
+    {
+      "id": "unit:name:0298",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮ベト",
+      "en": "Decoy Beto",
+      "context": "囮ベト"
+    },
+    {
+      "id": "unit:bio:0299",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮として呼ばれたベト。|普通のベトよりも強い？",
+      "en": "A Beto summoned as a decoy.|Stronger than a normal Beto?",
+      "context": "囮ベト"
+    },
+    {
+      "id": "unit:name:0300",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮ブルーベト",
+      "en": "Decoy Blue Beto",
+      "context": "囮ブルーベト"
+    },
+    {
+      "id": "unit:bio:0301",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮として呼ばれた色違いベト。|ノーマルカラーよりも強い？",
+      "en": "A palette-swap Beto summoned as a decoy.|Stronger than the normal color?",
+      "context": "囮ブルーベト"
+    },
+    {
+      "id": "unit:name:0302",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮レッドベト",
+      "en": "Decoy Red Beto",
+      "context": "囮レッドベト"
+    },
+    {
+      "id": "unit:bio:0303",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮として呼ばれた色違いベト。|赤いぞ！",
+      "en": "A palette-swap Beto summoned as a decoy.|It's red!",
+      "context": "囮レッドベト"
+    },
+    {
+      "id": "unit:name:0304",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮イエローベト",
+      "en": "Decoy Yellow Beto",
+      "context": "囮イエローベト"
+    },
+    {
+      "id": "unit:bio:0305",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮として呼ばれた色違いベト。|黄色は注意の色。",
+      "en": "A palette-swap Beto summoned as a decoy.|Yellow means caution.",
+      "context": "囮イエローベト"
+    },
+    {
+      "id": "unit:name:0306",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮ブラックベト",
+      "en": "Decoy Black Beto",
+      "context": "囮ブラックベト"
+    },
+    {
+      "id": "unit:bio:0307",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "囮として呼ばれた色違いベト。|ブラックはちょっぴりクールなのさ。",
+      "en": "A palette-swap Beto summoned as a decoy.|Black is just a little bit cool.",
+      "context": "囮ブラックベト"
+    },
+    {
+      "id": "unit:name:0308",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "囮忍者",
+      "en": "Decoy Ninja",
+      "context": "囮忍者"
+    },
+    {
+      "id": "unit:bio:0309",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 2,
+      "jp": "囮として呼ばれた東方の忍者。|囮には最適？",
+      "en": "An Eastern Ninja summoned as a decoy.|Ideal for decoy duty?",
+      "context": "囮忍者"
+    },
+    {
+      "id": "unit:name:0310",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "癒しのベト",
+      "en": "Healing Beto",
+      "context": "回復ベト"
+    },
+    {
+      "id": "unit:bio:0311",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "粘体生物。|後列向き。|回復に優れている。",
+      "en": "A gelatinous creature.|Suited for the back row.|Excels at healing.",
+      "context": "回復ベト"
+    },
+    {
+      "id": "unit:name:0312",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "自爆ベト",
+      "en": "Bomb Beto",
+      "context": "自爆ベト"
+    },
+    {
+      "id": "unit:bio:0313",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "粘体生物。|前列向き。|敵を道連れにする。",
+      "en": "A gelatinous creature.|Suited for the front row.|Takes enemies down with it.",
+      "context": "自爆ベト"
+    },
+    {
+      "id": "unit:name:0314",
+      "field": "name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "癒しのリフリ",
+      "en": "Healing Leafli",
+      "context": "回復リフリ"
+    },
+    {
+      "id": "unit:bio:0315",
+      "field": "bio",
+      "cols": [
+        134
+      ],
+      "files": [
+        "unit.obj"
+      ],
+      "count": 1,
+      "jp": "植物の魔物。|後列向き。|回復に特化している。",
+      "en": "A plant monster.|Suited for the back row.|Specializes in healing.",
+      "context": "回復リフリ"
+    }
+  ]
+}

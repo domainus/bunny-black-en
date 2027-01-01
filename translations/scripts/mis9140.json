@@ -1,0 +1,16 @@
+{
+  "box_file": "mis9140.box",
+  "count": 1,
+  "entries": [
+    {
+      "id": "mis9143.txt:0x00041",
+      "sub": "mis9143.txt",
+      "addr": 65,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　タツマキか……面倒だな。",
+      "en": "Tatsumaki, huh... What a pain."
+    }
+  ]
+}

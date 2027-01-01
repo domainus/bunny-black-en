@@ -1,0 +1,129 @@
+{
+  "table": "tactics",
+  "source_files": [
+    "tactics.obj"
+  ],
+  "cols": {
+    "1": "name"
+  },
+  "count": 9,
+  "entries": [
+    {
+      "id": "tactics:name:0000",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tactics.obj"
+      ],
+      "count": 1,
+      "jp": "平常心！",
+      "en": "Stay Calm!"
+    },
+    {
+      "id": "tactics:name:0001",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tactics.obj"
+      ],
+      "count": 1,
+      "jp": "全力攻撃！",
+      "en": "All-Out Attack!"
+    },
+    {
+      "id": "tactics:name:0002",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tactics.obj"
+      ],
+      "count": 1,
+      "jp": "防御重視！",
+      "en": "Focus Defense!"
+    },
+    {
+      "id": "tactics:name:0003",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tactics.obj"
+      ],
+      "count": 1,
+      "jp": "温存！",
+      "en": "Conserve Power!"
+    },
+    {
+      "id": "tactics:name:0004",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tactics.obj"
+      ],
+      "count": 1,
+      "jp": "待機！",
+      "en": "Stand By!"
+    },
+    {
+      "id": "tactics:name:0005",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tactics.obj"
+      ],
+      "count": 1,
+      "jp": "安全策！",
+      "en": "Play It Safe!"
+    },
+    {
+      "id": "tactics:name:0006",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tactics.obj"
+      ],
+      "count": 1,
+      "jp": "前列集中！",
+      "en": "Focus Front Row!"
+    },
+    {
+      "id": "tactics:name:0007",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tactics.obj"
+      ],
+      "count": 1,
+      "jp": "後列集中！",
+      "en": "Focus Back Row!"
+    },
+    {
+      "id": "tactics:name:0008",
+      "field": "name",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tactics.obj"
+      ],
+      "count": 1,
+      "jp": "集中攻撃！",
+      "en": "Focus Fire!"
+    }
+  ]
+}

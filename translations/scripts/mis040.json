@@ -1,0 +1,24 @@
+{
+  "box_file": "mis040.box",
+  "count": 2,
+  "entries": [
+    {
+      "id": "mis040.txt:0x00036",
+      "sub": "mis040.txt",
+      "addr": 54,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "敵が近くに居る、注意だ！",
+      "en": "Enemies nearby, stay sharp!"
+    },
+    {
+      "id": "mis040.txt:0x00069",
+      "sub": "mis040.txt",
+      "addr": 105,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "うおっ、侵入されてしまった！",
+      "en": "Whoa, they broke through!"
+    }
+  ]
+}

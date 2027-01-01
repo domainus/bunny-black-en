@@ -1,0 +1,1016 @@
+{
+  "box_file": "ini05.box",
+  "count": 101,
+  "entries": [
+    {
+      "id": "ini0501.txt:0x002b2",
+      "sub": "ini0501.txt",
+      "addr": 690,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「掃除か」",
+      "en": "\"Cleaning, huh?\""
+    },
+    {
+      "id": "ini0501.txt:0x00308",
+      "sub": "ini0501.txt",
+      "addr": 776,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「掃除です」",
+      "en": "\"Yes, cleaning.\""
+    },
+    {
+      "id": "ini0501.txt:0x00325",
+      "sub": "ini0501.txt",
+      "addr": 805,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「掃除すれば良いんだな」",
+      "en": "\"So I just clean the place up.\""
+    },
+    {
+      "id": "ini0501.txt:0x00389",
+      "sub": "ini0501.txt",
+      "addr": 905,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　頑張ってください」",
+      "en": "\"Yes. Best of luck.\""
+    },
+    {
+      "id": "ini0501.txt:0x003b9",
+      "sub": "ini0501.txt",
+      "addr": 953,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……頑張る」",
+      "en": "\"...I'll do my best.\""
+    },
+    {
+      "id": "ini0501.txt:0x0040e",
+      "sub": "ini0501.txt",
+      "addr": 1038,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よし、この仕事にしよう」",
+      "en": "\"Alright, I'll take this job.\""
+    },
+    {
+      "id": "ini0501.txt:0x00474",
+      "sub": "ini0501.txt",
+      "addr": 1140,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「また清掃ですか？\n　意外と綺麗好きなんですね」",
+      "en": "\"Cleaning duty again? You're surprisingly tidy.\""
+    },
+    {
+      "id": "ini0501.txt:0x004b6",
+      "sub": "ini0501.txt",
+      "addr": 1206,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「職場は綺麗であるべきだ」",
+      "en": "\"A workplace should be kept clean.\""
+    },
+    {
+      "id": "ini0501.txt:0x004ee",
+      "sub": "ini0501.txt",
+      "addr": 1262,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「ですが、その……\n　ダークス様の実力でしたら、もう少し難しい仕事\n　でも構わないのではありませんか？」",
+      "en": "\"Well, with your skills, Lord Darkus, couldn't you take on something a bit harder?\""
+    },
+    {
+      "id": "ini0501.txt:0x00569",
+      "sub": "ini0501.txt",
+      "addr": 1385,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「誰かがやるだろう。\n　その考えが汚れの第一歩！」",
+      "en": "\"'Someone else will do it.' That mindset is the first step to filth!\""
+    },
+    {
+      "id": "ini0501.txt:0x005e8",
+      "sub": "ini0501.txt",
+      "addr": 1512,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「……が、頑張ってください」",
+      "en": "\"...B-Best of luck.\""
+    },
+    {
+      "id": "ini0501.txt:0x0064b",
+      "sub": "ini0501.txt",
+      "addr": 1611,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさん」",
+      "en": "\"Hey, Rakia.\""
+    },
+    {
+      "id": "ini0501.txt:0x006a5",
+      "sub": "ini0501.txt",
+      "addr": 1701,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「なんですか？」",
+      "en": "\"Yes?\""
+    },
+    {
+      "id": "ini0501.txt:0x006c6",
+      "sub": "ini0501.txt",
+      "addr": 1734,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ふと、思ったんだけど……」",
+      "en": "\"Just occurred to me, but...\""
+    },
+    {
+      "id": "ini0501.txt:0x006f3",
+      "sub": "ini0501.txt",
+      "addr": 1779,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「迷宮で侵入者を妨害するぐらいだったら、出入り\n　口を塞ぐのは駄目なのか？」",
+      "en": "\"Instead of fending off intruders in the dungeon, why not just seal the entrance?\""
+    },
+    {
+      "id": "ini0501.txt:0x0075e",
+      "sub": "ini0501.txt",
+      "addr": 1886,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「え？」",
+      "en": "\"Excuse me?\""
+    },
+    {
+      "id": "ini0501.txt:0x00777",
+      "sub": "ini0501.txt",
+      "addr": 1911,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そうすれば、冒険者達の侵入が無くなり、色々と\n　楽になると思うが？」",
+      "en": "\"That'd stop adventurers from getting in and make life a lot easier, wouldn't it?\""
+    },
+    {
+      "id": "ini0501.txt:0x007dc",
+      "sub": "ini0501.txt",
+      "addr": 2012,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「確かにそうなのですが……」",
+      "en": "\"That is true, however...\""
+    },
+    {
+      "id": "ini0501.txt:0x00816",
+      "sub": "ini0501.txt",
+      "addr": 2070,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「残念ながら、出入り口は絶対に必要なんです」",
+      "en": "\"Unfortunately, the entrance is absolutely necessary.\""
+    },
+    {
+      "id": "ini0501.txt:0x00853",
+      "sub": "ini0501.txt",
+      "addr": 2131,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「はぁ」",
+      "en": "\"Huh.\""
+    },
+    {
+      "id": "ini0501.txt:0x00879",
+      "sub": "ini0501.txt",
+      "addr": 2169,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「迷宮もですね」",
+      "en": "\"As is the dungeon itself.\""
+    },
+    {
+      "id": "ini0501.txt:0x0089a",
+      "sub": "ini0501.txt",
+      "addr": 2202,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「理由は？」",
+      "en": "\"Why?\""
+    },
+    {
+      "id": "ini0501.txt:0x008f2",
+      "sub": "ini0501.txt",
+      "addr": 2290,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「残念ながら、まだ話せません。\n　もう少し、偉くなってください」",
+      "en": "\"I'm afraid I can't tell you yet. Climb a little higher in rank first.\""
+    },
+    {
+      "id": "ini0501.txt:0x00944",
+      "sub": "ini0501.txt",
+      "addr": 2372,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「むう……」",
+      "en": "\"Urgh...\""
+    },
+    {
+      "id": "ini0501.txt:0x0096e",
+      "sub": "ini0501.txt",
+      "addr": 2414,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「そんな顔をされても駄目です。\n　話せる話と、話せない話があります」",
+      "en": "\"That face won't work on me. Some things are need-to-know.\""
+    },
+    {
+      "id": "ini0501.txt:0x009c4",
+      "sub": "ini0501.txt",
+      "addr": 2500,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……確かに。\n　じゃあ、偉くなったら教えてくれるんだな」",
+      "en": "\"...Fair enough. So you'll tell me once I move up in the world?\""
+    },
+    {
+      "id": "ini0501.txt:0x00a4b",
+      "sub": "ini0501.txt",
+      "addr": 2635,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　ああ、今の段階ではもう一つ言えますね」",
+      "en": "\"Yes. Oh, though there is one more thing I can tell you now.\""
+    },
+    {
+      "id": "ini0501.txt:0x00a8f",
+      "sub": "ini0501.txt",
+      "addr": 2703,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「？」",
+      "en": "\"?\""
+    },
+    {
+      "id": "ini0501.txt:0x00ab3",
+      "sub": "ini0501.txt",
+      "addr": 2739,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「この迷宮には、侵入者は必須なんです」",
+      "en": "\"Intruders are essential to this dungeon.\""
+    },
+    {
+      "id": "ini0501.txt:0x00aea",
+      "sub": "ini0501.txt",
+      "addr": 2794,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「侵入者が必須？」",
+      "en": "\"Intruders are essential?\""
+    },
+    {
+      "id": "ini0501.txt:0x00b1a",
+      "sub": "ini0501.txt",
+      "addr": 2842,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　だから、出入り口は塞げないんです」",
+      "en": "\"Yes. That's why we can't seal the entrance.\""
+    },
+    {
+      "id": "ini0501.txt:0x00bca",
+      "sub": "ini0501.txt",
+      "addr": 3018,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……聞いたぞ」",
+      "en": "\"...I heard about you.\""
+    },
+    {
+      "id": "ini0501.txt:0x00beb",
+      "sub": "ini0501.txt",
+      "addr": 3051,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？\n　なにをだ？」",
+      "en": "\"Hm? Heard what?\""
+    },
+    {
+      "id": "ini0501.txt:0x00c20",
+      "sub": "ini0501.txt",
+      "addr": 3104,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「冒険者を殺さず、逃がしているそうだな」",
+      "en": "\"That you've been letting adventurers escape instead of killing them.\""
+    },
+    {
+      "id": "ini0501.txt:0x00c59",
+      "sub": "ini0501.txt",
+      "addr": 3161,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ。\n　身包みを剥いでな」",
+      "en": "\"Yeah. After stripping them of everything they own.\""
+    },
+    {
+      "id": "ini0501.txt:0x00c96",
+      "sub": "ini0501.txt",
+      "addr": 3222,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「魔王様に危害を及ぼそうとする者を見逃すとは、\n　私達を裏切るつもりか？」",
+      "en": "\"Sparing people who mean to harm Lady Demon Lord... Are you planning to betray us?\""
+    },
+    {
+      "id": "ini0501.txt:0x00cf2",
+      "sub": "ini0501.txt",
+      "addr": 3314,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そんなワケないだろ」",
+      "en": "\"Of course not.\""
+    },
+    {
+      "id": "ini0501.txt:0x00d26",
+      "sub": "ini0501.txt",
+      "addr": 3366,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「では、なぜだ」",
+      "en": "\"Then why?\""
+    },
+    {
+      "id": "ini0501.txt:0x00d47",
+      "sub": "ini0501.txt",
+      "addr": 3399,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさんと話して、別に殺す必要が無いってわ\n　かったからだ」",
+      "en": "\"After talking with Rakia, I realized there's no real need to kill them.\""
+    },
+    {
+      "id": "ini0501.txt:0x00da6",
+      "sub": "ini0501.txt",
+      "addr": 3494,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「どういう事よ」",
+      "en": "\"What's that supposed to mean?\""
+    },
+    {
+      "id": "ini0501.txt:0x00dc7",
+      "sub": "ini0501.txt",
+      "addr": 3527,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「魔王様を守る事だけを目的とするなら、出入り口\n　を塞いでしまえば良いだろ」",
+      "en": "\"If protecting Lady Demon Lord was the only goal, you'd just seal the entrance, right?\""
+    },
+    {
+      "id": "ini0501.txt:0x00e27",
+      "sub": "ini0501.txt",
+      "addr": 3623,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　出入り口を塞いでも、転移魔法や移動の扉でなん\n　とでもなる。",
+      "en": "Even with the entrance sealed, teleport magic and Warp Doors could handle everything."
+    },
+    {
+      "id": "ini0501.txt:0x00e6a",
+      "sub": "ini0501.txt",
+      "addr": 3690,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　移動の扉の位置を工夫すれば、人間に攻められる\n　事は無い筈だ。",
+      "en": "Place the Warp Doors smartly, and humans would never be able to attack."
+    },
+    {
+      "id": "ini0501.txt:0x00ebc",
+      "sub": "ini0501.txt",
+      "addr": 3772,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「だけど、それをしない。\n　なぜか？」",
+      "en": "\"Yet we don't do that. Why?\""
+    },
+    {
+      "id": "ini0501.txt:0x00ef4",
+      "sub": "ini0501.txt",
+      "addr": 3828,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「詳しくは教えてくれなかったけど、ラキアさんが\n　言うには、出入り口は必須。\n　迷宮も必須」",
+      "en": "\"Rakia wouldn't spill the details, but she said the entrance and dungeon are essential.\""
+    },
+    {
+      "id": "ini0501.txt:0x00f63",
+      "sub": "ini0501.txt",
+      "addr": 3939,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そして、侵入者も必須だそうだ」",
+      "en": "\"And apparently, so are the intruders.\""
+    },
+    {
+      "id": "ini0501.txt:0x00fcf",
+      "sub": "ini0501.txt",
+      "addr": 4047,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……」",
+      "en": "\"...\""
+    },
+    {
+      "id": "ini0501.txt:0x00fe8",
+      "sub": "ini0501.txt",
+      "addr": 4072,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「だから、侵入者……冒険者を殺すよりも、身包み\n　を剥いで逃がした」",
+      "en": "\"So instead of killing the adventurers, I strip them bare and send them packing.\""
+    },
+    {
+      "id": "ini0501.txt:0x01040",
+      "sub": "ini0501.txt",
+      "addr": 4160,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　女はその後、美味しく頂く事もある。",
+      "en": "And if they're women, I sometimes help myself to them afterward."
+    },
+    {
+      "id": "ini0501.txt:0x01075",
+      "sub": "ini0501.txt",
+      "addr": 4213,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「文句あるか？」",
+      "en": "\"Got a problem with that?\""
+    },
+    {
+      "id": "ini0501.txt:0x010d1",
+      "sub": "ini0501.txt",
+      "addr": 4305,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……ない」",
+      "en": "\"...No.\""
+    },
+    {
+      "id": "ini0501.txt:0x010fb",
+      "sub": "ini0501.txt",
+      "addr": 4347,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「けど、ラキアさんの名前を出せば良いとか思って\n　ないでしょうね」",
+      "en": "\"Just don't think dropping Rakia's name will get you out of everything.\""
+    },
+    {
+      "id": "ini0501.txt:0x0114f",
+      "sub": "ini0501.txt",
+      "addr": 4431,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「少しだけ」",
+      "en": "\"Maybe a little.\""
+    },
+    {
+      "id": "ini0501.txt:0x011a2",
+      "sub": "ini0501.txt",
+      "addr": 4514,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ダークス",
+      "jp": "「どうして、迷宮の地図をいまさら作らなきゃいけ\n　ないんだ？\n　侵入者である冒険者ならともかく、ここに住んで\n　いるのに地図が無いって事は無いだろう」",
+      "en": "\"Why do we need to map the dungeon now? We live here--how do we not have maps already?\""
+    },
+    {
+      "id": "ini0501.txt:0x01287",
+      "sub": "ini0501.txt",
+      "addr": 4743,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「残念ながら、迷宮全てを把握しているとは言い難\n　い状態でして」",
+      "en": "\"Unfortunately, we can hardly claim to have the entire dungeon charted.\""
+    },
+    {
+      "id": "ini0501.txt:0x012d9",
+      "sub": "ini0501.txt",
+      "addr": 4825,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「？」",
+      "en": "\"?\""
+    },
+    {
+      "id": "ini0501.txt:0x012fd",
+      "sub": "ini0501.txt",
+      "addr": 4861,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「広すぎるのです。\n　それに、迷宮の増築改造は各フロアの長にその権\n　限がありますから」",
+      "en": "\"It's simply too vast. Plus, each floor's boss has authority to expand and remodel it.\""
+    },
+    {
+      "id": "ini0501.txt:0x01368",
+      "sub": "ini0501.txt",
+      "addr": 4968,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「正しい地図が無いと？」",
+      "en": "\"So there aren't accurate maps?\""
+    },
+    {
+      "id": "ini0501.txt:0x0139e",
+      "sub": "ini0501.txt",
+      "addr": 5022,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「管理されている方によっては、正しい地図を提供\n　して頂けるのですが……」",
+      "en": "\"Some floor managers are kind enough to submit accurate maps, but...\""
+    },
+    {
+      "id": "ini0501.txt:0x013fa",
+      "sub": "ini0501.txt",
+      "addr": 5114,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「管理している奴によっては、間違いだらけと」",
+      "en": "\"And the others turn in total junk?\""
+    },
+    {
+      "id": "ini0501.txt:0x01444",
+      "sub": "ini0501.txt",
+      "addr": 5188,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「提供してくれない方もいますので」",
+      "en": "\"Some don't submit any at all.\""
+    },
+    {
+      "id": "ini0501.txt:0x01477",
+      "sub": "ini0501.txt",
+      "addr": 5239,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど。\n　わかった。\n　地図作りね」",
+      "en": "\"Gotcha. Understood. Mapmaking it is.\""
+    },
+    {
+      "id": "ini0501.txt:0x014c1",
+      "sub": "ini0501.txt",
+      "addr": 5313,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　頑張ってください」",
+      "en": "\"Yes. Best of luck.\""
+    },
+    {
+      "id": "ini0501.txt:0x01527",
+      "sub": "ini0501.txt",
+      "addr": 5415,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「特定の罠に掛るって……」",
+      "en": "\"Walk into specific traps on purpose...?\""
+    },
+    {
+      "id": "ini0501.txt:0x0158d",
+      "sub": "ini0501.txt",
+      "addr": 5517,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「罠が作動するかどうかの試験です」",
+      "en": "\"It's a field test to verify that the traps actually work.\""
+    },
+    {
+      "id": "ini0501.txt:0x015c0",
+      "sub": "ini0501.txt",
+      "addr": 5568,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「痛いよな」",
+      "en": "\"That's gonna hurt, right?\""
+    },
+    {
+      "id": "ini0501.txt:0x015ea",
+      "sub": "ini0501.txt",
+      "addr": 5610,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「まあ、普通は」",
+      "en": "\"Well, normally, yes.\""
+    },
+    {
+      "id": "ini0501.txt:0x0160b",
+      "sub": "ini0501.txt",
+      "addr": 5643,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「この仕事、酷くないか？」",
+      "en": "\"Isn't this job kind of awful?\""
+    },
+    {
+      "id": "ini0501.txt:0x01643",
+      "sub": "ini0501.txt",
+      "addr": 5699,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「店頭で回復薬を取り扱っております」",
+      "en": "\"We carry healing potions right here at the counter.\""
+    },
+    {
+      "id": "ini0501.txt:0x01678",
+      "sub": "ini0501.txt",
+      "addr": 5752,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": "\"...\""
+    },
+    {
+      "id": "ini0501.txt:0x01701",
+      "sub": "ini0501.txt",
+      "addr": 5889,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「特定の通路を封鎖する仕事よ」",
+      "en": "\"Your job is to blockade specific passages.\""
+    },
+    {
+      "id": "ini0501.txt:0x01730",
+      "sub": "ini0501.txt",
+      "addr": 5936,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「それは理解できる。\n　問題無い」",
+      "en": "\"I get that part. No problem.\""
+    },
+    {
+      "id": "ini0501.txt:0x01771",
+      "sub": "ini0501.txt",
+      "addr": 6001,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「そう。\n　よかったわ」",
+      "en": "\"Good. Glad to hear it.\""
+    },
+    {
+      "id": "ini0501.txt:0x0179b",
+      "sub": "ini0501.txt",
+      "addr": 6043,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「理解できないのは……\n　通しちゃいけない通路が三つもあるのに、封鎖す\n　るのが俺のチームだけって事なんだが？」",
+      "en": "\"What I don't get is why my squad alone has to guard three whole passages.\""
+    },
+    {
+      "id": "ini0501.txt:0x0182b",
+      "sub": "ini0501.txt",
+      "addr": 6187,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「い、色々とあるのよ」",
+      "en": "\"Th-There are circumstances!\""
+    },
+    {
+      "id": "ini0501.txt:0x01888",
+      "sub": "ini0501.txt",
+      "addr": 6280,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「謎解きって苦手なんだよなぁ」",
+      "en": "\"Man, I really suck at puzzles.\""
+    },
+    {
+      "id": "ini0501.txt:0x018f2",
+      "sub": "ini0501.txt",
+      "addr": 6386,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「冒険者の時はどうしていたのですか？」",
+      "en": "\"How did you handle them back when you were an adventurer?\""
+    },
+    {
+      "id": "ini0501.txt:0x01929",
+      "sub": "ini0501.txt",
+      "addr": 6441,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「他のメンバーに任せてた」",
+      "en": "\"Left 'em to the rest of the party.\""
+    },
+    {
+      "id": "ini0501.txt:0x01961",
+      "sub": "ini0501.txt",
+      "addr": 6497,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「あはは。\n　頑張ってください」",
+      "en": "\"Ahaha. Best of luck.\""
+    },
+    {
+      "id": "ini0501.txt:0x019c9",
+      "sub": "ini0501.txt",
+      "addr": 6601,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「装置の起動なんか、俺じゃなくても良いだろう？」",
+      "en": "\"Couldn't anyone else activate these devices?\""
+    },
+    {
+      "id": "ini0501.txt:0x01a45",
+      "sub": "ini0501.txt",
+      "addr": 6725,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「それが、なかなか信用できる方って少ないんです」",
+      "en": "\"The truth is, trustworthy people are rather hard to come by.\""
+    },
+    {
+      "id": "ini0501.txt:0x01a86",
+      "sub": "ini0501.txt",
+      "addr": 6790,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……じゃあ、こういった仕事は信頼の証って事で\n　いいかな？」",
+      "en": "\"...So I can take jobs like this as a sign of trust?\""
+    },
+    {
+      "id": "ini0501.txt:0x01ae3",
+      "sub": "ini0501.txt",
+      "addr": 6883,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　頑張ってください」",
+      "en": "\"Yes. Best of luck.\""
+    },
+    {
+      "id": "ini0501.txt:0x01b49",
+      "sub": "ini0501.txt",
+      "addr": 6985,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「この仕事、どんな意味があるんだ？」",
+      "en": "\"What's the point of this job, anyway?\""
+    },
+    {
+      "id": "ini0501.txt:0x01bb9",
+      "sub": "ini0501.txt",
+      "addr": 7097,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「秘密です」",
+      "en": "\"It's a secret.\""
+    },
+    {
+      "id": "ini0501.txt:0x01bd6",
+      "sub": "ini0501.txt",
+      "addr": 7126,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": "\"...\""
+    },
+    {
+      "id": "ini0501.txt:0x01c5f",
+      "sub": "ini0501.txt",
+      "addr": 7263,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「技を開発している方からの依頼でして、実践上で\n　の効果をチェックしているのです」",
+      "en": "\"A skill developer commissioned it to check how well a technique works in real combat.\""
+    },
+    {
+      "id": "ini0501.txt:0x01cc3",
+      "sub": "ini0501.txt",
+      "addr": 7363,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、誰か見張りが付くのか？」",
+      "en": "\"So someone's gonna be watching me?\""
+    },
+    {
+      "id": "ini0501.txt:0x01d03",
+      "sub": "ini0501.txt",
+      "addr": 7427,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「いえいえ、その辺りはお気になさらずに」",
+      "en": "\"Oh no, don't worry about that part.\""
+    },
+    {
+      "id": "ini0501.txt:0x01d72",
+      "sub": "ini0501.txt",
+      "addr": 7538,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「酒の材料集め……か」",
+      "en": "\"Gathering ingredients for booze... huh.\""
+    },
+    {
+      "id": "ini0501.txt:0x01dd4",
+      "sub": "ini0501.txt",
+      "addr": 7636,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「よろしくお願いします」",
+      "en": "\"I'll leave it in your hands.\""
+    },
+    {
+      "id": "ini0501.txt:0x01e33",
+      "sub": "ini0501.txt",
+      "addr": 7731,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「落し物を探して来る仕事……ね」",
+      "en": "\"A job hunting down lost items... huh.\""
+    },
+    {
+      "id": "ini0501.txt:0x01e9f",
+      "sub": "ini0501.txt",
+      "addr": 7839,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「不満ですか？」",
+      "en": "\"Not to your liking?\""
+    },
+    {
+      "id": "ini0501.txt:0x01ec0",
+      "sub": "ini0501.txt",
+      "addr": 7872,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いや別に。\n　これよりもっと酷い仕事を山ほどやっている」",
+      "en": "\"Nah, it's fine. I've done plenty of way worse jobs.\""
+    },
+    {
+      "id": "ini0501.txt:0x01f19",
+      "sub": "ini0501.txt",
+      "addr": 7961,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「頼もしいですわ」",
+      "en": "\"How dependable of you.\""
+    },
+    {
+      "id": "ini0501.txt:0x01f72",
+      "sub": "ini0501.txt",
+      "addr": 8050,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「所定の場所で、声を上げろ？」",
+      "en": "\"Go to the designated spots and shout?\""
+    },
+    {
+      "id": "ini0501.txt:0x01fdc",
+      "sub": "ini0501.txt",
+      "addr": 8156,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「はい」",
+      "en": "\"Yes.\""
+    },
+    {
+      "id": "ini0501.txt:0x01ff5",
+      "sub": "ini0501.txt",
+      "addr": 8181,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……それだけで良いのか？」",
+      "en": "\"...And that's really all?\""
+    },
+    {
+      "id": "ini0501.txt:0x0202f",
+      "sub": "ini0501.txt",
+      "addr": 8239,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　それが大事なんです」",
+      "en": "\"Yes. It's very important.\""
+    },
+    {
+      "id": "ini0501.txt:0x02063",
+      "sub": "ini0501.txt",
+      "addr": 8291,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　……",
+      "en": "..."
+    },
+    {
+      "id": "ini0501.txt:0x0206d",
+      "sub": "ini0501.txt",
+      "addr": 8301,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　わけがわからないが、それが仕事なら完遂してみ\n　せよう。",
+      "en": "I have no idea what that's about, but a job's a job. I'll get it done."
+    }
+  ]
+}

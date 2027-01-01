@@ -1,0 +1,1466 @@
+{
+  "box_file": "ev1400.box",
+  "count": 146,
+  "entries": [
+    {
+      "id": "ev1401.txt:0x00041",
+      "sub": "ev1401.txt",
+      "addr": 65,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ふぁ……」",
+      "en": ""
+    },
+    {
+      "id": "ev1401.txt:0x00051",
+      "sub": "ev1401.txt",
+      "addr": 81,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　俺はシアの膣内で射精を行った後、ベッドに倒れ\n　こんだ。",
+      "en": ""
+    },
+    {
+      "id": "ev1401.txt:0x000a8",
+      "sub": "ev1401.txt",
+      "addr": 168,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「きょ、今日はもう終わりか」",
+      "en": ""
+    },
+    {
+      "id": "ev1401.txt:0x000d5",
+      "sub": "ev1401.txt",
+      "addr": 213,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、そうだな」",
+      "en": ""
+    },
+    {
+      "id": "ev1401.txt:0x00103",
+      "sub": "ev1401.txt",
+      "addr": 259,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev1401.txt:0x0011c",
+      "sub": "ev1401.txt",
+      "addr": 284,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「不満か？」",
+      "en": ""
+    },
+    {
+      "id": "ev1401.txt:0x00144",
+      "sub": "ev1401.txt",
+      "addr": 324,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「い、いや……珍しいなと思って」",
+      "en": ""
+    },
+    {
+      "id": "ev1401.txt:0x00175",
+      "sub": "ev1401.txt",
+      "addr": 373,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか。\n　まあ、素直に休んでいろ」",
+      "en": ""
+    },
+    {
+      "id": "ev1401.txt:0x001b8",
+      "sub": "ev1401.txt",
+      "addr": 440,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「あ、ああ……」",
+      "en": ""
+    },
+    {
+      "id": "ev1402.txt:0x00059",
+      "sub": "ev1402.txt",
+      "addr": 89,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「今日は……しないのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev1402.txt:0x00084",
+      "sub": "ev1402.txt",
+      "addr": 132,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、他でやってきた。\n　たまには休め」",
+      "en": ""
+    },
+    {
+      "id": "ev1402.txt:0x000cb",
+      "sub": "ev1402.txt",
+      "addr": 203,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev1402.txt:0x000e4",
+      "sub": "ev1402.txt",
+      "addr": 228,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「どうした？\n　やって欲しかったのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev1402.txt:0x00129",
+      "sub": "ev1402.txt",
+      "addr": 297,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「そんなわけあるか。\n　……私の代わりになった女性を心配しただけだ」",
+      "en": ""
+    },
+    {
+      "id": "ev1402.txt:0x00181",
+      "sub": "ev1402.txt",
+      "addr": 385,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　そう言って、シアは寝た。",
+      "en": ""
+    },
+    {
+      "id": "ev1402.txt:0x0019f",
+      "sub": "ev1402.txt",
+      "addr": 415,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　一人だけを相手にしていると、魔力の蓄積問題が\n　あるからな。",
+      "en": ""
+    },
+    {
+      "id": "ev1403.txt:0x00059",
+      "sub": "ev1403.txt",
+      "addr": 89,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ん……」",
+      "en": ""
+    },
+    {
+      "id": "ev1403.txt:0x00074",
+      "sub": "ev1403.txt",
+      "addr": 116,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうした？」",
+      "en": ""
+    },
+    {
+      "id": "ev1403.txt:0x0009e",
+      "sub": "ev1403.txt",
+      "addr": 158,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……他の女の匂いがする」",
+      "en": ""
+    },
+    {
+      "id": "ev1403.txt:0x000c9",
+      "sub": "ev1403.txt",
+      "addr": 201,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？\n　ああ、そうだろうな」",
+      "en": ""
+    },
+    {
+      "id": "ev1403.txt:0x000ec",
+      "sub": "ev1403.txt",
+      "addr": 236,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　心当たりはある。",
+      "en": ""
+    },
+    {
+      "id": "ev1403.txt:0x0010f",
+      "sub": "ev1403.txt",
+      "addr": 271,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それがどうしたんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev1403.txt:0x00143",
+      "sub": "ev1403.txt",
+      "addr": 323,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……ふん」",
+      "en": ""
+    },
+    {
+      "id": "ev1403.txt:0x00162",
+      "sub": "ev1403.txt",
+      "addr": 354,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　その日のシアは、かなり非協力的だった。",
+      "en": ""
+    },
+    {
+      "id": "ev1404.txt:0x00059",
+      "sub": "ev1404.txt",
+      "addr": 89,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「他の女も……抱いているのだよな」",
+      "en": ""
+    },
+    {
+      "id": "ev1404.txt:0x0008c",
+      "sub": "ev1404.txt",
+      "addr": 140,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ。\n　お前だけだと、お前が持たないからな」",
+      "en": ""
+    },
+    {
+      "id": "ev1404.txt:0x000d9",
+      "sub": "ev1404.txt",
+      "addr": 217,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev1404.txt:0x000f2",
+      "sub": "ev1404.txt",
+      "addr": 242,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「身の回りの世話もしてくれるようになったし、あ\n　んまり無理させる気はないから安心しろ」",
+      "en": ""
+    },
+    {
+      "id": "ev1404.txt:0x00167",
+      "sub": "ev1404.txt",
+      "addr": 359,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「そ、そうか」",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x00059",
+      "sub": "ev1405.txt",
+      "addr": 89,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「あ、あんまり……\n　その……他の女性を困らせるな」",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x0009f",
+      "sub": "ev1405.txt",
+      "addr": 159,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x000c3",
+      "sub": "ev1405.txt",
+      "addr": 195,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「できるだけ、私が相手をしてやるから」",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x000fa",
+      "sub": "ev1405.txt",
+      "addr": 250,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……それは当然だが、どうやっても限界があるだ\n　ろ」",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x00144",
+      "sub": "ev1405.txt",
+      "addr": 324,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　最近の俺は、行為の回数がかなり多い。",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x0016e",
+      "sub": "ev1405.txt",
+      "addr": 366,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　やっている最中、夢中になって相手の事を考えて\n　いない時もある。",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x001b5",
+      "sub": "ev1405.txt",
+      "addr": 437,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　魔力の所為だと思いたいが……",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x001d7",
+      "sub": "ev1405.txt",
+      "addr": 471,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺の本質的な部分かもしれない。",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x00236",
+      "sub": "ev1405.txt",
+      "addr": 566,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前は……俺の中ではかなり長く相手をしている」",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x00277",
+      "sub": "ev1405.txt",
+      "addr": 631,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「これまでの人生を考えれば、不思議なぐらいだ」",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x002b6",
+      "sub": "ev1405.txt",
+      "addr": 694,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「つまりはお気に入りってヤツだな」",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x002e9",
+      "sub": "ev1405.txt",
+      "addr": 745,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それを潰したくないと思っているのだが……」",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x00326",
+      "sub": "ev1405.txt",
+      "addr": 806,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「駄目か？」",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x0034e",
+      "sub": "ev1405.txt",
+      "addr": 846,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「しかし……」",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x0036d",
+      "sub": "ev1405.txt",
+      "addr": 877,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「お前を長く使う方が、他の女に対しての被害も減\n　ると思うが？」",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x003ca",
+      "sub": "ev1405.txt",
+      "addr": 970,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「うう……」",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x003e7",
+      "sub": "ev1405.txt",
+      "addr": 999,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、お前が嫌がっても抱く時は抱くから、気に\n　するな」",
+      "en": ""
+    },
+    {
+      "id": "ev1405.txt:0x0043e",
+      "sub": "ev1405.txt",
+      "addr": 1086,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「むう……」",
+      "en": ""
+    },
+    {
+      "id": "ev1406.txt:0x00041",
+      "sub": "ev1406.txt",
+      "addr": 65,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「私の目の前で、メリルさんを抱くのは止めて欲し\n　い」",
+      "en": ""
+    },
+    {
+      "id": "ev1406.txt:0x00089",
+      "sub": "ev1406.txt",
+      "addr": 137,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「嫉妬か？」",
+      "en": ""
+    },
+    {
+      "id": "ev1406.txt:0x000b1",
+      "sub": "ev1406.txt",
+      "addr": 177,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "「違う。\n　ほ、他の女の人が弄られているのは、見ていて気\n　持ちの良いものじゃない」",
+      "en": ""
+    },
+    {
+      "id": "ev1406.txt:0x00118",
+      "sub": "ev1406.txt",
+      "addr": 280,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「人間じゃなく、魔族だぞ」",
+      "en": ""
+    },
+    {
+      "id": "ev1406.txt:0x0014e",
+      "sub": "ev1406.txt",
+      "addr": 334,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「関係ない」",
+      "en": ""
+    },
+    {
+      "id": "ev1406.txt:0x0016b",
+      "sub": "ev1406.txt",
+      "addr": 363,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……シア」",
+      "en": ""
+    },
+    {
+      "id": "ev1406.txt:0x00193",
+      "sub": "ev1406.txt",
+      "addr": 403,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「なんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev1406.txt:0x001b0",
+      "sub": "ev1406.txt",
+      "addr": 432,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「メリルの後は、お前だ。\n　準備してろ」",
+      "en": ""
+    },
+    {
+      "id": "ev1406.txt:0x001f5",
+      "sub": "ev1406.txt",
+      "addr": 501,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「だ、誰がするか！」",
+      "en": ""
+    },
+    {
+      "id": "ev1406.txt:0x0021c",
+      "sub": "ev1406.txt",
+      "addr": 540,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　そう言いながらも、部屋からは出ないシアだった。",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x00059",
+      "sub": "ev1407.txt",
+      "addr": 89,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「メリルさんにするのと、私に対するのでは、全然\n　違うんだな」",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x000a9",
+      "sub": "ev1407.txt",
+      "addr": 169,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前が嫌がる事を、メリルでやっているからな」",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x000f3",
+      "sub": "ev1407.txt",
+      "addr": 243,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……そ、それは」",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x00116",
+      "sub": "ev1407.txt",
+      "addr": 278,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それに、同じにすると比べちゃうだろ」",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x00158",
+      "sub": "ev1407.txt",
+      "addr": 344,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「う……」",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x00173",
+      "sub": "ev1407.txt",
+      "addr": 371,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「シアは前の穴、メリルは口がメインと決めている」",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x001b6",
+      "sub": "ev1407.txt",
+      "addr": 438,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　もちろん、メインであって、サブは色々とやる。",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x0022e",
+      "sub": "ev1407.txt",
+      "addr": 558,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「お前は、最低だ」",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x00251",
+      "sub": "ev1407.txt",
+      "addr": 593,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よく言われる」",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x00272",
+      "sub": "ev1407.txt",
+      "addr": 626,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「が……」",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x0028f",
+      "sub": "ev1407.txt",
+      "addr": 655,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はシアを抱き締めた。",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x002b8",
+      "sub": "ev1407.txt",
+      "addr": 696,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そんな俺に抱かれる為に準備をしているお前は、\n　どうなんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x002fd",
+      "sub": "ev1407.txt",
+      "addr": 765,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は手をシアのスカートの中に潜り込ませ、陰部\n　が濡れているのを確認する。",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x0035b",
+      "sub": "ev1407.txt",
+      "addr": 859,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「嫌なら、やめるが？」",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x003bb",
+      "sub": "ev1407.txt",
+      "addr": 955,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……やめたら、お前の事を最低野郎と呼び続ける」",
+      "en": ""
+    },
+    {
+      "id": "ev1407.txt:0x003fe",
+      "sub": "ev1407.txt",
+      "addr": 1022,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　俺はシアとイチャついた。",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00059",
+      "sub": "ev1408.txt",
+      "addr": 89,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「私とお前の関係って、なんだろうな？」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00090",
+      "sub": "ev1408.txt",
+      "addr": 144,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x000b4",
+      "sub": "ev1408.txt",
+      "addr": 180,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "「奴隷と主人か？\n　仲間か？\n　それとも都合の良い同居人か？」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00105",
+      "sub": "ev1408.txt",
+      "addr": 261,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「どうしたんだ？\n　急に？」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x0013e",
+      "sub": "ev1408.txt",
+      "addr": 318,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「答えろ。\n　私との関係をどう思っている？」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x0017c",
+      "sub": "ev1408.txt",
+      "addr": 380,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「何があったか知らないが……\n　お前との関係を言葉にしろと言われると、少し困\n　るな」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x001e7",
+      "sub": "ev1408.txt",
+      "addr": 487,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　正直、特に考えていなかったし、必要もなかった。",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00228",
+      "sub": "ev1408.txt",
+      "addr": 552,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「なんでも良いんじゃないのか？\n　別に言葉にしたからと言って、これからの態度が\n　変わるワケじゃないんだろ？」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x002e2",
+      "sub": "ev1408.txt",
+      "addr": 738,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「……質問が悪かった。\n　私の事をどう思っている？」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00328",
+      "sub": "ev1408.txt",
+      "addr": 808,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どう思っているって……」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00353",
+      "sub": "ev1408.txt",
+      "addr": 851,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「大事に思っているぞ」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00385",
+      "sub": "ev1408.txt",
+      "addr": 901,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「本当か？」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x003a2",
+      "sub": "ev1408.txt",
+      "addr": 930,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x003bb",
+      "sub": "ev1408.txt",
+      "addr": 955,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、確かに最初の頃は一方的だったし、お前の\n　嫌がる事も平気でやった」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00417",
+      "sub": "ev1408.txt",
+      "addr": 1047,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「だけど、今じゃそうじゃないだろ」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00455",
+      "sub": "ev1408.txt",
+      "addr": 1109,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……お前はまだ私の嫌がる事をやっている」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00490",
+      "sub": "ev1408.txt",
+      "addr": 1168,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？\n　別に行為はもう嫌じゃないだろ？」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x004ce",
+      "sub": "ev1408.txt",
+      "addr": 1230,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　シアから誘ってくる事もあるぐらいだ。",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x0053e",
+      "sub": "ev1408.txt",
+      "addr": 1342,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「違う」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00562",
+      "sub": "ev1408.txt",
+      "addr": 1378,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「わ、私が嫌なのは……嫌なのは……」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00597",
+      "sub": "ev1408.txt",
+      "addr": 1431,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「？」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x005b9",
+      "sub": "ev1408.txt",
+      "addr": 1465,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「お前が他の女を抱く事だ」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x005e4",
+      "sub": "ev1408.txt",
+      "addr": 1508,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00608",
+      "sub": "ev1408.txt",
+      "addr": 1544,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ど、どんな行為だって受け入れるから」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x0064a",
+      "sub": "ev1408.txt",
+      "addr": 1610,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「いつだって、どこでだって相手するから」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x0068e",
+      "sub": "ev1408.txt",
+      "addr": 1678,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「私だけにしてくれ」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x006b5",
+      "sub": "ev1408.txt",
+      "addr": 1717,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x006cc",
+      "sub": "ev1408.txt",
+      "addr": 1740,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……無理だ」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00724",
+      "sub": "ev1408.txt",
+      "addr": 1828,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……わ、私は……」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00749",
+      "sub": "ev1408.txt",
+      "addr": 1865,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「俺が、魔王様によって生きながらえたのは知って\n　いるな」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x007a0",
+      "sub": "ev1408.txt",
+      "addr": 1952,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「え……あ、ああ」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x007c3",
+      "sub": "ev1408.txt",
+      "addr": 1987,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「俺はその時、魔王様の魔力と生命力を叩き込まれ\n　た」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00816",
+      "sub": "ev1408.txt",
+      "addr": 2070,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「それが……」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00835",
+      "sub": "ev1408.txt",
+      "addr": 2101,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「その魔力と生命力を、俺は抱いた相手に押し付け\n　ている」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00881",
+      "sub": "ev1408.txt",
+      "addr": 2177,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「生命力は問題無いが……\n　多過ぎる魔力は、毒だ」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x008b8",
+      "sub": "ev1408.txt",
+      "addr": 2232,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　特に人間には。",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x008d9",
+      "sub": "ev1408.txt",
+      "addr": 2265,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「運が良かった。\n　お前に魔法使いの資質があったのだろうな」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00927",
+      "sub": "ev1408.txt",
+      "addr": 2343,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「俺に抱かれ、お前の体の中には大量の魔力が流し\n　込まれた」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00975",
+      "sub": "ev1408.txt",
+      "addr": 2421,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「魔王様が言うには、発狂してもおかしくないぐら\n　いの量らしい」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x009d2",
+      "sub": "ev1408.txt",
+      "addr": 2514,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x009eb",
+      "sub": "ev1408.txt",
+      "addr": 2539,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「日を空ければ、問題は無くなる」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00a1c",
+      "sub": "ev1408.txt",
+      "addr": 2588,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「だが、俺の身体は魔力を吐き出したい」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00a53",
+      "sub": "ev1408.txt",
+      "addr": 2643,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前だけに受け止めさせるワケにはいかん」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00a99",
+      "sub": "ev1408.txt",
+      "addr": 2713,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「そんな……」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00ab8",
+      "sub": "ev1408.txt",
+      "addr": 2744,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「怒って良いぞ」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00ad9",
+      "sub": "ev1408.txt",
+      "addr": 2777,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前を危険な目に合わせていたわけだからな」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00b09",
+      "sub": "ev1408.txt",
+      "addr": 2825,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　その事を知ってからも、俺はシアを抱き続けてい\n　た。",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00b5c",
+      "sub": "ev1408.txt",
+      "addr": 2908,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00b75",
+      "sub": "ev1408.txt",
+      "addr": 2933,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そして……それ故に、お前以外の女も抱く」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00bb0",
+      "sub": "ev1408.txt",
+      "addr": 2992,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「別にお前に飽きたとか、嫌いになったから他の女\n　を抱いているわけじゃない」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00c0e",
+      "sub": "ev1408.txt",
+      "addr": 3086,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、俺が根本的にスケベなのもあるがな」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00c4b",
+      "sub": "ev1408.txt",
+      "addr": 3147,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　他の女を抱く時は、その女に対して真剣だ。",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00c79",
+      "sub": "ev1408.txt",
+      "addr": 3193,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　シアの代わりだと思って抱いたりはしない。",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00ced",
+      "sub": "ev1408.txt",
+      "addr": 3309,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「…………」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00d0a",
+      "sub": "ev1408.txt",
+      "addr": 3338,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前の気持ちは嬉しいぞ」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00d40",
+      "sub": "ev1408.txt",
+      "addr": 3392,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「う、うるさい！」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00d65",
+      "sub": "ev1408.txt",
+      "addr": 3429,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　シアは下を向いて、唸り始めた。",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00d89",
+      "sub": "ev1408.txt",
+      "addr": 3465,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　妙に可愛かった。",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00dac",
+      "sub": "ev1408.txt",
+      "addr": 3500,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「俺は……他の女を抱いても、お前を抱き続ける。\n　お前が嫌がっても、俺はお前を手放す気はない」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00e55",
+      "sub": "ev1408.txt",
+      "addr": 3669,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00e6e",
+      "sub": "ev1408.txt",
+      "addr": 3694,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺に目を付けられたのが不幸だと思って諦めろ」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00eb8",
+      "sub": "ev1408.txt",
+      "addr": 3768,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「…………ほ、他の女に……」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00ee5",
+      "sub": "ev1408.txt",
+      "addr": 3813,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00f0d",
+      "sub": "ev1408.txt",
+      "addr": 3853,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「他の女に心を許すな」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00f34",
+      "sub": "ev1408.txt",
+      "addr": 3892,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「わかっている」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00f57",
+      "sub": "ev1408.txt",
+      "addr": 3927,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はシアを抱き締めた。",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x00fb9",
+      "sub": "ev1408.txt",
+      "addr": 4025,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「あと……私との関係は……なんでも良いなら私が\n　決める」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x01005",
+      "sub": "ev1408.txt",
+      "addr": 4101,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、良いぞ」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x01031",
+      "sub": "ev1408.txt",
+      "addr": 4145,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「夫婦だ」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x0104c",
+      "sub": "ev1408.txt",
+      "addr": 4172,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……恋人じゃないのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x01082",
+      "sub": "ev1408.txt",
+      "addr": 4226,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「色々とされた。\n　せ、責任を取るべきだと思う」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x010c4",
+      "sub": "ev1408.txt",
+      "addr": 4292,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……わかった」",
+      "en": ""
+    },
+    {
+      "id": "ev1408.txt:0x010e7",
+      "sub": "ev1408.txt",
+      "addr": 4327,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はシアと夫婦になった。",
+      "en": ""
+    }
+  ]
+}

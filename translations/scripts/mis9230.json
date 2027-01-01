@@ -1,0 +1,296 @@
+{
+  "box_file": "mis9230.box",
+  "count": 29,
+  "entries": [
+    {
+      "id": "mis9231.txt:0x0004b",
+      "sub": "mis9231.txt",
+      "addr": 75,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "姿を見せない声",
+      "jp": "「ふははははは。\n　よく、ここまで来たな」",
+      "en": "\"Fuhahahaha! Well done making it this far.\""
+    },
+    {
+      "id": "mis9231.txt:0x00087",
+      "sub": "mis9231.txt",
+      "addr": 135,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「誰だ？」",
+      "en": "\"Who's there?\""
+    },
+    {
+      "id": "mis9231.txt:0x000b7",
+      "sub": "mis9231.txt",
+      "addr": 183,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "姿を見せない声",
+      "jp": "「遠慮しながら言わせて貰おう。\n　魔王であると」",
+      "en": "\"Allow me to say, with due modesty, that I am a Demon Lord.\""
+    },
+    {
+      "id": "mis9231.txt:0x000f9",
+      "sub": "mis9231.txt",
+      "addr": 249,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ほう」",
+      "en": "\"Oh?\""
+    },
+    {
+      "id": "mis9231.txt:0x00127",
+      "sub": "mis9231.txt",
+      "addr": 295,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王と名乗る声",
+      "jp": "「貴様の噂は聞いている」",
+      "en": "\"I have heard the rumors about you.\""
+    },
+    {
+      "id": "mis9231.txt:0x00165",
+      "sub": "mis9231.txt",
+      "addr": 357,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王と名乗る声",
+      "jp": "「ここまで来た褒美をやらねばな」",
+      "en": "\"I must reward you for coming all this way.\""
+    },
+    {
+      "id": "mis9231.txt:0x00196",
+      "sub": "mis9231.txt",
+      "addr": 406,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「何かくれるのか？」",
+      "en": "\"Gonna give me something?\""
+    },
+    {
+      "id": "mis9231.txt:0x001d0",
+      "sub": "mis9231.txt",
+      "addr": 464,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "魔王と名乗る声",
+      "jp": "「ああ、とっておきだ。\n　遠慮なく受け取れ」",
+      "en": "\"Indeed, my finest prize. Accept it without hesitation!\""
+    },
+    {
+      "id": "mis9231.txt:0x0022e",
+      "sub": "mis9231.txt",
+      "addr": 558,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「な、なんだ？」",
+      "en": "\"Wh-What the?!\""
+    },
+    {
+      "id": "mis9231.txt:0x00264",
+      "sub": "mis9231.txt",
+      "addr": 612,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "魔王と名乗る声",
+      "jp": "「ふははは。\n　お前が恐れる者の姿が見えたぞ！」",
+      "en": "\"Fuhahaha! I have peered into your heart and seen what you fear!\""
+    },
+    {
+      "id": "mis9231.txt:0x002bb",
+      "sub": "mis9231.txt",
+      "addr": 699,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王と名乗る声",
+      "jp": "「恐怖するが良い」",
+      "en": "\"Now cower in terror!\""
+    },
+    {
+      "id": "mis9232.txt:0x0005c",
+      "sub": "mis9232.txt",
+      "addr": 92,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王と名乗る声",
+      "jp": "「ば、馬鹿な……」",
+      "en": "\"Im-Impossible...\""
+    },
+    {
+      "id": "mis9232.txt:0x0007f",
+      "sub": "mis9232.txt",
+      "addr": 127,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「所詮、まやかし。\n　本物の持つ強さは備わっていない」",
+      "en": "\"Just an illusion, after all. Nothing close to the real thing's strength.\""
+    },
+    {
+      "id": "mis9232.txt:0x000dc",
+      "sub": "mis9232.txt",
+      "addr": 220,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王と名乗る声",
+      "jp": "「くっ……」",
+      "en": "\"Guh...\""
+    },
+    {
+      "id": "mis9232.txt:0x0010e",
+      "sub": "mis9232.txt",
+      "addr": 270,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王と名乗る声",
+      "jp": "「……くふふふふ」",
+      "en": "\"...Kufufufu.\""
+    },
+    {
+      "id": "mis9232.txt:0x00131",
+      "sub": "mis9232.txt",
+      "addr": 305,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": "\"Hm?\""
+    },
+    {
+      "id": "mis9232.txt:0x0015f",
+      "sub": "mis9232.txt",
+      "addr": 351,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王と名乗る声",
+      "jp": "「俺を倒したからといい気になるなよ」",
+      "en": "\"Don't get cocky just because you beat me.\""
+    },
+    {
+      "id": "mis9232.txt:0x001a9",
+      "sub": "mis9232.txt",
+      "addr": 425,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王と名乗る声",
+      "jp": "「俺は魔界門の一角を占める魔王に過ぎん」",
+      "en": "\"I am merely one Demon Lord holding a corner of the Demon Realm Gate.\""
+    },
+    {
+      "id": "mis9232.txt:0x001f7",
+      "sub": "mis9232.txt",
+      "addr": 503,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王と名乗る声",
+      "jp": "「第二、第三の魔王が各地で……うぎゃっ」",
+      "en": "\"A second and third Demon Lord wait across--ugyah!\""
+    },
+    {
+      "id": "mis9232.txt:0x00245",
+      "sub": "mis9232.txt",
+      "addr": 581,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "魔王と名乗る声",
+      "jp": "「な、なにをする！\n　話をしている最中に踏むとは無礼だろう！」",
+      "en": "\"Wh-What are you doing?! Stepping on me mid-speech?! Have you no manners?!\""
+    },
+    {
+      "id": "mis9232.txt:0x00295",
+      "sub": "mis9232.txt",
+      "addr": 661,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「やかましい。\n　他に魔王がどれだけいようが知った事か」",
+      "en": "\"Shut up. Like I give a damn how many other Demon Lords there are.\""
+    },
+    {
+      "id": "mis9232.txt:0x002f4",
+      "sub": "mis9232.txt",
+      "addr": 756,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王と名乗る声",
+      "jp": "「え？」",
+      "en": "\"Huh?\""
+    },
+    {
+      "id": "mis9232.txt:0x0030d",
+      "sub": "mis9232.txt",
+      "addr": 781,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「全部、倒してやるから案内しろ」",
+      "en": "\"I'll crush every last one of them, so lead the way.\""
+    },
+    {
+      "id": "mis9232.txt:0x00353",
+      "sub": "mis9232.txt",
+      "addr": 851,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王と名乗る声",
+      "jp": "「え、え……？」",
+      "en": "\"H-Huh...?\""
+    },
+    {
+      "id": "mis9232.txt:0x00367",
+      "sub": "mis9232.txt",
+      "addr": 871,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王と名乗る声",
+      "jp": "　こうして、ダークスは魔界門を制覇した。",
+      "en": "And so, Darkus conquered the Demon Realm Gate."
+    },
+    {
+      "id": "mis9232.txt:0x003b1",
+      "sub": "mis9232.txt",
+      "addr": 945,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "元魔王の声",
+      "jp": "「お、恐ろしい男だ……\n　本当に全て倒すとは……」",
+      "en": "\"Wh-What a terrifying man... He actually beat every single one of them...\""
+    },
+    {
+      "id": "mis9232.txt:0x003f5",
+      "sub": "mis9232.txt",
+      "addr": 1013,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「お前ら、魔王様に……\n　俺が言う魔王様は、フォーゼロッテ様の事だ」",
+      "en": "\"You lot are gonna serve Lady Demon Lord... And I mean Lady Fourzelotte.\""
+    },
+    {
+      "id": "mis9232.txt:0x0044b",
+      "sub": "mis9232.txt",
+      "addr": 1099,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「フォーゼロッテ様に従えよ」",
+      "en": "\"Obey Lady Fourzelotte, got it?\""
+    },
+    {
+      "id": "mis9232.txt:0x00489",
+      "sub": "mis9232.txt",
+      "addr": 1161,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "元魔王の声",
+      "jp": "「りょ、了解しました」",
+      "en": "\"Y-Yes, sir! Understood!\""
+    }
+  ]
+}

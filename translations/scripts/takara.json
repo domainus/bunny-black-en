@@ -1,0 +1,15 @@
+{
+  "box_file": "takara.box",
+  "count": 1,
+  "entries": [
+    {
+      "id": "takara.txt:0x00068",
+      "sub": "takara.txt",
+      "addr": 104,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "宝箱があるが、持ち物がいっぱいだ。|諦めよう。",
+      "en": "There's a treasure chest, but my pack is full.|Better leave it."
+    }
+  ]
+}

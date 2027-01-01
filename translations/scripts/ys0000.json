@@ -1,0 +1,2726 @@
+{
+  "box_file": "ys0000.box",
+  "count": 272,
+  "entries": [
+    {
+      "id": "ys0000.txt:0x00014",
+      "sub": "ys0000.txt",
+      "addr": 20,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺は迷宮で得た本を手にした。",
+      "en": ""
+    },
+    {
+      "id": "ys0000.txt:0x00036",
+      "sub": "ys0000.txt",
+      "addr": 54,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　別段、読書の趣味は無いが妙に気が引かれたのだ。",
+      "en": ""
+    },
+    {
+      "id": "ys0000.txt:0x00077",
+      "sub": "ys0000.txt",
+      "addr": 119,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「たまには構わないか」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00060",
+      "sub": "ys0001.txt",
+      "addr": 96,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「ふふ……」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00088",
+      "sub": "ys0001.txt",
+      "addr": 136,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「なんだよ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x000b0",
+      "sub": "ys0001.txt",
+      "addr": 176,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「足で弄られているのに、喜んじゃってるから」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x000e0",
+      "sub": "ys0001.txt",
+      "addr": 224,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "　机の上に座ったミナの足先が、憲太の股間部に当\n　てられていた。",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0013d",
+      "sub": "ys0001.txt",
+      "addr": 317,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「弄られたら、こうなるもんなんだよ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0017d",
+      "sub": "ys0001.txt",
+      "addr": 381,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「あら、そうなの？」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x001ad",
+      "sub": "ys0001.txt",
+      "addr": 429,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「そうなんだ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x001d7",
+      "sub": "ys0001.txt",
+      "addr": 471,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「男のここは、じっくり弄られたらこうなるの」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0021f",
+      "sub": "ys0001.txt",
+      "addr": 543,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「誰が弄っても？」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0024d",
+      "sub": "ys0001.txt",
+      "addr": 589,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "憲太",
+      "jp": "「そう。\n　誰が弄っても」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00284",
+      "sub": "ys0001.txt",
+      "addr": 644,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "「ショックだわ。\n　もう、弄るのやめようかしら」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x002d1",
+      "sub": "ys0001.txt",
+      "addr": 721,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "憲太",
+      "jp": "「び、美人に弄られたら……\n　さらに大きくなるかな」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00322",
+      "sub": "ys0001.txt",
+      "addr": 802,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「素直に、弄ってくださいって言いなさい」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00366",
+      "sub": "ys0001.txt",
+      "addr": 870,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「弄れ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0038a",
+      "sub": "ys0001.txt",
+      "addr": 906,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「弄ってください」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x003b8",
+      "sub": "ys0001.txt",
+      "addr": 952,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「……弄ってください」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x003ea",
+      "sub": "ys0001.txt",
+      "addr": 1002,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "「よろしい。\n　素敵な射精をさせてあげるわ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0041b",
+      "sub": "ys0001.txt",
+      "addr": 1051,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "　ミナの足の動きが速くなった。",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00455",
+      "sub": "ys0001.txt",
+      "addr": 1109,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「うう……」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0047d",
+      "sub": "ys0001.txt",
+      "addr": 1149,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「ふふ……大きく、硬く……そして熱いわ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x004c1",
+      "sub": "ys0001.txt",
+      "addr": 1217,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「言うなよ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x004e9",
+      "sub": "ys0001.txt",
+      "addr": 1257,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ミナ",
+      "jp": "「ああ、私の下着を凝視しても良いのよ。\n　見てない振りをしながら、チラチラ見られる方が\n　気になるわ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0056d",
+      "sub": "ys0001.txt",
+      "addr": 1389,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「う、うう……」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00599",
+      "sub": "ys0001.txt",
+      "addr": 1433,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「私の下着、どう？」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x005c9",
+      "sub": "ys0001.txt",
+      "addr": 1481,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「べ、別に……ストッキング越しだし」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00609",
+      "sub": "ys0001.txt",
+      "addr": 1545,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "「これはストッキングじゃなく、タイツよ。\n　間違えないで、高いんだから」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0066e",
+      "sub": "ys0001.txt",
+      "addr": 1646,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「一緒だろ？」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00698",
+      "sub": "ys0001.txt",
+      "addr": 1688,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「このまま、足で潰されたい？」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x006d2",
+      "sub": "ys0001.txt",
+      "addr": 1746,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「ご、ごめん」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x006fc",
+      "sub": "ys0001.txt",
+      "addr": 1788,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "「肌触りが違うのよ。\n　ほら……ここでもわかるでしょ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00737",
+      "sub": "ys0001.txt",
+      "addr": 1847,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "　ミナの足が憲太のモノを擦り上げる。",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00777",
+      "sub": "ys0001.txt",
+      "addr": 1911,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "憲太",
+      "jp": "「そ、そう言われても……\n　ストッキングでされた事が無いから」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x007d2",
+      "sub": "ys0001.txt",
+      "addr": 2002,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "「そうだっけ？\n　三組の良子ちゃんとは？」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00819",
+      "sub": "ys0001.txt",
+      "addr": 2073,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「どうして良子が出てくるんだよ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00855",
+      "sub": "ys0001.txt",
+      "addr": 2133,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「仲良いよね」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0087f",
+      "sub": "ys0001.txt",
+      "addr": 2175,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「家が近所だからな」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x008af",
+      "sub": "ys0001.txt",
+      "addr": 2223,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「……妬けるわ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x008c3",
+      "sub": "ys0001.txt",
+      "addr": 2243,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "　ミナの足が憲太のモノを潰そうとし、憲太は悲鳴\n　を上げた。",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0091c",
+      "sub": "ys0001.txt",
+      "addr": 2332,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「良子ちゃんより、私よね」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00952",
+      "sub": "ys0001.txt",
+      "addr": 2386,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "憲太",
+      "jp": "「あ、当たり前だろ。\n　俺はお前と付き合っているんだから」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x009a9",
+      "sub": "ys0001.txt",
+      "addr": 2473,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「なら、証明してくれるかしら」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x009e3",
+      "sub": "ys0001.txt",
+      "addr": 2531,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「ど、どうしろって言うんだよ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00a1d",
+      "sub": "ys0001.txt",
+      "addr": 2589,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「あら、決まってるでしょ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00a53",
+      "sub": "ys0001.txt",
+      "addr": 2643,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「うう……」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00a63",
+      "sub": "ys0001.txt",
+      "addr": 2659,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "　ミナは憲太のモノを激しく扱き出した。",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00aa5",
+      "sub": "ys0001.txt",
+      "addr": 2725,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「ぅ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00acf",
+      "sub": "ys0001.txt",
+      "addr": 2767,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "「みっともない声は聞きたくないわ。\n　黙ってなさい」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00b20",
+      "sub": "ys0001.txt",
+      "addr": 2848,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「だ、だけど……」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00b4e",
+      "sub": "ys0001.txt",
+      "addr": 2894,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "「あら、もう我慢が出来ないの？\n　情けないわね」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00b9b",
+      "sub": "ys0001.txt",
+      "addr": 2971,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "「でも、良いわよ。\n　私もいつもいつも意地悪じゃないから……」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00bde",
+      "sub": "ys0001.txt",
+      "addr": 3038,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "　ミナは憲太のモノから足をどけ、その足で憲太の\n　腰に抱きつくように絡めた。",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00c2f",
+      "sub": "ys0001.txt",
+      "addr": 3119,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "　憲太のモノが、ミナの下腹部に触れた。",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00c7b",
+      "sub": "ys0001.txt",
+      "addr": 3195,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "　憲太は大きな声を上げながら、射精を開始した。",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00cad",
+      "sub": "ys0001.txt",
+      "addr": 3245,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "　ドクッドクッと放たれる精液は、ミナの下半身を\n　汚していく。",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00d08",
+      "sub": "ys0001.txt",
+      "addr": 3336,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「ふふふ……また、たっぷり射精したのね」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00d4c",
+      "sub": "ys0001.txt",
+      "addr": 3404,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「私のタイツもベトベト……」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00d84",
+      "sub": "ys0001.txt",
+      "addr": 3460,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「どうしてくれるのかしら」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00dba",
+      "sub": "ys0001.txt",
+      "addr": 3514,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「ぅ、ご、ごめん」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00de8",
+      "sub": "ys0001.txt",
+      "addr": 3560,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "「ふふ。\n　やっぱり、射精した後は弱気ね」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00e2f",
+      "sub": "ys0001.txt",
+      "addr": 3631,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「でも、良いの？」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00e5d",
+      "sub": "ys0001.txt",
+      "addr": 3677,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「私のタイツを汚しただけで？」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00e97",
+      "sub": "ys0001.txt",
+      "addr": 3735,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「この間みたいに、私の膣内を汚したくないの？」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00ee1",
+      "sub": "ys0001.txt",
+      "addr": 3809,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「ちなみに、安全日じゃないけどね」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00f1f",
+      "sub": "ys0001.txt",
+      "addr": 3871,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「お、俺を弄ぶな」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00f4d",
+      "sub": "ys0001.txt",
+      "addr": 3917,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "「ふふ。\n　愛してるわよ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00f84",
+      "sub": "ys0001.txt",
+      "addr": 3972,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「うう……」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00fac",
+      "sub": "ys0001.txt",
+      "addr": 4012,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「返事は？」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x00fd4",
+      "sub": "ys0001.txt",
+      "addr": 4052,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「愛してます！」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x01000",
+      "sub": "ys0001.txt",
+      "addr": 4096,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "「よろしい。\n　さあ、どうぞ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0103b",
+      "sub": "ys0001.txt",
+      "addr": 4155,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0105f",
+      "sub": "ys0001.txt",
+      "addr": 4191,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「これから、私を色々と楽しませてくれるんでしょ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x010ab",
+      "sub": "ys0001.txt",
+      "addr": 4267,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「色々って……膣内はマズいんだろ？」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x010eb",
+      "sub": "ys0001.txt",
+      "addr": 4331,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「私は構わないつもりだけど」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x01123",
+      "sub": "ys0001.txt",
+      "addr": 4387,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「……デキたら、即入籍だぞ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0115b",
+      "sub": "ys0001.txt",
+      "addr": 4443,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "「うーん。\n　プロポーズにしては、ムードが無いわね」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x011ac",
+      "sub": "ys0001.txt",
+      "addr": 4524,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "憲太",
+      "jp": "「うるさい。\n　ほら、足を広げろ！」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x011ed",
+      "sub": "ys0001.txt",
+      "addr": 4589,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "「あ、わかったから。\n　タイツを引っ張らないで、破れちゃう」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0122e",
+      "sub": "ys0001.txt",
+      "addr": 4654,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "　その後、二人は日暮れまで情事を続けた。",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x012b3",
+      "sub": "ys0001.txt",
+      "addr": 4787,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "「男って、どうして子供とかデキるって単語に弱い\n　かな」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x01308",
+      "sub": "ys0001.txt",
+      "addr": 4872,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「普通はそうなの」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x01336",
+      "sub": "ys0001.txt",
+      "addr": 4918,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「あと、射精した後は弱気になるし」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x01374",
+      "sub": "ys0001.txt",
+      "addr": 4980,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「男ってのは、そういう生物なんだよ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x013b4",
+      "sub": "ys0001.txt",
+      "addr": 5044,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「男って、ワケがわからないわね」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x013f0",
+      "sub": "ys0001.txt",
+      "addr": 5104,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "憲太",
+      "jp": "「俺には、女の方がワケがわからん」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0142e",
+      "sub": "ys0001.txt",
+      "addr": 5166,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ミナ",
+      "jp": "「あら。\n　私は貴方を愛しているだけよ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x01473",
+      "sub": "ys0001.txt",
+      "addr": 5235,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "憲太",
+      "jp": "「なら、最初に足から入るのはやめないか？\n　ムードも何も無いんだが……」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x014d8",
+      "sub": "ys0001.txt",
+      "addr": 5336,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「男を足蹴にしている感じって、好きなんだけど」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x01522",
+      "sub": "ys0001.txt",
+      "addr": 5410,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "憲太",
+      "jp": "「……デキるな、デキるな、デキるな。\n　こいつとの入籍は無しだ」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x0157f",
+      "sub": "ys0001.txt",
+      "addr": 5503,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "「楽しみねー」",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x015c4",
+      "sub": "ys0001.txt",
+      "addr": 5572,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "　こういった女性主導も良いな。",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x015e6",
+      "sub": "ys0001.txt",
+      "addr": 5606,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "　どこかに居ないだろうか。",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x01604",
+      "sub": "ys0001.txt",
+      "addr": 5636,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ミナ",
+      "jp": "　……魔王様。",
+      "en": ""
+    },
+    {
+      "id": "ys0001.txt:0x01623",
+      "sub": "ys0001.txt",
+      "addr": 5667,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……違うな」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00048",
+      "sub": "ys0002.txt",
+      "addr": 72,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺はユキの膣内で激しくモノを動かしていた。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00090",
+      "sub": "ys0002.txt",
+      "addr": 144,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「ふぁ、ぁ、ぁぁっ、激しいよ、うぁん」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x000ba",
+      "sub": "ys0002.txt",
+      "addr": 186,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　付き合って三ヶ月。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x000d2",
+      "sub": "ys0002.txt",
+      "addr": 210,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　こういった事をするようになって一週間。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x000fe",
+      "sub": "ys0002.txt",
+      "addr": 254,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　今日は感動の三回目だ。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x0011a",
+      "sub": "ys0002.txt",
+      "addr": 282,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　一回目終了後の微妙な空気をよく打ち破れた。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x0014a",
+      "sub": "ys0002.txt",
+      "addr": 330,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　二回目終了後の微妙な距離感をよく打ち破れた。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x0017c",
+      "sub": "ys0002.txt",
+      "addr": 380,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　流石は俺だ。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x0018e",
+      "sub": "ys0002.txt",
+      "addr": 398,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　そして、愛している！",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x001c0",
+      "sub": "ys0002.txt",
+      "addr": 448,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「ぁ、んぁ、ぁぁん、ん、ふぁ、ぁっ」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x001e8",
+      "sub": "ys0002.txt",
+      "addr": 488,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　しかし、俺の欲望が全て充たされたワケではない。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x0021c",
+      "sub": "ys0002.txt",
+      "addr": 540,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　俺の次なる欲望。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00232",
+      "sub": "ys0002.txt",
+      "addr": 562,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　膣内射精。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00242",
+      "sub": "ys0002.txt",
+      "addr": 578,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　ユキの膣内を俺の精液で満たしてやる事。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x0026e",
+      "sub": "ys0002.txt",
+      "addr": 622,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ユキ",
+      "jp": "　一回目、二回目は、ゴムを着けた上で外で出して\n　いる。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x002ab",
+      "sub": "ys0002.txt",
+      "addr": 683,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　そんなのは本当の性行為じゃない！",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x002d1",
+      "sub": "ys0002.txt",
+      "addr": 721,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　生だ！",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x002dd",
+      "sub": "ys0002.txt",
+      "addr": 733,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　膣内での射精だ！",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x002f3",
+      "sub": "ys0002.txt",
+      "addr": 755,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　本当の性行為を俺はユキに求めている。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x0031d",
+      "sub": "ys0002.txt",
+      "addr": 797,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　それは悪い事なのか！",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00337",
+      "sub": "ys0002.txt",
+      "addr": 823,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　否！",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00341",
+      "sub": "ys0002.txt",
+      "addr": 833,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　悪くない！",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00351",
+      "sub": "ys0002.txt",
+      "addr": 849,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　俺は行為中に、ワザとゴムを破った。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00379",
+      "sub": "ys0002.txt",
+      "addr": 889,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　だから、今はゴムをつけていない。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x0039f",
+      "sub": "ys0002.txt",
+      "addr": 927,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　生の感覚を味わっている。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x003bd",
+      "sub": "ys0002.txt",
+      "addr": 957,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ユキ",
+      "jp": "　ユキの膣内の想像以上だったヌルヌル具合に、挿\n　入直後はちょっとビックリしたが、その良さを理\n　解した今はそれが最高だ。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00455",
+      "sub": "ys0002.txt",
+      "addr": 1109,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「外、絶対に外で射精してよ」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00475",
+      "sub": "ys0002.txt",
+      "addr": 1141,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　ユキはまだ俺がゴムをしていると思っている。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x004a5",
+      "sub": "ys0002.txt",
+      "addr": 1189,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　それなのに、膣外射精を望む。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x004df",
+      "sub": "ys0002.txt",
+      "addr": 1247,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「絶対だからね」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x004f3",
+      "sub": "ys0002.txt",
+      "addr": 1267,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　ああ、わかっている。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x0050d",
+      "sub": "ys0002.txt",
+      "addr": 1293,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　ユキは膣内射精を望んでいない。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00531",
+      "sub": "ys0002.txt",
+      "addr": 1329,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　俺の良心が痛む。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00547",
+      "sub": "ys0002.txt",
+      "addr": 1351,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ユキ",
+      "jp": "　一応、ユキの生理の日から計算し、安全日だと確\n　認してはいるが……",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00590",
+      "sub": "ys0002.txt",
+      "addr": 1424,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　相手が望んでいない事をするのは駄目だ。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x005bc",
+      "sub": "ys0002.txt",
+      "addr": 1468,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　ならば、説得する！",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x005ec",
+      "sub": "ys0002.txt",
+      "addr": 1516,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ユキ",
+      "jp": "「ぁ、うぁ、ぁ、ぁぁ？\n　駄目、駄目だよ。\n　絶対に駄目」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00644",
+      "sub": "ys0002.txt",
+      "addr": 1604,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「嫌だからね！」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00670",
+      "sub": "ys0002.txt",
+      "addr": 1648,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「したら絶交だよ！」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x006a0",
+      "sub": "ys0002.txt",
+      "addr": 1696,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「外に！」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x006c6",
+      "sub": "ys0002.txt",
+      "addr": 1734,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「絶対に外！」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x006f0",
+      "sub": "ys0002.txt",
+      "addr": 1776,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「外が良い！」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x0071a",
+      "sub": "ys0002.txt",
+      "addr": 1818,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「膣内に射精したら、もう二度とやらないからね」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x0074c",
+      "sub": "ys0002.txt",
+      "addr": 1868,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　説得は失敗した。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00762",
+      "sub": "ys0002.txt",
+      "addr": 1890,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　まるっきり、俺の気持ちがわかって貰えない。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00792",
+      "sub": "ys0002.txt",
+      "addr": 1938,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　残念だ。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x007a0",
+      "sub": "ys0002.txt",
+      "addr": 1952,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　そして怒りがある。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x007b8",
+      "sub": "ys0002.txt",
+      "addr": 1976,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　俺の子種をああも拒否されたのだ。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x007de",
+      "sub": "ys0002.txt",
+      "addr": 2014,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　俺の腰の動きが速くなった。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00816",
+      "sub": "ys0002.txt",
+      "addr": 2070,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「ふぁ、ぁ、ぁ、ぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00834",
+      "sub": "ys0002.txt",
+      "addr": 2100,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　射精したい。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00846",
+      "sub": "ys0002.txt",
+      "addr": 2118,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ユキ",
+      "jp": "　大きな鼓動がしたと思った瞬間、俺はさらに激し\n　く腰を動かし、射精に向けて準備を開始した。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x008a7",
+      "sub": "ys0002.txt",
+      "addr": 2215,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　ドンドンと頭が白くなっていく。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x008cb",
+      "sub": "ys0002.txt",
+      "addr": 2251,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　もうこれが最後で構わない。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00903",
+      "sub": "ys0002.txt",
+      "addr": 2307,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「え、あ、ぬ、抜かないと……」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00925",
+      "sub": "ys0002.txt",
+      "addr": 2341,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　俺はモノを深く突き入れた後、動きを止めた。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x0096d",
+      "sub": "ys0002.txt",
+      "addr": 2413,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00979",
+      "sub": "ys0002.txt",
+      "addr": 2425,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　そして、そのまま射精を開始する。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x0099f",
+      "sub": "ys0002.txt",
+      "addr": 2463,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　ドクンッドクンッドクンッドクンッドクンッ……",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x009d1",
+      "sub": "ys0002.txt",
+      "addr": 2513,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　ユキの膣奥で、俺の精液は吐き出され続けた。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00a19",
+      "sub": "ys0002.txt",
+      "addr": 2585,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「ぁ、え、な、なに、なにやってるの……」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00a45",
+      "sub": "ys0002.txt",
+      "addr": 2629,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ユキ",
+      "jp": "　ユキの震える声を聞きながら、俺は全てが終わっ\n　たと思った。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00ac2",
+      "sub": "ys0002.txt",
+      "addr": 2754,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「ぅぅぅぅ……」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00ad6",
+      "sub": "ys0002.txt",
+      "addr": 2774,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　かなり怒られた。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00b04",
+      "sub": "ys0002.txt",
+      "addr": 2820,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「許さないから」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00b18",
+      "sub": "ys0002.txt",
+      "addr": 2840,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　殴られもした。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00b44",
+      "sub": "ys0002.txt",
+      "addr": 2884,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「そんなに私の事が嫌いなの！」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00b66",
+      "sub": "ys0002.txt",
+      "addr": 2918,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　逆だ。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00b72",
+      "sub": "ys0002.txt",
+      "addr": 2930,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　好きだから、膣内射精をしたかった。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00bb2",
+      "sub": "ys0002.txt",
+      "addr": 2994,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「こ、子供が出来たらどうする気よ」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00bd8",
+      "sub": "ys0002.txt",
+      "addr": 3032,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　責任は取る。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00bea",
+      "sub": "ys0002.txt",
+      "addr": 3050,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　結婚を拒むなら、俺が育てる。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00c0c",
+      "sub": "ys0002.txt",
+      "addr": 3084,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　その覚悟はしている。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00c26",
+      "sub": "ys0002.txt",
+      "addr": 3110,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　だが、嫌がる事をしてしまった。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00c4a",
+      "sub": "ys0002.txt",
+      "addr": 3146,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　自己嫌悪はある。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00c78",
+      "sub": "ys0002.txt",
+      "addr": 3192,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ユキ",
+      "jp": "「うう、ちゃんと責任、取って貰うからね。\n　別れたくないからね」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00cbd",
+      "sub": "ys0002.txt",
+      "addr": 3261,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00cc7",
+      "sub": "ys0002.txt",
+      "addr": 3271,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　そんなに膣内射精は嫌なのか？",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00d01",
+      "sub": "ys0002.txt",
+      "addr": 3329,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ユキ",
+      "jp": "「だ、だって……\n　膣内で射精されたら終わりだって、友達が……」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00d46",
+      "sub": "ys0002.txt",
+      "addr": 3398,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　は？",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00d68",
+      "sub": "ys0002.txt",
+      "addr": 3432,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ユキ",
+      "jp": "「男なんて、膣内で射精させたらポイッて捨てるっ\n　て……」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00dbf",
+      "sub": "ys0002.txt",
+      "addr": 3519,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "「わ、私、捨てられたくないよぉ」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00de3",
+      "sub": "ys0002.txt",
+      "addr": 3555,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　……………………………………",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00e05",
+      "sub": "ys0002.txt",
+      "addr": 3589,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ユキ",
+      "jp": "　とりあえず、その友人の名前を教えて貰った後、\n　生涯の敵として認識した。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00e54",
+      "sub": "ys0002.txt",
+      "addr": 3668,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　そして、俺は伝えた。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00e6e",
+      "sub": "ys0002.txt",
+      "addr": 3694,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ユキ",
+      "jp": "　結婚しようと。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00ec2",
+      "sub": "ys0002.txt",
+      "addr": 3778,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……膣内射精ぐらいで結婚とは」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00ef3",
+      "sub": "ys0002.txt",
+      "addr": 3827,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「道徳感が違い過ぎるなぁ」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00f1e",
+      "sub": "ys0002.txt",
+      "addr": 3870,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「異文化ショックだ」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00f36",
+      "sub": "ys0002.txt",
+      "addr": 3894,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00f4d",
+      "sub": "ys0002.txt",
+      "addr": 3917,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、まあ、そんなヤツも居たな。\n　俺が変なのか」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00f86",
+      "sub": "ys0002.txt",
+      "addr": 3974,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　性に関しては、常識人とは思わない俺だった。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00fc3",
+      "sub": "ys0002.txt",
+      "addr": 4035,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x00fcf",
+      "sub": "ys0002.txt",
+      "addr": 4047,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　最後のページには、大きな文字でこう書かれてい\n　た。",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x0100a",
+      "sub": "ys0002.txt",
+      "addr": 4106,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "“責任は取れ！\n　取れないなら、しちゃ駄目だ！”",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x0103f",
+      "sub": "ys0002.txt",
+      "addr": 4159,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "ys0002.txt:0x01049",
+      "sub": "ys0002.txt",
+      "addr": 4169,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　作者は女だから……捨てられたりしたのかな？",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00048",
+      "sub": "ys0003.txt",
+      "addr": 72,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　紅林優美。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00058",
+      "sub": "ys0003.txt",
+      "addr": 88,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　見た目通り、趣味は読書。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00076",
+      "sub": "ys0003.txt",
+      "addr": 118,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　ポカポカした場所が気持ち良いからと、晴れた日\n　は外で本を読んでいる。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x000c3",
+      "sub": "ys0003.txt",
+      "addr": 195,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　時々、読書に夢中になって、スカートの中を晒し\n　ていたりするけど、それも彼女のよさの一つだ。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00126",
+      "sub": "ys0003.txt",
+      "addr": 294,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　でも、ボク以外の人が優美の下着を見るのは許せ\n　ない。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00163",
+      "sub": "ys0003.txt",
+      "addr": 355,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　優美には、もっと気をつけて欲しい。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x0018b",
+      "sub": "ys0003.txt",
+      "addr": 395,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　そう思っていたら、袴を着用し始めた。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x001b5",
+      "sub": "ys0003.txt",
+      "addr": 437,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　なかなかの防御力。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x001cd",
+      "sub": "ys0003.txt",
+      "addr": 461,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　これで、多少夢中になってもスカートの中を晒す\n　事はないだろう。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00230",
+      "sub": "ys0003.txt",
+      "addr": 560,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "「あ……」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x0023e",
+      "sub": "ys0003.txt",
+      "addr": 574,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　優美がボクに気付いた。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x0025a",
+      "sub": "ys0003.txt",
+      "addr": 602,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　微笑かけてくれる。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00272",
+      "sub": "ys0003.txt",
+      "addr": 626,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　綺麗だ。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00280",
+      "sub": "ys0003.txt",
+      "addr": 640,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　だが、ボクは知っている。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x0029e",
+      "sub": "ys0003.txt",
+      "addr": 670,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　彼女が手にしている本。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x002ba",
+      "sub": "ys0003.txt",
+      "addr": 698,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "紅林優美",
+      "jp": "　分厚い文学書だが、彼女が手にするのは文学書の\n　中でも淫靡な描写が濃いものだ。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x0030f",
+      "sub": "ys0003.txt",
+      "addr": 783,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　今読んでいるものだけじゃない。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00333",
+      "sub": "ys0003.txt",
+      "addr": 819,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　前に読んでいた本も。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x0034d",
+      "sub": "ys0003.txt",
+      "addr": 845,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　その前に読んでいた本も。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x0036b",
+      "sub": "ys0003.txt",
+      "addr": 875,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "紅林優美",
+      "jp": "　よくそんな本ばかり見つけてくると感心するぐら\n　いに。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x003a8",
+      "sub": "ys0003.txt",
+      "addr": 936,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "紅林優美",
+      "jp": "　そう、彼女は衆目の中、淫靡な本を読んで興奮す\n　る変態だ。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x003e9",
+      "sub": "ys0003.txt",
+      "addr": 1001,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　それを、ボクだけが知っている。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x0040d",
+      "sub": "ys0003.txt",
+      "addr": 1037,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　彼女の望みも……",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x0043f",
+      "sub": "ys0003.txt",
+      "addr": 1087,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "「なにか用？」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00451",
+      "sub": "ys0003.txt",
+      "addr": 1105,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　ああ……",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00488",
+      "sub": "ys0003.txt",
+      "addr": 1160,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "紅林優美",
+      "jp": "　ボクは優美の希望をかなえる為、その場で押し倒\n　す。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x004df",
+      "sub": "ys0003.txt",
+      "addr": 1247,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "「え、きゃ、きゃぁっ」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x004f9",
+      "sub": "ys0003.txt",
+      "addr": 1273,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "紅林優美",
+      "jp": "　袴を剥ぎ取り、片足を抱え上げ、いつも周囲の人\n　間にさらしていた陰部を衆目に曝け出す。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00556",
+      "sub": "ys0003.txt",
+      "addr": 1366,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　周囲の人間が騒ぎ始めた。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00574",
+      "sub": "ys0003.txt",
+      "addr": 1396,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　まったくもって煩い。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x0058e",
+      "sub": "ys0003.txt",
+      "addr": 1422,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　ボク達の愛を邪魔するんじゃない。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x005b4",
+      "sub": "ys0003.txt",
+      "addr": 1460,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "紅林優美",
+      "jp": "　ボクは自分の股間で膨張しているモノを、優美の\n　陰部に押し付ける。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x005fd",
+      "sub": "ys0003.txt",
+      "addr": 1533,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　愛撫の必要は無い。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00615",
+      "sub": "ys0003.txt",
+      "addr": 1557,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　なぜなら、彼女の陰部はすでに濡れているからだ。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00649",
+      "sub": "ys0003.txt",
+      "addr": 1609,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　淫らな本を読みながら、一人興奮している。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00693",
+      "sub": "ys0003.txt",
+      "addr": 1683,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "「くぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x006a5",
+      "sub": "ys0003.txt",
+      "addr": 1701,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　はははは。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x006b5",
+      "sub": "ys0003.txt",
+      "addr": 1717,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　流石は優美だ。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x006c9",
+      "sub": "ys0003.txt",
+      "addr": 1737,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　襲われている演技が上手い。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x006e9",
+      "sub": "ys0003.txt",
+      "addr": 1769,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　そうだ。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x006f7",
+      "sub": "ys0003.txt",
+      "addr": 1783,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "紅林優美",
+      "jp": "　このシチュエーションで、イチャイチャしたら台\n　無しだ。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00736",
+      "sub": "ys0003.txt",
+      "addr": 1846,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　ボクが襲う役。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x0074a",
+      "sub": "ys0003.txt",
+      "addr": 1866,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　彼女は襲われる役。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00762",
+      "sub": "ys0003.txt",
+      "addr": 1890,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　こっちの方が興奮する。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x0077e",
+      "sub": "ys0003.txt",
+      "addr": 1918,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　ボクのモノが優美の膣奥にまで侵入した。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x007c6",
+      "sub": "ys0003.txt",
+      "addr": 1990,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "「ひぃっ」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x007d4",
+      "sub": "ys0003.txt",
+      "addr": 2004,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　ああ、血が出てる。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x007ec",
+      "sub": "ys0003.txt",
+      "addr": 2028,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　偽の血だ。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x007fc",
+      "sub": "ys0003.txt",
+      "addr": 2044,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　優美は小道具にこだわるタイプだ。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00822",
+      "sub": "ys0003.txt",
+      "addr": 2082,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "紅林優美",
+      "jp": "　これまで、何度もボクと肌を合わせているのだか\n　ら、膜などとっくに破られている。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00895",
+      "sub": "ys0003.txt",
+      "addr": 2197,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "「ぁぁっ、抜いて、抜いてぇ……」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x008b9",
+      "sub": "ys0003.txt",
+      "addr": 2233,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　抜けと言う事は抜くなと言う事だ。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x008df",
+      "sub": "ys0003.txt",
+      "addr": 2271,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　ボクはモノをさらに捻じ込んだ。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x0091f",
+      "sub": "ys0003.txt",
+      "addr": 2335,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "「ひぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00933",
+      "sub": "ys0003.txt",
+      "addr": 2355,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　優美の膣奥の壁をグリグリと突く。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00975",
+      "sub": "ys0003.txt",
+      "addr": 2421,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "「あっ、あああっ！」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x0098d",
+      "sub": "ys0003.txt",
+      "addr": 2445,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　少し引いて角度を変え、また突く。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x009cf",
+      "sub": "ys0003.txt",
+      "addr": 2511,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "「ぐぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x009e1",
+      "sub": "ys0003.txt",
+      "addr": 2529,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　子宮をみつけると、そこを重点的に狙って突いた。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00a31",
+      "sub": "ys0003.txt",
+      "addr": 2609,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "「ああああああっ！」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00a49",
+      "sub": "ys0003.txt",
+      "addr": 2633,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　気持ち良い。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00a5b",
+      "sub": "ys0003.txt",
+      "addr": 2651,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　ボクのモノが優美の膣内に包まれている事が。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00a8b",
+      "sub": "ys0003.txt",
+      "addr": 2699,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "紅林優美",
+      "jp": "　優美の柔らかくヌルヌルした部分をボクが独占し\n　ている事が。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00ace",
+      "sub": "ys0003.txt",
+      "addr": 2766,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　ボクの腰は自然に速度を上げていく。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00b12",
+      "sub": "ys0003.txt",
+      "addr": 2834,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "「ひっ、ひっ、い、いや、やめて、やめてぇぇぇっ」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00b46",
+      "sub": "ys0003.txt",
+      "addr": 2886,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "紅林優美",
+      "jp": "　逃れようとする優美を押さえつけ、ボクは射精を\n　開始した。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00ba3",
+      "sub": "ys0003.txt",
+      "addr": 2979,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "紅林優美",
+      "jp": "「え、あ、膣内に。\n　……ぁ、ぁ、し、知らない人に……」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00be0",
+      "sub": "ys0003.txt",
+      "addr": 3040,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　優美は大きな悲鳴を上げた。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00c00",
+      "sub": "ys0003.txt",
+      "addr": 3072,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　そんな優美にボクは延々とモノを突き動かした。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00c32",
+      "sub": "ys0003.txt",
+      "addr": 3122,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　警察がやってくるまで。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00c8c",
+      "sub": "ys0003.txt",
+      "addr": 3212,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "「……みたいな感じにならないかしら」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00cd0",
+      "sub": "ys0003.txt",
+      "addr": 3280,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "「はぁ……」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00ce0",
+      "sub": "ys0003.txt",
+      "addr": 3296,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　優美は大きな溜息を吐くと、気付いた。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00d26",
+      "sub": "ys0003.txt",
+      "addr": 3366,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "「あ……」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00d34",
+      "sub": "ys0003.txt",
+      "addr": 3380,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　知らない男が優美を見ていた。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00d56",
+      "sub": "ys0003.txt",
+      "addr": 3414,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　優しそうなタイプの男だ。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00d90",
+      "sub": "ys0003.txt",
+      "addr": 3472,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "「なにか用？」",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00da2",
+      "sub": "ys0003.txt",
+      "addr": 3490,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "紅林優美",
+      "jp": "　優美が淫靡な期待をしながら、声を掛けた。",
+      "en": ""
+    },
+    {
+      "id": "ys0003.txt:0x00e10",
+      "sub": "ys0003.txt",
+      "addr": 3600,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……変な女も居るって事か」",
+      "en": ""
+    }
+  ]
+}

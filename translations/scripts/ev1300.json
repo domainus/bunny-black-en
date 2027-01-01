@@ -1,0 +1,266 @@
+{
+  "box_file": "ev1300.box",
+  "count": 26,
+  "entries": [
+    {
+      "id": "ev1301.txt:0x0003e",
+      "sub": "ev1301.txt",
+      "addr": 62,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "猫",
+      "jp": "「にゃあ」",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x00059",
+      "sub": "ev1301.txt",
+      "addr": 89,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「猫？」",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x00065",
+      "sub": "ev1301.txt",
+      "addr": 101,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　こんな地下迷宮に……",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x0007f",
+      "sub": "ev1301.txt",
+      "addr": 127,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　と思ったら、尻尾が三つあった。",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x000b9",
+      "sub": "ev1301.txt",
+      "addr": 185,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "猫",
+      "jp": "「ふふふ……\n　そう用心するな。\n　敵意は無い」",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x000fc",
+      "sub": "ev1301.txt",
+      "addr": 252,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか、じゃあ撫でてやろう」",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x00134",
+      "sub": "ev1301.txt",
+      "addr": 308,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "猫",
+      "jp": "「そう簡単にワシを撫でられると思うか？」",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x00160",
+      "sub": "ev1301.txt",
+      "addr": 352,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "猫",
+      "jp": "　撫で撫で。",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x00186",
+      "sub": "ev1301.txt",
+      "addr": 390,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "猫",
+      "jp": "「ば、バカな！\n　このワシが……こうもたやすく撫でられるとは！」",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x001d8",
+      "sub": "ev1301.txt",
+      "addr": 472,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ふふふ。\n　貴様、メスだな」",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x00211",
+      "sub": "ev1301.txt",
+      "addr": 529,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "猫",
+      "jp": "「う、うむ」",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x0022e",
+      "sub": "ev1301.txt",
+      "addr": 558,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「であるならば！\n　この俺が撫でられんと言う事はないのだ！」",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x00285",
+      "sub": "ev1301.txt",
+      "addr": 645,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "猫",
+      "jp": "「お、おお……よくわからないが、凄い自信だ」",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x002c2",
+      "sub": "ev1301.txt",
+      "addr": 706,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ともかく……撫で撫で。\n　良い毛触りだ」",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x00307",
+      "sub": "ev1301.txt",
+      "addr": 775,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "猫",
+      "jp": "「ぬうう……」",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x00326",
+      "sub": "ev1301.txt",
+      "addr": 806,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「撫で撫で……」",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x00350",
+      "sub": "ev1301.txt",
+      "addr": 848,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "猫",
+      "jp": "「くっ……こ、これしきで……ごろごろぉ」",
+      "en": ""
+    },
+    {
+      "id": "ev1301.txt:0x0037c",
+      "sub": "ev1301.txt",
+      "addr": 892,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "猫",
+      "jp": "　俺は猫と至福の時間を過ごした。",
+      "en": ""
+    },
+    {
+      "id": "ev1302.txt:0x00062",
+      "sub": "ev1302.txt",
+      "addr": 98,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「おっ」",
+      "en": ""
+    },
+    {
+      "id": "ev1302.txt:0x0008a",
+      "sub": "ev1302.txt",
+      "addr": 138,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "「ウォール……」",
+      "en": ""
+    },
+    {
+      "id": "ev1302.txt:0x000ab",
+      "sub": "ev1302.txt",
+      "addr": 171,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「怪我をしているのか？\n　大丈夫か？」",
+      "en": ""
+    },
+    {
+      "id": "ev1302.txt:0x000f2",
+      "sub": "ev1302.txt",
+      "addr": 242,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ウォール",
+      "jp": "「大丈夫だ。\n　しかし、強いのが居る。\n　注意しろ」",
+      "en": ""
+    },
+    {
+      "id": "ev1302.txt:0x00139",
+      "sub": "ev1302.txt",
+      "addr": 313,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「わかった。\n　お前はさっさと帰って休んでろ」",
+      "en": ""
+    },
+    {
+      "id": "ev1302.txt:0x00188",
+      "sub": "ev1302.txt",
+      "addr": 392,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "「……任せた」",
+      "en": ""
+    },
+    {
+      "id": "ev1302.txt:0x001a9",
+      "sub": "ev1302.txt",
+      "addr": 425,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "　強いのか……",
+      "en": ""
+    },
+    {
+      "id": "ev1302.txt:0x001bb",
+      "sub": "ev1302.txt",
+      "addr": 443,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "　怖いなぁ。",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "box_file": "ev1000.box",
+  "count": 33,
+  "entries": [
+    {
+      "id": "ev1001.txt:0x0001e",
+      "sub": "ev1001.txt",
+      "addr": 30,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺の部屋は、豪華になった。",
+      "en": ""
+    },
+    {
+      "id": "ev1001.txt:0x0004b",
+      "sub": "ev1001.txt",
+      "addr": 75,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ふふ……悪くない」",
+      "en": ""
+    },
+    {
+      "id": "ev1001.txt:0x000a9",
+      "sub": "ev1001.txt",
+      "addr": 169,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「むう……」",
+      "en": ""
+    },
+    {
+      "id": "ev1001.txt:0x000c6",
+      "sub": "ev1001.txt",
+      "addr": 198,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうかしたのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev1001.txt:0x000f6",
+      "sub": "ev1001.txt",
+      "addr": 246,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「そ、掃除が大変そうだなぁって思って」",
+      "en": ""
+    },
+    {
+      "id": "ev1001.txt:0x0012d",
+      "sub": "ev1001.txt",
+      "addr": 301,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……確かに」",
+      "en": ""
+    },
+    {
+      "id": "ev1001.txt:0x00157",
+      "sub": "ev1001.txt",
+      "addr": 343,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「メ、メイドとか雇わない？\n　ラキアさんが手配してくれると思うけど」",
+      "en": ""
+    },
+    {
+      "id": "ev1001.txt:0x001ad",
+      "sub": "ev1001.txt",
+      "addr": 429,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前が居るから良い」",
+      "en": ""
+    },
+    {
+      "id": "ev1001.txt:0x001df",
+      "sub": "ev1001.txt",
+      "addr": 479,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「……そ、そうだな。\n　頑張る」",
+      "en": ""
+    },
+    {
+      "id": "ev1001.txt:0x00211",
+      "sub": "ev1001.txt",
+      "addr": 529,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、キツかったら言え。\n　考えてやるから」",
+      "en": ""
+    },
+    {
+      "id": "ev1001.txt:0x0025c",
+      "sub": "ev1001.txt",
+      "addr": 604,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「わかった」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x00014",
+      "sub": "ev1002.txt",
+      "addr": 20,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　後日、マキとリズがメイドとして雇われた。",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x00042",
+      "sub": "ev1002.txt",
+      "addr": 66,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x00092",
+      "sub": "ev1002.txt",
+      "addr": 146,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「メイドの選出は私に任せてくれると言ったじゃな\n　いか」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x000dc",
+      "sub": "ev1002.txt",
+      "addr": 220,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……選考になにかしらの意図を感じる」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x0011e",
+      "sub": "ev1002.txt",
+      "addr": 286,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「気のせいよ」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x001b0",
+      "sub": "ev1002.txt",
+      "addr": 432,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「が、頑張ります！」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x001e0",
+      "sub": "ev1002.txt",
+      "addr": 480,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「頑張る」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x001fb",
+      "sub": "ev1002.txt",
+      "addr": 507,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……メイド服は着ないのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x00271",
+      "sub": "ev1002.txt",
+      "addr": 625,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「着せたいの？」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x00292",
+      "sub": "ev1002.txt",
+      "addr": 658,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「い、いや、ちょっと期待しただけ」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x00338",
+      "sub": "ev1002.txt",
+      "addr": 824,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "「す、すみません。\n　服を買ってきます」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x0037d",
+      "sub": "ev1002.txt",
+      "addr": 893,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "「別に良いわよ。\n　住み込みじゃないし、お手伝いみたいなものだか\n　ら」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x003e3",
+      "sub": "ev1002.txt",
+      "addr": 995,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「そうですか」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x00402",
+      "sub": "ev1002.txt",
+      "addr": 1026,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「……は、ははは。\n　気にするな。\n　その格好も素敵だぞ」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x00488",
+      "sub": "ev1002.txt",
+      "addr": 1160,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「ダークスさん」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x004f0",
+      "sub": "ev1002.txt",
+      "addr": 1264,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「私は？」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x0050b",
+      "sub": "ev1002.txt",
+      "addr": 1291,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前もかわいいぞ」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x00569",
+      "sub": "ev1002.txt",
+      "addr": 1385,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「わーい」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x005cb",
+      "sub": "ev1002.txt",
+      "addr": 1483,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x005e4",
+      "sub": "ev1002.txt",
+      "addr": 1508,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「シアも美人だぞ」",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x00609",
+      "sub": "ev1002.txt",
+      "addr": 1545,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　……変な苦労をしそうだ。",
+      "en": ""
+    },
+    {
+      "id": "ev1002.txt:0x00627",
+      "sub": "ev1002.txt",
+      "addr": 1575,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　おかしい、そんなの俺のキャラじゃないはずなの\n　に。",
+      "en": ""
+    }
+  ]
+}

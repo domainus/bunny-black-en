@@ -1,0 +1,2716 @@
+{
+  "box_file": "ev0900.box",
+  "count": 271,
+  "entries": [
+    {
+      "id": "ev0901.txt:0x0006c",
+      "sub": "ev0901.txt",
+      "addr": 108,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "探すエカテーの部下",
+      "jp": "「ねえ、エカテー様はどこに行ったの？」",
+      "en": ""
+    },
+    {
+      "id": "ev0901.txt:0x000bc",
+      "sub": "ev0901.txt",
+      "addr": 188,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "困るエカテーの部下",
+      "jp": "「それが、生活区に行ってから帰って来ていないみ\n　たいなの」",
+      "en": ""
+    },
+    {
+      "id": "ev0901.txt:0x00123",
+      "sub": "ev0901.txt",
+      "addr": 291,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "探すエカテーの部下",
+      "jp": "「そんな。\n　この溜まった仕事はどうするの？」",
+      "en": ""
+    },
+    {
+      "id": "ev0901.txt:0x0017c",
+      "sub": "ev0901.txt",
+      "addr": 380,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "困るエカテーの部下",
+      "jp": "「さあ……」",
+      "en": ""
+    },
+    {
+      "id": "ev0901.txt:0x001b2",
+      "sub": "ev0901.txt",
+      "addr": 434,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "探すエカテーの部下",
+      "jp": "「さあじゃないでしょ」",
+      "en": ""
+    },
+    {
+      "id": "ev0901.txt:0x001e8",
+      "sub": "ev0901.txt",
+      "addr": 488,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "クヴァル",
+      "jp": "「はっはっはー。\n　困っているみたいですねー」",
+      "en": ""
+    },
+    {
+      "id": "ev0901.txt:0x00241",
+      "sub": "ev0901.txt",
+      "addr": 577,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "探すエカテーの部下",
+      "jp": "「クヴァル様！」",
+      "en": ""
+    },
+    {
+      "id": "ev0901.txt:0x00271",
+      "sub": "ev0901.txt",
+      "addr": 625,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "クヴァル",
+      "jp": "「ノンノン、ボクはマイケルだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0901.txt:0x002b9",
+      "sub": "ev0901.txt",
+      "addr": 697,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "探すエカテーの部下",
+      "jp": "「マ、マイケル様……」",
+      "en": ""
+    },
+    {
+      "id": "ev0901.txt:0x002ef",
+      "sub": "ev0901.txt",
+      "addr": 751,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "クヴァル",
+      "jp": "「様は邪魔ですけど……まあ、ＯＫＯＫ。\n　細かい事は気にしない！\n　それより、お困りならお手伝いしてあげよう」",
+      "en": ""
+    },
+    {
+      "id": "ev0901.txt:0x00389",
+      "sub": "ev0901.txt",
+      "addr": 905,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "探すエカテーの部下",
+      "jp": "「で、ですが……」",
+      "en": ""
+    },
+    {
+      "id": "ev0901.txt:0x003bb",
+      "sub": "ev0901.txt",
+      "addr": 955,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "クヴァル",
+      "jp": "「はっはっはー。\n　ボクはここの迷宮総長だった男だ。\n　遠慮は無用！\n　どんどんと仕事を持ってきたまえ」",
+      "en": ""
+    },
+    {
+      "id": "ev0901.txt:0x00450",
+      "sub": "ev0901.txt",
+      "addr": 1104,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "探すエカテーの部下",
+      "jp": "「は、はい。\n　お願いします」",
+      "en": ""
+    },
+    {
+      "id": "ev0902.txt:0x0009c",
+      "sub": "ev0902.txt",
+      "addr": 156,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「ゴラン……」",
+      "en": ""
+    },
+    {
+      "id": "ev0902.txt:0x000c8",
+      "sub": "ev0902.txt",
+      "addr": 200,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「ああ、わかっている」",
+      "en": ""
+    },
+    {
+      "id": "ev0902.txt:0x000fe",
+      "sub": "ev0902.txt",
+      "addr": 254,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「しかし、誰が注意できる」",
+      "en": ""
+    },
+    {
+      "id": "ev0902.txt:0x00136",
+      "sub": "ev0902.txt",
+      "addr": 310,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「ここは一つ、あの男に言って貰うしかあるまい」",
+      "en": ""
+    },
+    {
+      "id": "ev0902.txt:0x00184",
+      "sub": "ev0902.txt",
+      "addr": 388,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「それしかないか」",
+      "en": ""
+    },
+    {
+      "id": "ev0902.txt:0x001bc",
+      "sub": "ev0902.txt",
+      "addr": 444,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "　ゴランとトージョが俺に家にやってきた。",
+      "en": ""
+    },
+    {
+      "id": "ev0902.txt:0x001f5",
+      "sub": "ev0902.txt",
+      "addr": 501,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうしたんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0902.txt:0x0027f",
+      "sub": "ev0902.txt",
+      "addr": 639,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「エカテーに、仕事をするように言ってくれないか」",
+      "en": ""
+    },
+    {
+      "id": "ev0902.txt:0x002c0",
+      "sub": "ev0902.txt",
+      "addr": 704,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ちゃんとやってると言ってるが……」",
+      "en": ""
+    },
+    {
+      "id": "ev0902.txt:0x00304",
+      "sub": "ev0902.txt",
+      "addr": 772,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「最低限はな」",
+      "en": ""
+    },
+    {
+      "id": "ev0902.txt:0x00323",
+      "sub": "ev0902.txt",
+      "addr": 803,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……わかった。\n　言っておくが……」",
+      "en": ""
+    },
+    {
+      "id": "ev0902.txt:0x00368",
+      "sub": "ev0902.txt",
+      "addr": 872,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "ev0902.txt:0x00381",
+      "sub": "ev0902.txt",
+      "addr": 897,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あれが幹部で、本当に大丈夫なのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0902.txt:0x003c5",
+      "sub": "ev0902.txt",
+      "addr": 965,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「言うな」",
+      "en": ""
+    },
+    {
+      "id": "ev0902.txt:0x003ef",
+      "sub": "ev0902.txt",
+      "addr": 1007,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「能力はあるんだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0903.txt:0x00059",
+      "sub": "ev0903.txt",
+      "addr": 89,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "「え、あ、その……\n　どうしてエカテー様がここに？」",
+      "en": ""
+    },
+    {
+      "id": "ev0903.txt:0x00114",
+      "sub": "ev0903.txt",
+      "addr": 276,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「目の錯覚だと思えば大丈夫よ」",
+      "en": ""
+    },
+    {
+      "id": "ev0903.txt:0x0014e",
+      "sub": "ev0903.txt",
+      "addr": 334,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「え、えー」",
+      "en": ""
+    },
+    {
+      "id": "ev0904.txt:0x00087",
+      "sub": "ev0904.txt",
+      "addr": 135,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「エカテー様、ダークスの部屋に入り浸ってますけ\n　ど、大丈夫ですか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0904.txt:0x000ee",
+      "sub": "ev0904.txt",
+      "addr": 238,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「言われるほど、入り浸ってないと思うけど？」",
+      "en": ""
+    },
+    {
+      "id": "ev0904.txt:0x00138",
+      "sub": "ev0904.txt",
+      "addr": 312,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「と、ともかく、生活区にエカテー様の部屋もある\n　わけですし、そちらに行かれてはどうでしょう」",
+      "en": ""
+    },
+    {
+      "id": "ev0904.txt:0x001b7",
+      "sub": "ev0904.txt",
+      "addr": 439,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「うーん、そうね」",
+      "en": ""
+    },
+    {
+      "id": "ev0904.txt:0x001e9",
+      "sub": "ev0904.txt",
+      "addr": 489,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ダークス、行きましょ」",
+      "en": ""
+    },
+    {
+      "id": "ev0904.txt:0x0021f",
+      "sub": "ev0904.txt",
+      "addr": 543,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「それでは問題が解決してません」",
+      "en": ""
+    },
+    {
+      "id": "ev0904.txt:0x0025f",
+      "sub": "ev0904.txt",
+      "addr": 607,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「え？\n　問題なんてあったの？」",
+      "en": ""
+    },
+    {
+      "id": "ev0904.txt:0x002cc",
+      "sub": "ev0904.txt",
+      "addr": 716,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「うう、駄目だこりゃ」",
+      "en": ""
+    },
+    {
+      "id": "ev0905.txt:0x000b9",
+      "sub": "ev0905.txt",
+      "addr": 185,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「エカテーの分、俺達が頑張るしかないか」",
+      "en": ""
+    },
+    {
+      "id": "ev0905.txt:0x00101",
+      "sub": "ev0905.txt",
+      "addr": 257,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "トージョ",
+      "jp": "「そうだな。\n　……っと、そういや、クヴァル様が色々と手伝っ\n　てくれているみたいなんだが」",
+      "en": ""
+    },
+    {
+      "id": "ev0905.txt:0x0017d",
+      "sub": "ev0905.txt",
+      "addr": 381,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ゴラン",
+      "jp": "「出て行った方に手伝って貰うというのは、よろし\n　くないな」",
+      "en": ""
+    },
+    {
+      "id": "ev0905.txt:0x001da",
+      "sub": "ev0905.txt",
+      "addr": 474,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "トージョ",
+      "jp": "「そうだが……助かっている。\n　あの人、雑務は得意だったからな」",
+      "en": ""
+    },
+    {
+      "id": "ev0905.txt:0x00239",
+      "sub": "ev0905.txt",
+      "addr": 569,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「早く、事態を収拾しよう」",
+      "en": ""
+    },
+    {
+      "id": "ev0905.txt:0x00273",
+      "sub": "ev0905.txt",
+      "addr": 627,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「おう」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x00027",
+      "sub": "ev0906.txt",
+      "addr": 39,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　ゴランとマキがぶつかった。",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x000bb",
+      "sub": "ev0906.txt",
+      "addr": 187,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ゴラン",
+      "jp": "「マ、マキお嬢様？\n　失礼しました。\n　大丈夫ですか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x00111",
+      "sub": "ev0906.txt",
+      "addr": 273,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "「ええ、心配いりません。\n　ゴラン君もうっかりさんですね」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x0015d",
+      "sub": "ev0906.txt",
+      "addr": 349,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x001dd",
+      "sub": "ev0906.txt",
+      "addr": 477,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「き、気をつけたまえ」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x0020f",
+      "sub": "ev0906.txt",
+      "addr": 527,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "「は、はい。\n　すみませんでした」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x00243",
+      "sub": "ev0906.txt",
+      "addr": 579,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x00295",
+      "sub": "ev0906.txt",
+      "addr": 661,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "「で、では、ダークスさん。\n　失礼します」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x00328",
+      "sub": "ev0906.txt",
+      "addr": 808,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ゴラン",
+      "jp": "「うむ。\n　俺も……」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x0035f",
+      "sub": "ev0906.txt",
+      "addr": 863,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「待てゴラン君」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x003bb",
+      "sub": "ev0906.txt",
+      "addr": 955,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「き、貴様……」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x003dc",
+      "sub": "ev0906.txt",
+      "addr": 988,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いつもは立場に煩いのに、どうしたんだ？\n　それにマキをお嬢様って……」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x00471",
+      "sub": "ev0906.txt",
+      "addr": 1137,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「う、うう……実は……」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x004a7",
+      "sub": "ev0906.txt",
+      "addr": 1191,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ゴラン",
+      "jp": "「マキお嬢様は魔界鬼族のとある本家筋のお嬢様。\n　俺はその家で働いていたんだが、分家筋の方に見\n　初められて入り婿に」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x0053d",
+      "sub": "ev0906.txt",
+      "addr": 1341,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ゴラン",
+      "jp": "「その後、俺はここで働くようになったのだが、マ\n　キお嬢様もここに来る事になって……」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x005b2",
+      "sub": "ev0906.txt",
+      "addr": 1458,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ゴラン",
+      "jp": "「ここでの立場は俺の方が上だが、だからと言って\n　必要以上にお嬢様相手に偉そうにしているのを本\n　家筋……いや、分家筋に見られるのもマズいんだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x00655",
+      "sub": "ev0906.txt",
+      "addr": 1621,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「苦労しているんだな」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x00689",
+      "sub": "ev0906.txt",
+      "addr": 1673,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「ああ、だから……」",
+      "en": ""
+    },
+    {
+      "id": "ev0906.txt:0x006ae",
+      "sub": "ev0906.txt",
+      "addr": 1710,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「わかったわかった。\n　からかうのは止めてやるよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0907.txt:0x00061",
+      "sub": "ev0907.txt",
+      "addr": 97,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そういえば、マキが魔界の良い所のお嬢様っての\n　は聞いたが……」",
+      "en": ""
+    },
+    {
+      "id": "ev0907.txt:0x000b5",
+      "sub": "ev0907.txt",
+      "addr": 181,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ひょっとして、その友達のリズもか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0907.txt:0x000f9",
+      "sub": "ev0907.txt",
+      "addr": 249,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「タイフルって聞いてないのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0907.txt:0x0012a",
+      "sub": "ev0907.txt",
+      "addr": 298,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、それは聞いているけど……」",
+      "en": ""
+    },
+    {
+      "id": "ev0907.txt:0x0016a",
+      "sub": "ev0907.txt",
+      "addr": 362,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「ああ、人間は知らないか……」",
+      "en": ""
+    },
+    {
+      "id": "ev0907.txt:0x001a6",
+      "sub": "ev0907.txt",
+      "addr": 422,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ゴラン",
+      "jp": "「タイフルって、魔界じゃ有名な武闘派種族でな、\n　かなりの格を持つ。\n　それだけでも凄いのだが、リズお嬢様の家はその\n　中でも名家中の名家だ」",
+      "en": ""
+    },
+    {
+      "id": "ev0907.txt:0x00255",
+      "sub": "ev0907.txt",
+      "addr": 597,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ゴラン",
+      "jp": "「まあ、マキお嬢様のご友人だからそれぐらいは当\n　然と言えば当然なのだが……」",
+      "en": ""
+    },
+    {
+      "id": "ev0907.txt:0x002b5",
+      "sub": "ev0907.txt",
+      "addr": 693,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へ、へー」",
+      "en": ""
+    },
+    {
+      "id": "ev0907.txt:0x002d4",
+      "sub": "ev0907.txt",
+      "addr": 724,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　あれが、そうなのか？",
+      "en": ""
+    },
+    {
+      "id": "ev0907.txt:0x002ee",
+      "sub": "ev0907.txt",
+      "addr": 750,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　魔界、大丈夫か？",
+      "en": ""
+    },
+    {
+      "id": "ev0907.txt:0x0034c",
+      "sub": "ev0907.txt",
+      "addr": 844,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ゴラン",
+      "jp": "「気さくな方だが、無礼のないようにな。\n　万が一、手でも出そうものなら一族全てを敵に回\n　してしまうぞ。\n　ははははは」",
+      "en": ""
+    },
+    {
+      "id": "ev0907.txt:0x003d8",
+      "sub": "ev0907.txt",
+      "addr": 984,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あ、ああ……」",
+      "en": ""
+    },
+    {
+      "id": "ev0907.txt:0x00432",
+      "sub": "ev0907.txt",
+      "addr": 1074,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "「ダークス、ごろごろ～」",
+      "en": ""
+    },
+    {
+      "id": "ev0907.txt:0x0045d",
+      "sub": "ev0907.txt",
+      "addr": 1117,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "リズ",
+      "jp": "　もう手遅れな気がする。",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x0004e",
+      "sub": "ev0908.txt",
+      "addr": 78,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そういえば、あの“悪魔の書”だが……」",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x00096",
+      "sub": "ev0908.txt",
+      "addr": 150,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「なに？」",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x000b1",
+      "sub": "ev0908.txt",
+      "addr": 177,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あの読み方って、知らないと無理だよな」",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x000ec",
+      "sub": "ev0908.txt",
+      "addr": 236,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　本の鼓動を感じろ。",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x00104",
+      "sub": "ev0908.txt",
+      "addr": 260,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　普通に本を読もうとしても、無意味な文字の羅列\n　でしかない。",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x00147",
+      "sub": "ev0908.txt",
+      "addr": 327,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　だが、一度、鼓動を感じてしまえば、文字は意味\n　を持って頭の中に入ってくる。",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x0019a",
+      "sub": "ev0908.txt",
+      "addr": 410,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "　そして、その内容はエカテーの契約に関する詳細\n　と、エカテーの所在地への方向と距離が示されて\n　いる。",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x00208",
+      "sub": "ev0908.txt",
+      "addr": 520,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　つまり、本を読まれてしまえば、エカテーを高確\n　率で捕まえる事が可能だ。",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x00257",
+      "sub": "ev0908.txt",
+      "addr": 599,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　しかし、普通は本を持ってその鼓動を感じような\n　んて思わない。",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x0029c",
+      "sub": "ev0908.txt",
+      "addr": 668,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　さっさと開き、その内容に注視するだろう。",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x00314",
+      "sub": "ev0908.txt",
+      "addr": 788,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「そうね」",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x0036c",
+      "sub": "ev0908.txt",
+      "addr": 876,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「でも、あの文字って昔の字だから、知っている人\n　なら別に読めてもおかしくないわよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x003d2",
+      "sub": "ev0908.txt",
+      "addr": 978,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうなのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x00402",
+      "sub": "ev0908.txt",
+      "addr": 1026,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "エカテー",
+      "jp": "「ええ、かなり昔に滅んでしまった国の文字だけど。\n　鼓動を感じる読み方ってのは、文字を知らない人\n　間でも読める為の仕掛けみたいなものだから」",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x004a5",
+      "sub": "ev0908.txt",
+      "addr": 1189,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　ロジャーの奴がその滅んだ国の文字を知っていた\n　のかな。",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x004e4",
+      "sub": "ev0908.txt",
+      "addr": 1252,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　いや、あいつはそんなに幅広くは無い。",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x0050e",
+      "sub": "ev0908.txt",
+      "addr": 1294,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　うーん。",
+      "en": ""
+    },
+    {
+      "id": "ev0908.txt:0x0051c",
+      "sub": "ev0908.txt",
+      "addr": 1308,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　少し、気になるな。",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00076",
+      "sub": "ev0909.txt",
+      "addr": 118,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「うわわわっ、ダ、ダークス！」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x000a5",
+      "sub": "ev0909.txt",
+      "addr": 165,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前に聞きたい事がある」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00113",
+      "sub": "ev0909.txt",
+      "addr": 275,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「え、あ、い、良いけど……\n　こんな所に居て大丈夫なのかい？」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00163",
+      "sub": "ev0909.txt",
+      "addr": 355,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺は人間だぞ」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00199",
+      "sub": "ev0909.txt",
+      "addr": 409,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「魔族側のね」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x001b8",
+      "sub": "ev0909.txt",
+      "addr": 440,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは。\n　まあ、酒でもおごるからちょっと質問に答えてく\n　れ」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00222",
+      "sub": "ev0909.txt",
+      "addr": 546,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ああ、わかったよ。\n　なんだい？」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00258",
+      "sub": "ev0909.txt",
+      "addr": 600,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「エカテーの悪魔の書。\n　あれをどうやって読んだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x002b3",
+      "sub": "ev0909.txt",
+      "addr": 691,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「……そりゃ、ボクの努力の成果だよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x002e8",
+      "sub": "ev0909.txt",
+      "addr": 744,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「冗談が聞きたいんじゃないんだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x0032e",
+      "sub": "ev0909.txt",
+      "addr": 814,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ちょっとぐらい、優越感に浸らせて欲しいなぁ」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x0036d",
+      "sub": "ev0909.txt",
+      "addr": 877,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「悪いが時間が無い」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x003a7",
+      "sub": "ev0909.txt",
+      "addr": 935,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「わかったよ。\n　……ある人にヒントを貰ったんだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x003eb",
+      "sub": "ev0909.txt",
+      "addr": 1003,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ヒント？」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x0041d",
+      "sub": "ev0909.txt",
+      "addr": 1053,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「正直、ほとんど答えみたいなもんだったけどね」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x0045c",
+      "sub": "ev0909.txt",
+      "addr": 1116,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……そのある人ってのは？」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x0049e",
+      "sub": "ev0909.txt",
+      "addr": 1182,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「知らない。\n　嘘じゃない。\n　本当なんだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x004f2",
+      "sub": "ev0909.txt",
+      "addr": 1266,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「知っていたら、弟子にしてくれって頼みたいぐら\n　いだよ。\n　まだまだ読めない本はあるからね」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00565",
+      "sub": "ev0909.txt",
+      "addr": 1381,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "　嘘を言っているようには見えない。",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00598",
+      "sub": "ev0909.txt",
+      "addr": 1432,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「特徴は？」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x005f8",
+      "sub": "ev0909.txt",
+      "addr": 1528,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「特徴……さあ？\n　そう言えば、特徴らしい特徴が無かったな」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00646",
+      "sub": "ev0909.txt",
+      "addr": 1606,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「男か、女かは？」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x0067e",
+      "sub": "ev0909.txt",
+      "addr": 1662,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「え？\n　あれ……」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x006b9",
+      "sub": "ev0909.txt",
+      "addr": 1721,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「どうして覚えていないんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x006e8",
+      "sub": "ev0909.txt",
+      "addr": 1768,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00703",
+      "sub": "ev0909.txt",
+      "addr": 1795,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ふざけているようには見えない。",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00777",
+      "sub": "ev0909.txt",
+      "addr": 1911,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「え？\n　どうしてだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x007b6",
+      "sub": "ev0909.txt",
+      "addr": 1974,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「……まて、まて。\n　酒場でジョンと別れて、部屋に戻ったら……\n　あれ、どうしてボクの部屋に誰かが居たんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x0084c",
+      "sub": "ev0909.txt",
+      "addr": 2124,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「勝手に入れるわけが無いじゃないか」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00896",
+      "sub": "ev0909.txt",
+      "addr": 2198,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「それなのに、どうして不思議に思わなかったんだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x008d7",
+      "sub": "ev0909.txt",
+      "addr": 2263,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00905",
+      "sub": "ev0909.txt",
+      "addr": 2309,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ダークス君……大変だ。\n　ボクは魔法を掛けられていたみたいだ！」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x0096e",
+      "sub": "ev0909.txt",
+      "addr": 2414,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「誰かに教えて貰ったと言う事は覚えているのに、\n　その人物の事をまるっきり思い出せない」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x009d8",
+      "sub": "ev0909.txt",
+      "addr": 2520,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……それがわかっただけでも、収穫だ。\n　酒は約束通りに奢る」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00a3d",
+      "sub": "ev0909.txt",
+      "addr": 2621,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「待ってくれ。\n　……違う」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00a6b",
+      "sub": "ev0909.txt",
+      "addr": 2667,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00a99",
+      "sub": "ev0909.txt",
+      "addr": 2713,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「あの悪魔の書……」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00ad3",
+      "sub": "ev0909.txt",
+      "addr": 2771,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ボクはどうやって手に入れたんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00b08",
+      "sub": "ev0909.txt",
+      "addr": 2824,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00b36",
+      "sub": "ev0909.txt",
+      "addr": 2870,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「家にあんな本はなかった。\n　ボクは夢でも見ているのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00b82",
+      "sub": "ev0909.txt",
+      "addr": 2946,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、現実だ」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00bb8",
+      "sub": "ev0909.txt",
+      "addr": 3000,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「……君は何か知っているのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00be9",
+      "sub": "ev0909.txt",
+      "addr": 3049,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、何も知らない」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00c10",
+      "sub": "ev0909.txt",
+      "addr": 3088,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「が……どうも、お前がエカテーを操ったタイミン\n　グが良過ぎてな」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00c64",
+      "sub": "ev0909.txt",
+      "addr": 3172,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ちょっと気になって聞きに来たんだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00cae",
+      "sub": "ev0909.txt",
+      "addr": 3246,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「……な、なるほど」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00ce8",
+      "sub": "ev0909.txt",
+      "addr": 3304,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「その聞きに来たボクの記憶はメチャクチャ……\n　君の直感は正解って事か……」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00d46",
+      "sub": "ev0909.txt",
+      "addr": 3398,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なにやら厄介な感じになってきた」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00d79",
+      "sub": "ev0909.txt",
+      "addr": 3449,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「しばらくは、森に入らない方が良いかもしれない\n　ぞ」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00dd6",
+      "sub": "ev0909.txt",
+      "addr": 3542,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「……考えておくよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00dfb",
+      "sub": "ev0909.txt",
+      "addr": 3579,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「気休めかもしれないが……\n　記憶が怪しいのは悪魔の書関連だけだろ」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00e51",
+      "sub": "ev0909.txt",
+      "addr": 3665,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「他は大丈夫だ。\n　悩むな」",
+      "en": ""
+    },
+    {
+      "id": "ev0909.txt:0x00e94",
+      "sub": "ev0909.txt",
+      "addr": 3732,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「あ、ああ。\n　そうだな……」",
+      "en": ""
+    },
+    {
+      "id": "ev0910.txt:0x000b4",
+      "sub": "ev0910.txt",
+      "addr": 180,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「……よくも」",
+      "en": ""
+    },
+    {
+      "id": "ev0910.txt:0x000e8",
+      "sub": "ev0910.txt",
+      "addr": 232,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「よくも、このボクの記憶を」",
+      "en": ""
+    },
+    {
+      "id": "ev0910.txt:0x0012a",
+      "sub": "ev0910.txt",
+      "addr": 298,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「許さない。\n　絶対に許さない……」",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x00061",
+      "sub": "ev0911.txt",
+      "addr": 97,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「メリル、そういえば、お前が失敗した原因だが」",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x000ad",
+      "sub": "ev0911.txt",
+      "addr": 173,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「なに\n　古い話ね」",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x000d3",
+      "sub": "ev0911.txt",
+      "addr": 211,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「宝玉の掃除って、別に命令されたワケじゃないだ\n　ろ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x0012a",
+      "sub": "ev0911.txt",
+      "addr": 298,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そうだけど……汚れていたから」",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x00168",
+      "sub": "ev0911.txt",
+      "addr": 360,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「魔王様が大事にしているって話だから、綺麗にし\n　ないとって思ったのよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x001c2",
+      "sub": "ev0911.txt",
+      "addr": 450,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、それは感心なんだけどな」",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x001f3",
+      "sub": "ev0911.txt",
+      "addr": 499,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……自分で、掃除しようと思ったのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x00239",
+      "sub": "ev0911.txt",
+      "addr": 569,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「え、ええ……」",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x00267",
+      "sub": "ev0911.txt",
+      "addr": 615,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「あ、でも、きっかけはクヴァル様かな」",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x002ab",
+      "sub": "ev0911.txt",
+      "addr": 683,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「クヴァル様が汚れているって教えてくれたから」",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x002ea",
+      "sub": "ev0911.txt",
+      "addr": 746,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x00310",
+      "sub": "ev0911.txt",
+      "addr": 784,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「まあ、侵入者が来て失敗しちゃったけどね」",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x00358",
+      "sub": "ev0911.txt",
+      "addr": 856,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「あそこはそうそう侵入者が来るような場所じゃな\n　かったんだけど……」",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x003b2",
+      "sub": "ev0911.txt",
+      "addr": 946,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　その後、メリルの反省が始まった。",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x003d8",
+      "sub": "ev0911.txt",
+      "addr": 984,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x003e2",
+      "sub": "ev0911.txt",
+      "addr": 994,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　別におかしい点は無い。",
+      "en": ""
+    },
+    {
+      "id": "ev0911.txt:0x003fe",
+      "sub": "ev0911.txt",
+      "addr": 1022,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　無いが……妙に気になった。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x0007a",
+      "sub": "ev0912.txt",
+      "addr": 122,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「温泉？\n　そんなのが“魔王の森”にあるのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x000c9",
+      "sub": "ev0912.txt",
+      "addr": 201,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ええ、予約制でなかなか入れないんだけどね」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00111",
+      "sub": "ev0912.txt",
+      "addr": 273,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「へー」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x0012c",
+      "sub": "ev0912.txt",
+      "addr": 300,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　といった感じの話をした記憶はある。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x001b4",
+      "sub": "ev0912.txt",
+      "addr": 436,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「あー、良いお湯」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x001e4",
+      "sub": "ev0912.txt",
+      "addr": 484,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「疲れがとれるわね」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00218",
+      "sub": "ev0912.txt",
+      "addr": 536,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「あ、お酒。\n　こっちにもー」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x0023b",
+      "sub": "ev0912.txt",
+      "addr": 571,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　記憶はあるが……",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00251",
+      "sub": "ev0912.txt",
+      "addr": 593,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　なぜ、この面子で温泉に浸かっているんだ、俺？",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x0029b",
+      "sub": "ev0912.txt",
+      "addr": 667,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「細かいこと、気にしないの」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x002d5",
+      "sub": "ev0912.txt",
+      "addr": 725,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そうそう」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00301",
+      "sub": "ev0912.txt",
+      "addr": 769,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「来たからには楽しまなきゃ」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00321",
+      "sub": "ev0912.txt",
+      "addr": 801,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x0032b",
+      "sub": "ev0912.txt",
+      "addr": 811,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　まあ、確かに良い温泉だ。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00349",
+      "sub": "ev0912.txt",
+      "addr": 841,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　まさか、“魔王の森”の中にこんな場所があると\n　か思いもしなかった。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00394",
+      "sub": "ev0912.txt",
+      "addr": 916,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　なんでも、ここを管理するかなり強い魔物がおり、\n　冒険者達の目には今だに触れられていないそうだ。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x003fb",
+      "sub": "ev0912.txt",
+      "addr": 1019,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　人間では、俺が初めてとの事で、気分は良い。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x0042b",
+      "sub": "ev0912.txt",
+      "addr": 1067,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x0044f",
+      "sub": "ev0912.txt",
+      "addr": 1103,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「あ、エカテー様。\n　注ぎますよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00492",
+      "sub": "ev0912.txt",
+      "addr": 1170,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「いいって、ここでは無礼講が基本よ」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x004d4",
+      "sub": "ev0912.txt",
+      "addr": 1236,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そうなのですか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00508",
+      "sub": "ev0912.txt",
+      "addr": 1288,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "エカテー",
+      "jp": "「ええ。\n　でも、誰に会うかわからないから、節度は守るよ\n　うに」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x0056a",
+      "sub": "ev0912.txt",
+      "addr": 1386,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「はーい」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00585",
+      "sub": "ev0912.txt",
+      "addr": 1413,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「節度ねぇ」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00595",
+      "sub": "ev0912.txt",
+      "addr": 1429,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ちなみに、この温泉は混浴ではない。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x005bd",
+      "sub": "ev0912.txt",
+      "addr": 1469,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ちゃんと壁によって、男女に分けられている。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x005ed",
+      "sub": "ev0912.txt",
+      "addr": 1517,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　しかし、その壁は向こうで破壊されていた。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x0061b",
+      "sub": "ev0912.txt",
+      "addr": 1563,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　エカテーがやった。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00633",
+      "sub": "ev0912.txt",
+      "addr": 1587,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　混浴だと思っていたのに。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00651",
+      "sub": "ev0912.txt",
+      "addr": 1617,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　そう叫んで居た気がする。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x0066f",
+      "sub": "ev0912.txt",
+      "addr": 1647,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　そして、破壊された壁を越えて三人がやってきた。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x006a3",
+      "sub": "ev0912.txt",
+      "addr": 1699,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　ここには俺達以外の客は居ないとは言え、無法過\n　ぎないだろうか。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x006ea",
+      "sub": "ev0912.txt",
+      "addr": 1770,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　あの壁の修繕費は、後で俺が請求されたりするの\n　だろうか。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x0072b",
+      "sub": "ev0912.txt",
+      "addr": 1835,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　そういえば、この温泉の管理をしている女性の顔\n　が少し引きつっていた。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00778",
+      "sub": "ev0912.txt",
+      "addr": 1912,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は一応、他人の振りをしたけど駄目だよな。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x007c4",
+      "sub": "ev0912.txt",
+      "addr": 1988,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「ほら、ぼーっとしない。\n　飲んで飲んで」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00800",
+      "sub": "ev0912.txt",
+      "addr": 2048,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「おいおい、酒は自分のペースで飲むから」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00844",
+      "sub": "ev0912.txt",
+      "addr": 2116,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「いいから飲め」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00865",
+      "sub": "ev0912.txt",
+      "addr": 2149,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「え、あ、シ、シアさん？」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x0089b",
+      "sub": "ev0912.txt",
+      "addr": 2203,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「飲めと私が命じている」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x008c4",
+      "sub": "ev0912.txt",
+      "addr": 2244,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x008d0",
+      "sub": "ev0912.txt",
+      "addr": 2256,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　そういえば、シアが飲んでいるところって見た事\n　がなかったな。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x0092d",
+      "sub": "ev0912.txt",
+      "addr": 2349,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「まさか……この私が勧める酒を飲めないと？」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x0095d",
+      "sub": "ev0912.txt",
+      "addr": 2397,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　俺はメリルとエカテーに助けを求めた。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00987",
+      "sub": "ev0912.txt",
+      "addr": 2439,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　ああ、さっきより遠い位置に移動している。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x009b5",
+      "sub": "ev0912.txt",
+      "addr": 2485,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　危険を察知したのか！",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x009dc",
+      "sub": "ev0912.txt",
+      "addr": 2524,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「い、頂きます」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x009f0",
+      "sub": "ev0912.txt",
+      "addr": 2544,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は酒を飲む。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00a1c",
+      "sub": "ev0912.txt",
+      "addr": 2588,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「はい」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00a28",
+      "sub": "ev0912.txt",
+      "addr": 2600,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　すごい笑顔で、もう一杯勧められた。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00a50",
+      "sub": "ev0912.txt",
+      "addr": 2640,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00a67",
+      "sub": "ev0912.txt",
+      "addr": 2663,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「頂きます」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00a8f",
+      "sub": "ev0912.txt",
+      "addr": 2703,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「はい」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00a9b",
+      "sub": "ev0912.txt",
+      "addr": 2715,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　さっきより速い。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00abe",
+      "sub": "ev0912.txt",
+      "addr": 2750,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「頂きます……」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00ad2",
+      "sub": "ev0912.txt",
+      "addr": 2770,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は飲んだ振りをして、ワザと口から零し、湯の\n　中にお酒を捨てた。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00b1b",
+      "sub": "ev0912.txt",
+      "addr": 2843,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　殴られた。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00b2b",
+      "sub": "ev0912.txt",
+      "addr": 2859,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　思いっきり。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00b4a",
+      "sub": "ev0912.txt",
+      "addr": 2890,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よ、酔い過ぎじゃないか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00b82",
+      "sub": "ev0912.txt",
+      "addr": 2946,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「酔ってない」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00ba1",
+      "sub": "ev0912.txt",
+      "addr": 2977,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「酔っ払いは、必ずそう言うんだ！」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00bdf",
+      "sub": "ev0912.txt",
+      "addr": 3039,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「じゃあ、酔ってない人はどう答えるのよ！」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00c1a",
+      "sub": "ev0912.txt",
+      "addr": 3098,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「うっ」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00c3e",
+      "sub": "ev0912.txt",
+      "addr": 3134,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「私は酔ってない。\n　酔ってない証拠を見せてあげるわ」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00c86",
+      "sub": "ev0912.txt",
+      "addr": 3206,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00c92",
+      "sub": "ev0912.txt",
+      "addr": 3218,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　湯船の中で、シアの手が俺のモノを掴んだ。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00cd8",
+      "sub": "ev0912.txt",
+      "addr": 3288,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ふふふ……」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00cea",
+      "sub": "ev0912.txt",
+      "addr": 3306,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　ヤバい気がする。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00d1c",
+      "sub": "ev0912.txt",
+      "addr": 3356,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「シア。\n　無礼講とはいえ、少々、はしたないですよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00d55",
+      "sub": "ev0912.txt",
+      "addr": 3413,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　エカテーが察したのか、高速で戻ってきた。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00d83",
+      "sub": "ev0912.txt",
+      "addr": 3459,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　湯船の中で、俺のモノの奪い合いが始まった。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00db3",
+      "sub": "ev0912.txt",
+      "addr": 3507,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　メリルは……",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00dc5",
+      "sub": "ev0912.txt",
+      "addr": 3525,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　他人の振りをしている。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00de1",
+      "sub": "ev0912.txt",
+      "addr": 3553,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　ああ、お前はそういうヤツだよ。",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00e12",
+      "sub": "ev0912.txt",
+      "addr": 3602,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あー、のんびりしたい」",
+      "en": ""
+    },
+    {
+      "id": "ev0912.txt:0x00e2e",
+      "sub": "ev0912.txt",
+      "addr": 3630,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "　二十秒後、三人を相手に頑張り始める事になるの\n　だが、俺は空を見上げながら心の底からそう思っ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "ev0913.txt:0x00061",
+      "sub": "ev0913.txt",
+      "addr": 97,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ゴラン、なんだかツヤツヤしているな」",
+      "en": ""
+    },
+    {
+      "id": "ev0913.txt:0x000a5",
+      "sub": "ev0913.txt",
+      "addr": 165,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「温泉に行って来たんだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0913.txt:0x000ce",
+      "sub": "ev0913.txt",
+      "addr": 206,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「温泉？\n　ああ、例の」",
+      "en": ""
+    },
+    {
+      "id": "ev0913.txt:0x00105",
+      "sub": "ev0913.txt",
+      "addr": 261,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ゴラン",
+      "jp": "「うむ。\n　温泉は良い。\n　全てを忘れられる」",
+      "en": ""
+    },
+    {
+      "id": "ev0913.txt:0x00146",
+      "sub": "ev0913.txt",
+      "addr": 326,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ。\n　忘れたい事でもあるのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0913.txt:0x001bb",
+      "sub": "ev0913.txt",
+      "addr": 443,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「わははははははは」",
+      "en": ""
+    },
+    {
+      "id": "ev0913.txt:0x001ed",
+      "sub": "ev0913.txt",
+      "addr": 493,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「山のように」",
+      "en": ""
+    },
+    {
+      "id": "ev0913.txt:0x0020c",
+      "sub": "ev0913.txt",
+      "addr": 524,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……苦労しているんだな」",
+      "en": ""
+    },
+    {
+      "id": "ev0913.txt:0x00272",
+      "sub": "ev0913.txt",
+      "addr": 626,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「ああ……聞くか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0913.txt:0x00297",
+      "sub": "ev0913.txt",
+      "addr": 663,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「遠慮しておく」",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x0009c",
+      "sub": "ev0914.txt",
+      "addr": 156,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "クヴァル",
+      "jp": "「やあ、ゴラン君。\n　元気にやってるかね」",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x000e5",
+      "sub": "ev0914.txt",
+      "addr": 229,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「クヴァル様……」",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x00117",
+      "sub": "ev0914.txt",
+      "addr": 279,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "クヴァル",
+      "jp": "「ん？\n　相変わらず、ボクが苦手かな？」",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x0015e",
+      "sub": "ev0914.txt",
+      "addr": 350,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ゴラン",
+      "jp": "「ははは……\n　すみません」",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x0019b",
+      "sub": "ev0914.txt",
+      "addr": 411,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "クヴァル",
+      "jp": "「いや、良いんだよ。\n　ボクのノリについていけないってのは部下にも沢\n　山居る」",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x0020d",
+      "sub": "ev0914.txt",
+      "addr": 525,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "クヴァル",
+      "jp": "「まあ、仕事はキッチリやってくれるから文句は言\n　わないんだけどね」",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x00272",
+      "sub": "ev0914.txt",
+      "addr": 626,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "クヴァル",
+      "jp": "「君もフォーゼロッテ様に迷惑を掛けないように頑\n　張るんだよ」",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x002cf",
+      "sub": "ev0914.txt",
+      "addr": 719,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ゴラン",
+      "jp": "「は、はい。\n　頑張ります」",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x002ff",
+      "sub": "ev0914.txt",
+      "addr": 767,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x00316",
+      "sub": "ev0914.txt",
+      "addr": 790,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ずいぶん、腰が低かったな」",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x0037e",
+      "sub": "ev0914.txt",
+      "addr": 894,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「元、上司だからな」",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x003a3",
+      "sub": "ev0914.txt",
+      "addr": 931,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「元だろ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x003cd",
+      "sub": "ev0914.txt",
+      "addr": 973,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ゴラン",
+      "jp": "「出て行っても、世話になった事には変わりない。\n　敬意は払うべきだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x00423",
+      "sub": "ev0914.txt",
+      "addr": 1059,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど」",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x0044d",
+      "sub": "ev0914.txt",
+      "addr": 1101,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「まあ、あのノリには辛いものがあるが……」",
+      "en": ""
+    },
+    {
+      "id": "ev0914.txt:0x00488",
+      "sub": "ev0914.txt",
+      "addr": 1160,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは。\n　まあ、考え過ぎるなって」",
+      "en": ""
+    }
+  ]
+}

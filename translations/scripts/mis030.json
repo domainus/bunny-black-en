@@ -1,0 +1,15 @@
+{
+  "box_file": "mis030.box",
+  "count": 1,
+  "entries": [
+    {
+      "id": "mis030.txt:0x00036",
+      "sub": "mis030.txt",
+      "addr": 54,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "到達！|見回り完了だ！",
+      "en": "Destination reached!|Patrol complete!"
+    }
+  ]
+}

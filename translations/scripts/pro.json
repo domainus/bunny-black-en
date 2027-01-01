@@ -1,0 +1,4685 @@
+{
+  "box_file": "pro.box",
+  "count": 468,
+  "entries": [
+    {
+      "id": "pro.txt:0x00036",
+      "sub": "pro.txt",
+      "addr": 54,
+      "op": "0x3d",
+      "speaker_jp": "",
+      "jp": "ＯＰを見ますか？",
+      "en": "Watch the opening movie?"
+    },
+    {
+      "id": "pro.txt:0x0009c",
+      "sub": "pro.txt",
+      "addr": 156,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "",
+      "jp": "　冒険者とは、命の危険のある場所を目指したり、\n　命の危険のある仕事を請け負ったり、命の危険の\n　ある戦いを挑んだりする者達の事である。",
+      "en": "Adventurers are people who head into deadly places, take on deadly jobs, and pick deadly fights."
+    },
+    {
+      "id": "pro.txt:0x0012a",
+      "sub": "pro.txt",
+      "addr": 298,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　要は命の危険のある事をする者達だ。",
+      "en": "In short, they're people who risk their lives for a living."
+    },
+    {
+      "id": "pro.txt:0x00152",
+      "sub": "pro.txt",
+      "addr": 338,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　だが、馬鹿じゃない。",
+      "en": "They're not idiots, though."
+    },
+    {
+      "id": "pro.txt:0x0016c",
+      "sub": "pro.txt",
+      "addr": 364,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　馬鹿じゃないので、当然ながら見返りを期待して\n　いる。",
+      "en": "Because they're not idiots, they naturally expect a payoff."
+    },
+    {
+      "id": "pro.txt:0x001a9",
+      "sub": "pro.txt",
+      "addr": 425,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　名誉と金。",
+      "en": "Fame and fortune."
+    },
+    {
+      "id": "pro.txt:0x001b9",
+      "sub": "pro.txt",
+      "addr": 441,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　まともに働いても手に入らないので、命を賭けて\n　手に入れようとしている者達の事だ。",
+      "en": "You can't earn that with honest work, so they put their lives on the line to grab it."
+    },
+    {
+      "id": "pro.txt:0x00212",
+      "sub": "pro.txt",
+      "addr": 530,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　そして、そんな冒険者が集まる場所。",
+      "en": "And there's one place where adventurers like that all gather."
+    },
+    {
+      "id": "pro.txt:0x00261",
+      "sub": "pro.txt",
+      "addr": 609,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "“魔王の森”と呼ばれ、複数の地下迷宮が入り組ん\n　で存在する場所。",
+      "en": "A tangled web of underground labyrinths known as the \"Demon Lord's Forest.\""
+    },
+    {
+      "id": "pro.txt:0x002a8",
+      "sub": "pro.txt",
+      "addr": 680,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "“魔王の森”と呼ばれているが、つい最近までは魔\n　王の存在は確認されていなかった。",
+      "en": "People called it the \"Demon Lord's Forest,\" though until recently, no one had ever seen an actual Demon Lord there."
+    },
+    {
+      "id": "pro.txt:0x002ff",
+      "sub": "pro.txt",
+      "addr": 767,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "",
+      "jp": "　そこを徘徊する魔物の数や質から、魔王でも居る\n　んじゃないかと噂され、そう呼ばれ始めたのだと\n　考えられていた。",
+      "en": "Judging by the sheer number and strength of the monsters prowling the place, folks just figured a Demon Lord might be lurking inside."
+    },
+    {
+      "id": "pro.txt:0x00377",
+      "sub": "pro.txt",
+      "addr": 887,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　しかし、つい最近。\n　勇気ある冒険者の一組が魔王の存在を確認した。",
+      "en": "Until just recently.\nOne bold party of adventurers finally confirmed the Demon Lord was real."
+    },
+    {
+      "id": "pro.txt:0x003c0",
+      "sub": "pro.txt",
+      "addr": 960,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　地下迷宮の奥の奥に居る恐ろしい魔王の存在を。",
+      "en": "A terrifying Demon Lord waiting in the deepest depths of the labyrinth."
+    },
+    {
+      "id": "pro.txt:0x003f2",
+      "sub": "pro.txt",
+      "addr": 1010,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　それは、“魔王の森”の周囲の住民を震え上がら\n　せ、名誉と金を求める冒険者達をさらに集めた。",
+      "en": "Word sent chills through the locals around the \"Demon Lord's Forest\"--and drew even more fortune-hungry adventurers."
+    },
+    {
+      "id": "pro.txt:0x00455",
+      "sub": "pro.txt",
+      "addr": 1109,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺もそうやって集まった冒険者の一人だった。",
+      "en": "I was one of the adventurers who came flocking in."
+    },
+    {
+      "id": "pro.txt:0x00485",
+      "sub": "pro.txt",
+      "addr": 1157,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　もちろん、目的は魔王討伐。",
+      "en": "My goal, naturally, was to slay the Demon Lord."
+    },
+    {
+      "id": "pro.txt:0x004a5",
+      "sub": "pro.txt",
+      "addr": 1189,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "“魔王の森”を領内に有するトライリース王国が、\n　魔王の首に高額の賞金を懸けたからだ。",
+      "en": "The Kingdom of Trylease, which claimed the \"Demon Lord's Forest,\" had put a hefty bounty on the Demon Lord's head."
+    },
+    {
+      "id": "pro.txt:0x00500",
+      "sub": "pro.txt",
+      "addr": 1280,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺は仲間を集め、魔王討伐を目指した。",
+      "en": "I gathered a party and set out to take her down."
+    },
+    {
+      "id": "pro.txt:0x00553",
+      "sub": "pro.txt",
+      "addr": 1363,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　その道程は厳しかったが、諦める事はなかった。",
+      "en": "The road was brutal, but I never gave up."
+    },
+    {
+      "id": "pro.txt:0x00585",
+      "sub": "pro.txt",
+      "addr": 1413,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　何度も怪我をし、危機に立ち、それらを乗り越え\n　ながら、俺は幸運にも魔王の前に立つ事が出来た。",
+      "en": "After countless wounds and narrow escapes, luck held out--and I finally stood before the Demon Lord."
+    },
+    {
+      "id": "pro.txt:0x00611",
+      "sub": "pro.txt",
+      "addr": 1553,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　地下迷宮の奥の奥にしては、違和感を感じるぐら\n　いに清潔感のある場所で。",
+      "en": "In a chamber so spotless it felt surreal for the deepest bowels of a dungeon."
+    },
+    {
+      "id": "pro.txt:0x00660",
+      "sub": "pro.txt",
+      "addr": 1632,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　魔王。",
+      "en": "The Demon Lord."
+    },
+    {
+      "id": "pro.txt:0x0066c",
+      "sub": "pro.txt",
+      "addr": 1644,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　意外と思ったのは女だった事だ。",
+      "en": "What caught me off guard was that she was a woman."
+    },
+    {
+      "id": "pro.txt:0x00690",
+      "sub": "pro.txt",
+      "addr": 1680,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　だが、間違いない。",
+      "en": "Still, there was no mistaking it."
+    },
+    {
+      "id": "pro.txt:0x006a8",
+      "sub": "pro.txt",
+      "addr": 1704,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　相手は名乗っていないが、俺達は直感した。",
+      "en": "She never gave a name, yet we knew on instinct."
+    },
+    {
+      "id": "pro.txt:0x006d6",
+      "sub": "pro.txt",
+      "addr": 1750,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　彼女が魔王だと。",
+      "en": "She was the Demon Lord."
+    },
+    {
+      "id": "pro.txt:0x006ec",
+      "sub": "pro.txt",
+      "addr": 1772,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　そして、挑んだ。",
+      "en": "So we challenged her."
+    },
+    {
+      "id": "pro.txt:0x00702",
+      "sub": "pro.txt",
+      "addr": 1794,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺が覚えているのはそこまでだった。",
+      "en": "And that's the last thing I remember."
+    },
+    {
+      "id": "pro.txt:0x007b7",
+      "sub": "pro.txt",
+      "addr": 1975,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王",
+      "jp": "「身体の調子はどうだ？」",
+      "en": "\"How does your body feel?\""
+    },
+    {
+      "id": "pro.txt:0x007da",
+      "sub": "pro.txt",
+      "addr": 2010,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "俺",
+      "jp": "「……最悪だ。\n　頭がガンガンする。\n　力も……でない。\n　なんだ、こりゃ？」",
+      "en": "\"...Like hell.\nMy head's pounding.\nI've got... no strength.\nWhat is this?\""
+    },
+    {
+      "id": "pro.txt:0x0082f",
+      "sub": "pro.txt",
+      "addr": 2095,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　自分の身体が自分の物じゃないみたいだ。",
+      "en": "It feels like my body isn't even mine anymore."
+    },
+    {
+      "id": "pro.txt:0x00873",
+      "sub": "pro.txt",
+      "addr": 2163,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王",
+      "jp": "「なに、しばらくすれば慣れるであろう」",
+      "en": "\"No matter. You shall grow used to it soon enough.\""
+    },
+    {
+      "id": "pro.txt:0x008a4",
+      "sub": "pro.txt",
+      "addr": 2212,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「そうか……」",
+      "en": "\"Right...\""
+    },
+    {
+      "id": "pro.txt:0x008b6",
+      "sub": "pro.txt",
+      "addr": 2230,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺はそう返事してから、気付いた。",
+      "en": "Only after answering did it finally hit me."
+    },
+    {
+      "id": "pro.txt:0x008dc",
+      "sub": "pro.txt",
+      "addr": 2268,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺と話をしている相手が魔王だと言う事に。",
+      "en": "The one talking to me was the Demon Lord."
+    },
+    {
+      "id": "pro.txt:0x00911",
+      "sub": "pro.txt",
+      "addr": 2321,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「……」",
+      "en": "\"......\""
+    },
+    {
+      "id": "pro.txt:0x0092c",
+      "sub": "pro.txt",
+      "addr": 2348,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺は武器を探した。",
+      "en": "I reached for my weapon."
+    },
+    {
+      "id": "pro.txt:0x00944",
+      "sub": "pro.txt",
+      "addr": 2372,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　しかし、無い。",
+      "en": "Nothing there."
+    },
+    {
+      "id": "pro.txt:0x00958",
+      "sub": "pro.txt",
+      "addr": 2392,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　装備もボロボロ、衣服も破れ、素っ裸に近い。",
+      "en": "My gear's wrecked, my clothes are in shreds, and I'm practically buck naked."
+    },
+    {
+      "id": "pro.txt:0x00988",
+      "sub": "pro.txt",
+      "addr": 2440,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　……",
+      "en": "......"
+    },
+    {
+      "id": "pro.txt:0x00999",
+      "sub": "pro.txt",
+      "addr": 2457,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「俺は捕らわれの身って事か？」",
+      "en": "\"So I'm your prisoner now?\""
+    },
+    {
+      "id": "pro.txt:0x00a01",
+      "sub": "pro.txt",
+      "addr": 2561,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王",
+      "jp": "「いや、そうではない」",
+      "en": "\"No, you are not.\""
+    },
+    {
+      "id": "pro.txt:0x00a22",
+      "sub": "pro.txt",
+      "addr": 2594,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "「ん？\n　ではなんなんだ？」",
+      "en": "\"Huh?\nThen what am I?\""
+    },
+    {
+      "id": "pro.txt:0x00a5b",
+      "sub": "pro.txt",
+      "addr": 2651,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王",
+      "jp": "「我の部下だ」",
+      "en": "\"My subordinate.\""
+    },
+    {
+      "id": "pro.txt:0x00a74",
+      "sub": "pro.txt",
+      "addr": 2676,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "「……意味がわからないな。\n　俺は承服した覚えは無いが？」",
+      "en": "\"...I don't follow.\nI don't recall ever agreeing to that.\""
+    },
+    {
+      "id": "pro.txt:0x00acb",
+      "sub": "pro.txt",
+      "addr": 2763,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "魔王",
+      "jp": "「そうか……\n　ならば、あのまま死んでいる方が良かったという\n　事か？」",
+      "en": "\"I see...\nThen would you rather have stayed dead?\""
+    },
+    {
+      "id": "pro.txt:0x00b20",
+      "sub": "pro.txt",
+      "addr": 2848,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「んー……そのセリフから察するに」",
+      "en": "\"Hmm... Judging by the way you said that...\""
+    },
+    {
+      "id": "pro.txt:0x00b5e",
+      "sub": "pro.txt",
+      "addr": 2910,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王",
+      "jp": "「お主は死んでいた」",
+      "en": "\"You were dead.\""
+    },
+    {
+      "id": "pro.txt:0x00b7d",
+      "sub": "pro.txt",
+      "addr": 2941,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「……」",
+      "en": "\"......\""
+    },
+    {
+      "id": "pro.txt:0x00ba1",
+      "sub": "pro.txt",
+      "addr": 2977,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王",
+      "jp": "「我が生き返らせた」",
+      "en": "\"I brought you back to life.\""
+    },
+    {
+      "id": "pro.txt:0x00bd1",
+      "sub": "pro.txt",
+      "addr": 3025,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王",
+      "jp": "「故に我の部下だ」",
+      "en": "\"Therefore, you are my subordinate.\""
+    },
+    {
+      "id": "pro.txt:0x00bff",
+      "sub": "pro.txt",
+      "addr": 3071,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王",
+      "jp": "「文句はあるか？」",
+      "en": "\"Any complaints?\""
+    },
+    {
+      "id": "pro.txt:0x00c1c",
+      "sub": "pro.txt",
+      "addr": 3100,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「無いと思うか？」",
+      "en": "\"Do I look like I don't have any?\""
+    },
+    {
+      "id": "pro.txt:0x00c32",
+      "sub": "pro.txt",
+      "addr": 3122,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺が死んだと言うなら、その理由は明白だ。",
+      "en": "If I died, the reason is obvious."
+    },
+    {
+      "id": "pro.txt:0x00c60",
+      "sub": "pro.txt",
+      "addr": 3168,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　この目の前の魔王にやられたのだろう。",
+      "en": "This Demon Lord right in front of me must've killed me."
+    },
+    {
+      "id": "pro.txt:0x00ca2",
+      "sub": "pro.txt",
+      "addr": 3234,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "魔王",
+      "jp": "「そうか……\n　勝手に生き返らせて悪かった。\n　もう一度、死ぬが良い」",
+      "en": "\"I see...\nMy apologies for reviving you unasked.\nFeel free to die again.\""
+    },
+    {
+      "id": "pro.txt:0x00cf5",
+      "sub": "pro.txt",
+      "addr": 3317,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「すみませんでした！」",
+      "en": "\"I'm terribly sorry!\""
+    },
+    {
+      "id": "pro.txt:0x00d1e",
+      "sub": "pro.txt",
+      "addr": 3358,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺は魔王の腕が少し動いた時点で土下座した。",
+      "en": "The instant her arm twitched, I dropped straight into a groveling bow."
+    },
+    {
+      "id": "pro.txt:0x00d4e",
+      "sub": "pro.txt",
+      "addr": 3406,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　装備が揃っていても負けたのだ。",
+      "en": "I lost even when I was fully geared."
+    },
+    {
+      "id": "pro.txt:0x00d72",
+      "sub": "pro.txt",
+      "addr": 3442,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　今の俺が勝てるワケもない。",
+      "en": "No way in hell I'm winning like this."
+    },
+    {
+      "id": "pro.txt:0x00dd8",
+      "sub": "pro.txt",
+      "addr": 3544,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "魔王",
+      "jp": "「……我は素直な者を好む。\n　話が早い者もな」",
+      "en": "\"...I like those who are obedient.\nAnd those who are quick on the uptake.\""
+    },
+    {
+      "id": "pro.txt:0x00e12",
+      "sub": "pro.txt",
+      "addr": 3602,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "「はっ。\n　では、地上の人間どもを抹殺してきます！」",
+      "en": "\"Yes, ma'am!\nI'll go wipe out the surface humans right away!\""
+    },
+    {
+      "id": "pro.txt:0x00e63",
+      "sub": "pro.txt",
+      "addr": 3683,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "魔王",
+      "jp": "「待て待て。\n　誰がそのような事を命じた」",
+      "en": "\"Hold on.\nWho ever ordered you to do that?\""
+    },
+    {
+      "id": "pro.txt:0x00e99",
+      "sub": "pro.txt",
+      "addr": 3737,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "「え？\n　違うので？」",
+      "en": "\"Huh?\nThat's not the job?\""
+    },
+    {
+      "id": "pro.txt:0x00ecc",
+      "sub": "pro.txt",
+      "addr": 3788,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王",
+      "jp": "「我を殺戮好きな魔王とでも思っておるのか？」",
+      "en": "\"Do you take me for some bloodthirsty Demon Lord?\""
+    },
+    {
+      "id": "pro.txt:0x00f03",
+      "sub": "pro.txt",
+      "addr": 3843,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「……」",
+      "en": "\"......\""
+    },
+    {
+      "id": "pro.txt:0x00f27",
+      "sub": "pro.txt",
+      "addr": 3879,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王",
+      "jp": "「我は心優しい魔王だ」",
+      "en": "\"I am a kind-hearted Demon Lord.\""
+    },
+    {
+      "id": "pro.txt:0x00f48",
+      "sub": "pro.txt",
+      "addr": 3912,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「………………」",
+      "en": "\"............\""
+    },
+    {
+      "id": "pro.txt:0x00f74",
+      "sub": "pro.txt",
+      "addr": 3956,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "魔王",
+      "jp": "「お主を生き返らせた」",
+      "en": "\"I brought you back to life.\""
+    },
+    {
+      "id": "pro.txt:0x00f95",
+      "sub": "pro.txt",
+      "addr": 3989,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "「はっ。\n　魔王様は心優しい魔王様です！」",
+      "en": "\"Yes, ma'am!\nLady Demon Lord is a kind-hearted Demon Lord!\""
+    },
+    {
+      "id": "pro.txt:0x00fe6",
+      "sub": "pro.txt",
+      "addr": 4070,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「うむ」",
+      "en": "\"Indeed.\""
+    },
+    {
+      "id": "pro.txt:0x01014",
+      "sub": "pro.txt",
+      "addr": 4116,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「まあ、我がそう命じたとしても、今のお主が戦い\n　に赴くのは無謀であると言わねばならぬがな」",
+      "en": "\"Even if I did give such an order, sending you into battle as you are now would be sheer folly.\""
+    },
+    {
+      "id": "pro.txt:0x0107c",
+      "sub": "pro.txt",
+      "addr": 4220,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「え？」",
+      "en": "\"Huh?\""
+    },
+    {
+      "id": "pro.txt:0x01097",
+      "sub": "pro.txt",
+      "addr": 4247,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "　そういえば、最初に目が覚めた時に身体の心配を\n　された。",
+      "en": "Come to think of it, the first thing she asked when I woke up was how my body felt."
+    },
+    {
+      "id": "pro.txt:0x010d6",
+      "sub": "pro.txt",
+      "addr": 4310,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　……",
+      "en": "......"
+    },
+    {
+      "id": "pro.txt:0x010e0",
+      "sub": "pro.txt",
+      "addr": 4320,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺の身体の異常に、理由があるのか？",
+      "en": "Is there a reason my body feels so off?"
+    },
+    {
+      "id": "pro.txt:0x01158",
+      "sub": "pro.txt",
+      "addr": 4440,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「説明する前に、お主が我の部下になる事。\n　承服するのだな」",
+      "en": "\"Before I explain, you accept becoming my subordinate. Correct?\""
+    },
+    {
+      "id": "pro.txt:0x011a0",
+      "sub": "pro.txt",
+      "addr": 4512,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "俺",
+      "jp": "「抵抗はしたいが……\n　まあ、俺が殺された理由も、こっちから押し入っ\n　てアンタを殺そうとしたからだしな」",
+      "en": "\"I'd love to put up a fight, but...\nWell, I only got killed because I barged in here trying to kill you first.\""
+    },
+    {
+      "id": "pro.txt:0x01217",
+      "sub": "pro.txt",
+      "addr": 4631,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "「本来ならそのまま放置な所、わざわざ生き返らせ\n　て貰っちゃ、断れないだろ」",
+      "en": "\"You could've just left me to rot, yet you went out of your way to revive me. Can't really say no to that.\""
+    },
+    {
+      "id": "pro.txt:0x01277",
+      "sub": "pro.txt",
+      "addr": 4727,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "　死者蘇生の魔法は、人間の夢であり、同時に不可\n　能とされる領域だ。",
+      "en": "Resurrection magic is humanity's greatest dream--and widely considered impossible."
+    },
+    {
+      "id": "pro.txt:0x012c0",
+      "sub": "pro.txt",
+      "addr": 4800,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "　幸いな事に、これまでに忠誠を捧げる相手は居な\n　かった。",
+      "en": "Lucky for me, I've never sworn loyalty to anyone before."
+    },
+    {
+      "id": "pro.txt:0x01334",
+      "sub": "pro.txt",
+      "addr": 4916,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「俺はアンタの部下になろう」",
+      "en": "\"I'll be your subordinate.\""
+    },
+    {
+      "id": "pro.txt:0x01376",
+      "sub": "pro.txt",
+      "addr": 4982,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「うむ……」",
+      "en": "\"Very well...\""
+    },
+    {
+      "id": "pro.txt:0x013a8",
+      "sub": "pro.txt",
+      "addr": 5032,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「では、その話の早さに免じて教えておいてやろう」",
+      "en": "\"Since you catch on so fast, I shall let you in on a secret.\""
+    },
+    {
+      "id": "pro.txt:0x013fe",
+      "sub": "pro.txt",
+      "addr": 5118,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「死者を生者に戻すのは我でも不可能だ」",
+      "en": "\"Even I cannot bring the truly dead back to life.\""
+    },
+    {
+      "id": "pro.txt:0x0142f",
+      "sub": "pro.txt",
+      "addr": 5167,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「え？」",
+      "en": "\"Wait, what?\""
+    },
+    {
+      "id": "pro.txt:0x0145d",
+      "sub": "pro.txt",
+      "addr": 5213,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「正確には、放置すればあと一息で死ぬ所のお主を、\n　我が救済した」",
+      "en": "\"To be precise, you were one breath from death, and I stepped in to save you.\""
+    },
+    {
+      "id": "pro.txt:0x014c6",
+      "sub": "pro.txt",
+      "addr": 5318,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「つまり、死のうとしているお主を引きとめ、生き\n　返らせた。\n　覚えておくが良い」",
+      "en": "\"In other words, I pulled you back from the brink and restored you.\nRemember that well.\""
+    },
+    {
+      "id": "pro.txt:0x01525",
+      "sub": "pro.txt",
+      "addr": 5413,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「……なぜ、それを俺に伝えるんだ？」",
+      "en": "\"...Why are you telling me this?\""
+    },
+    {
+      "id": "pro.txt:0x0154d",
+      "sub": "pro.txt",
+      "addr": 5453,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　黙っていればわからない話だ。",
+      "en": "If she'd kept quiet, I never would've known."
+    },
+    {
+      "id": "pro.txt:0x01591",
+      "sub": "pro.txt",
+      "addr": 5521,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「我が死者蘇生を出来ると信じて、無茶をされては\n　敵わんからな」",
+      "en": "\"I can't have you doing anything reckless under the delusion that I can raise the dead.\""
+    },
+    {
+      "id": "pro.txt:0x015d6",
+      "sub": "pro.txt",
+      "addr": 5590,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　なるほど。",
+      "en": "Fair enough."
+    },
+    {
+      "id": "pro.txt:0x01608",
+      "sub": "pro.txt",
+      "addr": 5640,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「ところで、身体の調子はどうだ？」",
+      "en": "\"By the way, how does your body feel now?\""
+    },
+    {
+      "id": "pro.txt:0x01635",
+      "sub": "pro.txt",
+      "addr": 5685,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「え？」",
+      "en": "\"Huh?\""
+    },
+    {
+      "id": "pro.txt:0x01650",
+      "sub": "pro.txt",
+      "addr": 5712,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺は同じ質問に、自分の身体を再確認する。",
+      "en": "Hearing the same question again, I check myself over."
+    },
+    {
+      "id": "pro.txt:0x0167e",
+      "sub": "pro.txt",
+      "addr": 5758,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　頭痛は治まった。",
+      "en": "The headache's gone."
+    },
+    {
+      "id": "pro.txt:0x01694",
+      "sub": "pro.txt",
+      "addr": 5780,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　身体はダルい。",
+      "en": "My body still feels sluggish."
+    },
+    {
+      "id": "pro.txt:0x016a8",
+      "sub": "pro.txt",
+      "addr": 5800,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　しかし……",
+      "en": "Wait..."
+    },
+    {
+      "id": "pro.txt:0x016bf",
+      "sub": "pro.txt",
+      "addr": 5823,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "「それだけ聞くって事は……\n　俺の身体に何かあるのか？」",
+      "en": "\"If you're asking twice...\nDid something happen to my body?\""
+    },
+    {
+      "id": "pro.txt:0x0174c",
+      "sub": "pro.txt",
+      "addr": 5964,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「うむ。\n　お主を生き返らせるのに、我の魔力と生命力を叩\n　き込んだのだが……」",
+      "en": "\"Indeed.\nTo bring you back, I pumped my own magic and vitality straight into you, but...\""
+    },
+    {
+      "id": "pro.txt:0x017a9",
+      "sub": "pro.txt",
+      "addr": 6057,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「はぁ」",
+      "en": "\"Uh-huh.\""
+    },
+    {
+      "id": "pro.txt:0x017d7",
+      "sub": "pro.txt",
+      "addr": 6103,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「少々、入れすぎたかもしれん」",
+      "en": "\"I may have put in a touch too much.\""
+    },
+    {
+      "id": "pro.txt:0x01800",
+      "sub": "pro.txt",
+      "addr": 6144,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「え？」",
+      "en": "\"What?\""
+    },
+    {
+      "id": "pro.txt:0x0182e",
+      "sub": "pro.txt",
+      "addr": 6190,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「治療など滅多にやらぬから、勝手がわからんでな」",
+      "en": "\"I rarely bother with healing, so I'm not used to holding back.\""
+    },
+    {
+      "id": "pro.txt:0x01869",
+      "sub": "pro.txt",
+      "addr": 6249,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "「いや、それはいいから。\n　俺の身体、どうなったんだ？」",
+      "en": "\"Never mind that.\nWhat happened to my body?!\""
+    },
+    {
+      "id": "pro.txt:0x018c8",
+      "sub": "pro.txt",
+      "addr": 6344,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「聞いても怒るなよ」",
+      "en": "\"Now, don't get angry when I tell you.\""
+    },
+    {
+      "id": "pro.txt:0x018e7",
+      "sub": "pro.txt",
+      "addr": 6375,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「お、怒らないから」",
+      "en": "\"I-I won't get angry, just tell me!\""
+    },
+    {
+      "id": "pro.txt:0x01921",
+      "sub": "pro.txt",
+      "addr": 6433,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「少々、若返っておる」",
+      "en": "\"You have grown a bit younger.\""
+    },
+    {
+      "id": "pro.txt:0x01942",
+      "sub": "pro.txt",
+      "addr": 6466,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「…………」",
+      "en": "\"............\""
+    },
+    {
+      "id": "pro.txt:0x01961",
+      "sub": "pro.txt",
+      "addr": 6497,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺は自分の身体を再確認した。",
+      "en": "I take another look at myself."
+    },
+    {
+      "id": "pro.txt:0x019b1",
+      "sub": "pro.txt",
+      "addr": 6577,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　ほ、ほ、本当だ！",
+      "en": "N-No way, she's right!"
+    },
+    {
+      "id": "pro.txt:0x019c7",
+      "sub": "pro.txt",
+      "addr": 6599,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　確かに、自分の身体が数年分ぐらい若返っている。",
+      "en": "My body really does look several years younger."
+    },
+    {
+      "id": "pro.txt:0x01a02",
+      "sub": "pro.txt",
+      "addr": 6658,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "「なんで怒るんだよ。\n　凄いじゃないか！」",
+      "en": "\"Why would I be mad about that?\nThat's amazing!\""
+    },
+    {
+      "id": "pro.txt:0x01a40",
+      "sub": "pro.txt",
+      "addr": 6720,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　若返りの魔法は噂では聞いた事がある。",
+      "en": "I've heard rumors about rejuvenation magic before."
+    },
+    {
+      "id": "pro.txt:0x01a6a",
+      "sub": "pro.txt",
+      "addr": 6762,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　女の夢として、研究が続けられている分野だ。",
+      "en": "Every woman alive dreams of it; scholars spend lifetimes chasing it."
+    },
+    {
+      "id": "pro.txt:0x01aea",
+      "sub": "pro.txt",
+      "addr": 6890,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「うむ……\n　その若返りの反動で、お主がこれまで研磨した能\n　力が失われた」",
+      "en": "\"Yes, well...\nAs a side effect, all the skills and power you honed over those years are gone.\""
+    },
+    {
+      "id": "pro.txt:0x01b43",
+      "sub": "pro.txt",
+      "addr": 6979,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「え？」",
+      "en": "\"Huh?\""
+    },
+    {
+      "id": "pro.txt:0x01b4f",
+      "sub": "pro.txt",
+      "addr": 6991,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　どういう事だ？",
+      "en": "Wait, what does that mean?"
+    },
+    {
+      "id": "pro.txt:0x01b85",
+      "sub": "pro.txt",
+      "addr": 7045,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「つまり、ここ数年分の肉体的経験が失われたとい\n　う事だ」",
+      "en": "\"Simply put, you lost the last several years of physical training and experience.\""
+    },
+    {
+      "id": "pro.txt:0x01bcb",
+      "sub": "pro.txt",
+      "addr": 7115,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「え……え……ええええっ！」",
+      "en": "\"Wh... Wha... WHAAAAT?!\""
+    },
+    {
+      "id": "pro.txt:0x01c3b",
+      "sub": "pro.txt",
+      "addr": 7227,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「使える者と思い、生き返らせたのに能力を失うと\n　は……はぁ」",
+      "en": "\"I revived you thinking you'd be useful, only for you to lose your edge... *sigh*\""
+    },
+    {
+      "id": "pro.txt:0x01c7e",
+      "sub": "pro.txt",
+      "addr": 7294,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　溜息は俺がつきたい！",
+      "en": "Hey, I'm the one who should be sighing!"
+    },
+    {
+      "id": "pro.txt:0x01ce8",
+      "sub": "pro.txt",
+      "addr": 7400,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「しかし、我は心が広くて優しい。\n　お主を見捨てたりはせんので安心せい」",
+      "en": "\"Still, I am generous and kind-hearted.\nRest easy--I won't abandon you.\""
+    },
+    {
+      "id": "pro.txt:0x01d3c",
+      "sub": "pro.txt",
+      "addr": 7484,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「はぁ……感謝します……で、いいのかな？」",
+      "en": "\"Uh... thank you... I guess?\""
+    },
+    {
+      "id": "pro.txt:0x01d8c",
+      "sub": "pro.txt",
+      "addr": 7564,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「それと……」",
+      "en": "\"And one more thing...\""
+    },
+    {
+      "id": "pro.txt:0x01da5",
+      "sub": "pro.txt",
+      "addr": 7589,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「まだ、何かあるのか？」",
+      "en": "\"There's still more?!\""
+    },
+    {
+      "id": "pro.txt:0x01de3",
+      "sub": "pro.txt",
+      "addr": 7651,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「そろそろだと思うのだが……」",
+      "en": "\"It should be kicking in right about now...\""
+    },
+    {
+      "id": "pro.txt:0x01e0c",
+      "sub": "pro.txt",
+      "addr": 7692,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「？」",
+      "en": "\"?\""
+    },
+    {
+      "id": "pro.txt:0x01e25",
+      "sub": "pro.txt",
+      "addr": 7717,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺はまだ何かあるのかと、自分の身体を意識した。",
+      "en": "Wondering what else could be wrong, I focus on my body."
+    },
+    {
+      "id": "pro.txt:0x01e59",
+      "sub": "pro.txt",
+      "addr": 7769,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　確かに若返っている。",
+      "en": "I definitely feel younger."
+    },
+    {
+      "id": "pro.txt:0x01e73",
+      "sub": "pro.txt",
+      "addr": 7795,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　冒険者を始めた頃のような肉体だ。",
+      "en": "Like I'm back in the body I had when I first started adventuring."
+    },
+    {
+      "id": "pro.txt:0x01e99",
+      "sub": "pro.txt",
+      "addr": 7833,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　むう……",
+      "en": "Hmm..."
+    },
+    {
+      "id": "pro.txt:0x01ea7",
+      "sub": "pro.txt",
+      "addr": 7847,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　ん？",
+      "en": "Huh?"
+    },
+    {
+      "id": "pro.txt:0x01eb1",
+      "sub": "pro.txt",
+      "addr": 7857,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺は鼻血を出した。",
+      "en": "My nose starts bleeding."
+    },
+    {
+      "id": "pro.txt:0x01ed0",
+      "sub": "pro.txt",
+      "addr": 7888,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「え？」",
+      "en": "\"Huh?\""
+    },
+    {
+      "id": "pro.txt:0x01edc",
+      "sub": "pro.txt",
+      "addr": 7900,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　そして、自分の股間が痛いぐらいに膨張した。",
+      "en": "And the next second, my cock swells up so hard it actually hurts."
+    },
+    {
+      "id": "pro.txt:0x01f0c",
+      "sub": "pro.txt",
+      "addr": 7948,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　鼓動が早くなる。",
+      "en": "My heart starts racing."
+    },
+    {
+      "id": "pro.txt:0x01f22",
+      "sub": "pro.txt",
+      "addr": 7970,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　息が荒くなる。",
+      "en": "My breathing turns ragged."
+    },
+    {
+      "id": "pro.txt:0x01f36",
+      "sub": "pro.txt",
+      "addr": 7990,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　苦しい。",
+      "en": "I can barely breathe."
+    },
+    {
+      "id": "pro.txt:0x01f94",
+      "sub": "pro.txt",
+      "addr": 8084,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「やはりか」",
+      "en": "\"Just as I thought.\""
+    },
+    {
+      "id": "pro.txt:0x01fab",
+      "sub": "pro.txt",
+      "addr": 8107,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「な……なんだ……これ……」",
+      "en": "\"Wh... What the hell... is this...\""
+    },
+    {
+      "id": "pro.txt:0x01fed",
+      "sub": "pro.txt",
+      "addr": 8173,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「我の叩き込んだ魔力と生命力が、お主の身体の中\n　で暴れておるのだ」",
+      "en": "\"The magic and vitality I poured into you are running wild inside your body.\""
+    },
+    {
+      "id": "pro.txt:0x0203d",
+      "sub": "pro.txt",
+      "addr": 8253,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「俺は……どうなるんだ？」",
+      "en": "\"What's... gonna happen to me?\""
+    },
+    {
+      "id": "pro.txt:0x0207d",
+      "sub": "pro.txt",
+      "addr": 8317,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「なに、発散すれば問題無い」",
+      "en": "\"Nothing to worry about. Just let it out.\""
+    },
+    {
+      "id": "pro.txt:0x020a4",
+      "sub": "pro.txt",
+      "addr": 8356,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「え？」",
+      "en": "\"Huh?\""
+    },
+    {
+      "id": "pro.txt:0x020bf",
+      "sub": "pro.txt",
+      "addr": 8383,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "　魔王は指を鳴らし、別室から部下らしき女を呼ん\n　だ。",
+      "en": "The Demon Lord snaps her fingers, summoning a woman who looks like a subordinate from the next room."
+    },
+    {
+      "id": "pro.txt:0x020fa",
+      "sub": "pro.txt",
+      "addr": 8442,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　多分、悪魔族だろう。",
+      "en": "A demoness, most likely."
+    },
+    {
+      "id": "pro.txt:0x02114",
+      "sub": "pro.txt",
+      "addr": 8468,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　その悪魔族の女は、別の女を引き摺っていた。",
+      "en": "She's dragging another woman behind her."
+    },
+    {
+      "id": "pro.txt:0x02144",
+      "sub": "pro.txt",
+      "addr": 8516,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　人間の女。",
+      "en": "A human woman."
+    },
+    {
+      "id": "pro.txt:0x02154",
+      "sub": "pro.txt",
+      "addr": 8532,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　見覚えがある。",
+      "en": "She looks familiar."
+    },
+    {
+      "id": "pro.txt:0x02168",
+      "sub": "pro.txt",
+      "addr": 8552,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "　直接、話をした事は無いが、かなり優秀な剣士タ\n　イプの冒険者だ。",
+      "en": "I've never spoken to her, but she's a pretty capable swordswoman adventurer."
+    },
+    {
+      "id": "pro.txt:0x021af",
+      "sub": "pro.txt",
+      "addr": 8623,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　迷宮の奥で、何度かすれ違った。",
+      "en": "We've crossed paths deep in the labyrinth a few times."
+    },
+    {
+      "id": "pro.txt:0x021d3",
+      "sub": "pro.txt",
+      "addr": 8659,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　名前は……",
+      "en": "Her name was..."
+    },
+    {
+      "id": "pro.txt:0x021e3",
+      "sub": "pro.txt",
+      "addr": 8675,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　エーシア……いや、メイシア……違うな。",
+      "en": "Eshia... no, Meishia... No, that's not it."
+    },
+    {
+      "id": "pro.txt:0x0220f",
+      "sub": "pro.txt",
+      "addr": 8719,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　確か、周りからはシアという愛称で呼ばれていた。",
+      "en": "Pretty sure everyone called her by the nickname Shia."
+    },
+    {
+      "id": "pro.txt:0x02243",
+      "sub": "pro.txt",
+      "addr": 8771,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "　その彼女を俺の前に転がし、悪魔族の女は下がっ\n　た。",
+      "en": "The demoness dumps Shia at my feet and steps back."
+    },
+    {
+      "id": "pro.txt:0x02296",
+      "sub": "pro.txt",
+      "addr": 8854,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「うう……」",
+      "en": "\"Ugh...\""
+    },
+    {
+      "id": "pro.txt:0x022a6",
+      "sub": "pro.txt",
+      "addr": 8870,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　意識がある。",
+      "en": "She's conscious."
+    },
+    {
+      "id": "pro.txt:0x022b8",
+      "sub": "pro.txt",
+      "addr": 8888,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　だが、身体が動かせないようだ。",
+      "en": "Doesn't look like she can move, though."
+    },
+    {
+      "id": "pro.txt:0x022dc",
+      "sub": "pro.txt",
+      "addr": 8924,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　毒にでもやられたのだろうか？",
+      "en": "Did they hit her with poison or something?"
+    },
+    {
+      "id": "pro.txt:0x022fe",
+      "sub": "pro.txt",
+      "addr": 8958,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　俺は心配するが、自分の身体の異変で何もしてや\n　る事が出来ない。",
+      "en": "I feel bad for her, but with my own body going haywire, I can't do a thing to help."
+    },
+    {
+      "id": "pro.txt:0x02395",
+      "sub": "pro.txt",
+      "addr": 9109,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「犯せ」",
+      "en": "\"Rape her.\""
+    },
+    {
+      "id": "pro.txt:0x023a8",
+      "sub": "pro.txt",
+      "addr": 9128,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「え？」",
+      "en": "\"What?!\""
+    },
+    {
+      "id": "pro.txt:0x023d6",
+      "sub": "pro.txt",
+      "addr": 9174,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「生殖行為で発散できる」",
+      "en": "\"Intercourse will let you vent the excess.\""
+    },
+    {
+      "id": "pro.txt:0x02401",
+      "sub": "pro.txt",
+      "addr": 9217,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　魔王の言葉に、シアの顔に恐怖が浮かんだ。",
+      "en": "At the Demon Lord's words, terror washes over Shia's face."
+    },
+    {
+      "id": "pro.txt:0x0242f",
+      "sub": "pro.txt",
+      "addr": 9263,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　……まあ、そうだろうな。",
+      "en": "...Well, obviously."
+    },
+    {
+      "id": "pro.txt:0x0244d",
+      "sub": "pro.txt",
+      "addr": 9293,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　シアがこの状況を理解しているなら、俺が断る筈が\n　ないと思っている。",
+      "en": "If Shia understands what's happening, she knows I'm in no position to refuse."
+    },
+    {
+      "id": "pro.txt:0x02498",
+      "sub": "pro.txt",
+      "addr": 9368,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　ひょっとして、俺の事を知っているのかもしれない。",
+      "en": "Hell, maybe she even knows my reputation."
+    },
+    {
+      "id": "pro.txt:0x024ce",
+      "sub": "pro.txt",
+      "addr": 9422,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　なら、なおさらだろう。",
+      "en": "If so, no wonder she's terrified."
+    },
+    {
+      "id": "pro.txt:0x024ea",
+      "sub": "pro.txt",
+      "addr": 9450,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　だが……",
+      "en": "Still..."
+    },
+    {
+      "id": "pro.txt:0x024f8",
+      "sub": "pro.txt",
+      "addr": 9464,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　俺は身体の異常を堪えながら、魔王に言う。",
+      "en": "Fighting back the surge in my body, I speak up to the Demon Lord."
+    },
+    {
+      "id": "pro.txt:0x0252d",
+      "sub": "pro.txt",
+      "addr": 9517,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "「俺は……抱く女は自分で決める。\n　命令はされたくない……」",
+      "en": "\"I choose... which women I bed.\nI don't take orders on that...\""
+    },
+    {
+      "id": "pro.txt:0x025be",
+      "sub": "pro.txt",
+      "addr": 9662,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「……ほう。\n　では、その女は無用だな」",
+      "en": "\"...Oh?\nThen I have no use for this woman.\""
+    },
+    {
+      "id": "pro.txt:0x025eb",
+      "sub": "pro.txt",
+      "addr": 9707,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　魔王の殺気が高まる。",
+      "en": "Lethal intent flares off the Demon Lord."
+    },
+    {
+      "id": "pro.txt:0x0260c",
+      "sub": "pro.txt",
+      "addr": 9740,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「ま、待て……」",
+      "en": "\"W-Wait...\""
+    },
+    {
+      "id": "pro.txt:0x02620",
+      "sub": "pro.txt",
+      "addr": 9760,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺はそれを止めた。",
+      "en": "I stop her."
+    },
+    {
+      "id": "pro.txt:0x0265a",
+      "sub": "pro.txt",
+      "addr": 9818,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「ん？」",
+      "en": "\"Hmm?\""
+    },
+    {
+      "id": "pro.txt:0x0266d",
+      "sub": "pro.txt",
+      "addr": 9837,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「抱く女は……自分で決めると言ったんだ」",
+      "en": "\"I said... I choose which women I bed.\""
+    },
+    {
+      "id": "pro.txt:0x02699",
+      "sub": "pro.txt",
+      "addr": 9881,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　誰かに言われたからじゃない。",
+      "en": "Not because someone told me to."
+    },
+    {
+      "id": "pro.txt:0x026bb",
+      "sub": "pro.txt",
+      "addr": 9915,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　女は自分の意思で抱く。",
+      "en": "I take a woman on my own terms."
+    },
+    {
+      "id": "pro.txt:0x026de",
+      "sub": "pro.txt",
+      "addr": 9950,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「知らなかったと思うが……」",
+      "en": "\"Doubt you knew this, but...\""
+    },
+    {
+      "id": "pro.txt:0x026fe",
+      "sub": "pro.txt",
+      "addr": 9982,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　身体が爆発しそうだ。",
+      "en": "My body feels like it's about to burst."
+    },
+    {
+      "id": "pro.txt:0x0271f",
+      "sub": "pro.txt",
+      "addr": 10015,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「俺は……かなり……女好きだ」",
+      "en": "\"I'm a... massive... womanizer.\""
+    },
+    {
+      "id": "pro.txt:0x02750",
+      "sub": "pro.txt",
+      "addr": 10064,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺はシアの装備を剥がし、衣服を切り裂いた。",
+      "en": "I strip off Shia's armor and rip her clothes open."
+    },
+    {
+      "id": "pro.txt:0x027a9",
+      "sub": "pro.txt",
+      "addr": 10153,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "　無理矢理に四つん這いにしたシアの背後から、俺は\n　襲い掛かった。",
+      "en": "Forcing her onto all fours, I mount Shia from behind."
+    },
+    {
+      "id": "pro.txt:0x027f0",
+      "sub": "pro.txt",
+      "addr": 10224,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　愛撫など一切しない。",
+      "en": "No foreplay whatsoever."
+    },
+    {
+      "id": "pro.txt:0x0280a",
+      "sub": "pro.txt",
+      "addr": 10250,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "　目の前にあるシアの尻や陰部に、俺の身体が過剰に\n　反応している。",
+      "en": "With Shia's ass and pussy right in front of me, my body goes into overdrive."
+    },
+    {
+      "id": "pro.txt:0x02851",
+      "sub": "pro.txt",
+      "addr": 10321,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺の股間のモノはガチガチに硬く膨張している。",
+      "en": "My cock is rock-hard and throbbing."
+    },
+    {
+      "id": "pro.txt:0x02883",
+      "sub": "pro.txt",
+      "addr": 10371,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　いつもより大きくなっているかもしれない。",
+      "en": "Feels like it might even be bigger than usual."
+    },
+    {
+      "id": "pro.txt:0x028b1",
+      "sub": "pro.txt",
+      "addr": 10417,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "　そのモノを、まったく準備出来ていないシアの膣内\n　に突き入れた。",
+      "en": "I drive it straight into Shia's completely unprepared pussy."
+    },
+    {
+      "id": "pro.txt:0x02910",
+      "sub": "pro.txt",
+      "addr": 10512,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「っっっ！！！」",
+      "en": "\"Ghh--!!!\""
+    },
+    {
+      "id": "pro.txt:0x02924",
+      "sub": "pro.txt",
+      "addr": 10532,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　シアはあまりの苦痛に、声も出ない。",
+      "en": "The pain hits Shia so hard she can't even scream."
+    },
+    {
+      "id": "pro.txt:0x0294c",
+      "sub": "pro.txt",
+      "addr": 10572,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　だが、俺は気にせずにモノを突き入れ続けた。",
+      "en": "Ignoring it, I keep pushing deeper inside her."
+    },
+    {
+      "id": "pro.txt:0x0297c",
+      "sub": "pro.txt",
+      "addr": 10620,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　ブチブチッと何かが切れる音を感じる。",
+      "en": "I feel something tear with a faint rip."
+    },
+    {
+      "id": "pro.txt:0x029a6",
+      "sub": "pro.txt",
+      "addr": 10662,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　初めて異性を受け入れたのか。",
+      "en": "Was this her first time with a man?"
+    },
+    {
+      "id": "pro.txt:0x029c8",
+      "sub": "pro.txt",
+      "addr": 10696,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "　それが、このような状況で、相手が俺で、そして\n　理不尽なまでに暴力的な事に、俺は罪悪感に襲わ\n　れたが、すぐに快楽がそれを払拭した。",
+      "en": "A pang of guilt hits me--taking her like this, so brutally, in a place like this--but pleasure wipes it out in an instant."
+    },
+    {
+      "id": "pro.txt:0x02a54",
+      "sub": "pro.txt",
+      "addr": 10836,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　俺のモノ先が、シアの膣奥を突き上げる。",
+      "en": "The tip of my cock slams into the deepest part of Shia's pussy."
+    },
+    {
+      "id": "pro.txt:0x02aba",
+      "sub": "pro.txt",
+      "addr": 10938,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ひぃっ！！」",
+      "en": "\"Eek!!\""
+    },
+    {
+      "id": "pro.txt:0x02acc",
+      "sub": "pro.txt",
+      "addr": 10956,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　モノが膣壁に包まれ、女を抱いている快楽が俺の身\n　体を駆け巡る。",
+      "en": "Her tight walls wrap around my shaft, sending a rush of raw pleasure tearing through me."
+    },
+    {
+      "id": "pro.txt:0x02b13",
+      "sub": "pro.txt",
+      "addr": 11027,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　だが、俺のモノはまだ全て咥え込まれていない。",
+      "en": "Still, she hasn't even taken me all the way in yet."
+    },
+    {
+      "id": "pro.txt:0x02b45",
+      "sub": "pro.txt",
+      "addr": 11077,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　もっとだ。",
+      "en": "More."
+    },
+    {
+      "id": "pro.txt:0x02b55",
+      "sub": "pro.txt",
+      "addr": 11093,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　もっとだ！",
+      "en": "I need more!"
+    },
+    {
+      "id": "pro.txt:0x02b65",
+      "sub": "pro.txt",
+      "addr": 11109,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　息が苦しい。",
+      "en": "My chest is burning."
+    },
+    {
+      "id": "pro.txt:0x02b77",
+      "sub": "pro.txt",
+      "addr": 11127,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　胸の鼓動が速過ぎる。",
+      "en": "My heart's pounding way too fast."
+    },
+    {
+      "id": "pro.txt:0x02b91",
+      "sub": "pro.txt",
+      "addr": 11153,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　俺の身体が、行為を求めている。",
+      "en": "My body is screaming for sex."
+    },
+    {
+      "id": "pro.txt:0x02bb5",
+      "sub": "pro.txt",
+      "addr": 11189,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　本能的に理解しているのかもしれない。",
+      "en": "Maybe my instincts already know."
+    },
+    {
+      "id": "pro.txt:0x02bdf",
+      "sub": "pro.txt",
+      "addr": 11231,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　射精すれば、楽になれると。",
+      "en": "That cumming will make the pressure stop."
+    },
+    {
+      "id": "pro.txt:0x02bff",
+      "sub": "pro.txt",
+      "addr": 11263,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　それとも、俺の体内に叩き込まれたという魔力が、\n　俺の身体を狂わせているのか？",
+      "en": "Or is the magic she stuffed into me driving my body crazy?"
+    },
+    {
+      "id": "pro.txt:0x02c54",
+      "sub": "pro.txt",
+      "addr": 11348,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　どうでもいい。",
+      "en": "Who cares."
+    },
+    {
+      "id": "pro.txt:0x02c68",
+      "sub": "pro.txt",
+      "addr": 11368,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　俺はシアの尻を掴んで固定し、自分の腰を叩きつ\n　けるように前後に動かした。",
+      "en": "I grab Shia's hips to hold her in place and slam my pelvis into her, thrusting hard."
+    },
+    {
+      "id": "pro.txt:0x02cd1",
+      "sub": "pro.txt",
+      "addr": 11473,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「ぁっ！！！！\n　うぁぁっ！！！」",
+      "en": "\"Ah!!!!\nAaaah!!!\""
+    },
+    {
+      "id": "pro.txt:0x02cf8",
+      "sub": "pro.txt",
+      "addr": 11512,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　シアの大きな悲鳴が部屋に響く。",
+      "en": "Shia's shrill scream echoes through the chamber."
+    },
+    {
+      "id": "pro.txt:0x02d1c",
+      "sub": "pro.txt",
+      "addr": 11548,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　白くて綺麗なこの部屋には似合わない。",
+      "en": "It feels wildly out of place in this pristine white room."
+    },
+    {
+      "id": "pro.txt:0x02d46",
+      "sub": "pro.txt",
+      "addr": 11590,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　そんな事を考えながらも、俺の腰はシアを責める\n　ようにさらに激しく動く。",
+      "en": "Even as the thought crosses my mind, my hips pound into Shia even faster."
+    },
+    {
+      "id": "pro.txt:0x02d95",
+      "sub": "pro.txt",
+      "addr": 11669,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　パンパンと肉と肉がぶつかる音を響かせながら、\n　俺は一回目の射精を行った。",
+      "en": "Flesh slaps loud against flesh as I reach my first climax."
+    },
+    {
+      "id": "pro.txt:0x02e27",
+      "sub": "pro.txt",
+      "addr": 11815,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　ドクンッ！",
+      "en": "*Spurt!*"
+    },
+    {
+      "id": "pro.txt:0x02e37",
+      "sub": "pro.txt",
+      "addr": 11831,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　胸の鼓動にあわせ、俺のモノ先から精液が飛び出\n　し、シアの膣奥の壁にぶつけられた。",
+      "en": "In time with my racing pulse, hot cum erupts from my tip, splashing against the back of Shia's pussy."
+    },
+    {
+      "id": "pro.txt:0x02e90",
+      "sub": "pro.txt",
+      "addr": 11920,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "　そして、膣内に溢れかえった精液は、俺のモノに\n　圧迫され、逃げ場を求めて子宮の中へと流し込ま\n　れていく。",
+      "en": "Overflowing her tight passage and sealed in by my cock, my seed forces its way straight into her womb."
+    },
+    {
+      "id": "pro.txt:0x02f1a",
+      "sub": "pro.txt",
+      "addr": 12058,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ぇ……ぁ……ぁ……」",
+      "en": "\"N-No... ah... ah...\""
+    },
+    {
+      "id": "pro.txt:0x02f34",
+      "sub": "pro.txt",
+      "addr": 12084,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　何をされたかを理解したのだろう。",
+      "en": "She must've realized what I just did."
+    },
+    {
+      "id": "pro.txt:0x02f5a",
+      "sub": "pro.txt",
+      "addr": 12122,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　露骨な動揺がシアに見える。",
+      "en": "Pure shock crosses Shia's face."
+    },
+    {
+      "id": "pro.txt:0x02f7a",
+      "sub": "pro.txt",
+      "addr": 12154,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　そして、恐怖。",
+      "en": "Followed by sheer dread."
+    },
+    {
+      "id": "pro.txt:0x02fa6",
+      "sub": "pro.txt",
+      "addr": 12198,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ぁぁぁぁっ！」",
+      "en": "\"Aaaaah!\""
+    },
+    {
+      "id": "pro.txt:0x02fba",
+      "sub": "pro.txt",
+      "addr": 12218,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　シアの悲鳴が響く。",
+      "en": "Shia lets out another scream."
+    },
+    {
+      "id": "pro.txt:0x02fd2",
+      "sub": "pro.txt",
+      "addr": 12242,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　だが、その悲鳴に俺がうろたえる事は無かった。",
+      "en": "Her cries don't faze me in the slightest."
+    },
+    {
+      "id": "pro.txt:0x03004",
+      "sub": "pro.txt",
+      "addr": 12292,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　これまで、何度も聞いた悲鳴だ。",
+      "en": "I've heard screams like that plenty of times before."
+    },
+    {
+      "id": "pro.txt:0x03028",
+      "sub": "pro.txt",
+      "addr": 12328,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　そして、俺はさらにその声を求めている。",
+      "en": "In fact, I want to hear even more."
+    },
+    {
+      "id": "pro.txt:0x03054",
+      "sub": "pro.txt",
+      "addr": 12372,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　射精を終えても、俺のモノは収まる気配が無く、\n　それどころか貪欲にさらなる快楽を求めている。",
+      "en": "Even after cumming, my cock shows zero sign of softening--if anything, it's hungrier than ever."
+    },
+    {
+      "id": "pro.txt:0x030b7",
+      "sub": "pro.txt",
+      "addr": 12471,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　俺は二度目の射精に向け、腰を動かし始めた。",
+      "en": "I start pumping my hips again, chasing round two."
+    },
+    {
+      "id": "pro.txt:0x030ff",
+      "sub": "pro.txt",
+      "addr": 12543,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ぁっ、うぁっ、うぁぁぁっ！」",
+      "en": "\"Ah, ugh, aaaah!\""
+    },
+    {
+      "id": "pro.txt:0x03121",
+      "sub": "pro.txt",
+      "addr": 12577,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　俺はシアの悲鳴を聞きながら、何度も何度も欲望\n　を吐き出し続けた。",
+      "en": "Listening to Shia's cries, I pour load after load of lust into her."
+    },
+    {
+      "id": "pro.txt:0x031cc",
+      "sub": "pro.txt",
+      "addr": 12748,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ぅぁ……ぁ……ぁ……」",
+      "en": "\"Ugh... ah... ah...\""
+    },
+    {
+      "id": "pro.txt:0x031e8",
+      "sub": "pro.txt",
+      "addr": 12776,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　俺が意識を取り戻した時、目の前には俺のモノを\n　膣内に咥えたまま気を失っているシアが居た。",
+      "en": "By the time my head clears, Shia's passed out cold right in front of me, still impaled on my cock."
+    },
+    {
+      "id": "pro.txt:0x03249",
+      "sub": "pro.txt",
+      "addr": 12873,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　俺のモノはまだ硬いままだ。",
+      "en": "My dick is still rock-hard."
+    },
+    {
+      "id": "pro.txt:0x03269",
+      "sub": "pro.txt",
+      "addr": 12905,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　それに気付くと、俺の腰がまた動く。",
+      "en": "The moment I notice, my hips start moving on their own again."
+    },
+    {
+      "id": "pro.txt:0x03291",
+      "sub": "pro.txt",
+      "addr": 12945,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　気を失った相手でも、構わない。",
+      "en": "Even if she's unconscious, I don't care."
+    },
+    {
+      "id": "pro.txt:0x032b5",
+      "sub": "pro.txt",
+      "addr": 12981,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　貪欲な自分に驚きながらも、俺は状況を確認する。",
+      "en": "Half-amazed at my own insatiable appetite, I take stock of the mess."
+    },
+    {
+      "id": "pro.txt:0x032e9",
+      "sub": "pro.txt",
+      "addr": 13033,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　目の前のシアには……",
+      "en": "Inside Shia here..."
+    },
+    {
+      "id": "pro.txt:0x03303",
+      "sub": "pro.txt",
+      "addr": 13059,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　かなりの回数、射精をした。",
+      "en": "I came an absurd number of times."
+    },
+    {
+      "id": "pro.txt:0x03323",
+      "sub": "pro.txt",
+      "addr": 13091,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　十回は越えただろう。",
+      "en": "Easily over ten."
+    },
+    {
+      "id": "pro.txt:0x0333d",
+      "sub": "pro.txt",
+      "addr": 13117,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　途中、何度かモノを抜いたのだろう。",
+      "en": "Must've pulled out a few times along the way, too."
+    },
+    {
+      "id": "pro.txt:0x03365",
+      "sub": "pro.txt",
+      "addr": 13157,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　シアの股間部は俺の精液でドロドロに汚れていた。",
+      "en": "Shia's crotch is utterly drenched and dripping with my cum."
+    },
+    {
+      "id": "pro.txt:0x03399",
+      "sub": "pro.txt",
+      "addr": 13209,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　よく見れば破瓜の血も混じっているが、それを目\n　立たせないぐらいの精液量だ。",
+      "en": "Looking closely, there's virgin blood mixed in, though the sheer flood of semen nearly hides it."
+    },
+    {
+      "id": "pro.txt:0x033ec",
+      "sub": "pro.txt",
+      "addr": 13292,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "　本来なら、そんな事をすれば俺の足腰が立たない\n　だろう。",
+      "en": "Normally, going that hard would leave my legs completely shot."
+    },
+    {
+      "id": "pro.txt:0x0342b",
+      "sub": "pro.txt",
+      "addr": 13355,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　だが、今の俺は逆に快調だった。",
+      "en": "Instead, I feel fantastic."
+    },
+    {
+      "id": "pro.txt:0x0344f",
+      "sub": "pro.txt",
+      "addr": 13391,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　そして、まだまだやれる。",
+      "en": "And I've still got plenty left in the tank."
+    },
+    {
+      "id": "pro.txt:0x0348f",
+      "sub": "pro.txt",
+      "addr": 13455,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「ふふ……ずいぶん、楽しんだようだな」",
+      "en": "\"Heh... Seems you enjoyed yourself quite thoroughly.\""
+    },
+    {
+      "id": "pro.txt:0x034b9",
+      "sub": "pro.txt",
+      "addr": 13497,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　俺の肩に誰かの手が触れた。",
+      "en": "A hand rests on my shoulder."
+    },
+    {
+      "id": "pro.txt:0x034e0",
+      "sub": "pro.txt",
+      "addr": 13536,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「ぁ……」",
+      "en": "\"Ah...\""
+    },
+    {
+      "id": "pro.txt:0x034ee",
+      "sub": "pro.txt",
+      "addr": 13550,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　魔王の手だ。",
+      "en": "It's the Demon Lord's hand."
+    },
+    {
+      "id": "pro.txt:0x03500",
+      "sub": "pro.txt",
+      "addr": 13568,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "　そして、その声と手の感触で、魔王の前である事\n　を再認識した。",
+      "en": "Her voice and touch snap me back to reality--I'm still right in front of the Demon Lord."
+    },
+    {
+      "id": "pro.txt:0x03545",
+      "sub": "pro.txt",
+      "addr": 13637,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　すっかり忘れていた。",
+      "en": "I'd completely forgotten."
+    },
+    {
+      "id": "pro.txt:0x03566",
+      "sub": "pro.txt",
+      "addr": 13670,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「ぁぁ……」",
+      "en": "\"Aah...\""
+    },
+    {
+      "id": "pro.txt:0x03576",
+      "sub": "pro.txt",
+      "addr": 13686,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺は腰の動きを速め、シアの膣内で射精を行った。",
+      "en": "I speed up my thrusts and shoot another load deep inside Shia."
+    },
+    {
+      "id": "pro.txt:0x035c2",
+      "sub": "pro.txt",
+      "addr": 13762,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ぅぁ……」",
+      "en": "\"Ngh...\""
+    },
+    {
+      "id": "pro.txt:0x035d2",
+      "sub": "pro.txt",
+      "addr": 13778,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　そして、抜こうとしたが駄目だ。",
+      "en": "I try to pull out, but no luck."
+    },
+    {
+      "id": "pro.txt:0x035f6",
+      "sub": "pro.txt",
+      "addr": 13814,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　まだまだ求めている。",
+      "en": "My body still wants more."
+    },
+    {
+      "id": "pro.txt:0x03632",
+      "sub": "pro.txt",
+      "addr": 13874,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「気にするでない。\n　そのまま、続けよ」",
+      "en": "\"Pay me no mind.\nKeep going as you are.\""
+    },
+    {
+      "id": "pro.txt:0x0365f",
+      "sub": "pro.txt",
+      "addr": 13919,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　妙に上機嫌な魔王はそう言って、玉座に向かった。",
+      "en": "Looking strangely pleased, the Demon Lord heads back toward her throne."
+    },
+    {
+      "id": "pro.txt:0x036ba",
+      "sub": "pro.txt",
+      "addr": 14010,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　途中、浅いのだが幅の広い水路があるが、魔王は\n　それを気にした風もなく、空中を歩いて玉座に付\n　いた。",
+      "en": "A wide, shallow canal lies in her path, yet she strolls straight across the air without a care and takes her seat."
+    },
+    {
+      "id": "pro.txt:0x03728",
+      "sub": "pro.txt",
+      "addr": 14120,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　あの水路に、この部屋に攻め入った俺達は困らさ\n　れた。",
+      "en": "That canal gave us hell when we stormed this room."
+    },
+    {
+      "id": "pro.txt:0x03765",
+      "sub": "pro.txt",
+      "addr": 14181,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　橋が無いのだ。",
+      "en": "There's no bridge."
+    },
+    {
+      "id": "pro.txt:0x03779",
+      "sub": "pro.txt",
+      "addr": 14201,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　そして、浅いとはいえ水に浸かるのは足場が悪く\n　なる。",
+      "en": "Even shallow water ruins your footing when you're wading through it."
+    },
+    {
+      "id": "pro.txt:0x037b6",
+      "sub": "pro.txt",
+      "addr": 14262,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　雷系の魔法は、さらに威力を増すだろう。",
+      "en": "And lightning magic hits way harder when you're soaked."
+    },
+    {
+      "id": "pro.txt:0x037e2",
+      "sub": "pro.txt",
+      "addr": 14306,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　魔王の守る工夫の一つか。",
+      "en": "Guess that's one of her defensive tricks."
+    },
+    {
+      "id": "pro.txt:0x03800",
+      "sub": "pro.txt",
+      "addr": 14336,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　そんな事を思いながらも、俺は魔王の言葉に従い、\n　行為を続ける。",
+      "en": "Mulling it over, I take the Demon Lord at her word and keep pumping away."
+    },
+    {
+      "id": "pro.txt:0x03897",
+      "sub": "pro.txt",
+      "addr": 14487,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「だが……我の話は聞いて貰うぞ」",
+      "en": "\"Still... you will listen to what I have to say.\""
+    },
+    {
+      "id": "pro.txt:0x038c2",
+      "sub": "pro.txt",
+      "addr": 14530,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「あ、ああ……」",
+      "en": "\"Y-Yeah...\""
+    },
+    {
+      "id": "pro.txt:0x038d6",
+      "sub": "pro.txt",
+      "addr": 14550,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "　俺はシアの膣内でモノを動かしながら、魔王の言\n　葉に耳を傾けた。",
+      "en": "Keeping my hips moving inside Shia, I lend an ear to the Demon Lord."
+    },
+    {
+      "id": "pro.txt:0x0393f",
+      "sub": "pro.txt",
+      "addr": 14655,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「お主には、我の部下となって働いて貰う」",
+      "en": "\"From now on, you will work as my subordinate.\""
+    },
+    {
+      "id": "pro.txt:0x0398d",
+      "sub": "pro.txt",
+      "addr": 14733,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「と言っても、地上に侵攻しろというわけではない」",
+      "en": "\"That said, I have no intention of telling you to invade the surface.\""
+    },
+    {
+      "id": "pro.txt:0x039e3",
+      "sub": "pro.txt",
+      "addr": 14819,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「我はこの地より出るつもりが無い故、この地の安\n　寧さえあれば良いのだ」",
+      "en": "\"I have no desire to leave this place. All I care about is keeping it peaceful.\""
+    },
+    {
+      "id": "pro.txt:0x03a37",
+      "sub": "pro.txt",
+      "addr": 14903,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「……つまり？」",
+      "en": "\"...Meaning?\""
+    },
+    {
+      "id": "pro.txt:0x03a6d",
+      "sub": "pro.txt",
+      "addr": 14957,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「お主らが“魔王の森”と呼ぶこの地を守って貰お\n　う」",
+      "en": "\"You will protect this territory you humans call the 'Demon Lord's Forest.'\""
+    },
+    {
+      "id": "pro.txt:0x03aaf",
+      "sub": "pro.txt",
+      "addr": 15023,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「なるほど……」",
+      "en": "\"I get it...\""
+    },
+    {
+      "id": "pro.txt:0x03ac3",
+      "sub": "pro.txt",
+      "addr": 15043,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "　これまで、冒険者として散々倒してきた魔物の役\n　をやれという事か。",
+      "en": "So she wants me playing the role of the very monsters I used to slay as an adventurer."
+    },
+    {
+      "id": "pro.txt:0x03b2e",
+      "sub": "pro.txt",
+      "addr": 15150,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「詳しい事は……」",
+      "en": "\"As for the details...\""
+    },
+    {
+      "id": "pro.txt:0x03b53",
+      "sub": "pro.txt",
+      "addr": 15187,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　魔王が指を鳴らした。",
+      "en": "The Demon Lord snaps her fingers."
+    },
+    {
+      "id": "pro.txt:0x03b9b",
+      "sub": "pro.txt",
+      "addr": 15259,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　先ほど、シアを運んできた悪魔族の女がやってき\n　た。",
+      "en": "The demoness who dragged Shia in earlier steps forward."
+    },
+    {
+      "id": "pro.txt:0x03c34",
+      "sub": "pro.txt",
+      "addr": 15412,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「我が部下の一人、メリルだ」",
+      "en": "\"This is one of my subordinates, Merril.\""
+    },
+    {
+      "id": "pro.txt:0x03c76",
+      "sub": "pro.txt",
+      "addr": 15478,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「お主をこの者に預けるゆえ、学べ」",
+      "en": "\"I am placing you in her care. Learn from her.\""
+    },
+    {
+      "id": "pro.txt:0x03c9c",
+      "sub": "pro.txt",
+      "addr": 15516,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　俺にそう伝えた後、魔王はメリルに向かって命じ\n　た。",
+      "en": "After telling me that, the Demon Lord gives Merril her orders."
+    },
+    {
+      "id": "pro.txt:0x03cf9",
+      "sub": "pro.txt",
+      "addr": 15609,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「この者、しばらくお主の部下として使え」",
+      "en": "\"Take this man under your wing for the time being.\""
+    },
+    {
+      "id": "pro.txt:0x03d7b",
+      "sub": "pro.txt",
+      "addr": 15739,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「はっ！」",
+      "en": "\"Yes, my lady!\""
+    },
+    {
+      "id": "pro.txt:0x03d89",
+      "sub": "pro.txt",
+      "addr": 15753,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルは魔王に頭を下げた後、俺を睨みつけた。",
+      "en": "Merril bows to the Demon Lord, then shoots me a sharp glare."
+    },
+    {
+      "id": "pro.txt:0x03dd5",
+      "sub": "pro.txt",
+      "addr": 15829,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「人間の部下など使う気にはなれないけど、魔王様\n　の命令だから仕方なく使ってあげる。\n　死ぬ気で働きなさい」",
+      "en": "\"I have no desire to manage a human, but Lady Demon Lord ordered it. You'd better work like your life depends on it.\""
+    },
+    {
+      "id": "pro.txt:0x03e47",
+      "sub": "pro.txt",
+      "addr": 15943,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　……嫌われているようだ。",
+      "en": "...Yeah, she definitely hates me."
+    },
+    {
+      "id": "pro.txt:0x03e74",
+      "sub": "pro.txt",
+      "addr": 15988,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　なるほど。",
+      "en": "Got it."
+    },
+    {
+      "id": "pro.txt:0x03e8b",
+      "sub": "pro.txt",
+      "addr": 16011,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "「魔王様。\n　この女も犯せって事ですね」",
+      "en": "\"Lady Demon Lord.\nYou want me to fuck this one too?\""
+    },
+    {
+      "id": "pro.txt:0x03eb8",
+      "sub": "pro.txt",
+      "addr": 16056,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺の発言にメリルは怯んで、二歩ほど下がった。",
+      "en": "Merril flinches at my words and takes two steps back."
+    },
+    {
+      "id": "pro.txt:0x03eea",
+      "sub": "pro.txt",
+      "addr": 16106,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　まあ、目の前で女を犯しているのだ。",
+      "en": "Well, I am literally fucking a woman right in front of her."
+    },
+    {
+      "id": "pro.txt:0x03f12",
+      "sub": "pro.txt",
+      "addr": 16146,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　説得力は山ほどあるだろう。",
+      "en": "Gives my threat plenty of weight."
+    },
+    {
+      "id": "pro.txt:0x03f39",
+      "sub": "pro.txt",
+      "addr": 16185,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "「冗談だ。\n　ああ、この女は連れて行くけど……良いよな」",
+      "en": "\"Just kidding.\nOh, I'm taking this girl with me... That cool with you?\""
+    },
+    {
+      "id": "pro.txt:0x03f76",
+      "sub": "pro.txt",
+      "addr": 16246,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　俺はシアの膣内に射精しながら、そう伝えた。",
+      "en": "I ask as I shoot yet another load into Shia's pussy."
+    },
+    {
+      "id": "pro.txt:0x03ff6",
+      "sub": "pro.txt",
+      "addr": 16374,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「好きにするが良い」",
+      "en": "\"Do as you please.\""
+    },
+    {
+      "id": "pro.txt:0x0401d",
+      "sub": "pro.txt",
+      "addr": 16413,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "　魔王は少し呆れたように溜息を吐き、気を取り直\n　した。",
+      "en": "The Demon Lord lets out a faintly exasperated sigh before composing herself."
+    },
+    {
+      "id": "pro.txt:0x040aa",
+      "sub": "pro.txt",
+      "addr": 16554,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「我がお主に命じるのは二つ」",
+      "en": "\"I have two orders for you.\""
+    },
+    {
+      "id": "pro.txt:0x040d1",
+      "sub": "pro.txt",
+      "addr": 16593,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「……なんだ？」",
+      "en": "\"...What are they?\""
+    },
+    {
+      "id": "pro.txt:0x04107",
+      "sub": "pro.txt",
+      "addr": 16647,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「我を守れ」",
+      "en": "\"Protect me.\""
+    },
+    {
+      "id": "pro.txt:0x0411e",
+      "sub": "pro.txt",
+      "addr": 16670,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "俺",
+      "jp": "「……当然だな。\n　了解した。\n　もう一つは？」",
+      "en": "\"...Naturally.\nGot it.\nAnd the second?\""
+    },
+    {
+      "id": "pro.txt:0x04176",
+      "sub": "pro.txt",
+      "addr": 16758,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「今のお主の力では、我の傍に侍る事は許されぬ」",
+      "en": "\"With your current strength, you are not fit to serve at my side.\""
+    },
+    {
+      "id": "pro.txt:0x041ca",
+      "sub": "pro.txt",
+      "addr": 16842,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「早く強くなり、我の傍に侍れ」",
+      "en": "\"Grow strong quickly, and earn your place beside me.\""
+    },
+    {
+      "id": "pro.txt:0x041f3",
+      "sub": "pro.txt",
+      "addr": 16883,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「……それ、遠回しなプロポーズ？」",
+      "en": "\"...Is that a roundabout proposal?\""
+    },
+    {
+      "id": "pro.txt:0x0423b",
+      "sub": "pro.txt",
+      "addr": 16955,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「ふふふ……\n　そうとっても良いが、それなりの力を求めるぞ。\n　我も抱く男は選ぶ方でな」",
+      "en": "\"Heh heh heh...\nTake it as you will, but I demand real power.\nI'm picky about the men I bed, too.\""
+    },
+    {
+      "id": "pro.txt:0x042a0",
+      "sub": "pro.txt",
+      "addr": 17056,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「はは……」",
+      "en": "\"Haha...\""
+    },
+    {
+      "id": "pro.txt:0x042bf",
+      "sub": "pro.txt",
+      "addr": 17087,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　魔王の夫か。",
+      "en": "The Demon Lord's husband, huh."
+    },
+    {
+      "id": "pro.txt:0x042d1",
+      "sub": "pro.txt",
+      "addr": 17105,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "　そんな立場に興味は無いが、抱く事には興味があ\n　るな。",
+      "en": "I couldn't care less about the title, but bedding her? Now that has my attention."
+    },
+    {
+      "id": "pro.txt:0x0430e",
+      "sub": "pro.txt",
+      "addr": 17166,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　この魔王が、男の前でどのような態度を示すのか。",
+      "en": "Makes me wonder how this Demon Lord acts when a man's on top of her."
+    },
+    {
+      "id": "pro.txt:0x04342",
+      "sub": "pro.txt",
+      "addr": 17218,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "　俺のモノはシアの膣内に納められているのに、興\n　味が出てしまった。",
+      "en": "Here my dick is buried inside Shia, and I'm already getting curious."
+    },
+    {
+      "id": "pro.txt:0x0438b",
+      "sub": "pro.txt",
+      "addr": 17291,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "　反省するように、さらに強くシアの膣内で腰を動\n　かした。",
+      "en": "As if to make up for it, I drive my hips even harder into Shia."
+    },
+    {
+      "id": "pro.txt:0x0441a",
+      "sub": "pro.txt",
+      "addr": 17434,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「発情するのは良いが、返事はどうした？」",
+      "en": "\"Get as randy as you like, but where is my answer?\""
+    },
+    {
+      "id": "pro.txt:0x0444d",
+      "sub": "pro.txt",
+      "addr": 17485,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "「ああ、わかった。\n　できるだけ早く強くなり、お前の……」",
+      "en": "\"Right, got it.\nI'll get strong as fast as I can and serve...\""
+    },
+    {
+      "id": "pro.txt:0x04493",
+      "sub": "pro.txt",
+      "addr": 17555,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "「……待て。\n　名前はなんて言うんだ？」",
+      "en": "\"...Hold on.\nWhat's your name, anyway?\""
+    },
+    {
+      "id": "pro.txt:0x044c0",
+      "sub": "pro.txt",
+      "addr": 17600,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "　考えてみれば、仕える相手の名前を知らなかった。",
+      "en": "Come to think of it, I don't even know the name of the boss I'm serving."
+    },
+    {
+      "id": "pro.txt:0x04516",
+      "sub": "pro.txt",
+      "addr": 17686,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "心優しい魔王様",
+      "jp": "「……フォーゼロッテだ」",
+      "en": "\"...Fourzelotte.\""
+    },
+    {
+      "id": "pro.txt:0x04539",
+      "sub": "pro.txt",
+      "addr": 17721,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "俺",
+      "jp": "「できるだけ早く強くなり、フォーゼロッテ魔王陛\n　下の傍に仕えよう」",
+      "en": "\"I'll get strong fast and serve at your side, Your Majesty, Demon Lord Fourzelotte.\""
+    },
+    {
+      "id": "pro.txt:0x045a4",
+      "sub": "pro.txt",
+      "addr": 17828,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「よろしい。\n　……それで、お主の名は？」",
+      "en": "\"Very good.\n...And what is your name?\""
+    },
+    {
+      "id": "pro.txt:0x045da",
+      "sub": "pro.txt",
+      "addr": 17882,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「知らなかったのかよ」",
+      "en": "\"Wait, you didn't know?!\""
+    },
+    {
+      "id": "pro.txt:0x04616",
+      "sub": "pro.txt",
+      "addr": 17942,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「告げられた覚えは無いぞ」",
+      "en": "\"I don't recall you ever giving it.\""
+    },
+    {
+      "id": "pro.txt:0x0463b",
+      "sub": "pro.txt",
+      "addr": 17979,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "俺",
+      "jp": "「ダークスだ」",
+      "en": "\"It's Darkus.\""
+    },
+    {
+      "id": "pro.txt:0x0466f",
+      "sub": "pro.txt",
+      "addr": 18031,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「では、ダークス。\n　これより、お主は我の忠実な僕だ」",
+      "en": "\"Then, Darkus.\nFrom this day forth, you are my loyal servant.\""
+    },
+    {
+      "id": "pro.txt:0x046b9",
+      "sub": "pro.txt",
+      "addr": 18105,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　こうして、冒険者ダークスは死に……",
+      "en": "And so, Darkus the adventurer died..."
+    },
+    {
+      "id": "pro.txt:0x046e1",
+      "sub": "pro.txt",
+      "addr": 18145,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　魔王の部下ダークスの人生が始まった。",
+      "en": "And Darkus, servant of the Demon Lord, began his new life."
+    },
+    {
+      "id": "pro.txt:0x04796",
+      "sub": "pro.txt",
+      "addr": 18326,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ？\n　この部屋は？」",
+      "en": "\"What is this?\nWhat's this room?\""
+    },
+    {
+      "id": "pro.txt:0x047b7",
+      "sub": "pro.txt",
+      "addr": 18359,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は悪魔族の女、メリルに案内された部屋に足を\n　踏み入れた。",
+      "en": "I step into the room the demoness Merril led me to."
+    },
+    {
+      "id": "pro.txt:0x04842",
+      "sub": "pro.txt",
+      "addr": 18498,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「今日から貴方の家よ」",
+      "en": "\"Starting today, it's your home.\""
+    },
+    {
+      "id": "pro.txt:0x04869",
+      "sub": "pro.txt",
+      "addr": 18537,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ここがか？」",
+      "en": "\"This place?\""
+    },
+    {
+      "id": "pro.txt:0x04895",
+      "sub": "pro.txt",
+      "addr": 18581,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「不満？」",
+      "en": "\"Got a problem with it?\""
+    },
+    {
+      "id": "pro.txt:0x048b0",
+      "sub": "pro.txt",
+      "addr": 18608,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、別に……地下迷宮内にもこういった部屋が\n　あるんだなと感心しただけだ」",
+      "en": "\"Nah, nothing like that... I'm just surprised a dungeon has rooms like this.\""
+    },
+    {
+      "id": "pro.txt:0x0491d",
+      "sub": "pro.txt",
+      "addr": 18717,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「なかなか動じないわね。\n　人間ってのはみんなそんな感じなの？」",
+      "en": "\"You take things in stride pretty fast.\nAre all humans like you?\""
+    },
+    {
+      "id": "pro.txt:0x0496f",
+      "sub": "pro.txt",
+      "addr": 18799,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「どうだろうな。\n　冒険者なんかやっていたから、多少の事じゃ驚か\n　ないだけだと思うぞ」",
+      "en": "\"Who knows.\nI was an adventurer, so I guess it just takes more than this to rattle me.\""
+    },
+    {
+      "id": "pro.txt:0x049dc",
+      "sub": "pro.txt",
+      "addr": 18908,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はそう返事しながら部屋を見て回る。",
+      "en": "Chatting with her, I look around the room."
+    },
+    {
+      "id": "pro.txt:0x04a06",
+      "sub": "pro.txt",
+      "addr": 18950,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ベッドに机、椅子。",
+      "en": "A bed, a desk, a chair."
+    },
+    {
+      "id": "pro.txt:0x04a1e",
+      "sub": "pro.txt",
+      "addr": 18974,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　隅にはキッチン、バスルーム、トイレ。",
+      "en": "In the corner: a kitchen, bathroom, and toilet."
+    },
+    {
+      "id": "pro.txt:0x04a48",
+      "sub": "pro.txt",
+      "addr": 19016,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　質素ではあるが、設備は揃っている。",
+      "en": "Simple, sure, but it's got all the essentials."
+    },
+    {
+      "id": "pro.txt:0x04a70",
+      "sub": "pro.txt",
+      "addr": 19056,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　しかし……",
+      "en": "Wait..."
+    },
+    {
+      "id": "pro.txt:0x04a8d",
+      "sub": "pro.txt",
+      "addr": 19085,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……人間用だな」",
+      "en": "\"...It's built for humans.\""
+    },
+    {
+      "id": "pro.txt:0x04aeb",
+      "sub": "pro.txt",
+      "addr": 19179,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「変かしら？」",
+      "en": "\"Is that strange?\""
+    },
+    {
+      "id": "pro.txt:0x04b0a",
+      "sub": "pro.txt",
+      "addr": 19210,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、魔物サイズじゃないんだなと思って」",
+      "en": "\"Just figured it'd be monster-sized, that's all.\""
+    },
+    {
+      "id": "pro.txt:0x04b52",
+      "sub": "pro.txt",
+      "addr": 19282,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「部屋を使うような者達は、ほとんどが人間の容姿\n　なのよ」",
+      "en": "\"Most of the ones who actually use rooms have humanoid bodies.\""
+    },
+    {
+      "id": "pro.txt:0x04b9e",
+      "sub": "pro.txt",
+      "addr": 19358,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、なるほど」",
+      "en": "\"Ah, makes sense.\""
+    },
+    {
+      "id": "pro.txt:0x04bb4",
+      "sub": "pro.txt",
+      "addr": 19380,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　目の前のメリルも人間と変わらない。",
+      "en": "Merril standing right in front of me looks just like a human, too."
+    },
+    {
+      "id": "pro.txt:0x04be9",
+      "sub": "pro.txt",
+      "addr": 19433,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「だから部屋のサイズも人間用と……」",
+      "en": "\"So the rooms are human-sized to match...\""
+    },
+    {
+      "id": "pro.txt:0x04c2b",
+      "sub": "pro.txt",
+      "addr": 19499,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「ここは狭いけど、出世すればもっと良い部屋に移\n　れるわ。\n　励みなさい」",
+      "en": "\"It's cramped, sure, but get promoted and you can move into a nicer place.\nWork hard.\""
+    },
+    {
+      "id": "pro.txt:0x04c88",
+      "sub": "pro.txt",
+      "addr": 19592,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「へいへい。\n　で、俺は何をすれば良いんだ？」",
+      "en": "\"Yeah, yeah.\nSo, what exactly am I supposed to be doing?\""
+    },
+    {
+      "id": "pro.txt:0x04cd5",
+      "sub": "pro.txt",
+      "addr": 19669,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「それについての説明は別の場所でやった方がわか\n　りやすいわね。\n　付いてきなさい」",
+      "en": "\"That'll be easier to explain somewhere else.\nCome with me.\""
+    },
+    {
+      "id": "pro.txt:0x04d49",
+      "sub": "pro.txt",
+      "addr": 19785,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「……と、その前に。\n　そっちの女は寝かせておいたら？」",
+      "en": "\"...Actually, first.\nShouldn't you put that woman down somewhere?\""
+    },
+    {
+      "id": "pro.txt:0x04d93",
+      "sub": "pro.txt",
+      "addr": 19859,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……そうだな」",
+      "en": "\"...Good point.\""
+    },
+    {
+      "id": "pro.txt:0x04db6",
+      "sub": "pro.txt",
+      "addr": 19894,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺に散々に弄られ、気を失ったままのシアをベッ\n　ドに寝かせた。",
+      "en": "I lay Shia--still out cold after I had my way with her--onto the bed."
+    },
+    {
+      "id": "pro.txt:0x04e43",
+      "sub": "pro.txt",
+      "addr": 20035,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「衣服は……後で適当に用意してあげるわ」",
+      "en": "\"I'll grab some clothes for her later.\""
+    },
+    {
+      "id": "pro.txt:0x04e7c",
+      "sub": "pro.txt",
+      "addr": 20092,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そりゃどうも」",
+      "en": "\"Appreciate it.\""
+    },
+    {
+      "id": "pro.txt:0x04e90",
+      "sub": "pro.txt",
+      "addr": 20112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺が剥いだので、シアはほぼ全裸だ。",
+      "en": "Since I tore everything off her, Shia's practically stark naked."
+    },
+    {
+      "id": "pro.txt:0x04ec5",
+      "sub": "pro.txt",
+      "addr": 20165,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ここに他の連中が来る事は？」",
+      "en": "\"Do others ever come around here?\""
+    },
+    {
+      "id": "pro.txt:0x04f01",
+      "sub": "pro.txt",
+      "addr": 20225,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「他の連中？」",
+      "en": "\"Others?\""
+    },
+    {
+      "id": "pro.txt:0x04f20",
+      "sub": "pro.txt",
+      "addr": 20256,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「人間や魔物だ」",
+      "en": "\"Humans or monsters.\""
+    },
+    {
+      "id": "pro.txt:0x04f4e",
+      "sub": "pro.txt",
+      "addr": 20302,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「魔王様が生きている限り、人間がここに来る事は\n　まず無いわ」",
+      "en": "\"As long as Lady Demon Lord lives, humans won't be setting foot down here.\""
+    },
+    {
+      "id": "pro.txt:0x04f9e",
+      "sub": "pro.txt",
+      "addr": 20382,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": "\"Huh?\""
+    },
+    {
+      "id": "pro.txt:0x04fc4",
+      "sub": "pro.txt",
+      "addr": 20420,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ここは、魔王様の居る場所よりも地下になるの」",
+      "en": "\"We're deeper underground than Lady Demon Lord's chamber.\""
+    },
+    {
+      "id": "pro.txt:0x05003",
+      "sub": "pro.txt",
+      "addr": 20483,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……つまり、魔王様を倒さない限り、ここには達\n　しないという事か」",
+      "en": "\"...So nobody gets down here unless they beat Lady Demon Lord first.\""
+    },
+    {
+      "id": "pro.txt:0x05066",
+      "sub": "pro.txt",
+      "addr": 20582,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「そうよ。\n　あと、貴方が心配している魔物に関しては……」",
+      "en": "\"Exactly.\nAs for the monsters you're worried about...\""
+    },
+    {
+      "id": "pro.txt:0x050b4",
+      "sub": "pro.txt",
+      "addr": 20660,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルは扉を指差した。",
+      "en": "Merril points toward the door."
+    },
+    {
+      "id": "pro.txt:0x050d0",
+      "sub": "pro.txt",
+      "addr": 20688,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　何人……何匹か？……の魔物が扉の向こうからこっ\n　ちを見ている。",
+      "en": "Several--uh, how do you count them?--monsters are peeking in from the hallway."
+    },
+    {
+      "id": "pro.txt:0x05117",
+      "sub": "pro.txt",
+      "addr": 20759,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　その目に、怯えがある者も居る。",
+      "en": "Some of them actually look scared."
+    },
+    {
+      "id": "pro.txt:0x05183",
+      "sub": "pro.txt",
+      "addr": 20867,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「新入りよ。\n　安心して」",
+      "en": "\"He's a new recruit.\nNothing to worry about.\""
+    },
+    {
+      "id": "pro.txt:0x051a2",
+      "sub": "pro.txt",
+      "addr": 20898,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　メリルの言葉に、魔物達は安心したように離れて\n　いった。",
+      "en": "Reassured by Merril's words, the monsters scatter."
+    },
+    {
+      "id": "pro.txt:0x051fb",
+      "sub": "pro.txt",
+      "addr": 20987,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ここでは、魔物よりも貴方の方が危険なのよ」",
+      "en": "\"Around here, you're far more dangerous than the monsters.\""
+    },
+    {
+      "id": "pro.txt:0x05238",
+      "sub": "pro.txt",
+      "addr": 21048,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……なるほど」",
+      "en": "\"...Fair point.\""
+    },
+    {
+      "id": "pro.txt:0x0525b",
+      "sub": "pro.txt",
+      "addr": 21083,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　考えてみれば、そうだな。",
+      "en": "Come to think of it, she's right."
+    },
+    {
+      "id": "pro.txt:0x05279",
+      "sub": "pro.txt",
+      "addr": 21113,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ここに住んでいるなら、乱入者は人間の方だ。",
+      "en": "From the monsters' point of view, humans are the intruders."
+    },
+    {
+      "id": "pro.txt:0x052f1",
+      "sub": "pro.txt",
+      "addr": 21233,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「それに、魔王様の部下になった貴方を襲おうと考\n　える不届き者は……この辺りには居ないから安心\n　して」",
+      "en": "\"Besides, no fool around here would dare attack someone under Lady Demon Lord's banner, so relax.\""
+    },
+    {
+      "id": "pro.txt:0x0536c",
+      "sub": "pro.txt",
+      "addr": 21356,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「この辺りには……ね」",
+      "en": "\"'Around here,' huh...\""
+    },
+    {
+      "id": "pro.txt:0x05386",
+      "sub": "pro.txt",
+      "addr": 21382,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　違う場所になら居る可能性があるのか。",
+      "en": "Meaning somewhere else, they might?"
+    },
+    {
+      "id": "pro.txt:0x053ca",
+      "sub": "pro.txt",
+      "addr": 21450,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「一応、扉は魔法の鍵がついているから、地上の変\n　な場所よりは安全よ」",
+      "en": "\"The door has a magic lock too, so it's safer than some shady inn up on the surface.\""
+    },
+    {
+      "id": "pro.txt:0x05415",
+      "sub": "pro.txt",
+      "addr": 21525,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　そう言って、メリルは魔法の鍵の簡単な使い方を\n　説明してくれた。",
+      "en": "With that, Merril gives me a quick rundown on how the magic lock works."
+    },
+    {
+      "id": "pro.txt:0x05469",
+      "sub": "pro.txt",
+      "addr": 21609,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「後の心配は……」",
+      "en": "\"Only other worry is...\""
+    },
+    {
+      "id": "pro.txt:0x0548e",
+      "sub": "pro.txt",
+      "addr": 21646,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　シアか……",
+      "en": "Shia..."
+    },
+    {
+      "id": "pro.txt:0x0549e",
+      "sub": "pro.txt",
+      "addr": 21662,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は魔王の部下となる事に納得したが、シアはし\n　ていない。",
+      "en": "I've made peace with serving the Demon Lord, sure, but Shia sure hasn't."
+    },
+    {
+      "id": "pro.txt:0x054df",
+      "sub": "pro.txt",
+      "addr": 21727,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺にされた事を恨みに思えば……",
+      "en": "If she holds a grudge for what I did to her..."
+    },
+    {
+      "id": "pro.txt:0x0554b",
+      "sub": "pro.txt",
+      "addr": 21835,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「危険ね。\n　縛っておいたら？」",
+      "en": "\"Too risky.\nWhy not just tie her up?\""
+    },
+    {
+      "id": "pro.txt:0x0557d",
+      "sub": "pro.txt",
+      "addr": 21885,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど。\n　流石は悪魔族。\n　考える事が酷い」",
+      "en": "\"Aha.\nSpoken like a true demon.\nCold as ice.\""
+    },
+    {
+      "id": "pro.txt:0x055cf",
+      "sub": "pro.txt",
+      "addr": 21967,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「この女は部屋じゃなくて牢屋に放り込みたかった\n　のに、貴方が抵抗したからでしょ」",
+      "en": "\"I wanted to throw her in a cell instead of your room, remember? You're the one who objected.\""
+    },
+    {
+      "id": "pro.txt:0x05633",
+      "sub": "pro.txt",
+      "addr": 22067,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは。\n　まだ、口と後ろの穴を使ってないんだ」",
+      "en": "\"Hahaha.\nHey, I haven't even tried her mouth or her ass yet.\""
+    },
+    {
+      "id": "pro.txt:0x05684",
+      "sub": "pro.txt",
+      "addr": 22148,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……はぁ」",
+      "en": "\"...*sigh*\""
+    },
+    {
+      "id": "pro.txt:0x056c9",
+      "sub": "pro.txt",
+      "addr": 22217,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "　ベッドの上に裸のシアを縛りつけた後、メリルの\n　案内で次に向かったのは俺の部屋から五分ぐらい\n　歩いた場所だった。",
+      "en": "After tying naked Shia to the bed, I follow Merril to a place about five minutes' walk from my room."
+    },
+    {
+      "id": "pro.txt:0x05750",
+      "sub": "pro.txt",
+      "addr": 22352,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ずいぶんと賑やかな場所だな」",
+      "en": "\"Pretty lively place you've got here.\""
+    },
+    {
+      "id": "pro.txt:0x05772",
+      "sub": "pro.txt",
+      "addr": 22386,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は冒険者達がたむろしていた酒場兼宿屋を思い\n　出した。",
+      "en": "It reminds me of the tavern-inns where adventurers used to hang out."
+    },
+    {
+      "id": "pro.txt:0x057b1",
+      "sub": "pro.txt",
+      "addr": 22449,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　そこに武器屋や道具屋を合わせたような場所だと\n　推測できる。",
+      "en": "Looks like it doubles as a weapon and item shop, too."
+    },
+    {
+      "id": "pro.txt:0x057f4",
+      "sub": "pro.txt",
+      "addr": 22516,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　見慣れないのは、人間型以外の魔物達が普通に酒\n　を飲んで談笑している姿だろうか。",
+      "en": "The only weird part is seeing non-humanoid monsters casually drinking and chatting away."
+    },
+    {
+      "id": "pro.txt:0x0584b",
+      "sub": "pro.txt",
+      "addr": 22603,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　改めて、ここが魔物側である事を認識させられる。",
+      "en": "Really drives home that I'm on the monsters' side now."
+    },
+    {
+      "id": "pro.txt:0x058c7",
+      "sub": "pro.txt",
+      "addr": 22727,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「えーっと……居た居た。\n　ラキアさーん！」",
+      "en": "\"Let's see... Ah, there she is.\nMiss Rakia!\""
+    },
+    {
+      "id": "pro.txt:0x05907",
+      "sub": "pro.txt",
+      "addr": 22791,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　メリルは混雑している場所から、一人の人物を見\n　つけ出し、手を振った。",
+      "en": "Spotting someone in the crowd, Merril waves her over."
+    },
+    {
+      "id": "pro.txt:0x0599c",
+      "sub": "pro.txt",
+      "addr": 22940,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「メリル様。\n　どうされました？」",
+      "en": "\"Lady Merril.\nHow may I assist you?\""
+    },
+    {
+      "id": "pro.txt:0x059c3",
+      "sub": "pro.txt",
+      "addr": 22979,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　一人のメイドらしき女性が、近付いてきた。",
+      "en": "A woman dressed like a maid approaches us."
+    },
+    {
+      "id": "pro.txt:0x05a73",
+      "sub": "pro.txt",
+      "addr": 23155,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「新人が来たから挨拶に」",
+      "en": "\"We've got a new recruit, so I brought him to say hello.\""
+    },
+    {
+      "id": "pro.txt:0x05a9e",
+      "sub": "pro.txt",
+      "addr": 23198,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルはそう言って、俺の腹を肘で軽く突いた。",
+      "en": "Saying that, Merril gives my ribs a light nudge with her elbow."
+    },
+    {
+      "id": "pro.txt:0x05ad0",
+      "sub": "pro.txt",
+      "addr": 23248,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　挨拶しろと言う事だろう。",
+      "en": "Guess that's my cue to introduce myself."
+    },
+    {
+      "id": "pro.txt:0x05b29",
+      "sub": "pro.txt",
+      "addr": 23337,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ダークス",
+      "jp": "「ダークスと言います。\n　美しいお嬢さん。\n　これから、色々とご迷惑をお掛けするかもしれま\n　せんが、よろしくお願いします」",
+      "en": "\"The name's Darkus, lovely lady.\nI might cause you a bit of trouble down the line, so please treat me well.\""
+    },
+    {
+      "id": "pro.txt:0x05bc6",
+      "sub": "pro.txt",
+      "addr": 23494,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「あらあら、ご丁寧に」",
+      "en": "\"Oh my, how polite.\""
+    },
+    {
+      "id": "pro.txt:0x05c62",
+      "sub": "pro.txt",
+      "addr": 23650,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「私の時とはえらい違いね」",
+      "en": "\"Quite a difference from how you treated me.\""
+    },
+    {
+      "id": "pro.txt:0x05c8d",
+      "sub": "pro.txt",
+      "addr": 23693,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「うーむ、なぜだか俺の本能がこの人を敵に回して\n　は駄目だと叫んでいるんだ」",
+      "en": "\"Hmm, dunno why, but every instinct I've got is screaming not to get on her bad side.\""
+    },
+    {
+      "id": "pro.txt:0x05d26",
+      "sub": "pro.txt",
+      "addr": 23846,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「あらあら」",
+      "en": "\"Oh my.\""
+    },
+    {
+      "id": "pro.txt:0x05d50",
+      "sub": "pro.txt",
+      "addr": 23888,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「その本能、間違ってないから大事にしなさい」",
+      "en": "\"Those instincts are dead on. Hold onto them.\""
+    },
+    {
+      "id": "pro.txt:0x05d8d",
+      "sub": "pro.txt",
+      "addr": 23949,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「やはりか……」",
+      "en": "\"Thought so...\""
+    },
+    {
+      "id": "pro.txt:0x05de9",
+      "sub": "pro.txt",
+      "addr": 24041,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「この店を取り仕切るギュンギュスカー商会のラキ\n　アさんよ」",
+      "en": "\"This is Miss Rakia of the Gyungyuscar Trading Co. She runs this shop.\""
+    },
+    {
+      "id": "pro.txt:0x05e44",
+      "sub": "pro.txt",
+      "addr": 24132,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ギュンギュスカー商会、フォーゼロッテ地下迷宮\n　支店、支店長のラキアです」",
+      "en": "\"I'm Rakia, branch manager of the Gyungyuscar Trading Co., Fourzelotte Dungeon Branch.\""
+    },
+    {
+      "id": "pro.txt:0x05eaf",
+      "sub": "pro.txt",
+      "addr": 24239,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「私に様を付けてくれているけど、素だったら私の\n　何倍も上の格を持つ悪魔だからね」",
+      "en": "\"She calls me 'Lady,' sure, but she's actually a demon leagues above my rank.\""
+    },
+    {
+      "id": "pro.txt:0x05f20",
+      "sub": "pro.txt",
+      "addr": 24352,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「本当なら、私はラキア様って呼ばなきゃいけない\n　んだけど、ラキアさんからのかなり強い希望で、\n　さん付けで呼んでいるわ」",
+      "en": "\"By rights I should be calling her 'Lady Rakia,' but she strongly insisted I stick to 'Miss Rakia' instead.\""
+    },
+    {
+      "id": "pro.txt:0x05fad",
+      "sub": "pro.txt",
+      "addr": 24493,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ややこしいんだな」",
+      "en": "\"Sounds complicated.\""
+    },
+    {
+      "id": "pro.txt:0x05fdf",
+      "sub": "pro.txt",
+      "addr": 24543,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「メリル様。\n　そんな風に言われると……恥ずかしいです」",
+      "en": "\"Lady Merril...\nWhen you put it like that, it's rather embarrassing.\""
+    },
+    {
+      "id": "pro.txt:0x06036",
+      "sub": "pro.txt",
+      "addr": 24630,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「まあ、下手に手を出さないようにって事だけ覚え\n　てくれれば良いわ。\n　ここでは、魔王様の次ぐらいに強い人だから」",
+      "en": "\"Just don't try anything stupid with her.\nShe's second only to Lady Demon Lord here.\""
+    },
+    {
+      "id": "pro.txt:0x060bb",
+      "sub": "pro.txt",
+      "addr": 24763,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そ、そうなのか？」",
+      "en": "\"S-Seriously?\""
+    },
+    {
+      "id": "pro.txt:0x060ed",
+      "sub": "pro.txt",
+      "addr": 24813,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「本当よ。\n　表立って戦う事は無いけどね」",
+      "en": "\"Dead serious.\nThough she never fights out in the open.\""
+    },
+    {
+      "id": "pro.txt:0x06129",
+      "sub": "pro.txt",
+      "addr": 24873,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へー」",
+      "en": "\"Whoa.\""
+    },
+    {
+      "id": "pro.txt:0x0614f",
+      "sub": "pro.txt",
+      "addr": 24911,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「で、貴方のやる事だけど……」",
+      "en": "\"Now, as for what you'll be doing...\""
+    },
+    {
+      "id": "pro.txt:0x06180",
+      "sub": "pro.txt",
+      "addr": 24960,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　そうだった。",
+      "en": "Right."
+    },
+    {
+      "id": "pro.txt:0x06192",
+      "sub": "pro.txt",
+      "addr": 24978,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺のする事を説明すると言われ、ここに連れて来\n　られたのだった。",
+      "en": "She brought me here to explain my job."
+    },
+    {
+      "id": "pro.txt:0x06221",
+      "sub": "pro.txt",
+      "addr": 25121,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「まずこのお店。\n　正式には長い名前があるけど、皆は“ラキアさん\n　のお店”って呼んでるわ」",
+      "en": "\"First, this shop.\nIt has a long official name, but everyone just calls it 'Miss Rakia's Shop.'\""
+    },
+    {
+      "id": "pro.txt:0x0629d",
+      "sub": "pro.txt",
+      "addr": 25245,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「ここであらゆる武器や道具が揃うから、必要な物\n　は自分で買って頂戴。\n　通貨は、人間の使ってるＢで大丈夫よ」",
+      "en": "\"They carry every weapon and item you'll need, so buy your own gear.\nHuman currency works fine--just pay in B.\""
+    },
+    {
+      "id": "pro.txt:0x0631e",
+      "sub": "pro.txt",
+      "addr": 25374,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「おう」",
+      "en": "\"Got it.\""
+    },
+    {
+      "id": "pro.txt:0x06344",
+      "sub": "pro.txt",
+      "addr": 25412,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そして、仲間もここで集めなさい」",
+      "en": "\"And this is where you recruit allies, too.\""
+    },
+    {
+      "id": "pro.txt:0x06377",
+      "sub": "pro.txt",
+      "addr": 25463,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「仲間？」",
+      "en": "\"Allies?\""
+    },
+    {
+      "id": "pro.txt:0x0639f",
+      "sub": "pro.txt",
+      "addr": 25503,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「一人で地下迷宮に入るなら、必要ないわ」",
+      "en": "\"Well, you don't need any if you plan on diving into the labyrinth solo.\""
+    },
+    {
+      "id": "pro.txt:0x063d8",
+      "sub": "pro.txt",
+      "addr": 25560,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、なるほど」",
+      "en": "\"Ah, gotcha.\""
+    },
+    {
+      "id": "pro.txt:0x063ee",
+      "sub": "pro.txt",
+      "addr": 25582,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　魔物達を仲間にしろと。",
+      "en": "She wants me to recruit monsters into my party."
+    },
+    {
+      "id": "pro.txt:0x06424",
+      "sub": "pro.txt",
+      "addr": 25636,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「後は、ラキアさんから仕事を貰って、それをこな\n　してくれれば良いわ」",
+      "en": "\"After that, just take jobs from Miss Rakia and get them done.\""
+    },
+    {
+      "id": "pro.txt:0x064f1",
+      "sub": "pro.txt",
+      "addr": 25841,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「仕事には、それに見合った報酬が出ます」",
+      "en": "\"Every job pays a reward matching the work.\""
+    },
+    {
+      "id": "pro.txt:0x0652c",
+      "sub": "pro.txt",
+      "addr": 25900,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　なるほど。",
+      "en": "I see."
+    },
+    {
+      "id": "pro.txt:0x0653c",
+      "sub": "pro.txt",
+      "addr": 25916,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　冒険者をやっている時と、やる事は変わらないな。",
+      "en": "It's pretty much the exact same gig I had as an adventurer."
+    },
+    {
+      "id": "pro.txt:0x06570",
+      "sub": "pro.txt",
+      "addr": 25968,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　仲間は人間じゃなくて魔物になるけど。",
+      "en": "Except my party members are monsters instead of humans."
+    },
+    {
+      "id": "pro.txt:0x065e2",
+      "sub": "pro.txt",
+      "addr": 26082,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「何か質問はある？」",
+      "en": "\"Any questions?\""
+    },
+    {
+      "id": "pro.txt:0x06607",
+      "sub": "pro.txt",
+      "addr": 26119,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、ない」",
+      "en": "\"Nope, none.\""
+    },
+    {
+      "id": "pro.txt:0x06619",
+      "sub": "pro.txt",
+      "addr": 26137,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　冒険者の頃と、仕事に変化は無い。",
+      "en": "The job itself hasn't changed a bit from my adventuring days."
+    },
+    {
+      "id": "pro.txt:0x0663f",
+      "sub": "pro.txt",
+      "addr": 26175,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　立場が変わっただけだ。",
+      "en": "Only my employer changed."
+    },
+    {
+      "id": "pro.txt:0x06675",
+      "sub": "pro.txt",
+      "addr": 26229,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「そう……\n　とりあえずは仕事に慣れる事。\n　功績に応じて出世できるから、頑張りなさい」",
+      "en": "\"Good...\nFor now, just get used to the work.\nEarn Merit to climb the ranks, so work hard.\""
+    },
+    {
+      "id": "pro.txt:0x066e0",
+      "sub": "pro.txt",
+      "addr": 26336,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「出世？」",
+      "en": "\"Climb the ranks?\""
+    },
+    {
+      "id": "pro.txt:0x06708",
+      "sub": "pro.txt",
+      "addr": 26376,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "メリル",
+      "jp": "「今の貴方の力じゃ、下っ端も下っ端の位置よ。\n　魔王様の役に立つ為にも頑張って上に登って欲し\n　いのだけど……\n　まったく、魔王様はどうして貴方なんかを……」",
+      "en": "\"As weak as you are, you're dead bottom rank. Climb up so you're useful to Lady Demon Lord... Honestly, why'd she pick you...\""
+    },
+    {
+      "id": "pro.txt:0x067ba",
+      "sub": "pro.txt",
+      "addr": 26554,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それは俺が聞きたい」",
+      "en": "\"That's what I want to know.\""
+    },
+    {
+      "id": "pro.txt:0x067e3",
+      "sub": "pro.txt",
+      "addr": 26595,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　考えてみれば、俺のどこを見込んだのだろう？",
+      "en": "Seriously, what did she even see in me?"
+    },
+    {
+      "id": "pro.txt:0x06813",
+      "sub": "pro.txt",
+      "addr": 26643,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　まあ、冒険者としてはそれなりの力を持っていた\n　が……",
+      "en": "Sure, I was a pretty solid adventurer back before I lost my strength, but..."
+    },
+    {
+      "id": "pro.txt:0x06850",
+      "sub": "pro.txt",
+      "addr": 26704,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　そんなものをあの魔王が欲するとは思えない。",
+      "en": "I can't imagine a Demon Lord like her wanting that."
+    },
+    {
+      "id": "pro.txt:0x068c8",
+      "sub": "pro.txt",
+      "addr": 26824,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「ともかく……\n　魔王様の命令、忘れてないわよね」",
+      "en": "\"Anyway...\nYou haven't forgotten Lady Demon Lord's orders, have you?\""
+    },
+    {
+      "id": "pro.txt:0x0690c",
+      "sub": "pro.txt",
+      "addr": 26892,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「早く強くなって傍に侍れ。\n　だよな」",
+      "en": "\"Get strong fast and serve by her side.\nRight?\""
+    },
+    {
+      "id": "pro.txt:0x06951",
+      "sub": "pro.txt",
+      "addr": 26961,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「それには功績を高め、偉くなれって意味もあるわ」",
+      "en": "\"That also means earning Merit and climbing the ranks.\""
+    },
+    {
+      "id": "pro.txt:0x0699f",
+      "sub": "pro.txt",
+      "addr": 27039,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「ただ力があるだけじゃ、魔王様の傍には侍れない\n　からね」",
+      "en": "\"Raw strength alone won't get you a spot beside Lady Demon Lord.\""
+    },
+    {
+      "id": "pro.txt:0x069eb",
+      "sub": "pro.txt",
+      "addr": 27115,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……なるほど。\n　了解した」",
+      "en": "\"...Got it.\nLoud and clear.\""
+    },
+    {
+      "id": "pro.txt:0x06a28",
+      "sub": "pro.txt",
+      "addr": 27176,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「私は行くわ。\n　これでも、色々と忙しいのよ」",
+      "en": "\"I'm heading off.\nBelieve it or not, I'm a busy woman.\""
+    },
+    {
+      "id": "pro.txt:0x06a68",
+      "sub": "pro.txt",
+      "addr": 27240,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、ちょっと待て」",
+      "en": "\"Oh, wait a sec.\""
+    },
+    {
+      "id": "pro.txt:0x06a82",
+      "sub": "pro.txt",
+      "addr": 27266,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は立ち去ろうとしたメリルを引き止めた。",
+      "en": "I stop Merril before she can walk off."
+    },
+    {
+      "id": "pro.txt:0x06aca",
+      "sub": "pro.txt",
+      "addr": 27338,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「なに？」",
+      "en": "\"What?\""
+    },
+    {
+      "id": "pro.txt:0x06ae5",
+      "sub": "pro.txt",
+      "addr": 27365,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そういえば、俺の装備はどうなった？\n　所持金とかも？」",
+      "en": "\"Come to think of it, what happened to my gear?\nAnd my cash?\""
+    },
+    {
+      "id": "pro.txt:0x06b31",
+      "sub": "pro.txt",
+      "addr": 27441,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　冒険者として魔王の前にまで到達したのだ。",
+      "en": "I made it all the way to the Demon Lord as an adventurer."
+    },
+    {
+      "id": "pro.txt:0x06b5f",
+      "sub": "pro.txt",
+      "addr": 27487,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　それなりの高級品で装備を揃えていた。",
+      "en": "I had some seriously top-shelf gear on me."
+    },
+    {
+      "id": "pro.txt:0x06b89",
+      "sub": "pro.txt",
+      "addr": 27529,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　所持金もそれなりに持っていた。",
+      "en": "Plenty of money in my pouch, too."
+    },
+    {
+      "id": "pro.txt:0x06bad",
+      "sub": "pro.txt",
+      "addr": 27565,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　しかし、今は服だけだ。",
+      "en": "Now all I've got are the clothes on my back."
+    },
+    {
+      "id": "pro.txt:0x06c11",
+      "sub": "pro.txt",
+      "addr": 27665,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「魔王様にぶっとばされた時に吹き飛んだんじゃな\n　い？」",
+      "en": "\"Probably got blown to bits when Lady Demon Lord blasted you, didn't it?\""
+    },
+    {
+      "id": "pro.txt:0x06c5d",
+      "sub": "pro.txt",
+      "addr": 27741,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　……なるほど。\n　ありえる。",
+      "en": "...Fair enough.\nSounds plausible."
+    },
+    {
+      "id": "pro.txt:0x06c8d",
+      "sub": "pro.txt",
+      "addr": 27789,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「支度金とか、もらえないのか？\n　流石にゼロからじゃ、何もできないぞ」",
+      "en": "\"No signing bonus or anything?\nI can't do much starting from absolute zero.\""
+    },
+    {
+      "id": "pro.txt:0x06d20",
+      "sub": "pro.txt",
+      "addr": 27936,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「そこは、この私がご相談に乗りましょう」",
+      "en": "\"I would be happy to assist you with that.\""
+    },
+    {
+      "id": "pro.txt:0x06d59",
+      "sub": "pro.txt",
+      "addr": 27993,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさんが？」",
+      "en": "\"You would, Miss Rakia?\""
+    },
+    {
+      "id": "pro.txt:0x06d89",
+      "sub": "pro.txt",
+      "addr": 28041,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　我がギュンギュスカー商会では、どのような状況の\n　方にも対応できるように、様々な仕事を用意してお\n　ります」",
+      "en": "\"Yes.\nHere at the Gyungyuscar Trading Co., we offer a wide range of jobs suited to any situation.\""
+    },
+    {
+      "id": "pro.txt:0x06e15",
+      "sub": "pro.txt",
+      "addr": 28181,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「仕事を用意？\n　金を貸してくれるんじゃないのか？」",
+      "en": "\"Jobs?\nYou mean you won't just lend me the money?\""
+    },
+    {
+      "id": "pro.txt:0x06e68",
+      "sub": "pro.txt",
+      "addr": 28264,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「我がギュンギュスカー商会は、個人の方相手にお\n　金の貸し借りは致しません」",
+      "en": "\"The Gyungyuscar Trading Co. does not make personal loans to individuals.\""
+    },
+    {
+      "id": "pro.txt:0x06ec6",
+      "sub": "pro.txt",
+      "addr": 28358,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「しかし、仕事と言っても装備を買う金も無いんだ\n　が……」",
+      "en": "\"Yeah, well, I don't even have the cash to buy gear for a job...\""
+    },
+    {
+      "id": "pro.txt:0x06f05",
+      "sub": "pro.txt",
+      "addr": 28421,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　流石に素手で迷宮に潜る気にはなれない。",
+      "en": "I'm not crazy enough to dive into a labyrinth bare-handed."
+    },
+    {
+      "id": "pro.txt:0x06f79",
+      "sub": "pro.txt",
+      "addr": 28537,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「大丈夫です。\n　お金を稼ぐ方法は、いくらでもありますから」",
+      "en": "\"Not to worry.\nThere are plenty of ways to earn a living.\""
+    },
+    {
+      "id": "pro.txt:0x06fc7",
+      "sub": "pro.txt",
+      "addr": 28615,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": "\"......\""
+    },
+    {
+      "id": "pro.txt:0x06fe2",
+      "sub": "pro.txt",
+      "addr": 28642,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はその日、皿洗いのアルバイトを頑張った。",
+      "en": "I spent the rest of that day washing dishes part-time."
+    },
+    {
+      "id": "pro.txt:0x07012",
+      "sub": "pro.txt",
+      "addr": 28690,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　早く偉くなってやると心に誓った一日目だった。",
+      "en": "And on day one, I swore I'd climb to the top as fast as humanly possible."
+    }
+  ]
+}

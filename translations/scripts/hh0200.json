@@ -1,0 +1,6006 @@
+{
+  "box_file": "hh0200.box",
+  "count": 600,
+  "entries": [
+    {
+      "id": "hh0201.txt:0x00034",
+      "sub": "hh0201.txt",
+      "addr": 52,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさん。\n　メリルを知らないか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0201.txt:0x000a9",
+      "sub": "hh0201.txt",
+      "addr": 169,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「仕事で忙しそうにしていましたよ。\n　しばらく、戻って来ないと思いますので……」",
+      "en": ""
+    },
+    {
+      "id": "hh0201.txt:0x0010b",
+      "sub": "hh0201.txt",
+      "addr": 267,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうなのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0201.txt:0x0012e",
+      "sub": "hh0201.txt",
+      "addr": 302,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺の指導役じゃないのか？",
+      "en": ""
+    },
+    {
+      "id": "hh0201.txt:0x0014c",
+      "sub": "hh0201.txt",
+      "addr": 332,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ほぼ、完全に放置状態だが……",
+      "en": ""
+    },
+    {
+      "id": "hh0201.txt:0x001b6",
+      "sub": "hh0201.txt",
+      "addr": 438,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「伝言なら受け付けますよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0201.txt:0x001e1",
+      "sub": "hh0201.txt",
+      "addr": 481,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いや良いよ。\n　大した用事じゃないから……」",
+      "en": ""
+    },
+    {
+      "id": "hh0201.txt:0x00223",
+      "sub": "hh0201.txt",
+      "addr": 547,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　まあ、しばらくは勝手にやっていて良いって事だ\n　な。",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x00034",
+      "sub": "hh0202.txt",
+      "addr": 52,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「確か、メリルや魔王様は悪魔族だよな」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x000a6",
+      "sub": "hh0202.txt",
+      "addr": 166,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ええ、そうですよ。\n　それがどうかしましたか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x000ea",
+      "sub": "hh0202.txt",
+      "addr": 234,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「同じ悪魔族でも、力の違いが大きいんだなと思っ\n　てな」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x00141",
+      "sub": "hh0202.txt",
+      "addr": 321,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「悪魔族と言っても、実は同一種族ではありません\n　ので」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x0018b",
+      "sub": "hh0202.txt",
+      "addr": 395,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうなのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x001b9",
+      "sub": "hh0202.txt",
+      "addr": 441,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　角の有無や数、羽の色、質、形状……多種多様で\n　す」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x00219",
+      "sub": "hh0202.txt",
+      "addr": 537,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「それが悪魔族とまとめられるのは、“契約”が出\n　来るかどうかです」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x0026f",
+      "sub": "hh0202.txt",
+      "addr": 623,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「契約？」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x00297",
+      "sub": "hh0202.txt",
+      "addr": 663,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　悪魔契約とも言われますが、自身を契約によって\n　縛る事で力を得る事です」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x0030b",
+      "sub": "hh0202.txt",
+      "addr": 779,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「縛り方は自由ですが、不自由であればあるほど、\n　限定的であればあるほど、大きな力を得る事がで\n　きます」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x00388",
+      "sub": "hh0202.txt",
+      "addr": 904,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へー……」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x003b2",
+      "sub": "hh0202.txt",
+      "addr": 946,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「有名な契約だと、“名前を知った相手に従う”や、\n“出会った人間の願いを一つ、叶える”などですね」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x00426",
+      "sub": "hh0202.txt",
+      "addr": 1062,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「あ、なるほど。\n　聞いた事があるな」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x0046b",
+      "sub": "hh0202.txt",
+      "addr": 1131,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「悪魔の代名詞的な契約です」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x00498",
+      "sub": "hh0202.txt",
+      "addr": 1176,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、メリルや魔王様もその契約をやっている\n　のか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x004f1",
+      "sub": "hh0202.txt",
+      "addr": 1265,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「さあ、どうでしょう？\n　普通は、自分が契約しているかどうかを公言した\n　りはしませんから」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x00560",
+      "sub": "hh0202.txt",
+      "addr": 1376,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「普通はって事は……\n　契約内容に、公言する事が入っている場合とかだ\n　な」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x005cc",
+      "sub": "hh0202.txt",
+      "addr": 1484,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「はい」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x005e5",
+      "sub": "hh0202.txt",
+      "addr": 1509,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほどな。\n　そういった特殊な力があるのか……便利だが……\n　なんでそんな事ができるんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x00665",
+      "sub": "hh0202.txt",
+      "addr": 1637,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「さあ？\n　わかりかねますが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x006a6",
+      "sub": "hh0202.txt",
+      "addr": 1702,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「それができるから悪魔族なのです」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x006d9",
+      "sub": "hh0202.txt",
+      "addr": 1753,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「よくわかった。\n　悪かったな。\n　くだらない話につき合わせて」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x00739",
+      "sub": "hh0202.txt",
+      "addr": 1849,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「いえいえ。\n　これから、一杯買い物をしてくれると信じていま\n　すので」",
+      "en": ""
+    },
+    {
+      "id": "hh0202.txt:0x00794",
+      "sub": "hh0202.txt",
+      "addr": 1940,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「う……」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00034",
+      "sub": "hh0203.txt",
+      "addr": 52,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさん。\n　前に話してくれた悪魔契約だけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x000b7",
+      "sub": "hh0203.txt",
+      "addr": 183,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「なにか疑問でもありましたか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x000e8",
+      "sub": "hh0203.txt",
+      "addr": 232,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「契約って、複数可能なのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00124",
+      "sub": "hh0203.txt",
+      "addr": 292,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ええ、いくつでも出来ますよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00160",
+      "sub": "hh0203.txt",
+      "addr": 352,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ですが……契約に反した時、その悪魔は消滅して\n　しまいますので、滅多に行われません」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x001c8",
+      "sub": "hh0203.txt",
+      "addr": 456,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どういう事だ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x001f8",
+      "sub": "hh0203.txt",
+      "addr": 504,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ラキア",
+      "jp": "「例えば……“Ａに従う”と言う契約と“Ａに従わ\n　ない”と言う契約をした場合、その悪魔は片方の\n　契約を実行する事で、もう片方の契約を反故する\n　事になります」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x002b9",
+      "sub": "hh0203.txt",
+      "addr": 697,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「悪魔契約は、可能な限り実行しなければならず、\n　故意に反故する事はできません」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x0031b",
+      "sub": "hh0203.txt",
+      "addr": 795,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00341",
+      "sub": "hh0203.txt",
+      "addr": 833,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「先ほどの“Ａに従う”の場合ですと、“Ａ”が命\n　令できる状態を維持しなければならないのです」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x003b1",
+      "sub": "hh0203.txt",
+      "addr": 945,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「“Ａ”が命令できる状態？」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x003eb",
+      "sub": "hh0203.txt",
+      "addr": 1003,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「“従う”ですので、自然とＡが命令できる状態を\n　維持すると言った内容が含まれるのです」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00455",
+      "sub": "hh0203.txt",
+      "addr": 1109,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へー、なかなか便利だな」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x0048d",
+      "sub": "hh0203.txt",
+      "addr": 1165,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「まあ、悪魔も馬鹿ではありませんし、契約内容は\n　絶対に忘れられないと言われていますので」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x004ec",
+      "sub": "hh0203.txt",
+      "addr": 1260,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　そうそう被ったりはしないって事か。",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00521",
+      "sub": "hh0203.txt",
+      "addr": 1313,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど。\n　ん……じゃあ、例えばその“Ａに従う”と言う契\n　約をした悪魔が、そのＡから“Ｂを守れ”と“Ｂ\n　を殺せ”と命じられた場合はどうなるんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x005cf",
+      "sub": "hh0203.txt",
+      "addr": 1487,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「その場合も、“Ａに従う”の契約に反するだろ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x0061d",
+      "sub": "hh0203.txt",
+      "addr": 1565,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「この場合は、後から出された命令が優先です」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x0065a",
+      "sub": "hh0203.txt",
+      "addr": 1626,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうなのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00688",
+      "sub": "hh0203.txt",
+      "addr": 1672,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　でなければ、命令の撤回ができませんから」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x006ce",
+      "sub": "hh0203.txt",
+      "addr": 1742,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x006f8",
+      "sub": "hh0203.txt",
+      "addr": 1784,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ラキア",
+      "jp": "「ですが、“Ａに従う”と“Ｂに従う”の契約をし\n　た者から、“Ｃを守れ”と“Ｃを殺せ”の命令を\n　それぞれに受けた場合、契約がぶつかりますので、\n　契約した悪魔は消滅してしまいます」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x007c2",
+      "sub": "hh0203.txt",
+      "addr": 1986,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……なかなか、怖いな」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x007f8",
+      "sub": "hh0203.txt",
+      "addr": 2040,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ですから、複数契約する悪魔は滅多にいません。\n　急にどうしたのですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00854",
+      "sub": "hh0203.txt",
+      "addr": 2132,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや……話の中で否定されたんだが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x0088d",
+      "sub": "hh0203.txt",
+      "addr": 2189,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「例えで出た“Ａに従う”って契約をした後、Ａを\n　殺して力だけを得る事が出来るんじゃないかと思っ\n　て」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00908",
+      "sub": "hh0203.txt",
+      "addr": 2312,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「そして、複数契約が可能なら“Ｂ”“Ｃ”と次々\n　に契約をして殺せば、どんどんと力を得る事がで\n　きるんじゃないかと思ったんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x0098e",
+      "sub": "hh0203.txt",
+      "addr": 2446,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "　が、話の中で、契約は可能な限り実行しなければ\n　ならず、故意に反故できないと言われたので仮説\n　は瓦解した。",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00a1c",
+      "sub": "hh0203.txt",
+      "addr": 2588,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「あはは……なるほど」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00a50",
+      "sub": "hh0203.txt",
+      "addr": 2640,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ラキア",
+      "jp": "「その案ですが……例え、Ａを殺す事が出来たとし\n　ても、Ａが死んでしまう事で契約は実行できなく\n　なってしまいますので、得られる力がなくなって\n　しまいます」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00b02",
+      "sub": "hh0203.txt",
+      "addr": 2818,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうなのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00b30",
+      "sub": "hh0203.txt",
+      "addr": 2864,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　契約は不自由なほど大きな力を得られますが、死\n　んだ人に従うなんて、何も不自由しないでしょ」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00bab",
+      "sub": "hh0203.txt",
+      "addr": 2987,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、そうだな……って事は契約中に得られる力\n　は変化するのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00c0e",
+      "sub": "hh0203.txt",
+      "addr": 3086,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「ええ、そうですよ。\n　昔なら１００の力を得られた契約も、今なら１０\n　の力しか得られないとか」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00c81",
+      "sub": "hh0203.txt",
+      "addr": 3201,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なかなか時代の流れを汲み取るんだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00cc5",
+      "sub": "hh0203.txt",
+      "addr": 3269,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　そしてダークス様は、私の気持ちを汲み取ってく\n　れます」",
+      "en": ""
+    },
+    {
+      "id": "hh0203.txt:0x00d1c",
+      "sub": "hh0203.txt",
+      "addr": 3356,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは。\n　注文させて貰います」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x00034",
+      "sub": "hh0204.txt",
+      "addr": 52,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさん。\n　前に言っていた悪魔族の契約に関してだが」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x000bb",
+      "sub": "hh0204.txt",
+      "addr": 187,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「なにか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x000d8",
+      "sub": "hh0204.txt",
+      "addr": 216,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさんが戦闘に出れないとか言っていたのと\n　関係あるのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x00139",
+      "sub": "hh0204.txt",
+      "addr": 313,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x00152",
+      "sub": "hh0204.txt",
+      "addr": 338,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、ほら……前に……」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x00170",
+      "sub": "hh0204.txt",
+      "addr": 368,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ラキアさんが直接戦えないとか言っていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x001b8",
+      "sub": "hh0204.txt",
+      "addr": 440,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「あ、ああ。\n　あれはまた違います」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x001ee",
+      "sub": "hh0204.txt",
+      "addr": 494,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「違うのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x0021a",
+      "sub": "hh0204.txt",
+      "addr": 538,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　あれは、我がギュンギュスカー商会の決まりです。\n　悪魔契約は関係ありません」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x00285",
+      "sub": "hh0204.txt",
+      "addr": 645,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、そうなんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x002b7",
+      "sub": "hh0204.txt",
+      "addr": 695,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　ギュンギュスカー商会に所属する者は、一切の戦\n　闘に参加しないのがルールなんです」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x00328",
+      "sub": "hh0204.txt",
+      "addr": 808,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へー、そりゃまたどうして？」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x00364",
+      "sub": "hh0204.txt",
+      "addr": 868,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「戦闘に参加すれば、私情が入ってしまいますから」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x003a5",
+      "sub": "hh0204.txt",
+      "addr": 933,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……時には裏切るって事か？」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x003e1",
+      "sub": "hh0204.txt",
+      "addr": 993,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「いえ、見捨てるんです。\n　ギュンギュスカー商会は、お金にならない場所に\n　常駐しませんので」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x00452",
+      "sub": "hh0204.txt",
+      "addr": 1106,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「な、なかなかクールだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x0048a",
+      "sub": "hh0204.txt",
+      "addr": 1162,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　そう思います」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x004c3",
+      "sub": "hh0204.txt",
+      "addr": 1219,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「ですが……\n　それがギュンギュスカー商会の信用であり、誇り\n　です」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x0051c",
+      "sub": "hh0204.txt",
+      "addr": 1308,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x00546",
+      "sub": "hh0204.txt",
+      "addr": 1350,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「ふふ。\n　私は、ダークス様とは、末永くお付き合いしたい\n　と考えていますよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0204.txt:0x005a7",
+      "sub": "hh0204.txt",
+      "addr": 1447,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「頑張って、金を稼ぐとしよう」",
+      "en": ""
+    },
+    {
+      "id": "hh0205.txt:0x00034",
+      "sub": "hh0205.txt",
+      "addr": 52,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「おっ。\n　久しぶりだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0205.txt:0x0009b",
+      "sub": "hh0205.txt",
+      "addr": 155,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そうね」",
+      "en": ""
+    },
+    {
+      "id": "hh0205.txt:0x000b6",
+      "sub": "hh0205.txt",
+      "addr": 182,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「今日は俺の面倒を見てくれるのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0205.txt:0x000f8",
+      "sub": "hh0205.txt",
+      "addr": 248,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「ふん。\n　今日も忙しいの。\n　じゃあね」",
+      "en": ""
+    },
+    {
+      "id": "hh0205.txt:0x00137",
+      "sub": "hh0205.txt",
+      "addr": 311,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルは行ってしまった。",
+      "en": ""
+    },
+    {
+      "id": "hh0205.txt:0x00155",
+      "sub": "hh0205.txt",
+      "addr": 341,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　寂しい。",
+      "en": ""
+    },
+    {
+      "id": "hh0205.txt:0x00163",
+      "sub": "hh0205.txt",
+      "addr": 355,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　が……",
+      "en": ""
+    },
+    {
+      "id": "hh0205.txt:0x0017c",
+      "sub": "hh0205.txt",
+      "addr": 380,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なにがそんなに忙しいのだろう？」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00059",
+      "sub": "hh0206.txt",
+      "addr": 89,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マキ",
+      "jp": "「ダークスさん！\n　大変です」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00089",
+      "sub": "hh0206.txt",
+      "addr": 137,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？\n　どうしたんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x000b7",
+      "sub": "hh0206.txt",
+      "addr": 183,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　珍しく、部屋にマキが飛び込んで来た。",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00127",
+      "sub": "hh0206.txt",
+      "addr": 295,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マキ",
+      "jp": "「メリルさんが処刑されるかもしれません」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00160",
+      "sub": "hh0206.txt",
+      "addr": 352,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……は？」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00188",
+      "sub": "hh0206.txt",
+      "addr": 392,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "マキ",
+      "jp": "「詳しい話はラキアさんからお願いします。\n　私もラキアさんにそう言われて、ダークスさんを\n　呼んで来るように言われて……ああ、とにかく急\n　いでください」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00236",
+      "sub": "hh0206.txt",
+      "addr": 566,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「わ、わかった」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00259",
+      "sub": "hh0206.txt",
+      "addr": 601,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はマキに急かされ、ラキアさんの店に行った。",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x002ff",
+      "sub": "hh0206.txt",
+      "addr": 767,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「メリル様が失敗をしました」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x0032e",
+      "sub": "hh0206.txt",
+      "addr": 814,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんはそう切り出した。",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00398",
+      "sub": "hh0206.txt",
+      "addr": 920,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「このフォーゼロッテ宮には、魔王様が大事にして\n　いるいくつかの宝玉が設置されています」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x0040f",
+      "sub": "hh0206.txt",
+      "addr": 1039,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「その宝玉の清掃作業中、冒険者に襲撃され、宝玉\n　を奪われてしまいました」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00478",
+      "sub": "hh0206.txt",
+      "addr": 1144,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「魔王様はかなりお怒りです」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x004a5",
+      "sub": "hh0206.txt",
+      "addr": 1189,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「メリルはどうしているんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x004e1",
+      "sub": "hh0206.txt",
+      "addr": 1249,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「宝玉を奪った冒険者を追撃中ですが……\n　かなり負傷しているようですので」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x0053d",
+      "sub": "hh0206.txt",
+      "addr": 1341,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「無理か。\n　しかし、冒険者が来るのは想定内だろう。\n　奪われたからって、処刑って事になるのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x005bf",
+      "sub": "hh0206.txt",
+      "addr": 1471,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「清掃作業が、魔王様の許可を得ていればそのよう\n　な事も無いのでしょうけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00621",
+      "sub": "hh0206.txt",
+      "addr": 1569,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「勝手にやっていたのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00659",
+      "sub": "hh0206.txt",
+      "addr": 1625,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ラキア",
+      "jp": "「そのようです。\n　そして、本来はそう簡単に持ち出せないように幾\n　重もの仕掛けがあるのですが、清掃作業の為に止\n　めていたようで……」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x006f5",
+      "sub": "hh0206.txt",
+      "addr": 1781,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そりゃ、死刑だな」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00727",
+      "sub": "hh0206.txt",
+      "addr": 1831,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「ええ。\n　ですが……ここで恩を売っておくのも悪くは無い\n　と思いますが？」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00786",
+      "sub": "hh0206.txt",
+      "addr": 1926,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「ふんっ。\n　魔王様に睨まれたヤツに恩を売っても仕方が無い\n　だろう」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x007d2",
+      "sub": "hh0206.txt",
+      "addr": 2002,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　恩は、今後が有望なヤツに売るものだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00816",
+      "sub": "hh0206.txt",
+      "addr": 2070,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「では言い方を変えましょう」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00843",
+      "sub": "hh0206.txt",
+      "addr": 2115,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00869",
+      "sub": "hh0206.txt",
+      "addr": 2153,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「このままでは、メリル様の部下であるダークス様\n　にも罪が及ぶかもしれません」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x008bc",
+      "sub": "hh0206.txt",
+      "addr": 2236,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　それは困る！",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x008db",
+      "sub": "hh0206.txt",
+      "addr": 2267,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……俺になにをしろと？」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00913",
+      "sub": "hh0206.txt",
+      "addr": 2323,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「とりあえず、宝玉の奪還が最優先ですね。\n　アレを取り返さない事には、魔王様に何を言って\n　も無駄でしょうから」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00996",
+      "sub": "hh0206.txt",
+      "addr": 2454,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「わかったが……\n　ラキアさんがメリルを助けようとする理由は？」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x009f5",
+      "sub": "hh0206.txt",
+      "addr": 2549,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「確かに不注意はありますけど、清掃作業は魔王様\n　の為にやっていた事ですから」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00a55",
+      "sub": "hh0206.txt",
+      "addr": 2645,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど。\n　……しかし、宝玉を奪った冒険者がまだ迷宮に居\n　るのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00abf",
+      "sub": "hh0206.txt",
+      "addr": 2751,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「その点はご安心を。\n　どうやら、道に迷っているようですので」",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00b11",
+      "sub": "hh0206.txt",
+      "addr": 2833,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　マヌケな連中だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00b27",
+      "sub": "hh0206.txt",
+      "addr": 2855,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　が、いつ抜け出されるかわからない。",
+      "en": ""
+    },
+    {
+      "id": "hh0206.txt:0x00b4f",
+      "sub": "hh0206.txt",
+      "addr": 2895,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　急いだ方が良いか。",
+      "en": ""
+    },
+    {
+      "id": "hh0207.txt:0x00035",
+      "sub": "hh0207.txt",
+      "addr": 53,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あいつらか」",
+      "en": ""
+    },
+    {
+      "id": "hh0207.txt:0x00047",
+      "sub": "hh0207.txt",
+      "addr": 71,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　宝玉を奪い、道に迷っている冒険者達。",
+      "en": ""
+    },
+    {
+      "id": "hh0207.txt:0x00071",
+      "sub": "hh0207.txt",
+      "addr": 113,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ラキアさんの部下が監視しているので間違いない。",
+      "en": ""
+    },
+    {
+      "id": "hh0207.txt:0x000a5",
+      "sub": "hh0207.txt",
+      "addr": 165,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　ひょっとして、ラキアさんの部下が道に迷わせて\n　いたりするのだろうか？",
+      "en": ""
+    },
+    {
+      "id": "hh0207.txt:0x000f2",
+      "sub": "hh0207.txt",
+      "addr": 242,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　聞いても答えてくれないだろうな。",
+      "en": ""
+    },
+    {
+      "id": "hh0207.txt:0x00118",
+      "sub": "hh0207.txt",
+      "addr": 280,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　とりあえず、宝玉を奪い返すか。",
+      "en": ""
+    },
+    {
+      "id": "hh0208.txt:0x00035",
+      "sub": "hh0208.txt",
+      "addr": 53,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「宝玉はどこだ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0208.txt:0x0004d",
+      "sub": "hh0208.txt",
+      "addr": 77,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は気絶している冒険者達の持ち物を物色する。",
+      "en": ""
+    },
+    {
+      "id": "hh0208.txt:0x0008c",
+      "sub": "hh0208.txt",
+      "addr": 140,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「これか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0208.txt:0x0009c",
+      "sub": "hh0208.txt",
+      "addr": 156,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　冒険者達には不似合いな拳ぐらいの大きさの珠が\n　一つ、見つかる。",
+      "en": ""
+    },
+    {
+      "id": "hh0208.txt:0x000e3",
+      "sub": "hh0208.txt",
+      "addr": 227,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　他にそれらしいものが無いし、この珠が発する異\n　質な気配から察するに、これで間違いないだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0208.txt:0x00155",
+      "sub": "hh0208.txt",
+      "addr": 341,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「しかし……」",
+      "en": ""
+    },
+    {
+      "id": "hh0208.txt:0x00174",
+      "sub": "hh0208.txt",
+      "addr": 372,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「メリルはこの程度の連中に宝玉を奪われたのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0208.txt:0x001a8",
+      "sub": "hh0208.txt",
+      "addr": 424,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　妙な違和感を持ちつつも、俺は宝玉を持って帰還\n　する事にした。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0008d",
+      "sub": "hh0209.txt",
+      "addr": 141,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ひっ……ぁ、……ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x000ad",
+      "sub": "hh0209.txt",
+      "addr": 173,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルは魔王様の前で、震えていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x000e2",
+      "sub": "hh0209.txt",
+      "addr": 226,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お邪魔します」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00154",
+      "sub": "hh0209.txt",
+      "addr": 340,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「……我は少々不機嫌だ。\n　くだらない用事なら、お主とて容赦はせんぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x001ac",
+      "sub": "hh0209.txt",
+      "addr": 428,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「怒るなよ。\n　ほら、これだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x001e0",
+      "sub": "hh0209.txt",
+      "addr": 480,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は取り返した宝玉を取り出した。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0024e",
+      "sub": "hh0209.txt",
+      "addr": 590,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「それは！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0026d",
+      "sub": "hh0209.txt",
+      "addr": 621,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルは驚く。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x002d1",
+      "sub": "hh0209.txt",
+      "addr": 721,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「……お主が取り戻したのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00300",
+      "sub": "hh0209.txt",
+      "addr": 768,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0032e",
+      "sub": "hh0209.txt",
+      "addr": 814,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「ご苦労であった。\n　褒めてつかわす」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00366",
+      "sub": "hh0209.txt",
+      "addr": 870,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ありがたき幸せ……でだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x003a8",
+      "sub": "hh0209.txt",
+      "addr": 936,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「メリルの極刑は免れん」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0041a",
+      "sub": "hh0209.txt",
+      "addr": 1050,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ひっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00439",
+      "sub": "hh0209.txt",
+      "addr": 1081,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　極刑って死刑だよな。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00460",
+      "sub": "hh0209.txt",
+      "addr": 1120,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そう言わずに。\n　俺、色々と世話になっているから……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x004ed",
+      "sub": "hh0209.txt",
+      "addr": 1261,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「駄目だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x004fb",
+      "sub": "hh0209.txt",
+      "addr": 1275,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　かなり怒っている。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00520",
+      "sub": "hh0209.txt",
+      "addr": 1312,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……どうあっても極刑？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00560",
+      "sub": "hh0209.txt",
+      "addr": 1376,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「当然だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0057b",
+      "sub": "hh0209.txt",
+      "addr": 1403,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……じゃあ、ちょっと待ってくれ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x005c3",
+      "sub": "hh0209.txt",
+      "addr": 1475,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x005dc",
+      "sub": "hh0209.txt",
+      "addr": 1500,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まだ抱いてない」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00614",
+      "sub": "hh0209.txt",
+      "addr": 1556,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「……は？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0067a",
+      "sub": "hh0209.txt",
+      "addr": 1658,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……あ、貴方……なにを……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x006b8",
+      "sub": "hh0209.txt",
+      "addr": 1720,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうせ殺すなら、構わないだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0072c",
+      "sub": "hh0209.txt",
+      "addr": 1836,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「…………」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00792",
+      "sub": "hh0209.txt",
+      "addr": 1938,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ま、魔王様」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00802",
+      "sub": "hh0209.txt",
+      "addr": 2050,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「よかろう」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0081f",
+      "sub": "hh0209.txt",
+      "addr": 2079,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ありがたき幸せ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00886",
+      "sub": "hh0209.txt",
+      "addr": 2182,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「うぐぅぅっっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0089c",
+      "sub": "hh0209.txt",
+      "addr": 2204,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺のモノがメリルの口内にモノを突き入れた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x008d9",
+      "sub": "hh0209.txt",
+      "addr": 2265,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「噛むなよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x008e9",
+      "sub": "hh0209.txt",
+      "addr": 2281,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はそう言った後、メリルの頭を両手で固定し腰\n　を振った。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00966",
+      "sub": "hh0209.txt",
+      "addr": 2406,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むううっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00978",
+      "sub": "hh0209.txt",
+      "addr": 2424,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺のモノが、メリルの口内で激しく前後に動く。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x009c4",
+      "sub": "hh0209.txt",
+      "addr": 2500,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むうっ、むうううっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x009e0",
+      "sub": "hh0209.txt",
+      "addr": 2528,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　モノ先が喉の奥を突いてメリルを苦しめるが、俺\n　の腰の動きは止まらない。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00a49",
+      "sub": "hh0209.txt",
+      "addr": 2633,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むぅっ、ぅぅっ、ううううっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00a6d",
+      "sub": "hh0209.txt",
+      "addr": 2669,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　メリルは苦しいのか、舌で俺のモノを押し返そう\n　とする。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00ae8",
+      "sub": "hh0209.txt",
+      "addr": 2792,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぬぬぅっ……むぁ、ぁ、うぁ……げほっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00b18",
+      "sub": "hh0209.txt",
+      "addr": 2840,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　しかし、それは俺のモノを喜ばすだけの行為に終\n　わる。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00b6f",
+      "sub": "hh0209.txt",
+      "addr": 2927,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むぅぁっ、むうっ、むうっ、ふぅぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00baa",
+      "sub": "hh0209.txt",
+      "addr": 2986,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なかなか気持ち良いぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00be0",
+      "sub": "hh0209.txt",
+      "addr": 3040,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ううっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00bf0",
+      "sub": "hh0209.txt",
+      "addr": 3056,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルが俺を睨む。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00c15",
+      "sub": "hh0209.txt",
+      "addr": 3093,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前と初めて会ったのも、この場所だったな」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00c5f",
+      "sub": "hh0209.txt",
+      "addr": 3167,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むうっ、むうぅっ、うぅぁっ、ぬぁっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00c8d",
+      "sub": "hh0209.txt",
+      "addr": 3213,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　シアを連れてきたのが、このメリルだった。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00cbb",
+      "sub": "hh0209.txt",
+      "addr": 3259,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　その後、部下になったんだよな。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00cec",
+      "sub": "hh0209.txt",
+      "addr": 3308,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、そうだ。\n　魔王様」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00d0d",
+      "sub": "hh0209.txt",
+      "addr": 3341,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は玉座に座る魔王様に聞いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00d53",
+      "sub": "hh0209.txt",
+      "addr": 3411,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「なんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00d70",
+      "sub": "hh0209.txt",
+      "addr": 3440,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「メリルの失敗だけど、俺にも罪が来るのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00dc2",
+      "sub": "hh0209.txt",
+      "addr": 3522,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「お主は宝玉を取り戻した。\n　許してやろう」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00e00",
+      "sub": "hh0209.txt",
+      "addr": 3584,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「できれば、メリルの他の部下も。\n　罪はこのメリルが一身に背負う形で」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00e6d",
+      "sub": "hh0209.txt",
+      "addr": 3693,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「……よかろう」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00e8e",
+      "sub": "hh0209.txt",
+      "addr": 3726,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「良かったな。\n　これで部下の心配をせずに死ねるぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00ee1",
+      "sub": "hh0209.txt",
+      "addr": 3809,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「うううっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00ef3",
+      "sub": "hh0209.txt",
+      "addr": 3827,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺はそんな会話をしながらも、腰の動きは緩めな\n　い。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00f48",
+      "sub": "hh0209.txt",
+      "addr": 3912,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むうぅ、むぅっ、ぅぅぅっ！！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00f6c",
+      "sub": "hh0209.txt",
+      "addr": 3948,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　確実にメリルの口内で俺のモノを刺激し続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00f9e",
+      "sub": "hh0209.txt",
+      "addr": 3998,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　そして、一回目の射精。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x00fba",
+      "sub": "hh0209.txt",
+      "addr": 4026,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　遠慮なく、メリルの口の奥で吐き出した。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01041",
+      "sub": "hh0209.txt",
+      "addr": 4161,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぬぅぅぅぅっ！！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01059",
+      "sub": "hh0209.txt",
+      "addr": 4185,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺のモノ先から飛び出した精液が、メリルの喉奥\n　にぶつけられる。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x010ba",
+      "sub": "hh0209.txt",
+      "addr": 4282,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぁ、げ、げぁっ、むぁ、ぬぁっ……\n　むぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x010f7",
+      "sub": "hh0209.txt",
+      "addr": 4343,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルは苦痛に悶えたが俺は顔を離さない。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01161",
+      "sub": "hh0209.txt",
+      "addr": 4449,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むぁっ、げっ、うぁ、ぁ、うぁっ、ぬぁぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01191",
+      "sub": "hh0209.txt",
+      "addr": 4497,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺は射精を終えるまで、メリルの顔を固定し続け\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x011e6",
+      "sub": "hh0209.txt",
+      "addr": 4582,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「げっ……げぁ……うぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01206",
+      "sub": "hh0209.txt",
+      "addr": 4614,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　そして、メリルの口内に精液を全て吐き出した俺\n　は、また腰を動かす。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0126b",
+      "sub": "hh0209.txt",
+      "addr": 4715,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぐぁっ、ぃっ、ぅぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01296",
+      "sub": "hh0209.txt",
+      "addr": 4758,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「次は顔にかけてやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x012b0",
+      "sub": "hh0209.txt",
+      "addr": 4784,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はそう宣言し、モノをメリルの口内で動かし続\n　けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01307",
+      "sub": "hh0209.txt",
+      "addr": 4871,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「うぐぐぐぁぁぁっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01323",
+      "sub": "hh0209.txt",
+      "addr": 4899,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　悪魔族のメリルがその気になれば、俺の行為から\n　逃れる事は容易だろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01370",
+      "sub": "hh0209.txt",
+      "addr": 4976,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　だが、メリルは抵抗しながらも逃げずに、俺の行\n　為を受け続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x013b7",
+      "sub": "hh0209.txt",
+      "addr": 5047,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　行為に及ぶ前に魔王様が命じたからだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01403",
+      "sub": "hh0209.txt",
+      "addr": 5123,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「ダークスに従え」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01419",
+      "sub": "hh0209.txt",
+      "addr": 5145,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　魔族側に立って知ったのだが……",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0143d",
+      "sub": "hh0209.txt",
+      "addr": 5181,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　魔族は、後でどうせ殺されるなら、屈辱を受ける\n　前に死ぬという考えはしないらしい。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01496",
+      "sub": "hh0209.txt",
+      "addr": 5270,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　中には変わり者も居るみたいだが、典型的な魔族\n　はそうだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x014d7",
+      "sub": "hh0209.txt",
+      "addr": 5335,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　屈辱を受ける事や封じられる事よりも、死ぬ事、\n　滅ぼされる事を恐れる。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01524",
+      "sub": "hh0209.txt",
+      "addr": 5412,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　人間のようにプライドに準じて死ぬ事はしない。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01556",
+      "sub": "hh0209.txt",
+      "addr": 5462,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　生き延びられるなら、可能な限り生き延びる。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01586",
+      "sub": "hh0209.txt",
+      "addr": 5510,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　自決はしないのだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0159e",
+      "sub": "hh0209.txt",
+      "addr": 5534,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　そして、メリルはその典型的な魔族だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x015e2",
+      "sub": "hh0209.txt",
+      "addr": 5602,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ううっ、うぁ、うぁっ、くぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01608",
+      "sub": "hh0209.txt",
+      "addr": 5640,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　だから、俺からの凌辱を受け入れている。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0164e",
+      "sub": "hh0209.txt",
+      "addr": 5710,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むぁ、うっ、うぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0166a",
+      "sub": "hh0209.txt",
+      "addr": 5738,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　そんなメリルを哀れに思う事なく、俺は宣言通り\n　にメリルの顔面に大量の精液をぶっかけてやった。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0172a",
+      "sub": "hh0209.txt",
+      "addr": 5930,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぁ、ぁ……ぁぁぁぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0178b",
+      "sub": "hh0209.txt",
+      "addr": 6027,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぁ、うぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0179f",
+      "sub": "hh0209.txt",
+      "addr": 6047,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺はメリルの顔面に精液を放った後、そのメリル\n　を床に倒した。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x017e4",
+      "sub": "hh0209.txt",
+      "addr": 6116,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　そして衣服を剥ぎ取り、胸を露出させる。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0181d",
+      "sub": "hh0209.txt",
+      "addr": 6173,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「小さいな」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01847",
+      "sub": "hh0209.txt",
+      "addr": 6215,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「う、煩いっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01866",
+      "sub": "hh0209.txt",
+      "addr": 6246,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「だが、気にするな。\n　ちゃんと弄ってやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x018b1",
+      "sub": "hh0209.txt",
+      "addr": 6321,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ひっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x018bd",
+      "sub": "hh0209.txt",
+      "addr": 6333,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺はメリルの小さな胸に舌を這わせる。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01901",
+      "sub": "hh0209.txt",
+      "addr": 6401,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0190f",
+      "sub": "hh0209.txt",
+      "addr": 6415,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　そして、乱暴にその胸に噛み付いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01951",
+      "sub": "hh0209.txt",
+      "addr": 6481,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ひぃっ、い、痛い……なにを……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01984",
+      "sub": "hh0209.txt",
+      "addr": 6532,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あまりの小ささに、つい……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x019c0",
+      "sub": "hh0209.txt",
+      "addr": 6592,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「あ、貴方ね……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x019d6",
+      "sub": "hh0209.txt",
+      "addr": 6614,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルの目に殺気が宿る。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01a01",
+      "sub": "hh0209.txt",
+      "addr": 6657,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「怒るな」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01a0f",
+      "sub": "hh0209.txt",
+      "addr": 6671,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はメリルの胸についた歯型を舐めてやる。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01a57",
+      "sub": "hh0209.txt",
+      "addr": 6743,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぁっ……くっ、ぅぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01a77",
+      "sub": "hh0209.txt",
+      "addr": 6775,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺の舌の動きに、メリルは口を閉じて耐えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01ab4",
+      "sub": "hh0209.txt",
+      "addr": 6836,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そう硬くなるな」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01ae4",
+      "sub": "hh0209.txt",
+      "addr": 6884,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぁ、し、しかし……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01b00",
+      "sub": "hh0209.txt",
+      "addr": 6912,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺はメリルの乳首を舌で刺激し、無理矢理に大き\n　くして指で摘んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01b63",
+      "sub": "hh0209.txt",
+      "addr": 7011,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ひぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01b73",
+      "sub": "hh0209.txt",
+      "addr": 7027,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　そして、引っ張る。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01ba5",
+      "sub": "hh0209.txt",
+      "addr": 7077,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「ぁぁっ！\n　ひ、引っ張るな……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01bcc",
+      "sub": "hh0209.txt",
+      "addr": 7116,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　乳首を引っ張られ、胸が持ち上がるが……小さい\n　胸はすぐに抵抗する。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01c17",
+      "sub": "hh0209.txt",
+      "addr": 7191,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺は指を放した。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01c47",
+      "sub": "hh0209.txt",
+      "addr": 7239,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01c57",
+      "sub": "hh0209.txt",
+      "addr": 7255,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　逆の胸にも同じ事をしてやる。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01c93",
+      "sub": "hh0209.txt",
+      "addr": 7315,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぅっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01ca5",
+      "sub": "hh0209.txt",
+      "addr": 7333,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　このまま甚振るのも悪くないが……魔王様の前だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01cd9",
+      "sub": "hh0209.txt",
+      "addr": 7385,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　魔王様がくだらぬと気を変えられては困る。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01d21",
+      "sub": "hh0209.txt",
+      "addr": 7457,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぁ……ぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01d35",
+      "sub": "hh0209.txt",
+      "addr": 7477,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺は急ぎメリルの下着を剥いだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01d95",
+      "sub": "hh0209.txt",
+      "addr": 7573,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ひっ、ぁ……ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01dbe",
+      "sub": "hh0209.txt",
+      "addr": 7614,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「足を広げろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01dea",
+      "sub": "hh0209.txt",
+      "addr": 7658,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「で、でも……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01e0b",
+      "sub": "hh0209.txt",
+      "addr": 7691,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺に従うんだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01e3b",
+      "sub": "hh0209.txt",
+      "addr": 7739,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01e6b",
+      "sub": "hh0209.txt",
+      "addr": 7787,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルはゆっくりと足を広げた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01e8f",
+      "sub": "hh0209.txt",
+      "addr": 7823,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　大事な部分が俺の前に差し出される。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01ec4",
+      "sub": "hh0209.txt",
+      "addr": 7876,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なかなか綺麗だぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01edc",
+      "sub": "hh0209.txt",
+      "addr": 7900,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　うっすらと生えた陰毛、その間に隠されたスジ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01f0e",
+      "sub": "hh0209.txt",
+      "addr": 7950,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　指でスジを広げると、綺麗なピンク色の生々しい\n　ヒダがいくつも折り畳まれているのが見える。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01f89",
+      "sub": "hh0209.txt",
+      "addr": 8073,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01f99",
+      "sub": "hh0209.txt",
+      "addr": 8089,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺は顔を近づけ、メリルのスジに舌を這わせた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01fe5",
+      "sub": "hh0209.txt",
+      "addr": 8165,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x01ff7",
+      "sub": "hh0209.txt",
+      "addr": 8183,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　好きでもない異性に大事な部分を舐められる嫌悪\n　感が、メリルの全身を襲う。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02062",
+      "sub": "hh0209.txt",
+      "addr": 8290,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「くぁ、ぅぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0207e",
+      "sub": "hh0209.txt",
+      "addr": 8318,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　だが、メリルはそれに頑張って耐えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x020a8",
+      "sub": "hh0209.txt",
+      "addr": 8360,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　それを嘲笑うかのように俺は舌を伸ばし、スジを\n　広げ、ヒダを掻き分けてメリルの膣口に辿りつく。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02127",
+      "sub": "hh0209.txt",
+      "addr": 8487,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「くぅぅっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0213b",
+      "sub": "hh0209.txt",
+      "addr": 8507,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "　膣口の中に舌を潜り込ませようとしたが、予想以\n　上に硬く閉じられており、舌の侵入は出来なかっ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x021a7",
+      "sub": "hh0209.txt",
+      "addr": 8615,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　しかし、その侵入を試みる動きにメリルはかなり\n　悶えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02222",
+      "sub": "hh0209.txt",
+      "addr": 8738,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅ、ぁ、ぁっ、ぁぁっ、うううううっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0224e",
+      "sub": "hh0209.txt",
+      "addr": 8782,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　それで十分かと、俺はメリルの膣口付近を重点的\n　に舐めまわした。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x022af",
+      "sub": "hh0209.txt",
+      "addr": 8879,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぁ、うぁ、ぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x022cb",
+      "sub": "hh0209.txt",
+      "addr": 8907,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　舌で達しさせてやろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x022e7",
+      "sub": "hh0209.txt",
+      "addr": 8935,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　そんな俺の意思だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02319",
+      "sub": "hh0209.txt",
+      "addr": 8985,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「くぅぁ、ぅぁ、ぁぁ……ひぁ……ぅぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02345",
+      "sub": "hh0209.txt",
+      "addr": 9029,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　だが、メリルは全身を強張らせながらも、俺の舌\n　の動きに耐えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0238c",
+      "sub": "hh0209.txt",
+      "addr": 9100,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　頑張る。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0239a",
+      "sub": "hh0209.txt",
+      "addr": 9114,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　根性だろうか。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x023ae",
+      "sub": "hh0209.txt",
+      "addr": 9134,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　だが、俺が勘違いに気付いたのはその直後だった。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x023e2",
+      "sub": "hh0209.txt",
+      "addr": 9186,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺は一本の指をメリルの膣口に捻じ込んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0242a",
+      "sub": "hh0209.txt",
+      "addr": 9258,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ひっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02436",
+      "sub": "hh0209.txt",
+      "addr": 9270,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　キツい。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02444",
+      "sub": "hh0209.txt",
+      "addr": 9284,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　膣全体が指を拒絶するように締め付けてくる。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02474",
+      "sub": "hh0209.txt",
+      "addr": 9332,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　そして、理解した。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0248c",
+      "sub": "hh0209.txt",
+      "addr": 9356,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルが男を知らない事に。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x024ac",
+      "sub": "hh0209.txt",
+      "addr": 9388,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　指先がメリルの処女膜に触れている。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x024d4",
+      "sub": "hh0209.txt",
+      "addr": 9428,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺の舌の動きに耐えられたのも、快楽に慣れてい\n　ないだけか。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02517",
+      "sub": "hh0209.txt",
+      "addr": 9495,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺が女を抱く所を見ても動揺していなかったが、\n　あれは強がりか？",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0255e",
+      "sub": "hh0209.txt",
+      "addr": 9566,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　それとも、興味が無かっただけか。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02584",
+      "sub": "hh0209.txt",
+      "addr": 9604,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　どちらでも良い。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x025b4",
+      "sub": "hh0209.txt",
+      "addr": 9652,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x025ca",
+      "sub": "hh0209.txt",
+      "addr": 9674,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　今、俺の目の前で怯えているメリルに、俺の股間\n　のモノは爆発しそうなぐらいに興奮していた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02654",
+      "sub": "hh0209.txt",
+      "addr": 9812,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺はメリルを四つん這いにし、背後からモノを取\n　り出した。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02695",
+      "sub": "hh0209.txt",
+      "addr": 9877,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　一瞬だけ、メリルの視線が俺のモノに注がれたが、\n　メリルは怯えたように顔を背けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x026ee",
+      "sub": "hh0209.txt",
+      "addr": 9966,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　しかし、俺のモノは容赦無くメリルの陰部に近付\n　き、押し当てられる。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02753",
+      "sub": "hh0209.txt",
+      "addr": 10067,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ひっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0275f",
+      "sub": "hh0209.txt",
+      "addr": 10079,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　膣口は硬く小さいが、俺はメリルの腰を掴んで固\n　定し、強引に侵入を試みた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x027ec",
+      "sub": "hh0209.txt",
+      "addr": 10220,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぐぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x027fc",
+      "sub": "hh0209.txt",
+      "addr": 10236,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺のモノ先が、メリルの膣口を押し広げる。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0282a",
+      "sub": "hh0209.txt",
+      "addr": 10282,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　グググッとかなり力を入れる。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02866",
+      "sub": "hh0209.txt",
+      "addr": 10342,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぐぅぁっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0287a",
+      "sub": "hh0209.txt",
+      "addr": 10362,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　モノが少しづつ、本当に少しづつ潜り込んで行く。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x028c8",
+      "sub": "hh0209.txt",
+      "addr": 10440,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「ぐぁっ！\n　はぁっ……ぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x028ed",
+      "sub": "hh0209.txt",
+      "addr": 10477,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　色気の無い耐えるメリルの声が耳に届く。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02933",
+      "sub": "hh0209.txt",
+      "addr": 10547,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「あっ、ああっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02949",
+      "sub": "hh0209.txt",
+      "addr": 10569,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　だが、俺のモノは確実に侵入していた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0298d",
+      "sub": "hh0209.txt",
+      "addr": 10637,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ひあうっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0299f",
+      "sub": "hh0209.txt",
+      "addr": 10655,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺のモノのもっとも大きな部分がメリルの膣口に\n　もう少しで侵入する。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02a04",
+      "sub": "hh0209.txt",
+      "addr": 10756,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「ふぁっ！\n　ぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02a21",
+      "sub": "hh0209.txt",
+      "addr": 10785,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺のモノのもっとも大きな部分が膣口を突破した。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02a55",
+      "sub": "hh0209.txt",
+      "addr": 10837,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　よし。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02a61",
+      "sub": "hh0209.txt",
+      "addr": 10849,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺がそう思うと同時に、俺のモノが遠慮無しにメ\n　リルの膣奥に向かって突っ走った。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02ad2",
+      "sub": "hh0209.txt",
+      "addr": 10962,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「っ！！！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02ae2",
+      "sub": "hh0209.txt",
+      "addr": 10978,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　膣口を突破する為に、力を入れ過ぎていたようだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02b16",
+      "sub": "hh0209.txt",
+      "addr": 11030,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　かなりキツいメリルの膣壁を強引に押し広げ、処\n　女膜を破って、膣奥の壁をモノ先が突いていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02bb5",
+      "sub": "hh0209.txt",
+      "addr": 11189,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「！！！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02bc3",
+      "sub": "hh0209.txt",
+      "addr": 11203,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺のモノがメリルの膣内に潜り込んでいる。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02bf1",
+      "sub": "hh0209.txt",
+      "addr": 11249,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　締め付けが痛いが、俺にはある種の達成感があっ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02c2c",
+      "sub": "hh0209.txt",
+      "addr": 11308,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　そんな俺とは反対に、望んでもいない侵入を許し\n　た屈辱と苦痛に、メリルは悶えていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02ca1",
+      "sub": "hh0209.txt",
+      "addr": 11425,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「かっ……あっ！！\n　っ！！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02cc4",
+      "sub": "hh0209.txt",
+      "addr": 11460,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　どちらかと言えば、苦痛の方が比率が大きいよう\n　だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02d0c",
+      "sub": "hh0209.txt",
+      "addr": 11532,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「大丈夫か？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02d1e",
+      "sub": "hh0209.txt",
+      "addr": 11550,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はそう聞きながら、メリルの尻を撫でた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02d88",
+      "sub": "hh0209.txt",
+      "addr": 11656,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02da3",
+      "sub": "hh0209.txt",
+      "addr": 11683,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「う？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02dc9",
+      "sub": "hh0209.txt",
+      "addr": 11721,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅごか……ないで……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02de5",
+      "sub": "hh0209.txt",
+      "addr": 11749,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルの懇願する声。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02dff",
+      "sub": "hh0209.txt",
+      "addr": 11775,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　かなり痛いのだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02e19",
+      "sub": "hh0209.txt",
+      "addr": 11801,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　しかし、動かないで居ると、俺のモノも痛い。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02e56",
+      "sub": "hh0209.txt",
+      "addr": 11862,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「一度、抜くぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02e84",
+      "sub": "hh0209.txt",
+      "addr": 11908,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「だ、駄目……動かないで……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02ea6",
+      "sub": "hh0209.txt",
+      "addr": 11942,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　そう言われても……",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02ebe",
+      "sub": "hh0209.txt",
+      "addr": 11966,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺がどうしようか悩んでいると、横から声が掛っ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02f1b",
+      "sub": "hh0209.txt",
+      "addr": 12059,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「ダークス。\n　好きに蹂躙しろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02f5a",
+      "sub": "hh0209.txt",
+      "addr": 12122,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……ぁ、ま、魔王様……そ、そんな……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02f86",
+      "sub": "hh0209.txt",
+      "addr": 12166,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　存在を忘れていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02f9e",
+      "sub": "hh0209.txt",
+      "addr": 12190,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　かなり集中していたようだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x02fcb",
+      "sub": "hh0209.txt",
+      "addr": 12235,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「前にも言ったが、女は俺の意思で抱く。\n　口出しするな」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03008",
+      "sub": "hh0209.txt",
+      "addr": 12296,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　だから、かなり激しい口調で言ってしまった。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03045",
+      "sub": "hh0209.txt",
+      "addr": 12357,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……でお願いします」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0305f",
+      "sub": "hh0209.txt",
+      "addr": 12383,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　取り繕ってみた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03097",
+      "sub": "hh0209.txt",
+      "addr": 12439,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「ふんっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x030a5",
+      "sub": "hh0209.txt",
+      "addr": 12453,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　助かったようだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x030c8",
+      "sub": "hh0209.txt",
+      "addr": 12488,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「だから、メリル」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x030f8",
+      "sub": "hh0209.txt",
+      "addr": 12536,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03106",
+      "sub": "hh0209.txt",
+      "addr": 12550,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルの感謝の瞳を見ながら、俺は言った。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03141",
+      "sub": "hh0209.txt",
+      "addr": 12609,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「これは俺の意思だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03159",
+      "sub": "hh0209.txt",
+      "addr": 12633,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はメリルの腰を掴み、激しくモノを動かし始め\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x031ae",
+      "sub": "hh0209.txt",
+      "addr": 12718,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「っ！！\n　っっ！！\n　っっっっっ！！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x031dc",
+      "sub": "hh0209.txt",
+      "addr": 12764,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルの声にならない悲鳴が響く。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0321c",
+      "sub": "hh0209.txt",
+      "addr": 12828,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぐぁっ、あっ、あああああっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03240",
+      "sub": "hh0209.txt",
+      "addr": 12864,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺のモノがメリルの膣内で動く度、処女膜を破っ\n　た時に出た鮮血が飛び散る。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x032ab",
+      "sub": "hh0209.txt",
+      "addr": 12971,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぁ、ぅぁ、うぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x032cd",
+      "sub": "hh0209.txt",
+      "addr": 13005,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　濡音を立てながら、俺のモノはリズム良く前後に\n　動く。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0330a",
+      "sub": "hh0209.txt",
+      "addr": 13066,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　挿入角度を変えたりするとメリルが持たないだろ\n　うと思い、行わない。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03355",
+      "sub": "hh0209.txt",
+      "addr": 13141,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　それに、単純な前後運動だけで十分だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0337f",
+      "sub": "hh0209.txt",
+      "addr": 13183,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　それほどメリルの膣内は温かく、柔らかく、そし\n　て締め付けている。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x033e2",
+      "sub": "hh0209.txt",
+      "addr": 13282,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「うぁ、ぁ、ぁ、ぁ、うぁ、くぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0340c",
+      "sub": "hh0209.txt",
+      "addr": 13324,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺は腰の動きをさらに速め、欲望を高めていった。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0345a",
+      "sub": "hh0209.txt",
+      "addr": 13402,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ひぁっ、ひぁっ、ひぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03480",
+      "sub": "hh0209.txt",
+      "addr": 13440,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　そして、俺はメリルの膣内にモノを深く潜り込ま\n　せ、腰を掴んで動きを止めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x034ed",
+      "sub": "hh0209.txt",
+      "addr": 13549,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ひぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x034fd",
+      "sub": "hh0209.txt",
+      "addr": 13565,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　メリルが何と困惑するが、気にせずに一気に精液\n　を解き放った。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0359d",
+      "sub": "hh0209.txt",
+      "addr": 13725,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぁ……ぅぁ……ぁ……？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x035bb",
+      "sub": "hh0209.txt",
+      "addr": 13755,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　ドクドクドクドクドクとモノ先から精液が飛び出\n　し、メリルの膣内と子宮を満たしていく。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03632",
+      "sub": "hh0209.txt",
+      "addr": 13874,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「な、なに……？\n　え……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03653",
+      "sub": "hh0209.txt",
+      "addr": 13907,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　メリルは自分が何をされたか一瞬だけ理解できな\n　かった。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03692",
+      "sub": "hh0209.txt",
+      "addr": 13970,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　だが、すぐに理解した。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x036ea",
+      "sub": "hh0209.txt",
+      "addr": 14058,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぇ……ぁ……ぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03706",
+      "sub": "hh0209.txt",
+      "addr": 14086,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルの身体が震えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0373c",
+      "sub": "hh0209.txt",
+      "addr": 14140,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぁぁぁぁぁぁぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03760",
+      "sub": "hh0209.txt",
+      "addr": 14176,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　自分の初めてを奪われた事を実感したメリルは大\n　きな声を上げた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x037e8",
+      "sub": "hh0209.txt",
+      "addr": 14312,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　そんなメリルに、俺は容赦無い、二度目の膣内射\n　精に向けて腰を動かした。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x038cc",
+      "sub": "hh0209.txt",
+      "addr": 14540,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「なかなか容赦が無いな」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x038f7",
+      "sub": "hh0209.txt",
+      "addr": 14583,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　俺はメリルの膣内に数回の精液を流し込んでいた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0392b",
+      "sub": "hh0209.txt",
+      "addr": 14635,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　モノを抜いた瞬間、大量の精液がメリルの膣口か\n　ら零れ、床を汚している。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03994",
+      "sub": "hh0209.txt",
+      "addr": 14740,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x039a4",
+      "sub": "hh0209.txt",
+      "addr": 14756,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　そして、俺に蹂躙されたメリルは床に伏せていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x039d8",
+      "sub": "hh0209.txt",
+      "addr": 14808,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　気は保っている。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x039ee",
+      "sub": "hh0209.txt",
+      "addr": 14830,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　なかなか頑丈だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03a11",
+      "sub": "hh0209.txt",
+      "addr": 14865,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「魔王様」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03a6f",
+      "sub": "hh0209.txt",
+      "addr": 14959,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「なんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03a8c",
+      "sub": "hh0209.txt",
+      "addr": 14988,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「殺すなんて勿体無い事をするな。\n　こうやって俺が楽しめる」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03aef",
+      "sub": "hh0209.txt",
+      "addr": 15087,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「お主……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03b0c",
+      "sub": "hh0209.txt",
+      "addr": 15116,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いらないなら、俺が貰う」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03b2a",
+      "sub": "hh0209.txt",
+      "addr": 15146,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺の言葉に、メリルは目を開いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03b6a",
+      "sub": "hh0209.txt",
+      "addr": 15210,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03b85",
+      "sub": "hh0209.txt",
+      "addr": 15237,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「こいつの分まで、俺が働く。\n　それで良いだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03bdc",
+      "sub": "hh0209.txt",
+      "addr": 15324,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「…………ふう」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03bff",
+      "sub": "hh0209.txt",
+      "addr": 15359,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　魔王様は大きなため息を吐いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03c73",
+      "sub": "hh0209.txt",
+      "addr": 15475,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「メリルを凌辱したのは、それが狙いか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03cac",
+      "sub": "hh0209.txt",
+      "addr": 15532,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……考えすぎだ。\n　抱ける女が居たから、抱いただけだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03d0b",
+      "sub": "hh0209.txt",
+      "addr": 15627,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「女なら、誰でも良いのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03d38",
+      "sub": "hh0209.txt",
+      "addr": 15672,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「多少、好みはある。\n　……魔王様なら、歓迎するぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03d93",
+      "sub": "hh0209.txt",
+      "addr": 15763,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「……ふふ。\n　面白い事を……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03dc7",
+      "sub": "hh0209.txt",
+      "addr": 15815,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　魔王様はそう言って、少し考えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03e3d",
+      "sub": "hh0209.txt",
+      "addr": 15933,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「よかろう。\n　メリルの極刑は止めてやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03e79",
+      "sub": "hh0209.txt",
+      "addr": 15993,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「本当か？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03edf",
+      "sub": "hh0209.txt",
+      "addr": 16095,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「ぁ……ぅぁ……魔王様。\n　ありがとう……ございます」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03f1a",
+      "sub": "hh0209.txt",
+      "addr": 16154,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルが魔王様の言葉で、起き上がる。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03fa2",
+      "sub": "hh0209.txt",
+      "addr": 16290,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「礼を言うのは早い」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x03fd4",
+      "sub": "hh0209.txt",
+      "addr": 16340,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04002",
+      "sub": "hh0209.txt",
+      "addr": 16386,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「契約せよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0402c",
+      "sub": "hh0209.txt",
+      "addr": 16428,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「契約……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0405e",
+      "sub": "hh0209.txt",
+      "addr": 16478,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「ダークスに従うと」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04090",
+      "sub": "hh0209.txt",
+      "addr": 16528,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「え……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x040ad",
+      "sub": "hh0209.txt",
+      "addr": 16557,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　魔王の言葉に、メリルが困惑した。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x040d3",
+      "sub": "hh0209.txt",
+      "addr": 16595,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　当然だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x040e1",
+      "sub": "hh0209.txt",
+      "addr": 16609,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　契約とは悪魔契約の事だろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04103",
+      "sub": "hh0209.txt",
+      "addr": 16643,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　絶対服従の重い誓約だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0411f",
+      "sub": "hh0209.txt",
+      "addr": 16671,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　そして、これまで部下として見ていた俺に従う事\n　が内容では、困惑もするだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x041bc",
+      "sub": "hh0209.txt",
+      "addr": 16828,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「それで……\n　私の失敗を許してくださるのですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04217",
+      "sub": "hh0209.txt",
+      "addr": 16919,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「うむ。\n　許してやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0424e",
+      "sub": "hh0209.txt",
+      "addr": 16974,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「……わ、わかりました。\n　契約します」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04288",
+      "sub": "hh0209.txt",
+      "addr": 17032,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「良いのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x042b4",
+      "sub": "hh0209.txt",
+      "addr": 17076,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「あ、ああ……構わない」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0432e",
+      "sub": "hh0209.txt",
+      "addr": 17198,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「では、メリルはダークスの下につける」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04372",
+      "sub": "hh0209.txt",
+      "addr": 17266,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「承知しました」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04393",
+      "sub": "hh0209.txt",
+      "addr": 17299,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「わかった」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x043c5",
+      "sub": "hh0209.txt",
+      "addr": 17349,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「言っておくが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x043ea",
+      "sub": "hh0209.txt",
+      "addr": 17386,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04418",
+      "sub": "hh0209.txt",
+      "addr": 17432,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「メリルをお主の戦闘に参加させるのは、しばらく\n　は無しだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04466",
+      "sub": "hh0209.txt",
+      "addr": 17510,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうしてだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0447a",
+      "sub": "hh0209.txt",
+      "addr": 17530,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　戦力になると思ったのに。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x044ba",
+      "sub": "hh0209.txt",
+      "addr": 17594,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「お主よりも強い者を使役して戦ったとしてもお主\n　の功績にはならん」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04525",
+      "sub": "hh0209.txt",
+      "addr": 17701,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「契約も、我が強要したものであるしな」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0455c",
+      "sub": "hh0209.txt",
+      "addr": 17756,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……なるほど」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04592",
+      "sub": "hh0209.txt",
+      "addr": 17810,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「戦闘以外で手伝わせるのは構わん。\n　存分に使え」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x045c9",
+      "sub": "hh0209.txt",
+      "addr": 17865,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　戦闘以外と言ってもな……",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04609",
+      "sub": "hh0209.txt",
+      "addr": 17929,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「手が空いているなら、我の仕事を手伝いに来させ\n　ろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0469a",
+      "sub": "hh0209.txt",
+      "addr": 18074,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「魔王様……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x046b9",
+      "sub": "hh0209.txt",
+      "addr": 18105,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「残念だが。\n　手が空いていたら、俺のモノを喜ばせる」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0470e",
+      "sub": "hh0209.txt",
+      "addr": 18190,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04778",
+      "sub": "hh0209.txt",
+      "addr": 18296,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "「ははははは……それもよかろう」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x047ab",
+      "sub": "hh0209.txt",
+      "addr": 18347,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "フォーゼロッテ",
+      "jp": "　こうして、メリルは俺の部下になった。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04879",
+      "sub": "hh0209.txt",
+      "addr": 18553,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……ダークス」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0489a",
+      "sub": "hh0209.txt",
+      "addr": 18586,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x048c0",
+      "sub": "hh0209.txt",
+      "addr": 18624,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「あ、ありがとう。\n　助かった」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x048f4",
+      "sub": "hh0209.txt",
+      "addr": 18676,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルがテレながら頭を下げた。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04925",
+      "sub": "hh0209.txt",
+      "addr": 18725,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「気にするな。\n　楽しませて貰ったしな」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0499a",
+      "sub": "hh0209.txt",
+      "addr": 18842,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「あれは……痛かった」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x049c1",
+      "sub": "hh0209.txt",
+      "addr": 18881,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは。\n　安心しろ。\n　すぐに慣れる」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04a0b",
+      "sub": "hh0209.txt",
+      "addr": 18955,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04a24",
+      "sub": "hh0209.txt",
+      "addr": 18980,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……悪魔契約で、お前は俺の物になるんだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04a6e",
+      "sub": "hh0209.txt",
+      "addr": 19054,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そ、そうだけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04a95",
+      "sub": "hh0209.txt",
+      "addr": 19093,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「つまり、俺がここでお前に全裸になれと言われれ\n　ば、なるわけだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04af6",
+      "sub": "hh0209.txt",
+      "addr": 19190,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「あ、貴方ね……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04b19",
+      "sub": "hh0209.txt",
+      "addr": 19225,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「契約対象である俺に攻撃できるのかなぁ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04b56",
+      "sub": "hh0209.txt",
+      "addr": 19286,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "　悪魔契約の契約内容は、できる限り実行しなけれ\n　ばいけないし、故意にそれを反故にする事は出来\n　ない。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04bc4",
+      "sub": "hh0209.txt",
+      "addr": 19396,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "　だから、俺が死ねば“ダークスに従え”と言う契\n　約が消える事になる為、メリルは俺を殺そうとす\n　る事は出来ない。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04c84",
+      "sub": "hh0209.txt",
+      "addr": 19588,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……みょ、妙に詳しいわね」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04cb1",
+      "sub": "hh0209.txt",
+      "addr": 19633,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「勉強したからな。\n　と言うワケで、ちょっと尻でも撫でさせて貰おう\n　か」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04d1b",
+      "sub": "hh0209.txt",
+      "addr": 19739,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ま、まだ契約してないから嫌よ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04d4c",
+      "sub": "hh0209.txt",
+      "addr": 19788,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「はははっ。\n　だよな」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04d83",
+      "sub": "hh0209.txt",
+      "addr": 19843,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「な、なによ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04da4",
+      "sub": "hh0209.txt",
+      "addr": 19876,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「悪魔契約は無しだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04dd6",
+      "sub": "hh0209.txt",
+      "addr": 19926,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「はっ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04df1",
+      "sub": "hh0209.txt",
+      "addr": 19953,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「言う事を断らない女は、面白くもない」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04e35",
+      "sub": "hh0209.txt",
+      "addr": 20021,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「し、しかし、それでは魔王様に対し……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04e6e",
+      "sub": "hh0209.txt",
+      "addr": 20078,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「悪魔契約をしたとか、していないとかって、他の\n　者にわかるのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04ed1",
+      "sub": "hh0209.txt",
+      "addr": 20177,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「え、あ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04ef0",
+      "sub": "hh0209.txt",
+      "addr": 20208,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「魔王様だってわからないだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04f2c",
+      "sub": "hh0209.txt",
+      "addr": 20268,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「だけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04f4b",
+      "sub": "hh0209.txt",
+      "addr": 20299,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「心の底から、俺の言いなりになりたいのか？\n　悪魔契約ってのは一生もんだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x04fb6",
+      "sub": "hh0209.txt",
+      "addr": 20406,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「う……\n　そういうワケではないが……\n　重き契約故に、許されたわけだし」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x05013",
+      "sub": "hh0209.txt",
+      "addr": 20499,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、契約するか。\n　すごい事を命令するぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x05062",
+      "sub": "hh0209.txt",
+      "addr": 20578,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「うう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0507f",
+      "sub": "hh0209.txt",
+      "addr": 20607,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺が死ねと言えば、死ななきゃいけないわけだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x050cb",
+      "sub": "hh0209.txt",
+      "addr": 20683,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「くう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x050e8",
+      "sub": "hh0209.txt",
+      "addr": 20712,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「こんな俺に命を握られるって気分は、どんなんだ\n　ろうなぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x05143",
+      "sub": "hh0209.txt",
+      "addr": 20803,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「うううううう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x05168",
+      "sub": "hh0209.txt",
+      "addr": 20840,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「だろ。\n　が、契約した振りはして貰うぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x051df",
+      "sub": "hh0209.txt",
+      "addr": 20959,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「わ、わかった」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x05200",
+      "sub": "hh0209.txt",
+      "addr": 20992,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よし、尻を撫でるぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x05234",
+      "sub": "hh0209.txt",
+      "addr": 21044,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「うう……\n　契約してもしなくても一緒のような気が……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0527e",
+      "sub": "hh0209.txt",
+      "addr": 21118,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いざとなれば、俺を殺せるぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x052ba",
+      "sub": "hh0209.txt",
+      "addr": 21178,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「それは魅力的だけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x052e5",
+      "sub": "hh0209.txt",
+      "addr": 21221,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは。\n　まあ、魔王様にはタイミングを見てバラす」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0532d",
+      "sub": "hh0209.txt",
+      "addr": 21293,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それまで、俺に従った振りをしてろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0539d",
+      "sub": "hh0209.txt",
+      "addr": 21405,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……わかったわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x053c0",
+      "sub": "hh0209.txt",
+      "addr": 21440,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よし、キスをしろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x053f2",
+      "sub": "hh0209.txt",
+      "addr": 21490,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「断る」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0540d",
+      "sub": "hh0209.txt",
+      "addr": 21517,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルは鉄拳を俺の顔面にぶち込んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x0547f",
+      "sub": "hh0209.txt",
+      "addr": 21631,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「さ、最後の反抗だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0209.txt:0x054a6",
+      "sub": "hh0209.txt",
+      "addr": 21670,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　そう言った後、メリルは躊躇しながら俺にキスを\n　した。",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x00027",
+      "sub": "hh0210.txt",
+      "addr": 39,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺はメリルと飯を食べていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x00056",
+      "sub": "hh0210.txt",
+      "addr": 86,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そういやさ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x000b4",
+      "sub": "hh0210.txt",
+      "addr": 180,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「なに？」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x000cf",
+      "sub": "hh0210.txt",
+      "addr": 207,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「魔王様を攻撃して、逃げようとか考えなかったの\n　か？」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x00126",
+      "sub": "hh0210.txt",
+      "addr": 294,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぶふっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x00145",
+      "sub": "hh0210.txt",
+      "addr": 325,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺の言葉に、メリルは食べていた物を口から噴出\n　した。",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x0018f",
+      "sub": "hh0210.txt",
+      "addr": 399,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「吐くなよ。\n　汚いなぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x001f6",
+      "sub": "hh0210.txt",
+      "addr": 502,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「へ、変な事を言うからよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x00221",
+      "sub": "hh0210.txt",
+      "addr": 545,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「そんなに変か？\n　黙っていても死ぬだけなら、抗ってみても損は無\n　いだろう」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x0028f",
+      "sub": "hh0210.txt",
+      "addr": 655,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「うーん。\n　それは静かに死ぬのと、ボロボロにされて殺され\n　るのと、どっちが良いかしらって事？」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x00304",
+      "sub": "hh0210.txt",
+      "addr": 772,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「……なるほど。\n　魔王様に逆らうってのは、ボロボロにされて殺さ\n　れるって方か」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x003a4",
+      "sub": "hh0210.txt",
+      "addr": 932,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そうよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x003bf",
+      "sub": "hh0210.txt",
+      "addr": 959,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「しかし、それだと魔王様は絶対だな」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x00401",
+      "sub": "hh0210.txt",
+      "addr": 1025,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「人間だって王様の言う事は絶対でしょ」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x00438",
+      "sub": "hh0210.txt",
+      "addr": 1080,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……確かに。\n　でも、死ねと言われたら、逆らうかな」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x0048d",
+      "sub": "hh0210.txt",
+      "addr": 1165,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「逆らったら、関係者皆殺しって言われても？」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x004ca",
+      "sub": "hh0210.txt",
+      "addr": 1226,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……納得。\n　変な事を聞いて悪かった」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x00511",
+      "sub": "hh0210.txt",
+      "addr": 1297,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「じゃあ、新しい料理を頼んでも良い？」",
+      "en": ""
+    },
+    {
+      "id": "hh0210.txt:0x00548",
+      "sub": "hh0210.txt",
+      "addr": 1352,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00029",
+      "sub": "hh0211.txt",
+      "addr": 41,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "",
+      "jp": "　テーブルの上に仰向けで寝そべったメリルの口内\n　にモノを突き入れながら、俺はメリルの下半身を\n　弄っていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x000aa",
+      "sub": "hh0211.txt",
+      "addr": 170,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なかなか」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x000ba",
+      "sub": "hh0211.txt",
+      "addr": 186,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　メリルの下着の上から、スジを探し出して指でな\n　ぞる。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00111",
+      "sub": "hh0211.txt",
+      "addr": 273,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00123",
+      "sub": "hh0211.txt",
+      "addr": 291,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルは苦しそうな声を出すが気にしない。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00151",
+      "sub": "hh0211.txt",
+      "addr": 337,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　ちゃんと喉の奥を突かないように注意はしている\n　し、苦しいのはそういうプレイだからだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x001ae",
+      "sub": "hh0211.txt",
+      "addr": 430,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　メリルが本気で嫌がっているなら、いくらでも俺\n　を押し退けられる。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x001f7",
+      "sub": "hh0211.txt",
+      "addr": 503,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺が命じたところで、悪魔契約は偽装だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x0023d",
+      "sub": "hh0211.txt",
+      "addr": 573,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むぅん、ん、んぁむぅ」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00259",
+      "sub": "hh0211.txt",
+      "addr": 601,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルの口を塞いでいるので、会話はできない。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x0028b",
+      "sub": "hh0211.txt",
+      "addr": 651,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺のモノに対するアプローチで、察する。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x002c4",
+      "sub": "hh0211.txt",
+      "addr": 708,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「もっと、弄れと言う事か」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00304",
+      "sub": "hh0211.txt",
+      "addr": 772,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は下着をずらした。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00338",
+      "sub": "hh0211.txt",
+      "addr": 824,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00357",
+      "sub": "hh0211.txt",
+      "addr": 855,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「広げろと」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00381",
+      "sub": "hh0211.txt",
+      "addr": 897,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x003b3",
+      "sub": "hh0211.txt",
+      "addr": 947,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺はメリルの陰部を指で大きく広げていく。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x003e1",
+      "sub": "hh0211.txt",
+      "addr": 993,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　幾重にも折りたたまれたヒダが広がり、奥に隠さ\n　れていた膣口が姿を見せる。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x0044c",
+      "sub": "hh0211.txt",
+      "addr": 1100,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むぅっ、むぁ、むぁぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x0046c",
+      "sub": "hh0211.txt",
+      "addr": 1132,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　興奮した俺は腰を動かし、メリルの口内でモノを\n　前後させた。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x004c9",
+      "sub": "hh0211.txt",
+      "addr": 1225,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むぁ、ぁ、むぅっ、むぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x004ed",
+      "sub": "hh0211.txt",
+      "addr": 1261,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルの舌がそれを受け止める。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00511",
+      "sub": "hh0211.txt",
+      "addr": 1297,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　心地良い。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00521",
+      "sub": "hh0211.txt",
+      "addr": 1313,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺は腰を動かしながら、メリルの陰部を弄り続け\n　る。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00576",
+      "sub": "hh0211.txt",
+      "addr": 1398,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むぅぅぁ、ぅぁ、むぁ、ん、んむぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x005a2",
+      "sub": "hh0211.txt",
+      "addr": 1442,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　そして、射精。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x005d0",
+      "sub": "hh0211.txt",
+      "addr": 1488,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むぅぅぅぅっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x005e8",
+      "sub": "hh0211.txt",
+      "addr": 1512,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルの口の奥にぶつけるように射精を行う。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00625",
+      "sub": "hh0211.txt",
+      "addr": 1573,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「零すなよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x0064f",
+      "sub": "hh0211.txt",
+      "addr": 1615,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅ、ぅぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00665",
+      "sub": "hh0211.txt",
+      "addr": 1637,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　メリルは返事をする代わりに、モノを強く咥えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x006a6",
+      "sub": "hh0211.txt",
+      "addr": 1702,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「うおっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x006b4",
+      "sub": "hh0211.txt",
+      "addr": 1716,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はメリルとイチャつき続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00752",
+      "sub": "hh0211.txt",
+      "addr": 1874,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぅ……首が痛い。\n　色々と痛い」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00788",
+      "sub": "hh0211.txt",
+      "addr": 1928,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「悪かった」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x007b2",
+      "sub": "hh0211.txt",
+      "addr": 1970,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「それと……」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x007d1",
+      "sub": "hh0211.txt",
+      "addr": 2001,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x007f7",
+      "sub": "hh0211.txt",
+      "addr": 2039,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「く、口に出されて苦しかったんだけど」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x0082e",
+      "sub": "hh0211.txt",
+      "addr": 2094,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「それだけどな。\n　最初にお前とやった時にも思ったんだが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x0088b",
+      "sub": "hh0211.txt",
+      "addr": 2187,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「なにを？」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x008a8",
+      "sub": "hh0211.txt",
+      "addr": 2216,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前の口は最高に良いぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x008e0",
+      "sub": "hh0211.txt",
+      "addr": 2272,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x008f9",
+      "sub": "hh0211.txt",
+      "addr": 2297,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、これまで色々な女を抱いてきた俺が言うん\n　だ。\n　間違いない。\n　お前の口はかなりの名器だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x00971",
+      "sub": "hh0211.txt",
+      "addr": 2417,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「誇って良いぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x0099f",
+      "sub": "hh0211.txt",
+      "addr": 2463,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「…………えっと」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x009c2",
+      "sub": "hh0211.txt",
+      "addr": 2498,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうした？」",
+      "en": ""
+    },
+    {
+      "id": "hh0211.txt:0x009ee",
+      "sub": "hh0211.txt",
+      "addr": 2542,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「怒るべきか呆れるべきかで、迷っちゃった」",
+      "en": ""
+    },
+    {
+      "id": "hh0212.txt:0x00043",
+      "sub": "hh0212.txt",
+      "addr": 67,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「あ、あの……」",
+      "en": ""
+    },
+    {
+      "id": "hh0212.txt:0x00064",
+      "sub": "hh0212.txt",
+      "addr": 100,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0212.txt:0x0008e",
+      "sub": "hh0212.txt",
+      "addr": 142,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「どうして、連絡するだけでこの態勢に？」",
+      "en": ""
+    },
+    {
+      "id": "hh0212.txt:0x000c7",
+      "sub": "hh0212.txt",
+      "addr": 199,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「気にするな。\n　ほら、咥えろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0212.txt:0x00106",
+      "sub": "hh0212.txt",
+      "addr": 262,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぅぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0212.txt:0x00116",
+      "sub": "hh0212.txt",
+      "addr": 278,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺はメリルとイチャついた。",
+      "en": ""
+    },
+    {
+      "id": "hh0213.txt:0x00043",
+      "sub": "hh0213.txt",
+      "addr": 67,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぁ、ぁ、ぅぁ、ぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0213.txt:0x00069",
+      "sub": "hh0213.txt",
+      "addr": 105,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　メリルは達し、膣口をビクビクビクッと痙攣させ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0213.txt:0x000a4",
+      "sub": "hh0213.txt",
+      "addr": 164,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺はそれを目の前で確認する。",
+      "en": ""
+    },
+    {
+      "id": "hh0213.txt:0x000d3",
+      "sub": "hh0213.txt",
+      "addr": 211,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なかなか魅惑的だな」",
+      "en": ""
+    },
+    {
+      "id": "hh0213.txt:0x000ed",
+      "sub": "hh0213.txt",
+      "addr": 237,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は指でまだ痙攣を続ける膣口を弄る。",
+      "en": ""
+    },
+    {
+      "id": "hh0213.txt:0x00131",
+      "sub": "hh0213.txt",
+      "addr": 305,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ふぁ、ぁ……ぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0213.txt:0x0015a",
+      "sub": "hh0213.txt",
+      "addr": 346,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そろそろ、俺のも咥えろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0213.txt:0x00192",
+      "sub": "hh0213.txt",
+      "addr": 402,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぁ、ん、うん……」",
+      "en": ""
+    },
+    {
+      "id": "hh0213.txt:0x001ac",
+      "sub": "hh0213.txt",
+      "addr": 428,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺はメリルの陰部を弄りながら、三回の射精を行っ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0213.txt:0x00263",
+      "sub": "hh0213.txt",
+      "addr": 611,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ア、アゴがおかしくなる……」",
+      "en": ""
+    },
+    {
+      "id": "hh0214.txt:0x00043",
+      "sub": "hh0214.txt",
+      "addr": 67,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むぁ、むぅ……むむぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0214.txt:0x00061",
+      "sub": "hh0214.txt",
+      "addr": 97,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺はメリルの口内にモノを突っ込みながら、メリ\n　ルの陰部を観察していた。",
+      "en": ""
+    },
+    {
+      "id": "hh0214.txt:0x000b0",
+      "sub": "hh0214.txt",
+      "addr": 176,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　指で広げると、膣口からドロリと俺の流し込んだ\n　精液が零れてきた。",
+      "en": ""
+    },
+    {
+      "id": "hh0214.txt:0x000f9",
+      "sub": "hh0214.txt",
+      "addr": 249,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺はそれを指ですくい、また膣内へと押し込む。",
+      "en": ""
+    },
+    {
+      "id": "hh0214.txt:0x00145",
+      "sub": "hh0214.txt",
+      "addr": 325,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「むぅぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0214.txt:0x00162",
+      "sub": "hh0214.txt",
+      "addr": 354,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「零しっぱなしでも良いが、また流し込むぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0214.txt:0x001aa",
+      "sub": "hh0214.txt",
+      "addr": 426,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ぅぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0214.txt:0x001ba",
+      "sub": "hh0214.txt",
+      "addr": 442,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺はメリルの陰部を弄りながら、射精を行った。",
+      "en": ""
+    }
+  ]
+}

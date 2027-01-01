@@ -1,0 +1,25 @@
+{
+  "table": "treasure",
+  "source_files": [
+    "treasure.obj"
+  ],
+  "cols": {
+    "2": "chest_name"
+  },
+  "count": 1,
+  "entries": [
+    {
+      "id": "treasure:chest_name:0000",
+      "field": "chest_name",
+      "cols": [
+        2
+      ],
+      "files": [
+        "treasure.obj"
+      ],
+      "count": 355,
+      "jp": "素敵な宝箱",
+      "en": "Fine Treasure Chest"
+    }
+  ]
+}

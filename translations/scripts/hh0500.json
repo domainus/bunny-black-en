@@ -1,0 +1,6156 @@
+{
+  "box_file": "hh0500.box",
+  "count": 615,
+  "entries": [
+    {
+      "id": "hh0501.txt:0x00095",
+      "sub": "hh0501.txt",
+      "addr": 149,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「さて、今日も楽しく実験しますか」",
+      "en": ""
+    },
+    {
+      "id": "hh0501.txt:0x000dd",
+      "sub": "hh0501.txt",
+      "addr": 221,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ふふふ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0502.txt:0x00095",
+      "sub": "hh0502.txt",
+      "addr": 149,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「迷宮だと本が読み難い……」",
+      "en": ""
+    },
+    {
+      "id": "hh0502.txt:0x000d7",
+      "sub": "hh0502.txt",
+      "addr": 215,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「それだけが難点かな」",
+      "en": ""
+    },
+    {
+      "id": "hh0503.txt:0x00095",
+      "sub": "hh0503.txt",
+      "addr": 149,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「地上は太陽が眩しい」",
+      "en": ""
+    },
+    {
+      "id": "hh0503.txt:0x000d1",
+      "sub": "hh0503.txt",
+      "addr": 209,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ああ、どうしてあんなに眩しいんだ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0503.txt:0x00115",
+      "sub": "hh0503.txt",
+      "addr": 277,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「おーい、太陽を睨むな。\n　目が潰れるぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0504.txt:0x00095",
+      "sub": "hh0504.txt",
+      "addr": 149,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「そういえば、ダークス君が居るんでしたね」",
+      "en": ""
+    },
+    {
+      "id": "hh0504.txt:0x000e5",
+      "sub": "hh0504.txt",
+      "addr": 229,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「私が倒しても怒られませんよね」",
+      "en": ""
+    },
+    {
+      "id": "hh0504.txt:0x0012b",
+      "sub": "hh0504.txt",
+      "addr": 299,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ふふふ」",
+      "en": ""
+    },
+    {
+      "id": "hh0505.txt:0x000d8",
+      "sub": "hh0505.txt",
+      "addr": 216,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「なんだ、機嫌がよさそうだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0505.txt:0x0011c",
+      "sub": "hh0505.txt",
+      "addr": 284,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ええ、新しい本を手に入れまして。\n　これがまた興味深い本なのですが、なかなか解読\n　できなくて、それがまた楽しくて」",
+      "en": ""
+    },
+    {
+      "id": "hh0505.txt:0x001b2",
+      "sub": "hh0505.txt",
+      "addr": 434,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ジョン",
+      "jp": "「ああ、わかったわかった。\n　邪魔をして悪かった。\n　さっさと帰って本を読みたいんだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0505.txt:0x00232",
+      "sub": "hh0505.txt",
+      "addr": 562,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「すみません。\n　失礼します」",
+      "en": ""
+    },
+    {
+      "id": "hh0506.txt:0x000d8",
+      "sub": "hh0506.txt",
+      "addr": 216,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「そういや、お前が言ってた本の解読。\n　進みはどうなんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0506.txt:0x0013b",
+      "sub": "hh0506.txt",
+      "addr": 315,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「順調。\n　と、言いたいんですけどね」",
+      "en": ""
+    },
+    {
+      "id": "hh0506.txt:0x00188",
+      "sub": "hh0506.txt",
+      "addr": 392,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ちょっと行き詰っています」",
+      "en": ""
+    },
+    {
+      "id": "hh0506.txt:0x001c2",
+      "sub": "hh0506.txt",
+      "addr": 450,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「難しいのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0506.txt:0x001f8",
+      "sub": "hh0506.txt",
+      "addr": 504,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「なかなかね。\n　まあ、根気良くやりますよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0506.txt:0x00243",
+      "sub": "hh0506.txt",
+      "addr": 579,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ジョン",
+      "jp": "「そうか。\n　ちょっと疲れているようにも見えるから、適当に\n　身体を休めろよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0506.txt:0x002b9",
+      "sub": "hh0506.txt",
+      "addr": 697,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「はは。\n　わかってますよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0507.txt:0x00062",
+      "sub": "hh0507.txt",
+      "addr": 98,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？\n　エカテーか」",
+      "en": ""
+    },
+    {
+      "id": "hh0507.txt:0x00099",
+      "sub": "hh0507.txt",
+      "addr": 153,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「あら。\n　どうしたの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0507.txt:0x000c5",
+      "sub": "hh0507.txt",
+      "addr": 197,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「仕事だ。\n　そっちこそ、こんな場所でどうしたんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0507.txt:0x0011c",
+      "sub": "hh0507.txt",
+      "addr": 284,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "エカテー",
+      "jp": "「人手不足なのよ。\n　まあ、机の前に座っているよりは気が晴れるけど\n　ね」",
+      "en": ""
+    },
+    {
+      "id": "hh0507.txt:0x00188",
+      "sub": "hh0507.txt",
+      "addr": 392,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「そうだ。\n　今度、私からの仕事もお願いね」",
+      "en": ""
+    },
+    {
+      "id": "hh0507.txt:0x001c6",
+      "sub": "hh0507.txt",
+      "addr": 454,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「わかった。\n　やられるなよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0507.txt:0x00205",
+      "sub": "hh0507.txt",
+      "addr": 517,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「誰に言ってるのよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0508.txt:0x0008f",
+      "sub": "hh0508.txt",
+      "addr": 143,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「さて、また雑魚ね」",
+      "en": ""
+    },
+    {
+      "id": "hh0508.txt:0x000c7",
+      "sub": "hh0508.txt",
+      "addr": 199,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「ヤバイ。\n　逃げろっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0508.txt:0x00106",
+      "sub": "hh0508.txt",
+      "addr": 262,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "盗賊な冒険者",
+      "jp": "「お、おう。\n　あんな化け物、相手に出来るか！」",
+      "en": ""
+    },
+    {
+      "id": "hh0508.txt:0x0015b",
+      "sub": "hh0508.txt",
+      "addr": 347,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「ロジャーさん。\n　あんたも……」",
+      "en": ""
+    },
+    {
+      "id": "hh0508.txt:0x001e0",
+      "sub": "hh0508.txt",
+      "addr": 480,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「あ……ああ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0508.txt:0x00216",
+      "sub": "hh0508.txt",
+      "addr": 534,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「ロジャーさん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0508.txt:0x0024c",
+      "sub": "hh0508.txt",
+      "addr": 588,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "盗賊な冒険者",
+      "jp": "「駄目だ。\n　すくんじまってる」",
+      "en": ""
+    },
+    {
+      "id": "hh0508.txt:0x00291",
+      "sub": "hh0508.txt",
+      "addr": 657,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「仕方が無い。\n　背負っていくぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0508.txt:0x002d8",
+      "sub": "hh0508.txt",
+      "addr": 728,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "盗賊な冒険者",
+      "jp": "「ちっ、これだから学者先生は」",
+      "en": ""
+    },
+    {
+      "id": "hh0508.txt:0x0031c",
+      "sub": "hh0508.txt",
+      "addr": 796,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「あ……あの悪魔は……」",
+      "en": ""
+    },
+    {
+      "id": "hh0509.txt:0x000b4",
+      "sub": "hh0509.txt",
+      "addr": 180,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「くっ。\n　どうして読めないんだ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0509.txt:0x00101",
+      "sub": "hh0509.txt",
+      "addr": 257,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「何かが間違っているのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0509.txt:0x00143",
+      "sub": "hh0509.txt",
+      "addr": 323,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「それとも足りないのか……」",
+      "en": ""
+    },
+    {
+      "id": "hh0509.txt:0x00185",
+      "sub": "hh0509.txt",
+      "addr": 389,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「く、くそおおっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0510.txt:0x000b4",
+      "sub": "hh0510.txt",
+      "addr": 180,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「なぜだ。\n　なぜなんだ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0510.txt:0x000f9",
+      "sub": "hh0510.txt",
+      "addr": 249,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「どうすれば……」",
+      "en": ""
+    },
+    {
+      "id": "hh0510.txt:0x00192",
+      "sub": "hh0510.txt",
+      "addr": 402,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「……根を詰めすぎだな。\n　あれは、危ないぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0510.txt:0x001e1",
+      "sub": "hh0510.txt",
+      "addr": 481,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「しかし、どうしようも無い」",
+      "en": ""
+    },
+    {
+      "id": "hh0510.txt:0x0021b",
+      "sub": "hh0510.txt",
+      "addr": 539,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「そうだけどな」",
+      "en": ""
+    },
+    {
+      "id": "hh0511.txt:0x000b4",
+      "sub": "hh0511.txt",
+      "addr": 180,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ははっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0511.txt:0x000e4",
+      "sub": "hh0511.txt",
+      "addr": 228,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ははははっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0511.txt:0x00118",
+      "sub": "hh0511.txt",
+      "addr": 280,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「読める」",
+      "en": ""
+    },
+    {
+      "id": "hh0511.txt:0x00148",
+      "sub": "hh0511.txt",
+      "addr": 328,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「読めるぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0511.txt:0x0017a",
+      "sub": "hh0511.txt",
+      "addr": 378,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「はははははははっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0511.txt:0x001b6",
+      "sub": "hh0511.txt",
+      "addr": 438,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「これで、ボクは……」",
+      "en": ""
+    },
+    {
+      "id": "hh0512.txt:0x0008f",
+      "sub": "hh0512.txt",
+      "addr": 143,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「騒がしいわね」",
+      "en": ""
+    },
+    {
+      "id": "hh0512.txt:0x000bf",
+      "sub": "hh0512.txt",
+      "addr": 191,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「何かあったのかしら？」",
+      "en": ""
+    },
+    {
+      "id": "hh0512.txt:0x000f7",
+      "sub": "hh0512.txt",
+      "addr": 247,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「誰か見てきて……」",
+      "en": ""
+    },
+    {
+      "id": "hh0512.txt:0x0012b",
+      "sub": "hh0512.txt",
+      "addr": 299,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "エカテー",
+      "jp": "「はぁ……\n　くだらない事に、いちいち私が出ないといけない\n　なんて……」",
+      "en": ""
+    },
+    {
+      "id": "hh0512.txt:0x00197",
+      "sub": "hh0512.txt",
+      "addr": 407,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「私も魔王様みたいに人間を部下にしようかしら」",
+      "en": ""
+    },
+    {
+      "id": "hh0512.txt:0x001eb",
+      "sub": "hh0512.txt",
+      "addr": 491,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテーの部下",
+      "jp": "「エカテー様。\n　どうも侵入者はエカテー様を探している様子です」",
+      "en": ""
+    },
+    {
+      "id": "hh0512.txt:0x0024c",
+      "sub": "hh0512.txt",
+      "addr": 588,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "エカテー",
+      "jp": "「あら。\n　私を指名？\n　高いのにね」",
+      "en": ""
+    },
+    {
+      "id": "hh0512.txt:0x0029a",
+      "sub": "hh0512.txt",
+      "addr": 666,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテーの部下",
+      "jp": "「そ、そうですね……」",
+      "en": ""
+    },
+    {
+      "id": "hh0512.txt:0x002d0",
+      "sub": "hh0512.txt",
+      "addr": 720,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「ふふ。\n　なぶってあげましょう」",
+      "en": ""
+    },
+    {
+      "id": "hh0513.txt:0x00095",
+      "sub": "hh0513.txt",
+      "addr": 149,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「見つけた」",
+      "en": ""
+    },
+    {
+      "id": "hh0513.txt:0x00129",
+      "sub": "hh0513.txt",
+      "addr": 297,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「私を指名してくれた人って貴方？」",
+      "en": ""
+    },
+    {
+      "id": "hh0513.txt:0x00171",
+      "sub": "hh0513.txt",
+      "addr": 369,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ああ、そうだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0513.txt:0x001a1",
+      "sub": "hh0513.txt",
+      "addr": 417,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「うーん。\n　あんまり好みじゃないわね」",
+      "en": ""
+    },
+    {
+      "id": "hh0513.txt:0x001f0",
+      "sub": "hh0513.txt",
+      "addr": 496,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「そうか。\n　ボクもあまり君は好みじゃないな」",
+      "en": ""
+    },
+    {
+      "id": "hh0513.txt:0x0023f",
+      "sub": "hh0513.txt",
+      "addr": 575,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「言ってくれるわね」",
+      "en": ""
+    },
+    {
+      "id": "hh0513.txt:0x00279",
+      "sub": "hh0513.txt",
+      "addr": 633,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「でも、仕方が無い」",
+      "en": ""
+    },
+    {
+      "id": "hh0513.txt:0x002ad",
+      "sub": "hh0513.txt",
+      "addr": 685,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「仕方が無い……本気で失礼ね。\n　今すぐ、死ぬ事で許してあげるわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0513.txt:0x00316",
+      "sub": "hh0513.txt",
+      "addr": 790,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「残念だが、死ぬ気は無いよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0513.txt:0x00336",
+      "sub": "hh0513.txt",
+      "addr": 822,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "　ロジャーが、本を取り出した。",
+      "en": ""
+    },
+    {
+      "id": "hh0513.txt:0x00374",
+      "sub": "hh0513.txt",
+      "addr": 884,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「え……あ、それはっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0513.txt:0x003b2",
+      "sub": "hh0513.txt",
+      "addr": 946,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ボクに従え」",
+      "en": ""
+    },
+    {
+      "id": "hh0514.txt:0x0006a",
+      "sub": "hh0514.txt",
+      "addr": 106,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「はははははは！」",
+      "en": ""
+    },
+    {
+      "id": "hh0514.txt:0x000a2",
+      "sub": "hh0514.txt",
+      "addr": 162,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「いいぞ、その調子だ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0514.txt:0x000e0",
+      "sub": "hh0514.txt",
+      "addr": 224,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「魔物どもを一掃してしまえ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0515.txt:0x00085",
+      "sub": "hh0515.txt",
+      "addr": 133,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「最近、ロジャーさん。\n　凄くね？」",
+      "en": ""
+    },
+    {
+      "id": "hh0515.txt:0x000ce",
+      "sub": "hh0515.txt",
+      "addr": 206,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "盗賊な冒険者",
+      "jp": "「ああ、誰も行った事の無い場所まで行ってるって\n　話だぜ」",
+      "en": ""
+    },
+    {
+      "id": "hh0515.txt:0x0012d",
+      "sub": "hh0515.txt",
+      "addr": 301,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "神官な冒険者",
+      "jp": "「いくつかの新アイテムとか見つけたんだろ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0515.txt:0x0017d",
+      "sub": "hh0515.txt",
+      "addr": 381,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「活躍がハデだよな。\n　ロジャーさん」",
+      "en": ""
+    },
+    {
+      "id": "hh0516.txt:0x000d8",
+      "sub": "hh0516.txt",
+      "addr": 216,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「どうしたんだ？\n　最近、お前らしくない活躍を聞くぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0516.txt:0x00135",
+      "sub": "hh0516.txt",
+      "addr": 309,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ふふ。\n　運が向いてきてね」",
+      "en": ""
+    },
+    {
+      "id": "hh0516.txt:0x00172",
+      "sub": "hh0516.txt",
+      "addr": 370,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「そりゃ、羨ましい」",
+      "en": ""
+    },
+    {
+      "id": "hh0516.txt:0x001ac",
+      "sub": "hh0516.txt",
+      "addr": 428,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「君さえ良ければ、一口乗せても良いよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0516.txt:0x001f0",
+      "sub": "hh0516.txt",
+      "addr": 496,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「ははは。\n　ありがたいが、遠慮させて貰おう」",
+      "en": ""
+    },
+    {
+      "id": "hh0516.txt:0x00245",
+      "sub": "hh0516.txt",
+      "addr": 581,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「おや」",
+      "en": ""
+    },
+    {
+      "id": "hh0516.txt:0x0026b",
+      "sub": "hh0516.txt",
+      "addr": 619,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「冒険者ってのは自分の腕で稼ぐもんだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0516.txt:0x002b9",
+      "sub": "hh0516.txt",
+      "addr": 697,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ふふ。\n　見解の相違だね」",
+      "en": ""
+    },
+    {
+      "id": "hh0516.txt:0x002f4",
+      "sub": "hh0516.txt",
+      "addr": 756,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「邪魔はしないさ。\n　頑張れよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0516.txt:0x0033b",
+      "sub": "hh0516.txt",
+      "addr": 827,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ああ。\n　次は魔王を倒した後だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0516.txt:0x003ba",
+      "sub": "hh0516.txt",
+      "addr": 954,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「止めないのかい？」",
+      "en": ""
+    },
+    {
+      "id": "hh0516.txt:0x003ec",
+      "sub": "hh0516.txt",
+      "addr": 1004,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「そんな義理はないさ。\n　それに……」",
+      "en": ""
+    },
+    {
+      "id": "hh0516.txt:0x00433",
+      "sub": "hh0516.txt",
+      "addr": 1075,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「それに？」",
+      "en": ""
+    },
+    {
+      "id": "hh0516.txt:0x0045d",
+      "sub": "hh0516.txt",
+      "addr": 1117,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「女を使ってる限り、ダークスには勝てん」",
+      "en": ""
+    },
+    {
+      "id": "hh0516.txt:0x004a5",
+      "sub": "hh0516.txt",
+      "addr": 1189,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「ははははは。\n　そりゃそうか」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x0006e",
+      "sub": "hh0517.txt",
+      "addr": 110,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「……マズい」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x0008d",
+      "sub": "hh0517.txt",
+      "addr": 141,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「どうしたんだ？\n　深刻な顔をして」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x000d0",
+      "sub": "hh0517.txt",
+      "addr": 208,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「エカテーが寝返った」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x000f7",
+      "sub": "hh0517.txt",
+      "addr": 247,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「は？」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00187",
+      "sub": "hh0517.txt",
+      "addr": 391,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "トージョ",
+      "jp": "「ここしばらく会議にも顔を出さないし、何かあっ\n　たのかと思っていたんだけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x001f8",
+      "sub": "hh0517.txt",
+      "addr": 504,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「俺の部下が守備している場所を襲撃してきた」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00242",
+      "sub": "hh0517.txt",
+      "addr": 578,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「直接、俺が見ているから間違いない」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00277",
+      "sub": "hh0517.txt",
+      "addr": 631,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「一大事だが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x0029a",
+      "sub": "hh0517.txt",
+      "addr": 666,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ゴランが、そのまま倒せば良かったんじゃないの\n　か？」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x002f1",
+      "sub": "hh0517.txt",
+      "addr": 753,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「は？」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x0030a",
+      "sub": "hh0517.txt",
+      "addr": 778,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、ゴランが直接見たんだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x0034a",
+      "sub": "hh0517.txt",
+      "addr": 842,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「ダークスは残酷だなぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00373",
+      "sub": "hh0517.txt",
+      "addr": 883,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「は？」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00399",
+      "sub": "hh0517.txt",
+      "addr": 921,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ゴラン",
+      "jp": "「お前。\n　俺とエカテー、どっちが強いと思っているんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x003e5",
+      "sub": "hh0517.txt",
+      "addr": 997,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「え、良い勝負じゃないのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00423",
+      "sub": "hh0517.txt",
+      "addr": 1059,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「残念ながら、ゴランも俺もエカテーには勝てない」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00464",
+      "sub": "hh0517.txt",
+      "addr": 1124,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「エカテーってそんなに強いのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x004a4",
+      "sub": "hh0517.txt",
+      "addr": 1188,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ゴラン",
+      "jp": "「前に言わなかったか。\n　次期迷宮総長だと」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x004e2",
+      "sub": "hh0517.txt",
+      "addr": 1250,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そういや……」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00510",
+      "sub": "hh0517.txt",
+      "addr": 1296,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「悔しいが、逃げるので精一杯だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00541",
+      "sub": "hh0517.txt",
+      "addr": 1345,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「一大事だな。\n　魔王様に出て貰うか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x0058a",
+      "sub": "hh0517.txt",
+      "addr": 1418,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "トージョ",
+      "jp": "「……無理だ。\n　魔王様は動かない」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x005c0",
+      "sub": "hh0517.txt",
+      "addr": 1472,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「一大事だろ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x005f0",
+      "sub": "hh0517.txt",
+      "addr": 1520,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "トージョ",
+      "jp": "「魔王様は……\n　例え、エカテーに続いて俺やゴランが裏切っても\n　動かない」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x0064f",
+      "sub": "hh0517.txt",
+      "addr": 1615,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうなのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x0067d",
+      "sub": "hh0517.txt",
+      "addr": 1661,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ゴラン",
+      "jp": "「ああ。\n　動く必要が無い」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x006ab",
+      "sub": "hh0517.txt",
+      "addr": 1707,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x006d3",
+      "sub": "hh0517.txt",
+      "addr": 1747,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "トージョ",
+      "jp": "「エカテーや俺達が束になっても、魔王様には勝て\n　ないからな。\n　恐れない相手が裏切ったからって、動く必要は無\n　いだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00763",
+      "sub": "hh0517.txt",
+      "addr": 1891,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "　……そうか？",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00775",
+      "sub": "hh0517.txt",
+      "addr": 1909,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "トージョ",
+      "jp": "　力が無い奴が裏切ったら、ブチ切れるけどな。\n　舐められた感じがするから……",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x007c6",
+      "sub": "hh0517.txt",
+      "addr": 1990,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "　うーん、この辺りは人間的な思考なんだろうか。",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00805",
+      "sub": "hh0517.txt",
+      "addr": 2053,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、どうするんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x0086b",
+      "sub": "hh0517.txt",
+      "addr": 2155,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「俺達でエカテーを抑えるしかない」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x0089e",
+      "sub": "hh0517.txt",
+      "addr": 2206,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……大変だな。\n　さて、俺は向こうで……」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x008de",
+      "sub": "hh0517.txt",
+      "addr": 2270,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　逃げようとした俺の首を掴まれた。",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00911",
+      "sub": "hh0517.txt",
+      "addr": 2321,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前らで勝てない相手に、俺が勝てるとでも？」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x009c7",
+      "sub": "hh0517.txt",
+      "addr": 2503,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "トージョ",
+      "jp": "「そうは思わんが……\n　なんとか出来るのは、お前だけだと思う」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00a17",
+      "sub": "hh0517.txt",
+      "addr": 2583,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00a3d",
+      "sub": "hh0517.txt",
+      "addr": 2621,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「エカテーの後ろに人間が居た」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00ad7",
+      "sub": "hh0517.txt",
+      "addr": 2775,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「やれ、やってしまえ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00b15",
+      "sub": "hh0517.txt",
+      "addr": 2837,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「全てを破壊し尽くすのだ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00b57",
+      "sub": "hh0517.txt",
+      "addr": 2903,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ははははははっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00bc2",
+      "sub": "hh0517.txt",
+      "addr": 3010,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……なるほど」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00c1e",
+      "sub": "hh0517.txt",
+      "addr": 3102,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「エカテーが裏切った事に関係していると思う」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00c5b",
+      "sub": "hh0517.txt",
+      "addr": 3163,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「だろうな」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00cef",
+      "sub": "hh0517.txt",
+      "addr": 3311,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "トージョ",
+      "jp": "「エカテーの抜けた穴を、俺とゴランで塞ぐ。\n　その間にお前はエカテーを頼む」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00d5a",
+      "sub": "hh0517.txt",
+      "addr": 3418,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「なんとかしてくれ」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00d7f",
+      "sub": "hh0517.txt",
+      "addr": 3455,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「仕方が無いな……」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00da4",
+      "sub": "hh0517.txt",
+      "addr": 3492,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「けど、その前に確認だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00dda",
+      "sub": "hh0517.txt",
+      "addr": 3546,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00df3",
+      "sub": "hh0517.txt",
+      "addr": 3571,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「俺がエカテーを抱いちゃっても大丈夫だよな。\n　お前達、エカテーに惚れてるとかないよな」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00e6a",
+      "sub": "hh0517.txt",
+      "addr": 3690,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ゴラン",
+      "jp": "「…………\n　エカテーが良いって言ったら、別に良いんじゃな\n　いか」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00ed0",
+      "sub": "hh0517.txt",
+      "addr": 3792,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「俺、お前のスケールの大きさには感心する」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00f0b",
+      "sub": "hh0517.txt",
+      "addr": 3851,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「問題無いなら……\n　とりあえず、俺への仕事としてラキアさんを通し\n　てくれ」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00f79",
+      "sub": "hh0517.txt",
+      "addr": 3961,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「も、もちろんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00fab",
+      "sub": "hh0517.txt",
+      "addr": 4011,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「ははは、最初っからそのつもりだぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0517.txt:0x00fe2",
+      "sub": "hh0517.txt",
+      "addr": 4066,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "トージョ",
+      "jp": "　俺達は、背後に控えるラキアさんに確実に聞こえ\n　るように声を大きくした。",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00055",
+      "sub": "hh0518.txt",
+      "addr": 85,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　エカテーだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00067",
+      "sub": "hh0518.txt",
+      "addr": 103,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　そして、その傍に居る男は……",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00096",
+      "sub": "hh0518.txt",
+      "addr": 150,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よう、ロジャー」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x0010a",
+      "sub": "hh0518.txt",
+      "addr": 266,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ダークス君。\n　久しぶりだね」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x0013c",
+      "sub": "hh0518.txt",
+      "addr": 316,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、久しぶりに見るが……悪い顔になってるぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00192",
+      "sub": "hh0518.txt",
+      "addr": 402,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ふふ。\n　魔王の手先になった君には敵わないよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x001d4",
+      "sub": "hh0518.txt",
+      "addr": 468,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そっちは、悪魔使いか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00214",
+      "sub": "hh0518.txt",
+      "addr": 532,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ああ、彼女は君の知り合いだったのかい？」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00264",
+      "sub": "hh0518.txt",
+      "addr": 612,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「おっと、愚問だったね。\n　なかなかの美人だ。\n　君が目をつけないわけはないか」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x002c7",
+      "sub": "hh0518.txt",
+      "addr": 711,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「というわけで、返してくれないか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00311",
+      "sub": "hh0518.txt",
+      "addr": 785,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「断る」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x0032a",
+      "sub": "hh0518.txt",
+      "addr": 810,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「だよなぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00347",
+      "sub": "hh0518.txt",
+      "addr": 839,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、どうやってエカテーを従えたかだけでも\n　教えてくれないか」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x003b2",
+      "sub": "hh0518.txt",
+      "addr": 946,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「素直に言うと思うのかい？」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x003df",
+      "sub": "hh0518.txt",
+      "addr": 991,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「自慢したいんだろ？\n　聞いてやるよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x0042c",
+      "sub": "hh0518.txt",
+      "addr": 1068,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「はははははははははははっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x0046e",
+      "sub": "hh0518.txt",
+      "addr": 1134,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ありがとうダークス君！」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x004ae",
+      "sub": "hh0518.txt",
+      "addr": 1198,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「そう、ボクはずっと喋りたかった！」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x004f8",
+      "sub": "hh0518.txt",
+      "addr": 1272,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「誰かに自慢したかった！」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00538",
+      "sub": "hh0518.txt",
+      "addr": 1336,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「悪魔を従えたとね！」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00574",
+      "sub": "hh0518.txt",
+      "addr": 1396,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「どうやって？」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x005aa",
+      "sub": "hh0518.txt",
+      "addr": 1450,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「悪魔契約って知っているかな」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x005ee",
+      "sub": "hh0518.txt",
+      "addr": 1518,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「悪魔族の特徴でね」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00628",
+      "sub": "hh0518.txt",
+      "addr": 1576,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「自身に誓約する事で、力を得られるんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00676",
+      "sub": "hh0518.txt",
+      "addr": 1654,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「そして、その誓約内容によって得られる力が変わ\n　る」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x006d3",
+      "sub": "hh0518.txt",
+      "addr": 1747,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「この悪魔は、大きな力を手に入れる為に、こんな\n　契約をしたんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x0073c",
+      "sub": "hh0518.txt",
+      "addr": 1852,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「“自身の分身たる本を持つ人間に従う”」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x0078a",
+      "sub": "hh0518.txt",
+      "addr": 1930,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「つまり、本を持っている人間に無条件で従うって\n　事だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x007e9",
+      "sub": "hh0518.txt",
+      "addr": 2025,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「馬鹿な悪魔だ。\n　奴隷になるって契約と変わらない」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00844",
+      "sub": "hh0518.txt",
+      "addr": 2116,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「昔はかなり流行した契約らしいけどね」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00890",
+      "sub": "hh0518.txt",
+      "addr": 2192,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「だが、それで手に入れた力は強大！」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x008da",
+      "sub": "hh0518.txt",
+      "addr": 2266,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「それが今、ボクの手中にある！」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x0090b",
+      "sub": "hh0518.txt",
+      "addr": 2315,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「って、事は持っているのか」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x0094d",
+      "sub": "hh0518.txt",
+      "addr": 2381,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ああ、これだ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00985",
+      "sub": "hh0518.txt",
+      "addr": 2437,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「これがエカテーの分身たる本。\n　悪魔の書だよ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x009de",
+      "sub": "hh0518.txt",
+      "addr": 2526,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「この本に全て書かれている。\n　読むのに苦労したけどね」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00a3d",
+      "sub": "hh0518.txt",
+      "addr": 2621,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「読めてしまえば簡単だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00a7b",
+      "sub": "hh0518.txt",
+      "addr": 2683,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「理解した」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00aad",
+      "sub": "hh0518.txt",
+      "addr": 2733,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「そして、この本には……\n　エカテーの所在が書かれる。\n　逃げられない」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00b08",
+      "sub": "hh0518.txt",
+      "addr": 2824,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「便利なものだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00b40",
+      "sub": "hh0518.txt",
+      "addr": 2880,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「そう」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00b6e",
+      "sub": "hh0518.txt",
+      "addr": 2926,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「そして、それを持っているボクは最高に幸運なの\n　さ」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00bb6",
+      "sub": "hh0518.txt",
+      "addr": 2998,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よし、理解した」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00bee",
+      "sub": "hh0518.txt",
+      "addr": 3054,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00c07",
+      "sub": "hh0518.txt",
+      "addr": 3079,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前から本を取り上げれば、全て解決だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00c55",
+      "sub": "hh0518.txt",
+      "addr": 3157,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ふふふ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00c89",
+      "sub": "hh0518.txt",
+      "addr": 3209,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ははははははは」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00cc1",
+      "sub": "hh0518.txt",
+      "addr": 3265,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ボクが、そんな事を許すと思うかい？」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00d0d",
+      "sub": "hh0518.txt",
+      "addr": 3341,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「自分の弱点をベラベラと喋ると思うかい？」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00d48",
+      "sub": "hh0518.txt",
+      "addr": 3400,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「思うね。\n　お前は自分が不利になっても自慢を優先する」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00da7",
+      "sub": "hh0518.txt",
+      "addr": 3495,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「はははははは！」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00ddf",
+      "sub": "hh0518.txt",
+      "addr": 3551,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「その通り！」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00e13",
+      "sub": "hh0518.txt",
+      "addr": 3603,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「だが、それはボクが君に負けない自信があるから\n　だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00e5b",
+      "sub": "hh0518.txt",
+      "addr": 3675,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前の力じゃないだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0518.txt:0x00e99",
+      "sub": "hh0518.txt",
+      "addr": 3737,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ボクの力さ！\n　いくぞエカテー！」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00035",
+      "sub": "hh0519.txt",
+      "addr": 53,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「残念だったな」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00049",
+      "sub": "hh0519.txt",
+      "addr": 73,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺の手には、ロジャーの持っていた“悪魔の書”\n　があった。",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x000da",
+      "sub": "hh0519.txt",
+      "addr": 218,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ぅぁ……な、なぜだ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00118",
+      "sub": "hh0519.txt",
+      "addr": 280,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「エカテーの力があれば、ダークス君にだって負け\n　る筈が……」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00168",
+      "sub": "hh0519.txt",
+      "addr": 360,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「エカテーが全力ならな」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x001a6",
+      "sub": "hh0519.txt",
+      "addr": 422,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x001bf",
+      "sub": "hh0519.txt",
+      "addr": 447,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「エカテーが全力を出せば、お前にも被害が出る」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x001fe",
+      "sub": "hh0519.txt",
+      "addr": 510,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「悪魔契約を、故意に反古する行動はできないんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00254",
+      "sub": "hh0519.txt",
+      "addr": 596,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「そんな……」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00273",
+      "sub": "hh0519.txt",
+      "addr": 627,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺の方が、契約には詳しかったようだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x002c1",
+      "sub": "hh0519.txt",
+      "addr": 705,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x002da",
+      "sub": "hh0519.txt",
+      "addr": 730,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「って事で……」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00346",
+      "sub": "hh0519.txt",
+      "addr": 838,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「……殺して良いわよね」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x0036f",
+      "sub": "hh0519.txt",
+      "addr": 879,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「悪いが、駄目だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x003a1",
+      "sub": "hh0519.txt",
+      "addr": 929,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「どうして？」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x003c2",
+      "sub": "hh0519.txt",
+      "addr": 962,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺は本をエカテーに見せる。",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x0042c",
+      "sub": "hh0519.txt",
+      "addr": 1068,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「うっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x0049a",
+      "sub": "hh0519.txt",
+      "addr": 1178,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ダークス君……」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x004bd",
+      "sub": "hh0519.txt",
+      "addr": 1213,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「本は没収する。\n　今回は引き上げろ。\n　嫌なら、もう一勝負してやるが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00531",
+      "sub": "hh0519.txt",
+      "addr": 1329,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「……いや、逃がしてくれるならそれで十分だ。\n　ありがとう」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x0057f",
+      "sub": "hh0519.txt",
+      "addr": 1407,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「おう。\n　気をつけて帰れよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x005b1",
+      "sub": "hh0519.txt",
+      "addr": 1457,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ロジャーは帰還した。",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x005cb",
+      "sub": "hh0519.txt",
+      "addr": 1483,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x005d5",
+      "sub": "hh0519.txt",
+      "addr": 1493,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　さて……",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x0062d",
+      "sub": "hh0519.txt",
+      "addr": 1581,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「裏切るつもり？」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00650",
+      "sub": "hh0519.txt",
+      "addr": 1616,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうしてだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00680",
+      "sub": "hh0519.txt",
+      "addr": 1664,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「見逃したでしょ」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x006a3",
+      "sub": "hh0519.txt",
+      "addr": 1699,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……別に良いだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x006d7",
+      "sub": "hh0519.txt",
+      "addr": 1751,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「良くないわよ。\n　私を使ってアイツは……」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00715",
+      "sub": "hh0519.txt",
+      "addr": 1813,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前が力を手に入れる為に結んだ契約の結果だろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00765",
+      "sub": "hh0519.txt",
+      "addr": 1893,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「う……」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00780",
+      "sub": "hh0519.txt",
+      "addr": 1920,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ある意味、アイツはお前の被害者だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x007c4",
+      "sub": "hh0519.txt",
+      "addr": 1988,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「…………」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x007e1",
+      "sub": "hh0519.txt",
+      "addr": 2017,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ほら」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x007fc",
+      "sub": "hh0519.txt",
+      "addr": 2044,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は“悪魔の書”をエカテーに渡した。",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00870",
+      "sub": "hh0519.txt",
+      "addr": 2160,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00889",
+      "sub": "hh0519.txt",
+      "addr": 2185,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「これで一件落着か？」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x008b0",
+      "sub": "hh0519.txt",
+      "addr": 2224,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「味方を攻撃した事に関しては……\n　俺にはどうしようもないけどな」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00904",
+      "sub": "hh0519.txt",
+      "addr": 2308,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「魔王様に怒られ、ゴランとトージョに謝っておけ\n　よ」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x0095b",
+      "sub": "hh0519.txt",
+      "addr": 2395,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「……いいの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x0097c",
+      "sub": "hh0519.txt",
+      "addr": 2428,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なにがだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x009aa",
+      "sub": "hh0519.txt",
+      "addr": 2474,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「貴方は人間でしょ。\n　この本を持っていれば、私を自由に使えるのよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00a00",
+      "sub": "hh0519.txt",
+      "addr": 2560,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00a1b",
+      "sub": "hh0519.txt",
+      "addr": 2587,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は黙って、エカテーの胸を揉んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00a43",
+      "sub": "hh0519.txt",
+      "addr": 2627,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　もみもみ……",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00a9f",
+      "sub": "hh0519.txt",
+      "addr": 2719,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「な、な、なにをするのよ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00ace",
+      "sub": "hh0519.txt",
+      "addr": 2766,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　エカテーが怒った。",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00af3",
+      "sub": "hh0519.txt",
+      "addr": 2803,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「反抗しない奴を弄っても面白く無いし、完全に服\n　従した奴を抱いても面白くもなんともない」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00b52",
+      "sub": "hh0519.txt",
+      "addr": 2898,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00b69",
+      "sub": "hh0519.txt",
+      "addr": 2921,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、一回ぐらいは抱くかもしれないけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00be5",
+      "sub": "hh0519.txt",
+      "addr": 3045,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「なによ、それ」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00c06",
+      "sub": "hh0519.txt",
+      "addr": 3078,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「はははは。\n　今の胸が救出料だ。\n　帰るぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0519.txt:0x00c49",
+      "sub": "hh0519.txt",
+      "addr": 3145,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺とエカテーは帰還する事にした。",
+      "en": ""
+    },
+    {
+      "id": "hh0520.txt:0x00027",
+      "sub": "hh0520.txt",
+      "addr": 39,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　戻ったエカテーは、ゴランとトージョ達に謝って\n　いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0520.txt:0x00064",
+      "sub": "hh0520.txt",
+      "addr": 100,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　理由が悪魔契約だとわかると、強くは叱責はされ\n　なかったようだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0520.txt:0x000f5",
+      "sub": "hh0520.txt",
+      "addr": 245,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「悪かったな」",
+      "en": ""
+    },
+    {
+      "id": "hh0520.txt:0x00114",
+      "sub": "hh0520.txt",
+      "addr": 276,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0520.txt:0x0013c",
+      "sub": "hh0520.txt",
+      "addr": 316,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "トージョ",
+      "jp": "「最悪、エカテーを殺すかもしれない仕事をさせて\n　だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0520.txt:0x00184",
+      "sub": "hh0520.txt",
+      "addr": 388,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「俺がそんなのを気にすると思うか？\n　元冒険者だぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0520.txt:0x001d9",
+      "sub": "hh0520.txt",
+      "addr": 473,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「気にすると思うから、謝っているんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0520.txt:0x00210",
+      "sub": "hh0520.txt",
+      "addr": 528,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0520.txt:0x00238",
+      "sub": "hh0520.txt",
+      "addr": 568,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "トージョ",
+      "jp": "「今夜は奢る。\n　好きに飲み食いしてくれ」",
+      "en": ""
+    },
+    {
+      "id": "hh0520.txt:0x00276",
+      "sub": "hh0520.txt",
+      "addr": 630,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "　そうさせて貰った。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00051",
+      "sub": "hh0521.txt",
+      "addr": 81,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「やっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0006a",
+      "sub": "hh0521.txt",
+      "addr": 106,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「どうして居るんだ？\n　しかも、ベッドの上に？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x000bb",
+      "sub": "hh0521.txt",
+      "addr": 187,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「お礼に決まってるでしょ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x000e6",
+      "sub": "hh0521.txt",
+      "addr": 230,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お礼って……シアはどうした？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00126",
+      "sub": "hh0521.txt",
+      "addr": 294,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「寝てもらっているわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00140",
+      "sub": "hh0521.txt",
+      "addr": 320,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　エカテーが指出した隣の部屋の扉を開けてみると、\n　明らかに不本意に寝かされているシアが居た。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x001b0",
+      "sub": "hh0521.txt",
+      "addr": 432,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……お礼なのに乱暴だな」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x001ea",
+      "sub": "hh0521.txt",
+      "addr": 490,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「完全服従しているよりは良いでしょ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0021f",
+      "sub": "hh0521.txt",
+      "addr": 543,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00247",
+      "sub": "hh0521.txt",
+      "addr": 583,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「で、抱いてくれないの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00272",
+      "sub": "hh0521.txt",
+      "addr": 626,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「胸を揉んで、終わったと思っていたんだが」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x002bc",
+      "sub": "hh0521.txt",
+      "addr": 700,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「私がそんなに安いわけじゃないでしょ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x002f3",
+      "sub": "hh0521.txt",
+      "addr": 755,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そう言われてもな」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00327",
+      "sub": "hh0521.txt",
+      "addr": 807,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「私ってそんなに魅力が無い？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00356",
+      "sub": "hh0521.txt",
+      "addr": 854,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、そんな事は無いが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00394",
+      "sub": "hh0521.txt",
+      "addr": 916,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「そういえば、あのロジャーって男も私に手を出さ\n　なかったわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x003f3",
+      "sub": "hh0521.txt",
+      "addr": 1011,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「考えてみると……かなりショックね」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00428",
+      "sub": "hh0521.txt",
+      "addr": 1064,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ムチャクチャにされる方が良かったのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00456",
+      "sub": "hh0521.txt",
+      "addr": 1110,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ロジャーは手を出さないだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0047a",
+      "sub": "hh0521.txt",
+      "addr": 1146,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　あの時のロジャーにとって、エカテーは研究対象、\n　もしくは調査対象でしかない。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x004cf",
+      "sub": "hh0521.txt",
+      "addr": 1231,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　女として見てはいないのだから、手を出したりは\n　発想外だろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00514",
+      "sub": "hh0521.txt",
+      "addr": 1300,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　多分、本人よりも本の方ばっかり調べていたんだ\n　ろうと想像がつく。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00579",
+      "sub": "hh0521.txt",
+      "addr": 1401,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「それはそれで、嫌だけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x005b7",
+      "sub": "hh0521.txt",
+      "addr": 1463,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「今みたいに、女の方から望んでいるのに、手を出\n　さないってのはどうなの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00615",
+      "sub": "hh0521.txt",
+      "addr": 1557,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0063f",
+      "sub": "hh0521.txt",
+      "addr": 1599,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「我慢しなくて良いのよ。\n　本当に抱かれに来ているんだから」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0068d",
+      "sub": "hh0521.txt",
+      "addr": 1677,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それは嬉しいけどな」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x006c3",
+      "sub": "hh0521.txt",
+      "addr": 1731,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「なにか用心しているの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x006ee",
+      "sub": "hh0521.txt",
+      "addr": 1774,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前の秘密を知った人間って奴だからな、俺は」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0073c",
+      "sub": "hh0521.txt",
+      "addr": 1852,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「ふふ……\n　だから、本を渡して良いのって聞いたのに」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00784",
+      "sub": "hh0521.txt",
+      "addr": 1924,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そういうタイプには見えなかったんだけどな」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x007d0",
+      "sub": "hh0521.txt",
+      "addr": 2000,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ええ、そういうタイプじゃないわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00803",
+      "sub": "hh0521.txt",
+      "addr": 2051,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0082b",
+      "sub": "hh0521.txt",
+      "addr": 2091,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「本当にお礼に来たのよ。\n　疑うなら、どうぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0085e",
+      "sub": "hh0521.txt",
+      "addr": 2142,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　エカテーはどこに持っていたのか、一冊の本を俺\n　に差し出した。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x008a3",
+      "sub": "hh0521.txt",
+      "addr": 2211,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "“悪魔の書”だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x008d3",
+      "sub": "hh0521.txt",
+      "addr": 2259,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「開いてみて」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x008e5",
+      "sub": "hh0521.txt",
+      "addr": 2277,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺は本を受け取り、開いてみる。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00909",
+      "sub": "hh0521.txt",
+      "addr": 2313,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　読めない文字らしきものが延々と書かれていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0093b",
+      "sub": "hh0521.txt",
+      "addr": 2363,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　読もうと努力する気も起きないほどだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00981",
+      "sub": "hh0521.txt",
+      "addr": 2433,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「その本の読み方は、字じゃないの」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x009c3",
+      "sub": "hh0521.txt",
+      "addr": 2499,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「字じゃなく、本の鼓動を感じるの」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x009f6",
+      "sub": "hh0521.txt",
+      "addr": 2550,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「鼓動？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00a04",
+      "sub": "hh0521.txt",
+      "addr": 2564,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　何を言っているんだと思うと、本が急に鼓動した\n　ような気がした。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00a4b",
+      "sub": "hh0521.txt",
+      "addr": 2635,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　そんな気がすると、本がまるで生き物の心臓のよ\n　うな感じがしてくる。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00ab2",
+      "sub": "hh0521.txt",
+      "addr": 2738,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「読んでみて」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00ac4",
+      "sub": "hh0521.txt",
+      "addr": 2756,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　エカテーの言葉に、俺は本を読む。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00aea",
+      "sub": "hh0521.txt",
+      "addr": 2794,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　読める。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00af8",
+      "sub": "hh0521.txt",
+      "addr": 2808,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　先ほどまで文字らしきものと思っていた物が意味\n　を持ち、するすると頭に入ってくる。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00b5e",
+      "sub": "hh0521.txt",
+      "addr": 2910,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「これは……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00b8c",
+      "sub": "hh0521.txt",
+      "addr": 2956,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「その本は私の分身……\n　私の身体の一部から作った本なの」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00be7",
+      "sub": "hh0521.txt",
+      "addr": 3047,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「その本を他人に持たれるって事は、私の心臓を他\n　人に掴まれているに等しい」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00c54",
+      "sub": "hh0521.txt",
+      "addr": 3156,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「その本を持って、命じられればどんな事にも従う」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00ca4",
+      "sub": "hh0521.txt",
+      "addr": 3236,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「自決しろと言われれば、しなければいけないの」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00cf2",
+      "sub": "hh0521.txt",
+      "addr": 3314,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「抵抗なんかできないの。\n　そういう契約だから」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00d34",
+      "sub": "hh0521.txt",
+      "addr": 3380,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00d5c",
+      "sub": "hh0521.txt",
+      "addr": 3420,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「そんな本を、貴方が取り戻してくれた」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00da2",
+      "sub": "hh0521.txt",
+      "addr": 3490,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「お礼をしたいと思うのが不思議かしら？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00ddb",
+      "sub": "hh0521.txt",
+      "addr": 3547,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00de7",
+      "sub": "hh0521.txt",
+      "addr": 3559,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は本をエカテーに返した。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00e07",
+      "sub": "hh0521.txt",
+      "addr": 3591,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　エカテーはその本を自分の胸に押し付けると、同\n　化するかのように身体に取り込んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00e6d",
+      "sub": "hh0521.txt",
+      "addr": 3693,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「脱いで、俺を誘え」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00e85",
+      "sub": "hh0521.txt",
+      "addr": 3717,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は命じた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00eb3",
+      "sub": "hh0521.txt",
+      "addr": 3763,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「う、うん」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00ec3",
+      "sub": "hh0521.txt",
+      "addr": 3779,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　エカテーは服を脱ぎ始めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00ee3",
+      "sub": "hh0521.txt",
+      "addr": 3811,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　それを俺はじっと見る。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00f1b",
+      "sub": "hh0521.txt",
+      "addr": 3867,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「あ、あの……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00f3c",
+      "sub": "hh0521.txt",
+      "addr": 3900,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00f68",
+      "sub": "hh0521.txt",
+      "addr": 3944,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「その……見られていると恥ずかしいんだけど」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00fa5",
+      "sub": "hh0521.txt",
+      "addr": 4005,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「…………\n　嫌なら別に帰って貰っても良いぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x00ff4",
+      "sub": "hh0521.txt",
+      "addr": 4084,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「あうう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01006",
+      "sub": "hh0521.txt",
+      "addr": 4102,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺の言葉に、エカテーは従順に脱ぎ始める。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0106a",
+      "sub": "hh0521.txt",
+      "addr": 4202,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「スカートからとは、なかなか」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x010a8",
+      "sub": "hh0521.txt",
+      "addr": 4264,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「さ、誘うのが目的でしょ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x010d3",
+      "sub": "hh0521.txt",
+      "addr": 4307,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01105",
+      "sub": "hh0521.txt",
+      "addr": 4357,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　エカテーはゆっくりと俺の視線を気にしながら服\n　を脱いでいく。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0114a",
+      "sub": "hh0521.txt",
+      "addr": 4426,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　そして、下着に手を掛けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x011a8",
+      "sub": "hh0521.txt",
+      "addr": 4520,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「こ、これで、どう？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x011cf",
+      "sub": "hh0521.txt",
+      "addr": 4559,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「十分だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x011dd",
+      "sub": "hh0521.txt",
+      "addr": 4573,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はエカテーを抱き締めながら、ベッドに押し倒\n　した。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01258",
+      "sub": "hh0521.txt",
+      "addr": 4696,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「あ、え……ん」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0126c",
+      "sub": "hh0521.txt",
+      "addr": 4716,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　俺はエカテーに軽いキスと愛撫を行うが、様子が\n　おかしい。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x012ba",
+      "sub": "hh0521.txt",
+      "addr": 4794,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうした？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x012e8",
+      "sub": "hh0521.txt",
+      "addr": 4840,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「い、いえ……そ、その……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01315",
+      "sub": "hh0521.txt",
+      "addr": 4885,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0133d",
+      "sub": "hh0521.txt",
+      "addr": 4925,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「は、初めてで……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01362",
+      "sub": "hh0521.txt",
+      "addr": 4962,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「………………………………\n　初めてなのに、お礼は身体でって、どこから来た\n　発想だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x013da",
+      "sub": "hh0521.txt",
+      "addr": 5082,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ラ、ラキアに貴方が喜ぶ物は何って聞いたら……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0140e",
+      "sub": "hh0521.txt",
+      "addr": 5134,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　ラキアさん……",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0142f",
+      "sub": "hh0521.txt",
+      "addr": 5167,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……どうする？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01461",
+      "sub": "hh0521.txt",
+      "addr": 5217,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0147a",
+      "sub": "hh0521.txt",
+      "addr": 5242,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「止めておくか？\n　このまま行くと、止まらないぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x014cd",
+      "sub": "hh0521.txt",
+      "addr": 5325,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「だ、大丈夫……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x014ff",
+      "sub": "hh0521.txt",
+      "addr": 5375,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「だから、も、もう一度……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0152c",
+      "sub": "hh0521.txt",
+      "addr": 5420,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01554",
+      "sub": "hh0521.txt",
+      "addr": 5460,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「キスをして欲しいかな」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0157d",
+      "sub": "hh0521.txt",
+      "addr": 5501,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01589",
+      "sub": "hh0521.txt",
+      "addr": 5513,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はエカテーと唇を重ねた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x015c5",
+      "sub": "hh0521.txt",
+      "addr": 5573,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ふぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x015f7",
+      "sub": "hh0521.txt",
+      "addr": 5623,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　そして、そのまま自分のモノをエカテーの膣内に\n　押し込む。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01654",
+      "sub": "hh0521.txt",
+      "addr": 5716,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「っっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0167e",
+      "sub": "hh0521.txt",
+      "addr": 5758,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ、愛撫とかは？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x016a3",
+      "sub": "hh0521.txt",
+      "addr": 5795,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前が脱ぎ始めた時から、我慢していた」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x016eb",
+      "sub": "hh0521.txt",
+      "addr": 5867,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「わ、私……初めてなのに……\n　……さ、最低って言うべきかな」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0173b",
+      "sub": "hh0521.txt",
+      "addr": 5947,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0174b",
+      "sub": "hh0521.txt",
+      "addr": 5963,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はモノをさらに押し込んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01789",
+      "sub": "hh0521.txt",
+      "addr": 6025,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「っっ！！」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01799",
+      "sub": "hh0521.txt",
+      "addr": 6041,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　エカテーの陰部は僅かながら濡れていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x017c5",
+      "sub": "hh0521.txt",
+      "addr": 6085,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　キスをした時だろうか？",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x017e1",
+      "sub": "hh0521.txt",
+      "addr": 6113,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　それとも、脱ぎ始めた時から濡らしていたのか？",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01813",
+      "sub": "hh0521.txt",
+      "addr": 6163,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　いや、余計な事を考えるな。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01833",
+      "sub": "hh0521.txt",
+      "addr": 6195,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺はモノ先に意識を集中させた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01873",
+      "sub": "hh0521.txt",
+      "addr": 6259,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ひっ……ひぁっ……っっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01893",
+      "sub": "hh0521.txt",
+      "addr": 6291,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　ブチッ！",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x018a1",
+      "sub": "hh0521.txt",
+      "addr": 6305,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　大きな音がした気がした。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x018bf",
+      "sub": "hh0521.txt",
+      "addr": 6335,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　同時に、俺のモノがズブズブズブとエカテーの膣\n　内に潜り込んで行く。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01948",
+      "sub": "hh0521.txt",
+      "addr": 6472,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁっ、ぁっ、ぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01966",
+      "sub": "hh0521.txt",
+      "addr": 6502,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　エカテーが苦痛に悶えていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01988",
+      "sub": "hh0521.txt",
+      "addr": 6536,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　大丈夫かとは聞かない。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x019a4",
+      "sub": "hh0521.txt",
+      "addr": 6564,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　大丈夫なワケが無い。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x019be",
+      "sub": "hh0521.txt",
+      "addr": 6590,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　愛撫もされず、貫かれたのだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x019e0",
+      "sub": "hh0521.txt",
+      "addr": 6624,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　恨まれても、この場で殺されてもおかしく無い。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01a12",
+      "sub": "hh0521.txt",
+      "addr": 6674,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　それがわかっていても、俺は行為を止める事がで\n　きない。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01a6d",
+      "sub": "hh0521.txt",
+      "addr": 6765,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ、ぅぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01a85",
+      "sub": "hh0521.txt",
+      "addr": 6789,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　俺はエカテーにキスをし、その口内に舌を潜り込\n　ませる。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01b02",
+      "sub": "hh0521.txt",
+      "addr": 6914,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぅぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01b10",
+      "sub": "hh0521.txt",
+      "addr": 6928,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　そうしてエカテーの口を塞ぎながら、俺は腰を動\n　かした。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01b6b",
+      "sub": "hh0521.txt",
+      "addr": 7019,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「むぅぅぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01b81",
+      "sub": "hh0521.txt",
+      "addr": 7041,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　エカテーが悲鳴をあげるが、俺は腰の動きを止め\n　ない。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01bda",
+      "sub": "hh0521.txt",
+      "addr": 7130,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「むううっ、むぅぅぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01bfa",
+      "sub": "hh0521.txt",
+      "addr": 7162,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　ズリッ、ズリッとゆっくりとだが、エカテーの膣\n　内でモノを前後させる。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01c47",
+      "sub": "hh0521.txt",
+      "addr": 7239,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　処女膜を破った時に出た鮮血が潤滑液になってい\n　るが、まだ全然動き難い。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01c96",
+      "sub": "hh0521.txt",
+      "addr": 7318,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　しかし、俺はその動き難い膣内を強引に押し広げ\n　ながら、動き続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01cfd",
+      "sub": "hh0521.txt",
+      "addr": 7421,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「むぅぅっ、むぅぅっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01d1b",
+      "sub": "hh0521.txt",
+      "addr": 7451,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "エカテー",
+      "jp": "　どれぐらい動いていたのか、いつの間にかエカテ\n　ーの悲鳴に力がなくなり、膣内には鮮血以外の潤\n　滑液が分泌され始めていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01d9d",
+      "sub": "hh0521.txt",
+      "addr": 7581,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　別に感じているワケではないだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01dc5",
+      "sub": "hh0521.txt",
+      "addr": 7621,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　膣内を守る為の液だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01ddf",
+      "sub": "hh0521.txt",
+      "addr": 7647,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　だが、それによって俺のモノの動きは速くなって\n　いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01e38",
+      "sub": "hh0521.txt",
+      "addr": 7736,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「むぅぁ……むぁ、むぁぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01e58",
+      "sub": "hh0521.txt",
+      "addr": 7768,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺はエカテーとのキスを終えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01e98",
+      "sub": "hh0521.txt",
+      "addr": 7832,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ……ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01eae",
+      "sub": "hh0521.txt",
+      "addr": 7854,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　エカテーが名残惜しそうな顔を一瞬見せた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01edc",
+      "sub": "hh0521.txt",
+      "addr": 7900,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　その顔が引き金になった。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01efa",
+      "sub": "hh0521.txt",
+      "addr": 7930,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　俺の理性が一気に吹き飛び、激しくエカテーを求\n　めていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01f57",
+      "sub": "hh0521.txt",
+      "addr": 8023,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ、ぁっ、うぁっ、ふぁっ、ふぁっ、くぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01f8b",
+      "sub": "hh0521.txt",
+      "addr": 8075,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　ガンガンっと腰を打ちつけ、エカテーの膣内を蹂\n　躙する。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x01fe6",
+      "sub": "hh0521.txt",
+      "addr": 8166,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ふぁ、ふぁ、くぁ、ぁ、ぁ、うぁ、くひぃっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02016",
+      "sub": "hh0521.txt",
+      "addr": 8214,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　そして、高まる欲望を感じ、エカテーの膣奥深く\n　にモノを捻じ込む。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0207b",
+      "sub": "hh0521.txt",
+      "addr": 8315,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「くぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0208b",
+      "sub": "hh0521.txt",
+      "addr": 8331,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　俺はエカテーを抱き締めながら、一気に射精を開\n　始した。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0210b",
+      "sub": "hh0521.txt",
+      "addr": 8459,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　ドクンッドクンッドクンッ……",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0212d",
+      "sub": "hh0521.txt",
+      "addr": 8493,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　鼓動に合わせ、モノ先から精液が飛び出し、エカ\n　テーの膣奥にぶつかる。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0217a",
+      "sub": "hh0521.txt",
+      "addr": 8570,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　飛び出した精液は行き先を探し、子宮へと流れ込\n　んでいく。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x021f9",
+      "sub": "hh0521.txt",
+      "addr": 8697,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ、ぁ、ぁ……ぅぁぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0221b",
+      "sub": "hh0521.txt",
+      "addr": 8731,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　射精はなかなか終わらない。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02257",
+      "sub": "hh0521.txt",
+      "addr": 8791,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ、ぅぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02271",
+      "sub": "hh0521.txt",
+      "addr": 8817,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　飛び出し続ける。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02287",
+      "sub": "hh0521.txt",
+      "addr": 8839,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺の身体は、かなりエカテーを気に入ったようだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x022d7",
+      "sub": "hh0521.txt",
+      "addr": 8919,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x022e7",
+      "sub": "hh0521.txt",
+      "addr": 8935,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　終わった。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x022f7",
+      "sub": "hh0521.txt",
+      "addr": 8951,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　もの凄い幸福感に、俺は包まれていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0233d",
+      "sub": "hh0521.txt",
+      "addr": 9021,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ……ふぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02353",
+      "sub": "hh0521.txt",
+      "addr": 9043,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　射精を終えた俺は、エカテーを見た。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0237b",
+      "sub": "hh0521.txt",
+      "addr": 9083,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　息が荒く、かなり疲労している。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0239f",
+      "sub": "hh0521.txt",
+      "addr": 9119,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　だが、その顔には満足そうなものが見て取れた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x023d1",
+      "sub": "hh0521.txt",
+      "addr": 9169,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　それは終わったという安堵か、それとも俺にお礼\n　ができた事に対してだろうか。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02431",
+      "sub": "hh0521.txt",
+      "addr": 9265,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「頑張ったな」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0245f",
+      "sub": "hh0521.txt",
+      "addr": 9311,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0247c",
+      "sub": "hh0521.txt",
+      "addr": 9340,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「お前の初めては受け取った。\n　なかなか良かったぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x024d1",
+      "sub": "hh0521.txt",
+      "addr": 9425,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぅ、ぅん」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x024ee",
+      "sub": "hh0521.txt",
+      "addr": 9454,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「お前のお礼は済んだ。\n　満足したぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02519",
+      "sub": "hh0521.txt",
+      "addr": 9497,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はエカテーにキスをした。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02555",
+      "sub": "hh0521.txt",
+      "addr": 9557,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ……んぁ、あ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02578",
+      "sub": "hh0521.txt",
+      "addr": 9592,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「でだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02591",
+      "sub": "hh0521.txt",
+      "addr": 9617,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「これからは、お前を俺の女にする行為だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x025d9",
+      "sub": "hh0521.txt",
+      "addr": 9689,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「え」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x025e3",
+      "sub": "hh0521.txt",
+      "addr": 9699,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺は腰をグイッと動かした。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0261f",
+      "sub": "hh0521.txt",
+      "addr": 9759,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ひぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0263c",
+      "sub": "hh0521.txt",
+      "addr": 9788,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「耐えてみせろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02650",
+      "sub": "hh0521.txt",
+      "addr": 9808,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は行為を再開し、激しくエカテーを求めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x026dd",
+      "sub": "hh0521.txt",
+      "addr": 9949,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02737",
+      "sub": "hh0521.txt",
+      "addr": 10039,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺は疲労した身体をベッドに横たえ休んでいた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02769",
+      "sub": "hh0521.txt",
+      "addr": 10089,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　俺の足の間に身体を入れたエカテーは、その胸で\n　俺のモノを挟みながらフェラをしてくれている。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x027e8",
+      "sub": "hh0521.txt",
+      "addr": 10216,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「むぁ、あん、ん、んぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02804",
+      "sub": "hh0521.txt",
+      "addr": 10244,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　そのフェラは、労わるような感じで優しい。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0283f",
+      "sub": "hh0521.txt",
+      "addr": 10303,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「エカテー。\n　お前も疲れているだろう」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0286c",
+      "sub": "hh0521.txt",
+      "addr": 10348,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　エカテーの膣内と子宮には、俺の流し込んだ精液\n　が五回分ぐらい蓄えられている。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x028c1",
+      "sub": "hh0521.txt",
+      "addr": 10433,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　そして、そこに到るまでにエカテーは数回、気を\n　失っていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02920",
+      "sub": "hh0521.txt",
+      "addr": 10528,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「大丈夫よ……んぁ、むぁん、ん」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02951",
+      "sub": "hh0521.txt",
+      "addr": 10577,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「流石は魔族って事か？」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02989",
+      "sub": "hh0521.txt",
+      "addr": 10633,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「んぁ……\n　ううん、私は貴方の物だから」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x029c5",
+      "sub": "hh0521.txt",
+      "addr": 10693,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「“悪魔の書”の礼は、もう良いぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02a07",
+      "sub": "hh0521.txt",
+      "addr": 10759,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「お礼じゃないわよ。\n　私を貴方の物にするって言ってくれたでしょ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02a5b",
+      "sub": "hh0521.txt",
+      "addr": 10843,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02a67",
+      "sub": "hh0521.txt",
+      "addr": 10855,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　確かに言った。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02a97",
+      "sub": "hh0521.txt",
+      "addr": 10903,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「もう私は完全に貴方の物だから」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02ad7",
+      "sub": "hh0521.txt",
+      "addr": 10967,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「それだけの事をされたと思うし」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02b08",
+      "sub": "hh0521.txt",
+      "addr": 11016,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「エカテー」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02b18",
+      "sub": "hh0521.txt",
+      "addr": 11032,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はエカテーの頭を撫でる。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02b54",
+      "sub": "hh0521.txt",
+      "addr": 11092,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「ふぁ……\n　ひ、必要なら、いつでも“悪魔の書”を渡すから」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02ba2",
+      "sub": "hh0521.txt",
+      "addr": 11170,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それは、いらん」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02bd4",
+      "sub": "hh0521.txt",
+      "addr": 11220,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「うん。\n　私の……渡すって意思だけ、覚えておいて」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02c1a",
+      "sub": "hh0521.txt",
+      "addr": 11290,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02c26",
+      "sub": "hh0521.txt",
+      "addr": 11302,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は腰を少し動かし、モノをエカテーの口に近づ\n　けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02c7f",
+      "sub": "hh0521.txt",
+      "addr": 11391,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「むぁん」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02c8d",
+      "sub": "hh0521.txt",
+      "addr": 11405,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺の意図を汲み、エカテーは素直に口に咥えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02cbf",
+      "sub": "hh0521.txt",
+      "addr": 11455,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　そして、フェラを再開する。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02cfb",
+      "sub": "hh0521.txt",
+      "addr": 11515,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「むぁ、ぬぁ、ぬぁん、ん、ふぁ、ぬぁ、ぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02d29",
+      "sub": "hh0521.txt",
+      "addr": 11561,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　フェラのやり方は教えたばかりだが、飲み込みが\n　早い。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02d73",
+      "sub": "hh0521.txt",
+      "addr": 11635,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「出すぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02d81",
+      "sub": "hh0521.txt",
+      "addr": 11649,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は遠慮なく、エカテーの口内に精液を吐き出し\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02e19",
+      "sub": "hh0521.txt",
+      "addr": 11801,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぅぁんっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02e2b",
+      "sub": "hh0521.txt",
+      "addr": 11819,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　エカテーの口内に出すのは初めてだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02e75",
+      "sub": "hh0521.txt",
+      "addr": 11893,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　だが、エカテーは驚きながらも、なんとか口で俺\n　のモノを受け止めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02edc",
+      "sub": "hh0521.txt",
+      "addr": 11996,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ん……ぁ……ぁぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02ef4",
+      "sub": "hh0521.txt",
+      "addr": 12020,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺はエカテーとイチャつきながら、眠りについた。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02f61",
+      "sub": "hh0521.txt",
+      "addr": 12129,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　目が覚めた時、やたらと怒るシアと、ニコニコし\n　ているエカテーが居た。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02fae",
+      "sub": "hh0521.txt",
+      "addr": 12206,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x02fb8",
+      "sub": "hh0521.txt",
+      "addr": 12216,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　とりあえず、放置した事を謝る為にシアをベッド\n　に引き込んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x03047",
+      "sub": "hh0521.txt",
+      "addr": 12359,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「あっ、Ｈな事をするなら私が……」",
+      "en": ""
+    },
+    {
+      "id": "hh0521.txt:0x0307c",
+      "sub": "hh0521.txt",
+      "addr": 12412,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　今後、色々と苦労しそうだなぁという予感だけは\n　した。",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x00087",
+      "sub": "hh0522.txt",
+      "addr": 135,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「あの、どうしてエカテー様がここに？」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x000cd",
+      "sub": "hh0522.txt",
+      "addr": 205,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「そりゃもう、ラブラブスイートダーリンが居るか\n　らに決まってるでしょ」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x00134",
+      "sub": "hh0522.txt",
+      "addr": 308,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……え」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x0014f",
+      "sub": "hh0522.txt",
+      "addr": 335,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「あー、メリル。\n　固まっているんだったら、飯の準備を手伝え」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x001f8",
+      "sub": "hh0522.txt",
+      "addr": 504,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "エカテー",
+      "jp": "「あーん。\n　お食事なら言ってくだされば、私が……\n　部下に命じて作りますのに」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x0025b",
+      "sub": "hh0522.txt",
+      "addr": 603,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「正直なのは良いがな……」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x00295",
+      "sub": "hh0522.txt",
+      "addr": 661,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「ささ、準備しますよ。\n　ダーリンはこっちに座って座って」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x0032a",
+      "sub": "hh0522.txt",
+      "addr": 810,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「うわああああっ！\n　エカテー様が馬鹿になってる！」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x003e7",
+      "sub": "hh0522.txt",
+      "addr": 999,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「失礼ね」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x00402",
+      "sub": "hh0522.txt",
+      "addr": 1026,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「それは良いが、叫びながら俺を殴るのはやめてく\n　れないか。\n　かなり痛い」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x0046e",
+      "sub": "hh0522.txt",
+      "addr": 1134,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「貴方、何をやったかわかってるの！」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x004a3",
+      "sub": "hh0522.txt",
+      "addr": 1187,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「向こうがやれって来たんだから、仕方が無いじゃ\n　ないか」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x004fc",
+      "sub": "hh0522.txt",
+      "addr": 1276,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「エ、エカテー様……」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x00560",
+      "sub": "hh0522.txt",
+      "addr": 1376,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「えへへへ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x005bc",
+      "sub": "hh0522.txt",
+      "addr": 1468,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「だ、駄目だ……\n　完全に恋する目だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x005f4",
+      "sub": "hh0522.txt",
+      "addr": 1524,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、仕事にはちゃんと行かせるから」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x00638",
+      "sub": "hh0522.txt",
+      "addr": 1592,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「当たり前よ！\n　エカテー様が、どれだけ重責のある仕事をしてい\n　るか……」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x0068a",
+      "sub": "hh0522.txt",
+      "addr": 1674,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　それゆえに、ロジャーによって裏切らされた時は\n　大きな混乱が起きた。",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x006e2",
+      "sub": "hh0522.txt",
+      "addr": 1762,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「エカテー、ちゃんと仕事しろよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x00722",
+      "sub": "hh0522.txt",
+      "addr": 1826,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「うん」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x0073d",
+      "sub": "hh0522.txt",
+      "addr": 1853,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　その返事に、メリルが大きな溜息を吐いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x007b3",
+      "sub": "hh0522.txt",
+      "addr": 1971,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そういえばシアは？」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x007da",
+      "sub": "hh0522.txt",
+      "addr": 2010,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「拗ねてストライキ中」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x0080e",
+      "sub": "hh0522.txt",
+      "addr": 2062,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x00872",
+      "sub": "hh0522.txt",
+      "addr": 2162,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ささ、食事の準備ー♪」",
+      "en": ""
+    },
+    {
+      "id": "hh0522.txt:0x0089d",
+      "sub": "hh0522.txt",
+      "addr": 2205,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　しばらく、苦労した。",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x00089",
+      "sub": "hh0523.txt",
+      "addr": 137,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「あ、そっちの書類はゴランに渡しておいて」",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x000d1",
+      "sub": "hh0523.txt",
+      "addr": 209,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「は、はい」",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x000fd",
+      "sub": "hh0523.txt",
+      "addr": 253,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「こっちの書類は私の部下のレーラスに渡して、意\n　見があるなら直接言いに来なさいと伝えてね」",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x00178",
+      "sub": "hh0523.txt",
+      "addr": 376,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「はい」",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x00191",
+      "sub": "hh0523.txt",
+      "addr": 401,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「えーっと、お前ら」",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x001c5",
+      "sub": "hh0523.txt",
+      "addr": 453,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「なに？」",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x001e0",
+      "sub": "hh0523.txt",
+      "addr": 480,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうして、俺の部屋で仕事をしている」",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x00226",
+      "sub": "hh0523.txt",
+      "addr": 550,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ちょっとでも一緒にいられるように」",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x00268",
+      "sub": "hh0523.txt",
+      "addr": 616,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「わ、私は無理矢理エカテー様に……」",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x002da",
+      "sub": "hh0523.txt",
+      "addr": 730,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「えへへ♪」",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x00306",
+      "sub": "hh0523.txt",
+      "addr": 774,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「はぁ……シアはどうした？」",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x0036e",
+      "sub": "hh0523.txt",
+      "addr": 878,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「食事の買出しに行ってるけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x003a1",
+      "sub": "hh0523.txt",
+      "addr": 929,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x003c7",
+      "sub": "hh0523.txt",
+      "addr": 967,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「行く前に、エカテー様と微妙な空気を作ってた」",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x00406",
+      "sub": "hh0523.txt",
+      "addr": 1030,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0523.txt:0x00421",
+      "sub": "hh0523.txt",
+      "addr": 1057,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　なぜか、苦労した。",
+      "en": ""
+    },
+    {
+      "id": "hh0524.txt:0x0005d",
+      "sub": "hh0524.txt",
+      "addr": 93,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「服従している女は面白くない」",
+      "en": ""
+    },
+    {
+      "id": "hh0524.txt:0x0009b",
+      "sub": "hh0524.txt",
+      "addr": 155,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「……たまには反発した方が良いのかしら？」",
+      "en": ""
+    },
+    {
+      "id": "hh0524.txt:0x000d6",
+      "sub": "hh0524.txt",
+      "addr": 214,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どんな風に？」",
+      "en": ""
+    },
+    {
+      "id": "hh0524.txt:0x00106",
+      "sub": "hh0524.txt",
+      "addr": 262,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「えーっと……」",
+      "en": ""
+    },
+    {
+      "id": "hh0524.txt:0x00136",
+      "sub": "hh0524.txt",
+      "addr": 310,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「うーん」",
+      "en": ""
+    },
+    {
+      "id": "hh0524.txt:0x0018e",
+      "sub": "hh0524.txt",
+      "addr": 398,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「思いつかない」",
+      "en": ""
+    },
+    {
+      "id": "hh0524.txt:0x001b1",
+      "sub": "hh0524.txt",
+      "addr": 433,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　エカテーが俺に抱きついてきた。",
+      "en": ""
+    },
+    {
+      "id": "hh0524.txt:0x001d5",
+      "sub": "hh0524.txt",
+      "addr": 469,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺はよしよしと頭を撫でてやった。",
+      "en": ""
+    },
+    {
+      "id": "hh0525.txt:0x00045",
+      "sub": "hh0525.txt",
+      "addr": 69,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ、ふぁ、ふぁ、ふぁんっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0525.txt:0x00065",
+      "sub": "hh0525.txt",
+      "addr": 101,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺はエカテーと楽しんでいた。",
+      "en": ""
+    },
+    {
+      "id": "hh0525.txt:0x00087",
+      "sub": "hh0525.txt",
+      "addr": 135,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　すでに何度も射精をしている。",
+      "en": ""
+    },
+    {
+      "id": "hh0525.txt:0x000c5",
+      "sub": "hh0525.txt",
+      "addr": 197,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ、ぁ、ぁ、も、もっと……\n　ふぁ、もっとしてください」",
+      "en": ""
+    },
+    {
+      "id": "hh0525.txt:0x00104",
+      "sub": "hh0525.txt",
+      "addr": 260,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺はエカテーが気を失うまで、相手をしてやった。",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x00045",
+      "sub": "hh0526.txt",
+      "addr": 69,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁっ、ぁっ、ぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x00065",
+      "sub": "hh0526.txt",
+      "addr": 101,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　俺はエカテーの膣内で、激しくモノを動かし続け\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x000bc",
+      "sub": "hh0526.txt",
+      "addr": 188,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ふぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x000d0",
+      "sub": "hh0526.txt",
+      "addr": 208,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　そして、エカテーの膣内に大量の精液を流し込む。",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x00161",
+      "sub": "hh0526.txt",
+      "addr": 353,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ、ぁ、ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x00179",
+      "sub": "hh0526.txt",
+      "addr": 377,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　休憩は、その射精をしている最中だけだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x001a5",
+      "sub": "hh0526.txt",
+      "addr": 421,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　射精が終わると、俺はまた腰を動かし始める。",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x001f1",
+      "sub": "hh0526.txt",
+      "addr": 497,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ、ぁ、うぁ、ふぁ、ふぁぁぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x00219",
+      "sub": "hh0526.txt",
+      "addr": 537,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺はエカテーの肉体を、延々と求め続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x002c5",
+      "sub": "hh0526.txt",
+      "addr": 709,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「大丈夫？」",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x002e2",
+      "sub": "hh0526.txt",
+      "addr": 738,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん、なにがだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x00314",
+      "sub": "hh0526.txt",
+      "addr": 788,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「その……\n　シアが居なくなって」",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x00348",
+      "sub": "hh0526.txt",
+      "addr": 840,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……余計な心配はするな」",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x00382",
+      "sub": "hh0526.txt",
+      "addr": 898,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「でも、やっぱりいつもと違うから」",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x003b5",
+      "sub": "hh0526.txt",
+      "addr": 949,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x003c1",
+      "sub": "hh0526.txt",
+      "addr": 961,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はエカテーを抱き締める。",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x003fd",
+      "sub": "hh0526.txt",
+      "addr": 1021,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x00418",
+      "sub": "hh0526.txt",
+      "addr": 1048,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前が居るから大丈夫だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x00452",
+      "sub": "hh0526.txt",
+      "addr": 1106,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぅ、ぅん」",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x0046f",
+      "sub": "hh0526.txt",
+      "addr": 1135,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「頑張って、俺の相手をしろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0526.txt:0x004ab",
+      "sub": "hh0526.txt",
+      "addr": 1195,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「うん」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x00045",
+      "sub": "hh0527.txt",
+      "addr": 69,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ふぁ、ぁ、ぁん、んぁ、んぁん」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x00069",
+      "sub": "hh0527.txt",
+      "addr": 105,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺はエカテーと楽しんでいた。",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x000a7",
+      "sub": "hh0527.txt",
+      "addr": 167,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ね、ねぇ、迎えに行ったりはしないの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x000e0",
+      "sub": "hh0527.txt",
+      "addr": 224,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんの話だ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x00110",
+      "sub": "hh0527.txt",
+      "addr": 272,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「シアの事よ」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x0013e",
+      "sub": "hh0527.txt",
+      "addr": 318,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「魔王様は復活したし、クヴァルも逃げちゃったわ\n　けじゃない」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x0019d",
+      "sub": "hh0527.txt",
+      "addr": 413,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「もうシアを連れ戻しても大丈夫じゃない？」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x001e7",
+      "sub": "hh0527.txt",
+      "addr": 487,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「私は反対しないわよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x00201",
+      "sub": "hh0527.txt",
+      "addr": 513,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺は深くモノを突き入れた。",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x0025f",
+      "sub": "hh0527.txt",
+      "addr": 607,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「あうんっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x0027e",
+      "sub": "hh0527.txt",
+      "addr": 638,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「集中しろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x002aa",
+      "sub": "hh0527.txt",
+      "addr": 682,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「う、あん、ご、ごめんなさい」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x002cc",
+      "sub": "hh0527.txt",
+      "addr": 716,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺の指示に、エカテーは意識を下半身に戻す。",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x00318",
+      "sub": "hh0527.txt",
+      "addr": 792,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ、ふぁ、あぁん……」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x00334",
+      "sub": "hh0527.txt",
+      "addr": 820,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　俺はエカテーの腰に抱きつきながら、激しく腰を\n　叩きつける。",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x00393",
+      "sub": "hh0527.txt",
+      "addr": 915,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ、ふぁ、ぁっ、ぁっ、ぁっ、ぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x003bd",
+      "sub": "hh0527.txt",
+      "addr": 957,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　まるでエカテーの尻を叩いているように。",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x00405",
+      "sub": "hh0527.txt",
+      "addr": 1029,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁ、ぁ、ぁ、ふぁ、ふぁ、ふぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x0042d",
+      "sub": "hh0527.txt",
+      "addr": 1069,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　そして、一気に射精を開始する。",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x004ae",
+      "sub": "hh0527.txt",
+      "addr": 1198,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ふぁ……ぁ……んん」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x004c8",
+      "sub": "hh0527.txt",
+      "addr": 1224,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "　ドクッドクッドクッと精液を放った後、俺はまた\n　腰を動かし始めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x0052d",
+      "sub": "hh0527.txt",
+      "addr": 1325,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぅぁっ、ぁ、ぁ、ぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x00556",
+      "sub": "hh0527.txt",
+      "addr": 1366,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「シアの事は忘れろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x0056e",
+      "sub": "hh0527.txt",
+      "addr": 1390,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　腰を強く振る。",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x0059e",
+      "sub": "hh0527.txt",
+      "addr": 1438,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ぁっ、うぁっ、ふぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x005ba",
+      "sub": "hh0527.txt",
+      "addr": 1466,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　モノを激しく掻き動かす。",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x00616",
+      "sub": "hh0527.txt",
+      "addr": 1558,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ひぅっ、ひぁっ、ひぁっ、ひぁぁぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0527.txt:0x00683",
+      "sub": "hh0527.txt",
+      "addr": 1667,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　俺はエカテーの肉体を貪り続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0528.txt:0x0005d",
+      "sub": "hh0528.txt",
+      "addr": 93,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ダーリン」",
+      "en": ""
+    },
+    {
+      "id": "hh0528.txt:0x00089",
+      "sub": "hh0528.txt",
+      "addr": 137,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「私は、何があっても傍に居るから」",
+      "en": ""
+    },
+    {
+      "id": "hh0528.txt:0x000cb",
+      "sub": "hh0528.txt",
+      "addr": 203,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ずっと傍に置いてね」",
+      "en": ""
+    },
+    {
+      "id": "hh0528.txt:0x000f2",
+      "sub": "hh0528.txt",
+      "addr": 242,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「逃げ出したいって言っても離さないから、安心し\n　ろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0528.txt:0x00149",
+      "sub": "hh0528.txt",
+      "addr": 329,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "エカテー",
+      "jp": "「あはは……\n　逃げ出さなきゃいけないような目にあう予定があ\n　るの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0528.txt:0x001a4",
+      "sub": "hh0528.txt",
+      "addr": 420,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「これから、ベッドの中で」",
+      "en": ""
+    },
+    {
+      "id": "hh0528.txt:0x001de",
+      "sub": "hh0528.txt",
+      "addr": 478,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「……頑張る」",
+      "en": ""
+    },
+    {
+      "id": "hh0528.txt:0x001ff",
+      "sub": "hh0528.txt",
+      "addr": 511,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "　エカテーは八時間後、逃げなかったが気を失った。",
+      "en": ""
+    },
+    {
+      "id": "hh0528.txt:0x0027b",
+      "sub": "hh0528.txt",
+      "addr": 635,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「さ、流石です」",
+      "en": ""
+    },
+    {
+      "id": "hh0528.txt:0x0029e",
+      "sub": "hh0528.txt",
+      "addr": 670,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　メリルはエカテーに敬礼しながら、俺によってベッ\n　ドに引き摺り込まれた。",
+      "en": ""
+    },
+    {
+      "id": "hh0529.txt:0x00089",
+      "sub": "hh0529.txt",
+      "addr": 137,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「シアを迎えにいけば、良いのにね」",
+      "en": ""
+    },
+    {
+      "id": "hh0529.txt:0x000c9",
+      "sub": "hh0529.txt",
+      "addr": 201,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「良いんですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0529.txt:0x000fb",
+      "sub": "hh0529.txt",
+      "addr": 251,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「ダーリンの様子が変な方が嫌なの」",
+      "en": ""
+    },
+    {
+      "id": "hh0529.txt:0x0013b",
+      "sub": "hh0529.txt",
+      "addr": 315,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「あはは。\n　わかります」",
+      "en": ""
+    },
+    {
+      "id": "hh0529.txt:0x00174",
+      "sub": "hh0529.txt",
+      "addr": 372,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「けど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0529.txt:0x001a0",
+      "sub": "hh0529.txt",
+      "addr": 416,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "エカテー",
+      "jp": "「そうよね。\n　クヴァルに目を付けられたりしたら大変だしね」",
+      "en": ""
+    },
+    {
+      "id": "hh0529.txt:0x001fb",
+      "sub": "hh0529.txt",
+      "addr": 507,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「私達で支えれば、良いと思います」",
+      "en": ""
+    },
+    {
+      "id": "hh0529.txt:0x0026b",
+      "sub": "hh0529.txt",
+      "addr": 619,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "エカテー",
+      "jp": "「……私が支えるから、大丈夫よ」",
+      "en": ""
+    },
+    {
+      "id": "hh0529.txt:0x002a9",
+      "sub": "hh0529.txt",
+      "addr": 681,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「あははは」",
+      "en": ""
+    }
+  ]
+}

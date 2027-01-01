@@ -1,0 +1,16 @@
+{
+  "box_file": "ie0000.box",
+  "count": 1,
+  "entries": [
+    {
+      "id": "ie0000.txt:0x007b6",
+      "sub": "ie0000.txt",
+      "addr": 1974,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺は魔力を発散した。",
+      "en": ""
+    }
+  ]
+}

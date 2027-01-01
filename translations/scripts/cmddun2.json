@@ -1,0 +1,51 @@
+{
+  "box_file": "cmddun2.box",
+  "count": 5,
+  "entries": [
+    {
+      "id": "cmddun2.txt:0x0007a",
+      "sub": "cmddun2.txt",
+      "addr": 122,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "うん、ここか……",
+      "en": "Yeah, this spot..."
+    },
+    {
+      "id": "cmddun2.txt:0x0009f",
+      "sub": "cmddun2.txt",
+      "addr": 159,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "ここと……あと何箇所あるんだ？",
+      "en": "Here and... how many more spots are left?"
+    },
+    {
+      "id": "cmddun2.txt:0x000d2",
+      "sub": "cmddun2.txt",
+      "addr": 210,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "よし。",
+      "en": "Alright."
+    },
+    {
+      "id": "cmddun2.txt:0x000ed",
+      "sub": "cmddun2.txt",
+      "addr": 237,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "これで……ん？",
+      "en": "With this... hm?"
+    },
+    {
+      "id": "cmddun2.txt:0x00152",
+      "sub": "cmddun2.txt",
+      "addr": 338,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "上手くいったようだ！",
+      "en": "Looks like it worked!"
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "table": "ExHint",
+  "source_files": [
+    "ExHint.obj"
+  ],
+  "cols": {
+    "1": "hint"
+  },
+  "count": 28,
+  "entries": [
+    {
+      "id": "ExHint:hint:0000",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "属性を考えよう。",
+      "en": "Think about elemental affinities."
+    },
+    {
+      "id": "ExHint:hint:0001",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱は大事。",
+      "en": "Treasure chests are important."
+    },
+    {
+      "id": "ExHint:hint:0002",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "お金は基本。",
+      "en": "Money is the basics."
+    },
+    {
+      "id": "ExHint:hint:0003",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "特定の女性キャラを一定数倒すと、Ｈなイベントが……",
+      "en": "Defeat enough of certain female enemies, and an H-event will..."
+    },
+    {
+      "id": "ExHint:hint:0004",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "赤い本は五冊、持ってみよう。",
+      "en": "Try carrying five Red Books."
+    },
+    {
+      "id": "ExHint:hint:0005",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "青い本は五冊、持ってみよう。",
+      "en": "Try carrying five Blue Books."
+    },
+    {
+      "id": "ExHint:hint:0006",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "黒い本は五冊、持ってみよう。",
+      "en": "Try carrying five Black Books."
+    },
+    {
+      "id": "ExHint:hint:0007",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "罠は危険。",
+      "en": "Traps are dangerous."
+    },
+    {
+      "id": "ExHint:hint:0008",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "物語が進まない時は功績を上げてみよう。",
+      "en": "If the story stalls, try raising your Merit."
+    },
+    {
+      "id": "ExHint:hint:0009",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "買ってくれてありがとうございます。",
+      "en": "Thank you for buying the game."
+    },
+    {
+      "id": "ExHint:hint:0010",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "スキルを集中させるのも手です。",
+      "en": "Specializing your skills is a valid strategy."
+    },
+    {
+      "id": "ExHint:hint:0011",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "勝てないと思ったら逃げよう。",
+      "en": "If you can't win, run away."
+    },
+    {
+      "id": "ExHint:hint:0012",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "魔物の能力を把握しよう。",
+      "en": "Learn what each monster can do."
+    },
+    {
+      "id": "ExHint:hint:0013",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "階が増えるほど、敵は強いぞ。",
+      "en": "The deeper the floor, the stronger the enemies."
+    },
+    {
+      "id": "ExHint:hint:0014",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "ダークスが倒れても諦めるな。",
+      "en": "Don't give up even if Darkus goes down."
+    },
+    {
+      "id": "ExHint:hint:0015",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "地上に行ってみよう。",
+      "en": "Try heading up to the surface."
+    },
+    {
+      "id": "ExHint:hint:0016",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "レベルアップはしているかな？",
+      "en": "Have you been leveling up?"
+    },
+    {
+      "id": "ExHint:hint:0017",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "素直に赤い紙の仕事を引き受けてみよう。",
+      "en": "Go ahead and accept the red-paper jobs."
+    },
+    {
+      "id": "ExHint:hint:0018",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "寄り道も良いよね。",
+      "en": "Detours are fun too, right?"
+    },
+    {
+      "id": "ExHint:hint:0019",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "買い物をしっかりとやっていますか？",
+      "en": "Are you keeping up with your shopping?"
+    },
+    {
+      "id": "ExHint:hint:0020",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "転移ばかりではなく、ちゃんと歩いてみよう。",
+      "en": "Don't just teleport everywhere; try walking too."
+    },
+    {
+      "id": "ExHint:hint:0021",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "一度、クリアしているのに、このコーナーって……",
+      "en": "You already beat the game once, yet you're reading this section..."
+    },
+    {
+      "id": "ExHint:hint:0022",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "引継ぎ数の最大は９です。",
+      "en": "The maximum carry-over count is 9."
+    },
+    {
+      "id": "ExHint:hint:0023",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "特定のイベントをクリアすると、引継ぎ数が増えるらしい。",
+      "en": "Clearing certain events supposedly raises your carry-over count."
+    },
+    {
+      "id": "ExHint:hint:0024",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "リザーブに居るだけのメンバーには|戦闘経験値は入らない。",
+      "en": "Members sitting in Reserve|don't gain battle EXP."
+    },
+    {
+      "id": "ExHint:hint:0025",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "リザーブに居ても、移動時に効果がある能力は発揮される。",
+      "en": "Movement-active abilities still work even from Reserve."
+    },
+    {
+      "id": "ExHint:hint:0026",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "竜の巣は知ってますか？",
+      "en": "Do you know about Dragon's Nest?"
+    },
+    {
+      "id": "ExHint:hint:0027",
+      "field": "hint",
+      "cols": [
+        1
+      ],
+      "files": [
+        "ExHint.obj"
+      ],
+      "count": 1,
+      "jp": "魔界門は知ってますか？",
+      "en": "Do you know about Demon Realm Gate?"
+    }
+  ]
+}

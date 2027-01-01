@@ -1,0 +1,8716 @@
+{
+  "box_file": "hh0600.box",
+  "count": 871,
+  "entries": [
+    {
+      "id": "hh0601.txt:0x000b4",
+      "sub": "hh0601.txt",
+      "addr": 180,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「励め」",
+      "en": ""
+    },
+    {
+      "id": "hh0601.txt:0x000e0",
+      "sub": "hh0601.txt",
+      "addr": 224,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "討伐隊指揮官",
+      "jp": "「ははっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0602.txt:0x000b9",
+      "sub": "hh0602.txt",
+      "addr": 185,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「侵入者が、暴れているな」",
+      "en": ""
+    },
+    {
+      "id": "hh0602.txt:0x000f3",
+      "sub": "hh0602.txt",
+      "addr": 243,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「ああ、またハデに来た」",
+      "en": ""
+    },
+    {
+      "id": "hh0602.txt:0x0012b",
+      "sub": "hh0602.txt",
+      "addr": 299,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「けど……ちょっと数が足りないね」",
+      "en": ""
+    },
+    {
+      "id": "hh0602.txt:0x0016b",
+      "sub": "hh0602.txt",
+      "addr": 363,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「そうだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0602.txt:0x00197",
+      "sub": "hh0602.txt",
+      "addr": 407,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「お互い、油断せずにやろうぜ」",
+      "en": ""
+    },
+    {
+      "id": "hh0602.txt:0x001d3",
+      "sub": "hh0602.txt",
+      "addr": 467,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「おう」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x000da",
+      "sub": "hh0603.txt",
+      "addr": 218,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「アウゼバッハ卿。\n　どうですの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x00125",
+      "sub": "hh0603.txt",
+      "addr": 293,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「芳しくはありませんな」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x00163",
+      "sub": "hh0603.txt",
+      "addr": 355,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「第三次討伐隊は撤収を始めました。\n　被害は甚大……」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x001ba",
+      "sub": "hh0603.txt",
+      "addr": 442,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「魔王にまで届いたのですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x001fe",
+      "sub": "hh0603.txt",
+      "addr": 510,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「駄目だったようです」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x00234",
+      "sub": "hh0603.txt",
+      "addr": 564,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アレシア",
+      "jp": "「と言う事は……\n　一番最初の侵攻が、もっとも成果を上げた、以降\n　はそれに及ばないと言う事ですね」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x002c0",
+      "sub": "hh0603.txt",
+      "addr": 704,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「残念ながら、そのようです」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x002fc",
+      "sub": "hh0603.txt",
+      "addr": 764,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「差はなんなのですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x0033a",
+      "sub": "hh0603.txt",
+      "addr": 826,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「投入された冒険者の数かと」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x0037c",
+      "sub": "hh0603.txt",
+      "addr": 892,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「第一次討伐隊に参加した冒険者の総数は千名近\n　くですが……\n　二次以降は六百名前後に落ちました」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x00400",
+      "sub": "hh0603.txt",
+      "addr": 1024,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「冒険者は道案内だと聞きましたが？」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x0044a",
+      "sub": "hh0603.txt",
+      "addr": 1098,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「その予定でしたが、一次で魔王の元に辿りついた\n　のも、冒険者のみで構成されたチームだけです」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x004c9",
+      "sub": "hh0603.txt",
+      "addr": 1225,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「兵士だけでは無理だと？」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x00509",
+      "sub": "hh0603.txt",
+      "addr": 1289,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「そのように考えます」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x0053f",
+      "sub": "hh0603.txt",
+      "addr": 1343,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「そうですか……」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x00571",
+      "sub": "hh0603.txt",
+      "addr": 1393,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「では、次の第四次討伐隊の規模を縮小します」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x005c3",
+      "sub": "hh0603.txt",
+      "addr": 1475,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x005eb",
+      "sub": "hh0603.txt",
+      "addr": 1515,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「浮かせた予算を賞金に上乗せし、冒険者を集めま\n　しょう」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x0064c",
+      "sub": "hh0603.txt",
+      "addr": 1612,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「姫様……」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x00678",
+      "sub": "hh0603.txt",
+      "addr": 1656,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「もちろん、冒険者のみを頼りにするわけではあり\n　ません」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x006d3",
+      "sub": "hh0603.txt",
+      "addr": 1747,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "アレシア",
+      "jp": "「兵士達の中から、魔物との戦闘を得意とする者達\n　を集め、精鋭化を目指しなさい。\n　迷宮探索のスペシャリストにするのです。\n　やれますね？」",
+      "en": ""
+    },
+    {
+      "id": "hh0603.txt:0x00788",
+      "sub": "hh0603.txt",
+      "addr": 1928,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「はっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x000da",
+      "sub": "hh0604.txt",
+      "addr": 218,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「冒険者達の活躍は目覚しいですが……\n　兵士達の精鋭化は、進んでいないようですね」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x00153",
+      "sub": "hh0604.txt",
+      "addr": 339,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「申し訳ございません」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x00189",
+      "sub": "hh0604.txt",
+      "addr": 393,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「何がいけないのですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x001c9",
+      "sub": "hh0604.txt",
+      "addr": 457,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「行動の差……でしょうか」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x00209",
+      "sub": "hh0604.txt",
+      "addr": 521,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「兵士達は個々の強さよりも、集団での戦いに特化\n　して訓練してきています」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x0027a",
+      "sub": "hh0604.txt",
+      "addr": 634,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「また、軍の中では勝手に動く者は悪とされます」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x002ce",
+      "sub": "hh0604.txt",
+      "addr": 718,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「一方、冒険者は個々に強さを求め、行動を判断し\n　ます」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x0032d",
+      "sub": "hh0604.txt",
+      "addr": 813,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「時には、それが周囲への迷惑となる事もあるので\n　すが、迷宮探索には合っているようです」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x003a6",
+      "sub": "hh0604.txt",
+      "addr": 934,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「つまり、兵士達では資質が伴わないと」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x003f2",
+      "sub": "hh0604.txt",
+      "addr": 1010,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「迷宮を探索する為の兵士ではありませんので」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x00444",
+      "sub": "hh0604.txt",
+      "addr": 1092,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「言い難いのですが、兵士を精鋭化するよりも、冒\n　険者を兵士として取り立てた方が近道な気がしま\n　す」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x004cc",
+      "sub": "hh0604.txt",
+      "addr": 1228,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「……それをやったら、士気が下がるわ。\n　それに、兵士と冒険者は資質が違うんでしょ」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x00547",
+      "sub": "hh0604.txt",
+      "addr": 1351,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「そ、そうですが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x00583",
+      "sub": "hh0604.txt",
+      "addr": 1411,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「現状のままでは、まだまだ時間は掛かるかと……」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x005d3",
+      "sub": "hh0604.txt",
+      "addr": 1491,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「……仕方がありません。\n　待ちます」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x0061a",
+      "sub": "hh0604.txt",
+      "addr": 1562,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ですが、私の気はあまり長くありませんよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0604.txt:0x0066a",
+      "sub": "hh0604.txt",
+      "addr": 1642,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「はっ。\n　努力いたします」",
+      "en": ""
+    },
+    {
+      "id": "hh0605.txt:0x000e0",
+      "sub": "hh0605.txt",
+      "addr": 224,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「冒険者と比べて遜色無い兵士は八チーム、計五十\n　七名。\n　冒険者のサポートがあれば、さらに二十チーム、\n　二百名弱の動員が可能です」",
+      "en": ""
+    },
+    {
+      "id": "hh0605.txt:0x00189",
+      "sub": "hh0605.txt",
+      "addr": 393,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「……その数で、魔王まで届くのですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0605.txt:0x001d7",
+      "sub": "hh0605.txt",
+      "addr": 471,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「同時に冒険者を動員する予定です。\n　ある程度の成果は期待できるかと」",
+      "en": ""
+    },
+    {
+      "id": "hh0605.txt:0x0023e",
+      "sub": "hh0605.txt",
+      "addr": 574,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ある程度」",
+      "en": ""
+    },
+    {
+      "id": "hh0605.txt:0x00270",
+      "sub": "hh0605.txt",
+      "addr": 624,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「魔王が居るのです。\n　そう簡単に物事は進みません」",
+      "en": ""
+    },
+    {
+      "id": "hh0605.txt:0x002c5",
+      "sub": "hh0605.txt",
+      "addr": 709,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「……アウゼバッハ卿の判断は、今なのですね」",
+      "en": ""
+    },
+    {
+      "id": "hh0605.txt:0x00317",
+      "sub": "hh0605.txt",
+      "addr": 791,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「はっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0605.txt:0x0033f",
+      "sub": "hh0605.txt",
+      "addr": 831,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「わかりました。\n　第六次、討伐隊の侵攻を許可します」",
+      "en": ""
+    },
+    {
+      "id": "hh0605.txt:0x0039c",
+      "sub": "hh0605.txt",
+      "addr": 924,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「ははっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0606.txt:0x000de",
+      "sub": "hh0606.txt",
+      "addr": 222,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「姫様。\n　準備が出来ました」",
+      "en": ""
+    },
+    {
+      "id": "hh0606.txt:0x0011d",
+      "sub": "hh0606.txt",
+      "addr": 285,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ありがとう」",
+      "en": ""
+    },
+    {
+      "id": "hh0606.txt:0x0014f",
+      "sub": "hh0606.txt",
+      "addr": 335,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「……本当に行かれるのですか？\n　危険ですよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0606.txt:0x0019e",
+      "sub": "hh0606.txt",
+      "addr": 414,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「わかっているわ。\n　でも、王族は王族の居るべき場所があるのよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0606.txt:0x001ff",
+      "sub": "hh0606.txt",
+      "addr": 511,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「命令だけ出して、安全な場所でヌクヌクとはでき\n　ないわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0606.txt:0x0025e",
+      "sub": "hh0606.txt",
+      "addr": 606,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「……承知しました」",
+      "en": ""
+    },
+    {
+      "id": "hh0607.txt:0x000e0",
+      "sub": "hh0607.txt",
+      "addr": 224,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「そう、恨めしそうな顔で私を見るな。\n　言って聞く姫様ではない」",
+      "en": ""
+    },
+    {
+      "id": "hh0607.txt:0x00145",
+      "sub": "hh0607.txt",
+      "addr": 325,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「姫様の警護、厳重にお願いします」",
+      "en": ""
+    },
+    {
+      "id": "hh0607.txt:0x0018d",
+      "sub": "hh0607.txt",
+      "addr": 397,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「承知している。\n　姫様になにかあったら、私の首を差し出すだけで\n　はすまんからな」",
+      "en": ""
+    },
+    {
+      "id": "hh0608.txt:0x00087",
+      "sub": "hh0608.txt",
+      "addr": 135,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "剣を持つ護衛兵",
+      "jp": "「うわっ、なんだ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0608.txt:0x000c1",
+      "sub": "hh0608.txt",
+      "addr": 193,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "槍を持つ護衛兵",
+      "jp": "「な、なんで、こんな場所に魔物が……」",
+      "en": ""
+    },
+    {
+      "id": "hh0608.txt:0x00135",
+      "sub": "hh0608.txt",
+      "addr": 309,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「どうしたの……きゃ、きゃあっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0608.txt:0x001b4",
+      "sub": "hh0608.txt",
+      "addr": 436,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "盾を持つ護衛兵",
+      "jp": "「うあああああっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0608.txt:0x001ec",
+      "sub": "hh0608.txt",
+      "addr": 492,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "剣を持つ護衛兵",
+      "jp": "「ひ、姫様！」",
+      "en": ""
+    },
+    {
+      "id": "hh0608.txt:0x00220",
+      "sub": "hh0608.txt",
+      "addr": 544,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "槍を持つ護衛兵",
+      "jp": "「魔物め！\n　姫様を返せ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0608.txt:0x00263",
+      "sub": "hh0608.txt",
+      "addr": 611,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "剣を持つ護衛兵",
+      "jp": "「追え、追えっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0609.txt:0x000bb",
+      "sub": "hh0609.txt",
+      "addr": 187,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「なんだか、急に侵入者の数が増えたな」",
+      "en": ""
+    },
+    {
+      "id": "hh0609.txt:0x000ff",
+      "sub": "hh0609.txt",
+      "addr": 255,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ゴラン",
+      "jp": "「ああ……こっちも苦労している」",
+      "en": ""
+    },
+    {
+      "id": "hh0609.txt:0x0013f",
+      "sub": "hh0609.txt",
+      "addr": 319,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "トージョ",
+      "jp": "「いつものことかと思ったけど、どうも必死さが違\n　うんだよな」",
+      "en": ""
+    },
+    {
+      "id": "hh0609.txt:0x0019c",
+      "sub": "hh0609.txt",
+      "addr": 412,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ゴラン",
+      "jp": "「粘りがある。\n　むう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0610.txt:0x000de",
+      "sub": "hh0610.txt",
+      "addr": 222,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「アウゼバッハ卿」",
+      "en": ""
+    },
+    {
+      "id": "hh0610.txt:0x00116",
+      "sub": "hh0610.txt",
+      "addr": 278,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「わかっておる！」",
+      "en": ""
+    },
+    {
+      "id": "hh0610.txt:0x0014c",
+      "sub": "hh0610.txt",
+      "addr": 332,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「しかし、姫様がさらわれた事を一部にしか伝えな\n　いのは……」",
+      "en": ""
+    },
+    {
+      "id": "hh0610.txt:0x001b1",
+      "sub": "hh0610.txt",
+      "addr": 433,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「公表するわけにもいくまい！\n　今は私に従え」",
+      "en": ""
+    },
+    {
+      "id": "hh0610.txt:0x00204",
+      "sub": "hh0610.txt",
+      "addr": 516,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「……承知しました」",
+      "en": ""
+    },
+    {
+      "id": "hh0611.txt:0x000e0",
+      "sub": "hh0611.txt",
+      "addr": 224,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「ジョン＝フッカートだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0611.txt:0x00118",
+      "sub": "hh0611.txt",
+      "addr": 280,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「はっ。\n　ジョン＝フッカートでございます」",
+      "en": ""
+    },
+    {
+      "id": "hh0611.txt:0x0016b",
+      "sub": "hh0611.txt",
+      "addr": 363,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「お主を、この地で一番の冒険者と見込んで、話が\n　ある」",
+      "en": ""
+    },
+    {
+      "id": "hh0611.txt:0x001c2",
+      "sub": "hh0611.txt",
+      "addr": 450,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「ははっ。\n　いかなるご命令でも、お引き受け致します」",
+      "en": ""
+    },
+    {
+      "id": "hh0612.txt:0x0006e",
+      "sub": "hh0612.txt",
+      "addr": 110,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ダークス様」",
+      "en": ""
+    },
+    {
+      "id": "hh0612.txt:0x0008d",
+      "sub": "hh0612.txt",
+      "addr": 141,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0612.txt:0x000b3",
+      "sub": "hh0612.txt",
+      "addr": 179,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「今、迷宮が凄い事になっているって知ってます？」",
+      "en": ""
+    },
+    {
+      "id": "hh0612.txt:0x000f4",
+      "sub": "hh0612.txt",
+      "addr": 244,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「凄い事？」",
+      "en": ""
+    },
+    {
+      "id": "hh0612.txt:0x0011e",
+      "sub": "hh0612.txt",
+      "addr": 286,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「侵入者がたくさん来ているみたいなんです」",
+      "en": ""
+    },
+    {
+      "id": "hh0612.txt:0x00159",
+      "sub": "hh0612.txt",
+      "addr": 345,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、また討伐隊が編成されたのかな」",
+      "en": ""
+    },
+    {
+      "id": "hh0612.txt:0x0019d",
+      "sub": "hh0612.txt",
+      "addr": 413,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「いえ、どうも様子が違うみたいでして。\n　注意してくださいね」",
+      "en": ""
+    },
+    {
+      "id": "hh0612.txt:0x001ed",
+      "sub": "hh0612.txt",
+      "addr": 493,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……ああ、わかった」",
+      "en": ""
+    },
+    {
+      "id": "hh0613.txt:0x00035",
+      "sub": "hh0613.txt",
+      "addr": 53,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ？\n　やけに兵士が多いな」",
+      "en": ""
+    },
+    {
+      "id": "hh0613.txt:0x000a4",
+      "sub": "hh0613.txt",
+      "addr": 164,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「そうだけど……\n　それほど強くないわね」",
+      "en": ""
+    },
+    {
+      "id": "hh0613.txt:0x000e0",
+      "sub": "hh0613.txt",
+      "addr": 224,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "hh0613.txt:0x000fb",
+      "sub": "hh0613.txt",
+      "addr": 251,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　鍛えている途中の兵士まで投入している。",
+      "en": ""
+    },
+    {
+      "id": "hh0613.txt:0x00134",
+      "sub": "hh0613.txt",
+      "addr": 308,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「しかし、この数は油断できない。\n　引き締めないとな」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x0006f",
+      "sub": "hh0614.txt",
+      "addr": 111,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「見つけたぞ、ダークス！」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x0009a",
+      "sub": "hh0614.txt",
+      "addr": 154,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……ジョンか」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x000ae",
+      "sub": "hh0614.txt",
+      "addr": 174,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　腕の良い冒険者だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x000e0",
+      "sub": "hh0614.txt",
+      "addr": 224,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「見掛ければ斬るつもりだったが、運が良いな。\n　さっさと返せば許してやろう」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x0013e",
+      "sub": "hh0614.txt",
+      "addr": 318,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「は？」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00164",
+      "sub": "hh0614.txt",
+      "addr": 356,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「とぼけるな。\n　お前の仕業だろう」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x0019a",
+      "sub": "hh0614.txt",
+      "addr": 410,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんの事だ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x001c8",
+      "sub": "hh0614.txt",
+      "addr": 456,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「……知らないのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x001ef",
+      "sub": "hh0614.txt",
+      "addr": 495,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「だから、なんの事だ？\n　まるっきりわからん」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x0026a",
+      "sub": "hh0614.txt",
+      "addr": 618,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ジョン",
+      "jp": "「…………本当にそうみたいだな。\n　よし、儲け話がある。\n　乗れ」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x002bf",
+      "sub": "hh0614.txt",
+      "addr": 703,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「唐突だな……」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x002ed",
+      "sub": "hh0614.txt",
+      "addr": 749,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「俺とお前の仲だろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00312",
+      "sub": "hh0614.txt",
+      "addr": 786,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「見掛ければ斬るつもりだったんじゃ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00358",
+      "sub": "hh0614.txt",
+      "addr": 856,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「ごちゃごちゃ言うな。\n　実はな……」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00390",
+      "sub": "hh0614.txt",
+      "addr": 912,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「アレシア姫がさらわれた？」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x003ca",
+      "sub": "hh0614.txt",
+      "addr": 970,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「証言では、魔物に連れ去られたって話だが……\n　そっちでは聞いていないのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x0042a",
+      "sub": "hh0614.txt",
+      "addr": 1066,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、まったく……本当だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00464",
+      "sub": "hh0614.txt",
+      "addr": 1124,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「魔王の指示とかでは無いって事か」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00497",
+      "sub": "hh0614.txt",
+      "addr": 1175,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「全てを把握しているわけじゃないから、そうじゃ\n　ないとは断言できないが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x004f7",
+      "sub": "hh0614.txt",
+      "addr": 1271,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「魔王様の性格では、そんな面倒な事はしなさそう\n　だぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x0054e",
+      "sub": "hh0614.txt",
+      "addr": 1358,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「部下の独断か」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x0056f",
+      "sub": "hh0614.txt",
+      "addr": 1391,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「でも、それだったら喜んで報告するだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x005b5",
+      "sub": "hh0614.txt",
+      "addr": 1461,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「じゃあ、誰がさらったんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x005e4",
+      "sub": "hh0614.txt",
+      "addr": 1508,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「本当に魔物か？\n　権力闘争の可能性は無いのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00635",
+      "sub": "hh0614.txt",
+      "addr": 1589,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「ありえるか……」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00658",
+      "sub": "hh0614.txt",
+      "addr": 1624,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、こっちはこっちで調べてみる。\n　何かわかったら、連絡するよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x006bb",
+      "sub": "hh0614.txt",
+      "addr": 1723,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ジョン",
+      "jp": "「わかった。\n　……姫に手を出しても良いが、俺を通して帰らせ\n　ろよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00714",
+      "sub": "hh0614.txt",
+      "addr": 1812,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「姫がどう証言するかわからないぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00754",
+      "sub": "hh0614.txt",
+      "addr": 1876,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「そこは上手くやるよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x0077b",
+      "sub": "hh0614.txt",
+      "addr": 1915,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「報酬は、半々か？」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x007db",
+      "sub": "hh0614.txt",
+      "addr": 2011,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「金なら全部やる。\n　俺は姫救出の功績で十分だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x0081d",
+      "sub": "hh0614.txt",
+      "addr": 2077,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ＯＫ。\n　で、斬りあうか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x0085a",
+      "sub": "hh0614.txt",
+      "addr": 2138,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「……見逃してやるよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00881",
+      "sub": "hh0614.txt",
+      "addr": 2177,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そりゃ、どうも」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x008a6",
+      "sub": "hh0614.txt",
+      "addr": 2214,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はジョンと細かい情報を交換し、分かれた。",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x008e3",
+      "sub": "hh0614.txt",
+      "addr": 2275,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「メリル」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00939",
+      "sub": "hh0614.txt",
+      "addr": 2361,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「聞いていたけど、私も知らないわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x0096c",
+      "sub": "hh0614.txt",
+      "addr": 2412,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさんに確認してくれ。\n　あと、他の連中にも」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x009bf",
+      "sub": "hh0614.txt",
+      "addr": 2495,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「了解」",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x009da",
+      "sub": "hh0614.txt",
+      "addr": 2522,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　ふう。",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x009e6",
+      "sub": "hh0614.txt",
+      "addr": 2534,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　しかし、姫が魔物に拉致されたってのは本当か？",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00a18",
+      "sub": "hh0614.txt",
+      "addr": 2584,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　本当なんだろうな。",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00a30",
+      "sub": "hh0614.txt",
+      "addr": 2608,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　ジョンが動いているし、兵士の多さ。",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00a58",
+      "sub": "hh0614.txt",
+      "addr": 2648,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　姫を取り戻す為と考えれば、納得できる。",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00a84",
+      "sub": "hh0614.txt",
+      "addr": 2692,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　討伐隊ではなく、捜索隊だったか。",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00aaa",
+      "sub": "hh0614.txt",
+      "addr": 2730,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "hh0614.txt:0x00ab4",
+      "sub": "hh0614.txt",
+      "addr": 2740,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　誰がやったか知らないが、迷惑な事だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x0006e",
+      "sub": "hh0615.txt",
+      "addr": 110,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「人間の姫の件、色々と聞いてまわったけど誰も知\n　らなかったわよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x000c2",
+      "sub": "hh0615.txt",
+      "addr": 194,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、やっぱり権力闘争で魔物が使われたのか」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00110",
+      "sub": "hh0615.txt",
+      "addr": 272,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「それなんだけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00144",
+      "sub": "hh0615.txt",
+      "addr": 324,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「魔物はその姫を拉致したのよね」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00175",
+      "sub": "hh0615.txt",
+      "addr": 373,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x0019b",
+      "sub": "hh0615.txt",
+      "addr": 411,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「魔物を使ってするなら、その場で殺さない？」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x001d8",
+      "sub": "hh0615.txt",
+      "addr": 472,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……確かにその通りだ。\n　なんで拉致したんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x0021c",
+      "sub": "hh0615.txt",
+      "addr": 540,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「しかも、その後の動きは無し」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x0024d",
+      "sub": "hh0615.txt",
+      "addr": 589,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　脅迫をするわけでもなく、功績を誇るでもない。",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x0028c",
+      "sub": "hh0615.txt",
+      "addr": 652,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうして姫を……」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x002a4",
+      "sub": "hh0615.txt",
+      "addr": 676,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は気付いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x002c5",
+      "sub": "hh0615.txt",
+      "addr": 709,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ひょっとしてだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00325",
+      "sub": "hh0615.txt",
+      "addr": 805,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「なに？」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00340",
+      "sub": "hh0615.txt",
+      "addr": 832,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「姫って知らずにさらったんじゃないか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00386",
+      "sub": "hh0615.txt",
+      "addr": 902,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x0039f",
+      "sub": "hh0615.txt",
+      "addr": 927,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それなら、色々と説明がつく」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x003ce",
+      "sub": "hh0615.txt",
+      "addr": 974,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「魔物は、姫と知らずに普通の女だと思ってさらっ\n　たんじゃないのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00433",
+      "sub": "hh0615.txt",
+      "addr": 1075,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「でも、誰が……」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00458",
+      "sub": "hh0615.txt",
+      "addr": 1112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺はラキアさんを呼んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x004be",
+      "sub": "hh0615.txt",
+      "addr": 1214,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「なんですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x004df",
+      "sub": "hh0615.txt",
+      "addr": 1247,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさん。\n　俺の相手をさせる為の女に、人間の姫が混じって\n　ないか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x0054b",
+      "sub": "hh0615.txt",
+      "addr": 1355,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「え？\n　あ、ああ、先ほどメリル様がおっしゃっていた件\n　ですね」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x005ad",
+      "sub": "hh0615.txt",
+      "addr": 1453,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「私も一応と思い、調べてみましたが居ませんでし\n　たよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x005f9",
+      "sub": "hh0615.txt",
+      "addr": 1529,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　牢屋には居ない。",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x0060f",
+      "sub": "hh0615.txt",
+      "addr": 1551,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　となると……",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x0062e",
+      "sub": "hh0615.txt",
+      "addr": 1582,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「その牢屋には、俺が捕まえた女以外にも居るだろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x006aa",
+      "sub": "hh0615.txt",
+      "addr": 1706,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ええ、万が一の事を考えまして」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x006db",
+      "sub": "hh0615.txt",
+      "addr": 1755,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「その女は、誰が捕まえているんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00785",
+      "sub": "hh0615.txt",
+      "addr": 1925,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「あっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x007ad",
+      "sub": "hh0615.txt",
+      "addr": 1965,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「なるほど。\n　まだ、ここに届いていない可能性ですか……」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00806",
+      "sub": "hh0615.txt",
+      "addr": 2054,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「お待ちください」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00880",
+      "sub": "hh0615.txt",
+      "addr": 2176,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「なるほど。\n　思いつかなかったわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x008b6",
+      "sub": "hh0615.txt",
+      "addr": 2230,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ふふふ」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x008de",
+      "sub": "hh0615.txt",
+      "addr": 2270,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「でも、その推理が正解だと、人間の姫の拉致問題\n　の根源は貴方って事になるけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00944",
+      "sub": "hh0615.txt",
+      "addr": 2372,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「うっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x009a6",
+      "sub": "hh0615.txt",
+      "addr": 2470,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「お待たせしました」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x009cb",
+      "sub": "hh0615.txt",
+      "addr": 2507,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうだった？」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x009f9",
+      "sub": "hh0615.txt",
+      "addr": 2553,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「女性の仕入れルートはいくつかありまして、当社\n　に卸すのを専門にしているグループには居ません\n　でした」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00abf",
+      "sub": "hh0615.txt",
+      "addr": 2751,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「なんだ、居ないんだ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00aea",
+      "sub": "hh0615.txt",
+      "addr": 2794,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、今のラキアさんの言い方だと……」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00b6c",
+      "sub": "hh0615.txt",
+      "addr": 2924,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「別グループで、姫らしき該当者を取り扱っている\n　者がいました」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00bbe",
+      "sub": "hh0615.txt",
+      "addr": 3006,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「おおっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00c16",
+      "sub": "hh0615.txt",
+      "addr": 3094,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ですが、問題がありまして」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00c43",
+      "sub": "hh0615.txt",
+      "addr": 3139,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「問題？」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00c6b",
+      "sub": "hh0615.txt",
+      "addr": 3179,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「そのグループですが、魔王様に忠誠を誓っていな\n　いグループでして」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00cc1",
+      "sub": "hh0615.txt",
+      "addr": 3265,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「この生活区には来ないと」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00cf9",
+      "sub": "hh0615.txt",
+      "addr": 3321,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　そのグループの拠点は判明していますので、そち\n　らに行かれるのがよろしいかと思います」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00d6e",
+      "sub": "hh0615.txt",
+      "addr": 3438,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「わかった。\n　ありがとう」",
+      "en": ""
+    },
+    {
+      "id": "hh0615.txt:0x00d9e",
+      "sub": "hh0615.txt",
+      "addr": 3486,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はラキアさんから、姫を拉致したと思われるグ\n　ループの所在地を教えて貰った。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00029",
+      "sub": "hh0616.txt",
+      "addr": 41,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺は姫を見つけた。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00041",
+      "sub": "hh0616.txt",
+      "addr": 65,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　気は失っているようだが、生きている。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0006b",
+      "sub": "hh0616.txt",
+      "addr": 107,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　が……",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00084",
+      "sub": "hh0616.txt",
+      "addr": 132,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ、これは？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0009c",
+      "sub": "hh0616.txt",
+      "addr": 156,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　姫は手を後ろに回した状態で立ち、その下半身を\n　結晶で固められていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00103",
+      "sub": "hh0616.txt",
+      "addr": 259,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「結晶に閉じ込められている最中よ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00136",
+      "sub": "hh0616.txt",
+      "addr": 310,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「結晶……」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00160",
+      "sub": "hh0616.txt",
+      "addr": 352,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「観賞用にする為よ。\n　ほら、周りにもあるでしょ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00197",
+      "sub": "hh0616.txt",
+      "addr": 407,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　結晶の中に閉じ込められた様々な動物が居る。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x001e1",
+      "sub": "hh0616.txt",
+      "addr": 481,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「完全に結晶に閉じ込められたら、出すのは不可能\n　に近いわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00222",
+      "sub": "hh0616.txt",
+      "addr": 546,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺は結晶を、ナイフの柄で叩いてみる。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00259",
+      "sub": "hh0616.txt",
+      "addr": 601,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「硬いな」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00281",
+      "sub": "hh0616.txt",
+      "addr": 641,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「魔法の結晶だから、力じゃ難しいわよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x002b8",
+      "sub": "hh0616.txt",
+      "addr": 696,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、どうすれば出せるんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x002f8",
+      "sub": "hh0616.txt",
+      "addr": 760,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「魔法を掛けている最中みたいなものだから、術者\n　本人に解除させればいけるはずよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0035c",
+      "sub": "hh0616.txt",
+      "addr": 860,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「わかった。\n　術者は……」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0037d",
+      "sub": "hh0616.txt",
+      "addr": 893,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　居ない。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00398",
+      "sub": "hh0616.txt",
+      "addr": 920,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「誰だ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x003c0",
+      "sub": "hh0616.txt",
+      "addr": 960,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「さ、さあ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x003d2",
+      "sub": "hh0616.txt",
+      "addr": 978,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　ふう。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x003de",
+      "sub": "hh0616.txt",
+      "addr": 990,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "　俺は気分を落ち着ける為、目の前の姫の胸を揉ん\n　だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00419",
+      "sub": "hh0616.txt",
+      "addr": 1049,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　む……",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00425",
+      "sub": "hh0616.txt",
+      "addr": 1061,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　なんだ？",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00433",
+      "sub": "hh0616.txt",
+      "addr": 1075,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　偽乳だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00441",
+      "sub": "hh0616.txt",
+      "addr": 1089,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　服に布が仕込まれている。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0045f",
+      "sub": "hh0616.txt",
+      "addr": 1119,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　それを避けると……",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00477",
+      "sub": "hh0616.txt",
+      "addr": 1143,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　うん、小さい。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0048b",
+      "sub": "hh0616.txt",
+      "addr": 1163,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　いや、薄い。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0049d",
+      "sub": "hh0616.txt",
+      "addr": 1181,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　ふう……がっかりだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00516",
+      "sub": "hh0616.txt",
+      "addr": 1302,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「な、な、なにしてるのよ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00536",
+      "sub": "hh0616.txt",
+      "addr": 1334,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　姫が目を覚ましたようだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00561",
+      "sub": "hh0616.txt",
+      "addr": 1377,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「偽乳にガッカリしている所だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0059f",
+      "sub": "hh0616.txt",
+      "addr": 1439,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「こ、この……私の秘密をよくも……」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x005e3",
+      "sub": "hh0616.txt",
+      "addr": 1507,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「え、あ、なによこれ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0061b",
+      "sub": "hh0616.txt",
+      "addr": 1563,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アレシア",
+      "jp": "「私を誰だと思っているの！\n　私はトライリース王国第二王女、アレシア＝トラ\n　イリースよ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00699",
+      "sub": "hh0616.txt",
+      "addr": 1689,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「さっさと平伏して、私を解放しなさい！」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x006d2",
+      "sub": "hh0616.txt",
+      "addr": 1746,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x006de",
+      "sub": "hh0616.txt",
+      "addr": 1758,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は姫の薄い胸をさらに揉んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0071e",
+      "sub": "hh0616.txt",
+      "addr": 1822,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「や、やめなさい、無礼者！」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0074b",
+      "sub": "hh0616.txt",
+      "addr": 1867,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「えーっとだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0077b",
+      "sub": "hh0616.txt",
+      "addr": 1915,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「なによ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00798",
+      "sub": "hh0616.txt",
+      "addr": 1944,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうして、この状況で強気でいられるんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x007e4",
+      "sub": "hh0616.txt",
+      "addr": 2020,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x007fd",
+      "sub": "hh0616.txt",
+      "addr": 2045,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「周りを見てみろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00851",
+      "sub": "hh0616.txt",
+      "addr": 2129,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アレシア",
+      "jp": "「……あら、綺麗ね。\n　中に動物や人が入っているなんて、なかなかよく\n　出来たオブジェじゃない」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x008c4",
+      "sub": "hh0616.txt",
+      "addr": 2244,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「お前もあのオブジェの仲間入りする最中なんだけ\n　どな」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0091d",
+      "sub": "hh0616.txt",
+      "addr": 2333,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「え？\n　そ、そうなの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00949",
+      "sub": "hh0616.txt",
+      "addr": 2377,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうなんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00977",
+      "sub": "hh0616.txt",
+      "addr": 2423,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「……貴方は？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00998",
+      "sub": "hh0616.txt",
+      "addr": 2456,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「お前がさらわれた事で、色々と迷惑して、色々な\n　連中に助けてくれと言われて、仕方なくやってき\n　た者だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00a24",
+      "sub": "hh0616.txt",
+      "addr": 2596,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「じゃあ、さっさと助けなさい。\n　報酬は弾むわよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00a68",
+      "sub": "hh0616.txt",
+      "addr": 2664,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうするつもりだったけど……やる気が減ったな」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00ab8",
+      "sub": "hh0616.txt",
+      "addr": 2744,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00ad1",
+      "sub": "hh0616.txt",
+      "addr": 2769,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「もっと、こう涙を流して……\n“助けに来てくださったのね”とか言ってくれると\n　期待していたのに」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00b46",
+      "sub": "hh0616.txt",
+      "addr": 2886,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、儲け話を蹴ったと思えば……」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00b6e",
+      "sub": "hh0616.txt",
+      "addr": 2926,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は引き上げようとする。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00bca",
+      "sub": "hh0616.txt",
+      "addr": 3018,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「待ちなさい！\n　この私を見捨てるの！」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00c04",
+      "sub": "hh0616.txt",
+      "addr": 3076,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「助ける義理は無いと言っただろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00c44",
+      "sub": "hh0616.txt",
+      "addr": 3140,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「……待ちなさい」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00c67",
+      "sub": "hh0616.txt",
+      "addr": 3175,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00cb5",
+      "sub": "hh0616.txt",
+      "addr": 3253,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「助けてください。\n　お願いします」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00ceb",
+      "sub": "hh0616.txt",
+      "addr": 3307,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「そうそう。\n　最初っからその態度でくれば、こっちも意地悪な\n　事を言わなくて済んだのに」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00d67",
+      "sub": "hh0616.txt",
+      "addr": 3431,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「では……」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00d84",
+      "sub": "hh0616.txt",
+      "addr": 3460,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「助けてやるから、討伐隊の投入を止めてくれない\n　か」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00ddb",
+      "sub": "hh0616.txt",
+      "addr": 3547,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「……どういう事？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00e00",
+      "sub": "hh0616.txt",
+      "addr": 3584,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、迷惑しているんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00e2b",
+      "sub": "hh0616.txt",
+      "addr": 3627,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「お前が行方不明ってだけで大量の兵が投入されて\n　いるが、それ以前からも討伐隊の投入が多い」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00e8c",
+      "sub": "hh0616.txt",
+      "addr": 3724,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　まあ、その一回目の討伐隊に俺は参加していたの\n　だが……",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00ee7",
+      "sub": "hh0616.txt",
+      "addr": 3815,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「別に貴方に迷惑は掛っていないでしょ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00f2d",
+      "sub": "hh0616.txt",
+      "addr": 3885,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「ああ、冒険者だから、稼ぎ場を荒らされるのが嫌っ\n　て事？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00f7b",
+      "sub": "hh0616.txt",
+      "addr": 3963,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「残念ながら、俺は冒険者じゃない」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00fbd",
+      "sub": "hh0616.txt",
+      "addr": 4029,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x00fd6",
+      "sub": "hh0616.txt",
+      "addr": 4054,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「魔物側の兵士だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x01008",
+      "sub": "hh0616.txt",
+      "addr": 4104,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「……貴方、魔物側なの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x01033",
+      "sub": "hh0616.txt",
+      "addr": 4147,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、そうだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x01063",
+      "sub": "hh0616.txt",
+      "addr": 4195,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「貴方に助けて貰う必要は無いわ。\n　失せなさい！」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x010a7",
+      "sub": "hh0616.txt",
+      "addr": 4263,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ほう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x010d3",
+      "sub": "hh0616.txt",
+      "addr": 4307,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「な、なによ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x010e5",
+      "sub": "hh0616.txt",
+      "addr": 4325,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺はアレシアの胸を揉む。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0111f",
+      "sub": "hh0616.txt",
+      "addr": 4383,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0112b",
+      "sub": "hh0616.txt",
+      "addr": 4395,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　身動きのできないアレシアはされるままだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x01175",
+      "sub": "hh0616.txt",
+      "addr": 4469,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「くっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x01181",
+      "sub": "hh0616.txt",
+      "addr": 4481,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　しかし、先ほどとは違い、俺を睨むだけだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x011af",
+      "sub": "hh0616.txt",
+      "addr": 4527,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　敵と認識した俺に、喚き散らしたりはしないって\n　事か。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x011ec",
+      "sub": "hh0616.txt",
+      "addr": 4588,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺は姫の下半身が埋まっている結晶を見る。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0121a",
+      "sub": "hh0616.txt",
+      "addr": 4634,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　まるで、姫の貞操を守るかのようだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0124f",
+      "sub": "hh0616.txt",
+      "addr": 4687,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、助ける助けないは置いておいてだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x01288",
+      "sub": "hh0616.txt",
+      "addr": 4744,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「このままの格好じゃ、色々と不便だろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x012bf",
+      "sub": "hh0616.txt",
+      "addr": 4799,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「出してやるから、お前をこんな風にした魔物を教\n　えろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x01318",
+      "sub": "hh0616.txt",
+      "addr": 4888,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x01333",
+      "sub": "hh0616.txt",
+      "addr": 4915,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「放置しておくと、全身が結晶の中だ。\n　そうなっても良いなら、別に構わないが？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x013a4",
+      "sub": "hh0616.txt",
+      "addr": 5028,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「き、気を失っていたから、詳しくは知らないわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x013f2",
+      "sub": "hh0616.txt",
+      "addr": 5106,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「でも、確か……捕まった後、大きな炎で、その中\n　に顔のある魔物の前に渡されたわ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0145a",
+      "sub": "hh0616.txt",
+      "addr": 5210,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「メリル、わかるか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0148e",
+      "sub": "hh0616.txt",
+      "addr": 5262,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「シュシュのボワーかな。\n　この辺りを拠点にしている点から考えても、多分」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x014ea",
+      "sub": "hh0616.txt",
+      "addr": 5354,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「わかった。\n　ちょっと待ってろ。\n　お前との争いはその後だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0616.txt:0x0154a",
+      "sub": "hh0616.txt",
+      "addr": 5450,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「うう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x00035",
+      "sub": "hh0617.txt",
+      "addr": 53,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「メイド、練度が高いな。\n　何者だ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x000ae",
+      "sub": "hh0617.txt",
+      "addr": 174,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "マーガレット",
+      "jp": "「私、アレシア姫様付きのメイド。\n　マーガレットと申します。\n　ダークス様とお見受けします」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x0011d",
+      "sub": "hh0617.txt",
+      "addr": 285,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ダークスだが……\n　姫様付きのメイドがこんなところで……」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x0016d",
+      "sub": "hh0617.txt",
+      "addr": 365,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　決まっている。",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x00181",
+      "sub": "hh0617.txt",
+      "addr": 385,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　姫を探していたのだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x001e9",
+      "sub": "hh0617.txt",
+      "addr": 489,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「お願いがあります」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x00221",
+      "sub": "hh0617.txt",
+      "addr": 545,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「どうか、アレシア姫様の救出を……」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x00256",
+      "sub": "hh0617.txt",
+      "addr": 598,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「別にお前に言われなくても、そのつもりだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x00284",
+      "sub": "hh0617.txt",
+      "addr": 644,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ジョンから話を持ちかけられているしな。",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x002bd",
+      "sub": "hh0617.txt",
+      "addr": 701,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「だが、勘違いするな。\n　俺が助けるのは、あの生意気な女を抱く為だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x00326",
+      "sub": "hh0617.txt",
+      "addr": 806,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「噂通りですね」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x00347",
+      "sub": "hh0617.txt",
+      "addr": 839,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあな」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x00375",
+      "sub": "hh0617.txt",
+      "addr": 885,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「構いません。\n　ただし、必ず生きてお返しください」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x003bb",
+      "sub": "hh0617.txt",
+      "addr": 955,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……意外だな。\n　叫んで抵抗するかと思ったが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x00414",
+      "sub": "hh0617.txt",
+      "addr": 1044,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「ダークス様は、行為を強要しますが、その後の扱\n　いは丁寧だと聞いています」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x00485",
+      "sub": "hh0617.txt",
+      "addr": 1157,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「アレシア姫様には、なんとしても生きていて貰わ\n　なければならないのです」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x004e1",
+      "sub": "hh0617.txt",
+      "addr": 1249,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あー、面倒な王族の義務とか責務とかって奴か」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x00533",
+      "sub": "hh0617.txt",
+      "addr": 1331,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「どう言われようが、今の王家にはアレシア姫様以\n　外は居ないのです」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x0058b",
+      "sub": "hh0617.txt",
+      "addr": 1419,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "　ん？",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x00595",
+      "sub": "hh0617.txt",
+      "addr": 1429,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "　アレシア姫は第二王女じゃなかったっけ？",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x005c1",
+      "sub": "hh0617.txt",
+      "addr": 1473,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "　第二って事は、第一が居ると思うが……",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x00639",
+      "sub": "hh0617.txt",
+      "addr": 1593,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「よろしくお願いします」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x00662",
+      "sub": "hh0617.txt",
+      "addr": 1634,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「わかった。\n　お前はさっさと帰ってろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0617.txt:0x0069e",
+      "sub": "hh0617.txt",
+      "addr": 1694,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　姫の場所を教えてやっても良かったが、土壇場で\n　抵抗される危険性を考えて伝えなかった。",
+      "en": ""
+    },
+    {
+      "id": "hh0618.txt:0x00035",
+      "sub": "hh0618.txt",
+      "addr": 53,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前がボワーか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0618.txt:0x00095",
+      "sub": "hh0618.txt",
+      "addr": 149,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ボワー",
+      "jp": "「そうだ。\n　なんのようだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0618.txt:0x000c5",
+      "sub": "hh0618.txt",
+      "addr": 197,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前が捕まえた女を帰して貰いたい」",
+      "en": ""
+    },
+    {
+      "id": "hh0618.txt:0x00107",
+      "sub": "hh0618.txt",
+      "addr": 263,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ボワー",
+      "jp": "「断る」",
+      "en": ""
+    },
+    {
+      "id": "hh0618.txt:0x00120",
+      "sub": "hh0618.txt",
+      "addr": 288,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よし、戦闘開始！」",
+      "en": ""
+    },
+    {
+      "id": "hh0618.txt:0x0018e",
+      "sub": "hh0618.txt",
+      "addr": 398,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「え、は、早くない？」",
+      "en": ""
+    },
+    {
+      "id": "hh0618.txt:0x001b5",
+      "sub": "hh0618.txt",
+      "addr": 437,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「女に手を出すヤツは、ぶちのめす！」",
+      "en": ""
+    },
+    {
+      "id": "hh0619.txt:0x0006f",
+      "sub": "hh0619.txt",
+      "addr": 111,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ボワー",
+      "jp": "「うう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0619.txt:0x0008c",
+      "sub": "hh0619.txt",
+      "addr": 140,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺の勝ちだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0619.txt:0x000ba",
+      "sub": "hh0619.txt",
+      "addr": 186,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ボワー",
+      "jp": "「わかった。\n　お前の勝ちだ。\n　なんでも持っていくが良い」",
+      "en": ""
+    },
+    {
+      "id": "hh0619.txt:0x00109",
+      "sub": "hh0619.txt",
+      "addr": 265,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「結晶に埋め込まれている最中なんだ。\n　解除してくれ」",
+      "en": ""
+    },
+    {
+      "id": "hh0619.txt:0x0015e",
+      "sub": "hh0619.txt",
+      "addr": 350,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ボワー",
+      "jp": "「呪文を教える。\n　それで、解放される」",
+      "en": ""
+    },
+    {
+      "id": "hh0619.txt:0x00198",
+      "sub": "hh0619.txt",
+      "addr": 408,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「わかった」",
+      "en": ""
+    },
+    {
+      "id": "hh0619.txt:0x001b7",
+      "sub": "hh0619.txt",
+      "addr": 439,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は結晶から解放する為の呪文をメリルに覚えさ\n　せた。",
+      "en": ""
+    },
+    {
+      "id": "hh0619.txt:0x0023c",
+      "sub": "hh0619.txt",
+      "addr": 572,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「なぜ、私？」",
+      "en": ""
+    },
+    {
+      "id": "hh0619.txt:0x0025b",
+      "sub": "hh0619.txt",
+      "addr": 603,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺がそんなの覚えられるか」",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x00066",
+      "sub": "hh0620.txt",
+      "addr": 102,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「あ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x00074",
+      "sub": "hh0620.txt",
+      "addr": 116,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアの下半身を覆っていた結晶が、砕け散る。",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x000a8",
+      "sub": "hh0620.txt",
+      "addr": 168,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　これで一段落か。",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x000cb",
+      "sub": "hh0620.txt",
+      "addr": 203,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「さて、続きをやるか」",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x00101",
+      "sub": "hh0620.txt",
+      "addr": 257,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「う……」",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x0010f",
+      "sub": "hh0620.txt",
+      "addr": 271,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアが一歩、俺から下がった。",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x00135",
+      "sub": "hh0620.txt",
+      "addr": 309,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　その間に、メイドが立ちふさがった。",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x001d2",
+      "sub": "hh0620.txt",
+      "addr": 466,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「残念ながら、姫様はお返し頂きます」",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x00207",
+      "sub": "hh0620.txt",
+      "addr": 519,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前……」",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x00217",
+      "sub": "hh0620.txt",
+      "addr": 535,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　帰ってなかったのか。",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x00251",
+      "sub": "hh0620.txt",
+      "addr": 593,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「申し訳ありません。\n　姫様を傷物にするわけには参りませんので」",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x002a3",
+      "sub": "hh0620.txt",
+      "addr": 675,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「さっきは別に構わないとか言ってなかったか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x002f5",
+      "sub": "hh0620.txt",
+      "addr": 757,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "マーガレット",
+      "jp": "「最善は目指します。\n　このままお引き下がり頂ければ、報酬は望みのま\n　まお渡しします」",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x00360",
+      "sub": "hh0620.txt",
+      "addr": 864,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……残念だな」",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x00394",
+      "sub": "hh0620.txt",
+      "addr": 916,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「はい、残念です」",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x0045f",
+      "sub": "hh0620.txt",
+      "addr": 1119,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "　マーガレットが増えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x0047b",
+      "sub": "hh0620.txt",
+      "addr": 1147,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "　分身？",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x00487",
+      "sub": "hh0620.txt",
+      "addr": 1159,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "　いや、本物だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x004e9",
+      "sub": "hh0620.txt",
+      "addr": 1257,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「我ら、姫様付きメイド隊マーガレット」",
+      "en": ""
+    },
+    {
+      "id": "hh0620.txt:0x00533",
+      "sub": "hh0620.txt",
+      "addr": 1331,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「参ります！」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00028",
+      "sub": "hh0621.txt",
+      "addr": 40,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺はマーガレット達を撃破した。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00059",
+      "sub": "hh0621.txt",
+      "addr": 89,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「余計な邪魔が入ったな」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x000bf",
+      "sub": "hh0621.txt",
+      "addr": 191,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「あ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x000dc",
+      "sub": "hh0621.txt",
+      "addr": 220,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　俺は逃げようとするアレシアを背後から抱き締め\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00133",
+      "sub": "hh0621.txt",
+      "addr": 307,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ひ、あっ、や、やめなさい」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00153",
+      "sub": "hh0621.txt",
+      "addr": 339,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　やろうとした所で邪魔が入ったので、俺はかなり\n　限界だった。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x001b2",
+      "sub": "hh0621.txt",
+      "addr": 434,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「い、いやっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00209",
+      "sub": "hh0621.txt",
+      "addr": 521,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「っ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00215",
+      "sub": "hh0621.txt",
+      "addr": 533,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　俺はモノ先をアレシアの陰部に押し当て、捻じ込\n　んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0026e",
+      "sub": "hh0621.txt",
+      "addr": 622,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「っっっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0027e",
+      "sub": "hh0621.txt",
+      "addr": 638,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　愛撫などしない。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x002b0",
+      "sub": "hh0621.txt",
+      "addr": 688,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「ひっ！\n　っっっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x002cb",
+      "sub": "hh0621.txt",
+      "addr": 715,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　準備も何も出来ていない膣内に、強引に俺のモノ\n　は乱入した。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0032a",
+      "sub": "hh0621.txt",
+      "addr": 810,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ひぎぃっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0033a",
+      "sub": "hh0621.txt",
+      "addr": 826,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　だが、俺のモノはアレシアの弾力のある処女膜に\n　阻まれる。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00397",
+      "sub": "hh0621.txt",
+      "addr": 919,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、ぁぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x003ad",
+      "sub": "hh0621.txt",
+      "addr": 941,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　力を込めても、それによって押し返される。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x003f7",
+      "sub": "hh0621.txt",
+      "addr": 1015,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00407",
+      "sub": "hh0621.txt",
+      "addr": 1031,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺は腰を軽く振り戻し、勢いを付けて突き入れた。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00457",
+      "sub": "hh0621.txt",
+      "addr": 1111,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ひっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00465",
+      "sub": "hh0621.txt",
+      "addr": 1125,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　一回。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0048d",
+      "sub": "hh0621.txt",
+      "addr": 1165,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ひぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0049d",
+      "sub": "hh0621.txt",
+      "addr": 1181,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　二回。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x004c5",
+      "sub": "hh0621.txt",
+      "addr": 1221,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「くぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x004d5",
+      "sub": "hh0621.txt",
+      "addr": 1237,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　三回！",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0051f",
+      "sub": "hh0621.txt",
+      "addr": 1311,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「くぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00535",
+      "sub": "hh0621.txt",
+      "addr": 1333,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　ブチブチブチッと処女膜を引き裂き、俺のモノが\n　侵入した。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00576",
+      "sub": "hh0621.txt",
+      "addr": 1398,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　俺のモノ先は、アレシアの膣奥の壁をこれでもか\n　と突いている。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x005f9",
+      "sub": "hh0621.txt",
+      "addr": 1529,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅ、ぅぁ……よ、よくも……」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0061b",
+      "sub": "hh0621.txt",
+      "addr": 1563,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアが俺を睨んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00637",
+      "sub": "hh0621.txt",
+      "addr": 1591,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺は無言で、腰を振ってモノを動かした。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0067f",
+      "sub": "hh0621.txt",
+      "addr": 1663,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00695",
+      "sub": "hh0621.txt",
+      "addr": 1685,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　ゆっくりと、だが力強く。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x006f1",
+      "sub": "hh0621.txt",
+      "addr": 1777,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「や、やめ……抜いてっ、抜いて……\n　裂ける……裂けちゃうから！」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00738",
+      "sub": "hh0621.txt",
+      "addr": 1848,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　モノの動きは単純にならないように、左右、上下\n　の壁に不規則に擦りつけながら。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x007a9",
+      "sub": "hh0621.txt",
+      "addr": 1961,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぐぁっ、ぁ、ふぁぁぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x007cb",
+      "sub": "hh0621.txt",
+      "addr": 1995,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　その間も、俺の両手はアレシアの薄い胸を揉む。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00819",
+      "sub": "hh0621.txt",
+      "addr": 2073,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁっ、ぁ、ぁ、うぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0083b",
+      "sub": "hh0621.txt",
+      "addr": 2107,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　揉み応えの無い胸だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00855",
+      "sub": "hh0621.txt",
+      "addr": 2133,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺は揉むのを止め、乳首を弄る事にする。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0089d",
+      "sub": "hh0621.txt",
+      "addr": 2205,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅぁ、や、やめ、ふぁぅぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x008bf",
+      "sub": "hh0621.txt",
+      "addr": 2239,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　乳首を指で摘んで胸全体を引っ張りながら、コリ\n　コリとその感触を楽しむ。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0090e",
+      "sub": "hh0621.txt",
+      "addr": 2318,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　そうしながらも俺の腰の動きは衰えず、アレシア\n　の膣内でモノを動かし続ける。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0097d",
+      "sub": "hh0621.txt",
+      "addr": 2429,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、ぁ、ぅぁ、ぁ、ひぁぅ……\n　くぁ、い、いた、うぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x009ba",
+      "sub": "hh0621.txt",
+      "addr": 2490,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアは俺のモノが動く度に、まだ苦痛を訴え\n　ている。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x009f9",
+      "sub": "hh0621.txt",
+      "addr": 2553,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　しかし、アレシアの膣内はシットリと濡れ始めて\n　いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00a36",
+      "sub": "hh0621.txt",
+      "addr": 2614,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　膣を守る為の分泌液だろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00a72",
+      "sub": "hh0621.txt",
+      "addr": 2674,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅ、ぅぅっ、くぅぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00a8e",
+      "sub": "hh0621.txt",
+      "addr": 2702,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　その液のお陰で、俺のモノはかなり動きやすくなっ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00ae7",
+      "sub": "hh0621.txt",
+      "addr": 2791,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「くぁ、ぁ、ひ、も、もう、うぁ、ぁ、ぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00b19",
+      "sub": "hh0621.txt",
+      "addr": 2841,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺は腰の動きを速め、モノをさらに激しく動かす。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00b8b",
+      "sub": "hh0621.txt",
+      "addr": 2955,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00ba3",
+      "sub": "hh0621.txt",
+      "addr": 2979,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　そして、深く突き入れ、一気に射精。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00c28",
+      "sub": "hh0621.txt",
+      "addr": 3112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「うぁっ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00c38",
+      "sub": "hh0621.txt",
+      "addr": 3128,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　ドクッドクッドクッとモノ先から精液が飛び出し、\n　アレシアの膣奥にぶつける。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00c98",
+      "sub": "hh0621.txt",
+      "addr": 3224,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「わかるか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00cc6",
+      "sub": "hh0621.txt",
+      "addr": 3270,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「え……な、なに……なにを……してるの」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00cff",
+      "sub": "hh0621.txt",
+      "addr": 3327,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺の子種をお前が受け取っている」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00d41",
+      "sub": "hh0621.txt",
+      "addr": 3393,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ……ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00d57",
+      "sub": "hh0621.txt",
+      "addr": 3415,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　膣奥に吐き出された精液は、俺のモノに圧迫され、\n　行き先を求めて子宮へと流れ込んでいく。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00dc3",
+      "sub": "hh0621.txt",
+      "addr": 3523,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ふははははは……」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00de8",
+      "sub": "hh0621.txt",
+      "addr": 3560,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「これで、お前の初めての相手は俺だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00e2c",
+      "sub": "hh0621.txt",
+      "addr": 3628,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「い……いやぁぁぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00e52",
+      "sub": "hh0621.txt",
+      "addr": 3666,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　悲鳴をあげるアレシアに、俺は長い射精を続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00ec4",
+      "sub": "hh0621.txt",
+      "addr": 3780,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、ぅぁ……ぜ、絶対に……許さないから」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00eff",
+      "sub": "hh0621.txt",
+      "addr": 3839,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00f0d",
+      "sub": "hh0621.txt",
+      "addr": 3853,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は気にせず、腰を動かし始めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00f71",
+      "sub": "hh0621.txt",
+      "addr": 3953,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「うぁっ、く、くぁっ、ふぁぅぅっ！\n　お、終わりじゃ、うぁ、あっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x00fc5",
+      "sub": "hh0621.txt",
+      "addr": 4037,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前の肉体に、俺の精液の味を教え込む」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0102f",
+      "sub": "hh0621.txt",
+      "addr": 4143,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「え？\n　ひっ、くぁ、ぇ、あ、うぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x01065",
+      "sub": "hh0621.txt",
+      "addr": 4197,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「頑張って覚えろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x01097",
+      "sub": "hh0621.txt",
+      "addr": 4247,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「え、ぇ、うあ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x010ad",
+      "sub": "hh0621.txt",
+      "addr": 4269,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　俺はアレシアの腰を掴みながら延々と腰を振り、\n　二回目の射精を行う。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x01155",
+      "sub": "hh0621.txt",
+      "addr": 4437,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅぁ、ぁ、ま、また……」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x01180",
+      "sub": "hh0621.txt",
+      "addr": 4480,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「このままだと、子供が出来るかもしれないな」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x011cc",
+      "sub": "hh0621.txt",
+      "addr": 4556,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、ぅぁ、ぁ……い、嫌……」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x011ee",
+      "sub": "hh0621.txt",
+      "addr": 4590,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺はまた腰を動かす。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x01246",
+      "sub": "hh0621.txt",
+      "addr": 4678,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x01267",
+      "sub": "hh0621.txt",
+      "addr": 4711,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「止めて欲しいか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0129b",
+      "sub": "hh0621.txt",
+      "addr": 4763,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、や、止めて……も、もう、無理……\n　お願い」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x012df",
+      "sub": "hh0621.txt",
+      "addr": 4831,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「討伐隊の件、なんとかしてくれないか」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x01325",
+      "sub": "hh0621.txt",
+      "addr": 4901,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、ぅぇ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x01344",
+      "sub": "hh0621.txt",
+      "addr": 4932,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「討伐隊を組むなとは言わない。\n　しばらく休んでくれれば良いんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0138b",
+      "sub": "hh0621.txt",
+      "addr": 5003,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は腰を激しく動かし、三度目の射精を行う。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x01418",
+      "sub": "hh0621.txt",
+      "addr": 5144,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ひ、ひぁ、ぅぁ、ぁ……ぁ、ぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0144f",
+      "sub": "hh0621.txt",
+      "addr": 5199,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そのように便宜を図ってくれれば、すぐに解放し\n　てやるぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x014ac",
+      "sub": "hh0621.txt",
+      "addr": 5292,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「う、ぅぁ、い、嫌よ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x014ca",
+      "sub": "hh0621.txt",
+      "addr": 5322,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺は腰を動かす。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x014fc",
+      "sub": "hh0621.txt",
+      "addr": 5372,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0151b",
+      "sub": "hh0621.txt",
+      "addr": 5403,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前が了承するまで、続けるぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0157d",
+      "sub": "hh0621.txt",
+      "addr": 5501,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、うぁ、ぜ、絶対に、い、嫌よ」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x015b0",
+      "sub": "hh0621.txt",
+      "addr": 5552,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x015be",
+      "sub": "hh0621.txt",
+      "addr": 5566,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は激しくアレシアの肉体を貪った。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x015e6",
+      "sub": "hh0621.txt",
+      "addr": 5606,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　アレシアが耐え切れず、気を失った時は、後ろの\n　穴にモノを捻じ込み、苦痛で起こした。",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x0169e",
+      "sub": "hh0621.txt",
+      "addr": 5790,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、ぁ、ぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0621.txt:0x016b6",
+      "sub": "hh0621.txt",
+      "addr": 5814,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　しかし、アレシアは屈する事は無かった。",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x0006f",
+      "sub": "hh0622.txt",
+      "addr": 111,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そろそろ、帰らないと……」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x0009c",
+      "sub": "hh0622.txt",
+      "addr": 156,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x000c6",
+      "sub": "hh0622.txt",
+      "addr": 198,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「姫をどうするの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x000eb",
+      "sub": "hh0622.txt",
+      "addr": 235,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「連れて帰る」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x0010a",
+      "sub": "hh0622.txt",
+      "addr": 266,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「あと、ラキアさんの部下に伝えてくれ。\n　倒れているメイドは放置してくれと」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x00175",
+      "sub": "hh0622.txt",
+      "addr": 373,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「いいの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x00192",
+      "sub": "hh0622.txt",
+      "addr": 402,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「強情そうで好みだが、姫の方で手が一杯だからな」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x001e0",
+      "sub": "hh0622.txt",
+      "addr": 480,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「わかったわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x00201",
+      "sub": "hh0622.txt",
+      "addr": 513,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x00255",
+      "sub": "hh0622.txt",
+      "addr": 597,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「……許さないから」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x0027c",
+      "sub": "hh0622.txt",
+      "addr": 636,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺はアレシアにキスをした。",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x002b8",
+      "sub": "hh0622.txt",
+      "addr": 696,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「むぅぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x002d7",
+      "sub": "hh0622.txt",
+      "addr": 727,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺の質問以外で喋ったら、キスをすると言ったぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x00355",
+      "sub": "hh0622.txt",
+      "addr": 853,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「う、うう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x00378",
+      "sub": "hh0622.txt",
+      "addr": 888,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアは目で俺を殺そうとするぐらい、睨んで\n　いる。",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x003b5",
+      "sub": "hh0622.txt",
+      "addr": 949,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　強情なのは好きだが……\n　存分に楽しんでいる暇は無い。",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x003ff",
+      "sub": "hh0622.txt",
+      "addr": 1023,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「討伐隊を引き上げる気は無いのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x00471",
+      "sub": "hh0622.txt",
+      "addr": 1137,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ないわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x0048c",
+      "sub": "hh0622.txt",
+      "addr": 1164,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……魔王は居るが、別に人間に迷惑を掛けている\n　わけじゃないだろ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x004e6",
+      "sub": "hh0622.txt",
+      "addr": 1254,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　逆に、近隣の魔物を統率している分だけ、人間の\n　安全に貢献している。",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x0057b",
+      "sub": "hh0622.txt",
+      "addr": 1403,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「お姉様が……」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x0059c",
+      "sub": "hh0622.txt",
+      "addr": 1436,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x005c4",
+      "sub": "hh0622.txt",
+      "addr": 1476,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「お姉様が、この“魔王の森”に入ったわ。\n　魔王を倒す為に」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x00621",
+      "sub": "hh0622.txt",
+      "addr": 1569,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「でも、帰って来なかった」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x0064c",
+      "sub": "hh0622.txt",
+      "addr": 1612,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x00674",
+      "sub": "hh0622.txt",
+      "addr": 1652,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「助けを求めているのよ。\n　引き上げたりはしないわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x006ba",
+      "sub": "hh0622.txt",
+      "addr": 1722,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お姉様とやらは……いつ入ったんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x00700",
+      "sub": "hh0622.txt",
+      "addr": 1792,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「第一次討伐隊よ」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x00723",
+      "sub": "hh0622.txt",
+      "addr": 1827,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……あれに王女が参加していたって話は聞いてな\n　いぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x0077c",
+      "sub": "hh0622.txt",
+      "addr": 1916,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「極秘だったからよ。\n　行方不明になっている事も言えない」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x007ca",
+      "sub": "hh0622.txt",
+      "addr": 1994,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　なるほど。",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x007da",
+      "sub": "hh0622.txt",
+      "addr": 2010,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　だから捜索隊ではなく、討伐隊か。",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x0080d",
+      "sub": "hh0622.txt",
+      "addr": 2061,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「しかし、第一次討伐隊はかなり前の話だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x00839",
+      "sub": "hh0622.txt",
+      "addr": 2105,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺が冒険者として最後の行動がそれだった。",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x00874",
+      "sub": "hh0622.txt",
+      "addr": 2164,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……残念ながら、生きていない」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x008e2",
+      "sub": "hh0622.txt",
+      "addr": 2274,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x00901",
+      "sub": "hh0622.txt",
+      "addr": 2305,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　そんな事は言われなくてもわかっているのだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x00935",
+      "sub": "hh0622.txt",
+      "addr": 2357,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　認めたくないだけだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x0094f",
+      "sub": "hh0622.txt",
+      "addr": 2383,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　まいった。",
+      "en": ""
+    },
+    {
+      "id": "hh0622.txt:0x0095f",
+      "sub": "hh0622.txt",
+      "addr": 2399,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　手強そうだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00014",
+      "sub": "hh0623.txt",
+      "addr": 20,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺はアレシアを部屋に連れて行った。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00082",
+      "sub": "hh0623.txt",
+      "addr": 130,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0009b",
+      "sub": "hh0623.txt",
+      "addr": 155,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「あー、説明したと思うが、別にお前の事に飽きた\n　わけじゃないぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x000fa",
+      "sub": "hh0623.txt",
+      "addr": 250,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……手を出したのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00123",
+      "sub": "hh0623.txt",
+      "addr": 291,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0013e",
+      "sub": "hh0623.txt",
+      "addr": 318,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　腹を思いっきり殴られた。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0015c",
+      "sub": "hh0623.txt",
+      "addr": 348,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　かなり痛い。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0016e",
+      "sub": "hh0623.txt",
+      "addr": 366,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　かなり怒っている。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00186",
+      "sub": "hh0623.txt",
+      "addr": 390,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　さらに追撃された。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0019e",
+      "sub": "hh0623.txt",
+      "addr": 414,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　死にそうだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x001b0",
+      "sub": "hh0623.txt",
+      "addr": 432,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　しかし、これまで他の女を連れて来る事はあった\n　のに、ここまで怒る事はなかった。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00207",
+      "sub": "hh0623.txt",
+      "addr": 519,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　姫って言ったのが悪かったのか……",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0023a",
+      "sub": "hh0623.txt",
+      "addr": 570,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「あー、シア。\n　待て待て……話し合おう」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x002af",
+      "sub": "hh0623.txt",
+      "addr": 687,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「い、妹に手を出したのか！」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00353",
+      "sub": "hh0623.txt",
+      "addr": 851,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「お姉様！」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00372",
+      "sub": "hh0623.txt",
+      "addr": 882,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　怒るシアにアレシアは抱きついた。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x003a5",
+      "sub": "hh0623.txt",
+      "addr": 933,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「…………は？」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x003b9",
+      "sub": "hh0623.txt",
+      "addr": 953,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　状況が理解できず、俺は三十分ぐらい呆けていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00426",
+      "sub": "hh0623.txt",
+      "addr": 1062,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「えーっと……だな」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0044b",
+      "sub": "hh0623.txt",
+      "addr": 1099,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「シアがアレシアの姉なのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x004b7",
+      "sub": "hh0623.txt",
+      "addr": 1207,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「そうよ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x004e3",
+      "sub": "hh0623.txt",
+      "addr": 1251,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「ああ、お姉様。\n　生きていると信じていました」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00527",
+      "sub": "hh0623.txt",
+      "addr": 1319,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアがシアに甘える。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00545",
+      "sub": "hh0623.txt",
+      "addr": 1349,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　本当に姉妹に見える。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0056c",
+      "sub": "hh0623.txt",
+      "addr": 1388,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「という事は……\n　シアも王族なのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x005e3",
+      "sub": "hh0623.txt",
+      "addr": 1507,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「第一王女、エレシアお姉さまよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00614",
+      "sub": "hh0623.txt",
+      "addr": 1556,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0062f",
+      "sub": "hh0623.txt",
+      "addr": 1583,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　頭がクラクラする。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00647",
+      "sub": "hh0623.txt",
+      "addr": 1607,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　今まで一緒に住んでいた女が、姫だと言われても\n　普通は信じない。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0068e",
+      "sub": "hh0623.txt",
+      "addr": 1678,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　が、シアやアレシアの態度から嘘には見えない。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0070a",
+      "sub": "hh0623.txt",
+      "addr": 1802,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アレシア",
+      "jp": "「ああ。\n　お姉様がこんな男と一緒に暮らしていたなんて……\n　さぞかし、お辛かったでしょう」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00779",
+      "sub": "hh0623.txt",
+      "addr": 1913,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「本気で泣くな。\n　怒りが沸く」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x007f2",
+      "sub": "hh0623.txt",
+      "addr": 2034,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「黙っていて、悪かった」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00826",
+      "sub": "hh0623.txt",
+      "addr": 2086,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「私はエレシア＝トライリース」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00860",
+      "sub": "hh0623.txt",
+      "addr": 2144,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「このアレシアの姉だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00887",
+      "sub": "hh0623.txt",
+      "addr": 2183,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「本当なのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x008b3",
+      "sub": "hh0623.txt",
+      "addr": 2227,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……ごめん」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x008d2",
+      "sub": "hh0623.txt",
+      "addr": 2258,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうして迷宮に……」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x008fb",
+      "sub": "hh0623.txt",
+      "addr": 2299,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　確か、冒険者として活動していた筈だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00925",
+      "sub": "hh0623.txt",
+      "addr": 2341,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　姫なら、護衛が付くだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00945",
+      "sub": "hh0623.txt",
+      "addr": 2373,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　それも第一王女なら……",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x009a7",
+      "sub": "hh0623.txt",
+      "addr": 2471,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「私が妾の子だからだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x009ce",
+      "sub": "hh0623.txt",
+      "addr": 2510,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……権力闘争か」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x009f3",
+      "sub": "hh0623.txt",
+      "addr": 2547,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　妾の長女、本妻の次女。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00a0f",
+      "sub": "hh0623.txt",
+      "addr": 2575,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　揉めそうだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00a67",
+      "sub": "hh0623.txt",
+      "addr": 2663,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「本妻の子であるアレシアを凌ぐには、私は魔王を\n　倒して功名を上げるしかなかった」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00b42",
+      "sub": "hh0623.txt",
+      "addr": 2882,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「お姉さま。\n　それは嘘です」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00b7d",
+      "sub": "hh0623.txt",
+      "addr": 2941,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「嘘では……」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00bab",
+      "sub": "hh0623.txt",
+      "addr": 2987,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「それならば、なぜ身分を偽り、冒険者として迷宮\n　に入ったのですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00c12",
+      "sub": "hh0623.txt",
+      "addr": 3090,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「もとより魔王を倒すつもりなどなく、私の為に死\n　のうとしただけではありませんか」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00c81",
+      "sub": "hh0623.txt",
+      "addr": 3201,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……すまない」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00cad",
+      "sub": "hh0623.txt",
+      "addr": 3245,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「だが、私はお前と争いたくなかった」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00cf1",
+      "sub": "hh0623.txt",
+      "addr": 3313,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「だからと言って、死のうとするなんて」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00d33",
+      "sub": "hh0623.txt",
+      "addr": 3379,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "シア",
+      "jp": "「……死ぬ気はなかった。\n　本当だ。\n　ただ、自分の運を試したかったんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00d9f",
+      "sub": "hh0623.txt",
+      "addr": 3487,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「それが死のうとしていると言ってるのです」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00de5",
+      "sub": "hh0623.txt",
+      "addr": 3557,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「……そうだな。\n　心配させて、本当にすまなかった」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00e3a",
+      "sub": "hh0623.txt",
+      "addr": 3642,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アレシア",
+      "jp": "「い、いえ。\n　ですが、こうして生きていてくれただけで十分で\n　す」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00ea0",
+      "sub": "hh0623.txt",
+      "addr": 3744,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「さあ、一緒に帰りましょう」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00ecf",
+      "sub": "hh0623.txt",
+      "addr": 3791,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアはシアの手を取り、今にも駆け出しそう\n　な勢いだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00f10",
+      "sub": "hh0623.txt",
+      "addr": 3856,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　話に入れなかった俺は、それを止める。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00f47",
+      "sub": "hh0623.txt",
+      "addr": 3911,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「勝手に帰ろうとするな」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x00fad",
+      "sub": "hh0623.txt",
+      "addr": 4013,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「エレシアお姉様を帰して頂ければ、討伐隊を送り\n　込む必要は無くなります」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01018",
+      "sub": "hh0623.txt",
+      "addr": 4120,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「貴方の要望が叶います」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01050",
+      "sub": "hh0623.txt",
+      "addr": 4176,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「不本意ですが、お姉様を保護していたとして、報\n　酬を支払っても構いません」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x010bd",
+      "sub": "hh0623.txt",
+      "addr": 4285,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「私とお姉様を地上に帰しなさい」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x010f0",
+      "sub": "hh0623.txt",
+      "addr": 4336,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺はアレシアの気迫に押された。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01121",
+      "sub": "hh0623.txt",
+      "addr": 4385,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01173",
+      "sub": "hh0623.txt",
+      "addr": 4467,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「アレシア。\n　私は帰らない」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0121a",
+      "sub": "hh0623.txt",
+      "addr": 4634,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「お姉様！」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01242",
+      "sub": "hh0623.txt",
+      "addr": 4674,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「私が帰ったら、また争いになる」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x012b0",
+      "sub": "hh0623.txt",
+      "addr": 4784,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「お姉様。\n　私とお姉様が手を取り合っていれば、大丈夫です」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0130d",
+      "sub": "hh0623.txt",
+      "addr": 4877,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「後継者問題も、長女であるお姉様が第一。\n　私だと言う者が間違っているのです」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0137c",
+      "sub": "hh0623.txt",
+      "addr": 4988,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「必要でしたら、この私が継承権を破棄致します。\n　さあ、お姉様」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x013d9",
+      "sub": "hh0623.txt",
+      "addr": 5081,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……アレシア」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01405",
+      "sub": "hh0623.txt",
+      "addr": 5125,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「エレシア＝トライリースは、やっぱりこの迷宮で\n　死んだのよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01464",
+      "sub": "hh0623.txt",
+      "addr": 5220,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「お、お姉様？」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01490",
+      "sub": "hh0623.txt",
+      "addr": 5264,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「私は戻らない」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x014b3",
+      "sub": "hh0623.txt",
+      "addr": 5299,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "　シアはそう言った後、俺の傍に来た。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01521",
+      "sub": "hh0623.txt",
+      "addr": 5409,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「戻らなくても良いな」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01548",
+      "sub": "hh0623.txt",
+      "addr": 5448,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……だから、誰が帰って良いって言ったんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x015fc",
+      "sub": "hh0623.txt",
+      "addr": 5628,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「お姉様、本気ですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01630",
+      "sub": "hh0623.txt",
+      "addr": 5680,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ええ」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01658",
+      "sub": "hh0623.txt",
+      "addr": 5720,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「こ、こいつは最低な男ですよ。\n　私に何をしたか……」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x016ab",
+      "sub": "hh0623.txt",
+      "addr": 5803,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「え、ま、まあ……想像は出来る。\n　後でボコボコにしておくから」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x016fd",
+      "sub": "hh0623.txt",
+      "addr": 5885,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「さっき殴られたけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01733",
+      "sub": "hh0623.txt",
+      "addr": 5939,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「あれは前座だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01754",
+      "sub": "hh0623.txt",
+      "addr": 5972,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「うう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01780",
+      "sub": "hh0623.txt",
+      "addr": 6016,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「お姉様……」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x017a1",
+      "sub": "hh0623.txt",
+      "addr": 6049,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　その後、シアの説得でアレシアは折れた。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01817",
+      "sub": "hh0623.txt",
+      "addr": 6167,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「大規模な討伐隊さえ止めれば良いのね」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0184e",
+      "sub": "hh0623.txt",
+      "addr": 6222,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「そうだ。\n　そっちもまるっきり討伐隊を出さないってのも色\n　々と問題があるんだろ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x018c6",
+      "sub": "hh0623.txt",
+      "addr": 6342,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「……ふんっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x018e7",
+      "sub": "hh0623.txt",
+      "addr": 6375,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　そして、こちらの要望は通った。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01955",
+      "sub": "hh0623.txt",
+      "addr": 6485,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「お姉様に何かあったら、許さないわよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x0198c",
+      "sub": "hh0623.txt",
+      "addr": 6540,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「わかっている」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x019ad",
+      "sub": "hh0623.txt",
+      "addr": 6573,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……別室で休んでいろ。\n　帰す手配をするから」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x019fe",
+      "sub": "hh0623.txt",
+      "addr": 6654,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ふんっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01a1b",
+      "sub": "hh0623.txt",
+      "addr": 6683,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01a32",
+      "sub": "hh0623.txt",
+      "addr": 6706,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「シア……いや、エレシアか」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01a98",
+      "sub": "hh0623.txt",
+      "addr": 6808,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「シアで良い」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01ab7",
+      "sub": "hh0623.txt",
+      "addr": 6839,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「考えれば、色々とヒントはあった」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01aec",
+      "sub": "hh0623.txt",
+      "addr": 6892,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　生活できるのか不思議なぐらいの家事能力。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01b1a",
+      "sub": "hh0623.txt",
+      "addr": 6938,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　何があっても人間とは戦えないと言う意思。",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01b55",
+      "sub": "hh0623.txt",
+      "addr": 6997,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……魔物側に立てないのは、王族だったからか」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01bcd",
+      "sub": "hh0623.txt",
+      "addr": 7117,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「うん」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01be6",
+      "sub": "hh0623.txt",
+      "addr": 7142,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「魔物側に立って戦えとか勧めて、悪かったな」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01c2e",
+      "sub": "hh0623.txt",
+      "addr": 7214,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「ううん」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01c49",
+      "sub": "hh0623.txt",
+      "addr": 7241,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あと……正直、少しへこんでいる」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01c87",
+      "sub": "hh0623.txt",
+      "addr": 7303,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01ca0",
+      "sub": "hh0623.txt",
+      "addr": 7328,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前が姫だったなんて……」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01ccd",
+      "sub": "hh0623.txt",
+      "addr": 7373,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「知っていれば、もっとその点を責められたのに！」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01d0e",
+      "sub": "hh0623.txt",
+      "addr": 7438,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「言葉責めとかも、色々出来たのに！」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01d43",
+      "sub": "hh0623.txt",
+      "addr": 7491,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「勿体無い事をした！」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01d75",
+      "sub": "hh0623.txt",
+      "addr": 7541,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「……馬鹿」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01d92",
+      "sub": "hh0623.txt",
+      "addr": 7570,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、今後はそういったプレイをしてくれると信\n　じて……」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01deb",
+      "sub": "hh0623.txt",
+      "addr": 7659,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "シア",
+      "jp": "「私は王女であるより、ただの女としてお前の傍に\n　居たい」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01e37",
+      "sub": "hh0623.txt",
+      "addr": 7735,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01e50",
+      "sub": "hh0623.txt",
+      "addr": 7760,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ま、帰ろうとしなかった分、優しくしてやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0623.txt:0x01ec6",
+      "sub": "hh0623.txt",
+      "addr": 7878,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "シア",
+      "jp": "「うん」",
+      "en": ""
+    },
+    {
+      "id": "hh0624.txt:0x0003b",
+      "sub": "hh0624.txt",
+      "addr": 59,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺はジョンにアレシアを引き渡した。",
+      "en": ""
+    },
+    {
+      "id": "hh0624.txt:0x000ab",
+      "sub": "hh0624.txt",
+      "addr": 171,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「流石だな。\n　報酬は……」",
+      "en": ""
+    },
+    {
+      "id": "hh0624.txt:0x000d9",
+      "sub": "hh0624.txt",
+      "addr": 217,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「金は良い」",
+      "en": ""
+    },
+    {
+      "id": "hh0624.txt:0x00103",
+      "sub": "hh0624.txt",
+      "addr": 259,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0624.txt:0x0011c",
+      "sub": "hh0624.txt",
+      "addr": 284,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「こっちの希望は通ったからな」",
+      "en": ""
+    },
+    {
+      "id": "hh0624.txt:0x00158",
+      "sub": "hh0624.txt",
+      "addr": 344,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「そうか。\n　では姫様、お手をどうぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0624.txt:0x001db",
+      "sub": "hh0624.txt",
+      "addr": 475,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「……ダークス。\n　頼みますよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0624.txt:0x00200",
+      "sub": "hh0624.txt",
+      "addr": 512,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　ジョンが居るので、シアの名前は出せない。",
+      "en": ""
+    },
+    {
+      "id": "hh0624.txt:0x0023b",
+      "sub": "hh0624.txt",
+      "addr": 571,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そっちもな」",
+      "en": ""
+    },
+    {
+      "id": "hh0624.txt:0x00269",
+      "sub": "hh0624.txt",
+      "addr": 617,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ふんっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0624.txt:0x00286",
+      "sub": "hh0624.txt",
+      "addr": 646,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアは帰還した。",
+      "en": ""
+    },
+    {
+      "id": "hh0624.txt:0x002a0",
+      "sub": "hh0624.txt",
+      "addr": 672,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　だが、祝われる事は無い。",
+      "en": ""
+    },
+    {
+      "id": "hh0624.txt:0x002be",
+      "sub": "hh0624.txt",
+      "addr": 702,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　魔物に拉致された事は、なかった事にされるから\n　だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0624.txt:0x002f9",
+      "sub": "hh0624.txt",
+      "addr": 761,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　しかし、アレシアは俺との約束を守り、大規模な\n　討伐隊の出動は控えるようになった。",
+      "en": ""
+    },
+    {
+      "id": "hh0625.txt:0x000da",
+      "sub": "hh0625.txt",
+      "addr": 218,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「お姉様の生存を確認しました」",
+      "en": ""
+    },
+    {
+      "id": "hh0625.txt:0x0011c",
+      "sub": "hh0625.txt",
+      "addr": 284,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「はっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0625.txt:0x00144",
+      "sub": "hh0625.txt",
+      "addr": 324,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「いつ、お戻り頂いても大丈夫なようにしなさい」",
+      "en": ""
+    },
+    {
+      "id": "hh0625.txt:0x00196",
+      "sub": "hh0625.txt",
+      "addr": 406,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「承知しました」",
+      "en": ""
+    },
+    {
+      "id": "hh0625.txt:0x00210",
+      "sub": "hh0625.txt",
+      "addr": 528,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「アウゼバッハ卿」",
+      "en": ""
+    },
+    {
+      "id": "hh0625.txt:0x002b0",
+      "sub": "hh0625.txt",
+      "addr": 688,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「はっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0625.txt:0x002d8",
+      "sub": "hh0625.txt",
+      "addr": 728,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「これまで、嫌がっていましたが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0625.txt:0x0031c",
+      "sub": "hh0625.txt",
+      "addr": 796,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「私の後継者としての地位を固めなさい」",
+      "en": ""
+    },
+    {
+      "id": "hh0625.txt:0x00368",
+      "sub": "hh0625.txt",
+      "addr": 872,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「おお、ついに決心されましたか」",
+      "en": ""
+    },
+    {
+      "id": "hh0625.txt:0x003a8",
+      "sub": "hh0625.txt",
+      "addr": 936,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「お姉様にお帰り頂くには、私との争いが起こらな\n　いと確信して貰わねばなりません」",
+      "en": ""
+    },
+    {
+      "id": "hh0625.txt:0x00421",
+      "sub": "hh0625.txt",
+      "addr": 1057,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「いかなる理由にせよ。\n　姫様の決心を無駄には致しません」",
+      "en": ""
+    },
+    {
+      "id": "hh0625.txt:0x00482",
+      "sub": "hh0625.txt",
+      "addr": 1154,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「お任せください」",
+      "en": ""
+    },
+    {
+      "id": "hh0625.txt:0x004b4",
+      "sub": "hh0625.txt",
+      "addr": 1204,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「お願いします」",
+      "en": ""
+    },
+    {
+      "id": "hh0626.txt:0x00028",
+      "sub": "hh0626.txt",
+      "addr": 40,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺は悩んでいた。",
+      "en": ""
+    },
+    {
+      "id": "hh0626.txt:0x0004b",
+      "sub": "hh0626.txt",
+      "addr": 75,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「やはり、気持ち悪い」",
+      "en": ""
+    },
+    {
+      "id": "hh0626.txt:0x00072",
+      "sub": "hh0626.txt",
+      "addr": 114,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……地上に行く」",
+      "en": ""
+    },
+    {
+      "id": "hh0626.txt:0x00088",
+      "sub": "hh0626.txt",
+      "addr": 136,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は決心した。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00065",
+      "sub": "hh0627.txt",
+      "addr": 101,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺は地上に来ていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x0007f",
+      "sub": "hh0627.txt",
+      "addr": 127,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　目的は、もちろん……",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x000de",
+      "sub": "hh0627.txt",
+      "addr": 222,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「あ、うぁ、ぁ、ふぁん、ぁ、ぁぁん」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00106",
+      "sub": "hh0627.txt",
+      "addr": 262,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアを抱く為だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00120",
+      "sub": "hh0627.txt",
+      "addr": 288,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　シアが生存している事を確認した為、アレシアは\n　討伐隊の出動を控える事になった。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00177",
+      "sub": "hh0627.txt",
+      "addr": 375,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　それゆえ、帰したのだが……",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00197",
+      "sub": "hh0627.txt",
+      "addr": 407,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアの肉体を味わい尽くしてはいなかった。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x001e5",
+      "sub": "hh0627.txt",
+      "addr": 485,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ふぁん、ん、んぁ、んぁぅ、ふぁっ、ふぁっっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00217",
+      "sub": "hh0627.txt",
+      "addr": 535,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　地上に来た俺を、アレシアは意外にも素直に受け\n　入れた。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00256",
+      "sub": "hh0627.txt",
+      "addr": 598,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　そして、ベッドを共にする事も。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00296",
+      "sub": "hh0627.txt",
+      "addr": 662,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「んぁ、んぁ、ふぁ、ぁ、ぁ、うぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x002c0",
+      "sub": "hh0627.txt",
+      "addr": 704,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　姉が喜んでいる事をしてやる。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x002e2",
+      "sub": "hh0627.txt",
+      "addr": 738,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　そう言ったのが、効いたのか……",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00306",
+      "sub": "hh0627.txt",
+      "addr": 774,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　いや、素直に行為自体を欲していた感じもある。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00354",
+      "sub": "hh0627.txt",
+      "addr": 852,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ふぁぁぁぁぁぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00370",
+      "sub": "hh0627.txt",
+      "addr": 880,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアは小さく達し、ビクビクッと身体を震わ\n　せた。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x003ba",
+      "sub": "hh0627.txt",
+      "addr": 954,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「休むな」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x003e4",
+      "sub": "hh0627.txt",
+      "addr": 996,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、ぅぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x003fe",
+      "sub": "hh0627.txt",
+      "addr": 1022,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　達した事で頭がぼーっとしているアレシアは、素\n　直に俺の指示に従う。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00465",
+      "sub": "hh0627.txt",
+      "addr": 1125,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅぅっ、ふぁっ、ぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x0048e",
+      "sub": "hh0627.txt",
+      "addr": 1166,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x004b8",
+      "sub": "hh0627.txt",
+      "addr": 1208,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「んぁ、こ、こんな事を……ぁ、うぁ、ぁ……\n　お姉様にも、ぁ、ぅぁん」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00510",
+      "sub": "hh0627.txt",
+      "addr": 1296,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「シアはもっと上手いぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00548",
+      "sub": "hh0627.txt",
+      "addr": 1352,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「くぁ、ぁ、ぁ……ふぁぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00568",
+      "sub": "hh0627.txt",
+      "addr": 1384,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアは腰を激しく動かす。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x0058a",
+      "sub": "hh0627.txt",
+      "addr": 1418,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　動きは単純で拙いが、その頑張りで俺のモノは刺\n　激され、歓喜に浸る。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x005f1",
+      "sub": "hh0627.txt",
+      "addr": 1521,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、ぁ、ぁ、うぁ、んんぁぅん」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00615",
+      "sub": "hh0627.txt",
+      "addr": 1557,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　しかし、射精まではいけない。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00653",
+      "sub": "hh0627.txt",
+      "addr": 1619,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「んぁ、んぁ、ふぁ、ふぁぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00675",
+      "sub": "hh0627.txt",
+      "addr": 1653,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺は不意にアレシアの尻を掴み、動きを止めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x006c3",
+      "sub": "hh0627.txt",
+      "addr": 1731,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぇ、ぅぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x006d5",
+      "sub": "hh0627.txt",
+      "addr": 1749,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アレシア",
+      "jp": "　そして、そのアレシアを引き寄せるようにしなが\n　ら、俺は腰を激しく上下させ、膣内でモノを前後\n　させた。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x007a2",
+      "sub": "hh0627.txt",
+      "addr": 1954,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁっ、ぁっ、ぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x007c4",
+      "sub": "hh0627.txt",
+      "addr": 1988,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　ドクンッドクンッドクンッ……",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x007e6",
+      "sub": "hh0627.txt",
+      "addr": 2022,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　いつの間にか、射精を開始していた。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x0082a",
+      "sub": "hh0627.txt",
+      "addr": 2090,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅぁ、ぁ……ぁっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00846",
+      "sub": "hh0627.txt",
+      "addr": 2118,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　もちろん、一回で終わったりはしない。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00870",
+      "sub": "hh0627.txt",
+      "addr": 2160,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺は二度目の射精を求め、アレシアの尻を叩いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x008a4",
+      "sub": "hh0627.txt",
+      "addr": 2212,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　動けとの合図だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x008d6",
+      "sub": "hh0627.txt",
+      "addr": 2262,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅぁっ、ぁ、ぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x008f2",
+      "sub": "hh0627.txt",
+      "addr": 2290,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアは素直に、腰を動かした。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x009a7",
+      "sub": "hh0627.txt",
+      "addr": 2471,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「……腰が痛い……」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x009cc",
+      "sub": "hh0627.txt",
+      "addr": 2508,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「良かったぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x009fa",
+      "sub": "hh0627.txt",
+      "addr": 2554,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「……ふん」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00a17",
+      "sub": "hh0627.txt",
+      "addr": 2583,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「しかし、意外だったな」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00a4f",
+      "sub": "hh0627.txt",
+      "addr": 2639,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「なにがよ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00a6e",
+      "sub": "hh0627.txt",
+      "addr": 2670,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺を城まで招いた事だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00a99",
+      "sub": "hh0627.txt",
+      "addr": 2713,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　一応、連絡の取り方は決めておいたが、そう簡単\n　に会ってくれないだろうと思っていたのだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00af8",
+      "sub": "hh0627.txt",
+      "addr": 2808,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　迷宮内ならともかく、地上ではアレシアの権力は\n　絶大だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00b37",
+      "sub": "hh0627.txt",
+      "addr": 2871,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　だが、あっさりと面会が叶った。",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00ba5",
+      "sub": "hh0627.txt",
+      "addr": 2981,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「お、お姉様の話が聞きたかったからよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00bdc",
+      "sub": "hh0627.txt",
+      "addr": 3036,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00c06",
+      "sub": "hh0627.txt",
+      "addr": 3078,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「時々、報告に来なさい」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00c2f",
+      "sub": "hh0627.txt",
+      "addr": 3119,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……お前を抱いても良いなら、来るぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00c75",
+      "sub": "hh0627.txt",
+      "addr": 3189,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ふ、ふんっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0627.txt:0x00c96",
+      "sub": "hh0627.txt",
+      "addr": 3222,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアは返事をしなかった。",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x00083",
+      "sub": "hh0628.txt",
+      "addr": 131,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「あ、ぁ、ふぁ、ふぁ、ふぁんんっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x000b6",
+      "sub": "hh0628.txt",
+      "addr": 182,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「姉の男に抱かれて……悪い妹だな」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x000f8",
+      "sub": "hh0628.txt",
+      "addr": 248,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「そ、そんな事は……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x00125",
+      "sub": "hh0628.txt",
+      "addr": 293,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「後で、ちゃんとシアに報告してやるからな」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x0016f",
+      "sub": "hh0628.txt",
+      "addr": 367,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぇ、ぁ、ぁ、だ、駄目……言わないで……」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x001aa",
+      "sub": "hh0628.txt",
+      "addr": 426,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「言われたくないのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x001e2",
+      "sub": "hh0628.txt",
+      "addr": 482,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「お、お願い、うぁ、ぁ、止めて……」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x00217",
+      "sub": "hh0628.txt",
+      "addr": 535,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「素直な女の言う事なら、聞いてやるんだがな」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x00263",
+      "sub": "hh0628.txt",
+      "addr": 611,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、す、素直に、素直になるから」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x00296",
+      "sub": "hh0628.txt",
+      "addr": 662,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……キスしろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x002c6",
+      "sub": "hh0628.txt",
+      "addr": 710,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ん」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x002d0",
+      "sub": "hh0628.txt",
+      "addr": 720,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　俺はキスをしてくるアレシアを受け止めながら、\n　長々とイチャ付き続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x003ae",
+      "sub": "hh0628.txt",
+      "addr": 942,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x003d8",
+      "sub": "hh0628.txt",
+      "addr": 984,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ボーっとするわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x003fb",
+      "sub": "hh0628.txt",
+      "addr": 1019,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、あれだけやったからな」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x0041d",
+      "sub": "hh0628.txt",
+      "addr": 1053,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　結構な回数、楽しんだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x00455",
+      "sub": "hh0628.txt",
+      "addr": 1109,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「お、お姉様には……」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x0047c",
+      "sub": "hh0628.txt",
+      "addr": 1148,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「言わないから安心しろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x004b4",
+      "sub": "hh0628.txt",
+      "addr": 1204,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「そ、そう」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x004d1",
+      "sub": "hh0628.txt",
+      "addr": 1233,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「また適当に相手しに来てやるからな」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x00515",
+      "sub": "hh0628.txt",
+      "addr": 1301,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「ふんっ。\n　衛兵に殺されないようにね」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x0054f",
+      "sub": "hh0628.txt",
+      "addr": 1359,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「心配してくれるのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x00587",
+      "sub": "hh0628.txt",
+      "addr": 1415,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「貴方が死んだら、お姉様が困るでしょ」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x005be",
+      "sub": "hh0628.txt",
+      "addr": 1470,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「確かに」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x005e8",
+      "sub": "hh0628.txt",
+      "addr": 1512,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「……お姉様の事、頼むわよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x00615",
+      "sub": "hh0628.txt",
+      "addr": 1557,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、わかっている」",
+      "en": ""
+    },
+    {
+      "id": "hh0628.txt:0x0063e",
+      "sub": "hh0628.txt",
+      "addr": 1598,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はアレシアと別れ、迷宮に戻った。",
+      "en": ""
+    },
+    {
+      "id": "hh0629.txt:0x00074",
+      "sub": "hh0629.txt",
+      "addr": 116,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「貴族の娘とか紹介してくれないか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0629.txt:0x000b8",
+      "sub": "hh0629.txt",
+      "addr": 184,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「なにするのよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0629.txt:0x000d9",
+      "sub": "hh0629.txt",
+      "addr": 217,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そりゃ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0629.txt:0x000eb",
+      "sub": "hh0629.txt",
+      "addr": 235,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は腰を動かした。",
+      "en": ""
+    },
+    {
+      "id": "hh0629.txt:0x0011f",
+      "sub": "hh0629.txt",
+      "addr": 287,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「私じゃ不満なの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0629.txt:0x00144",
+      "sub": "hh0629.txt",
+      "addr": 324,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いや。\n　だが、高貴な女を抱きたいと思うのは男の欲求でな」",
+      "en": ""
+    },
+    {
+      "id": "hh0629.txt:0x001a1",
+      "sub": "hh0629.txt",
+      "addr": 417,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「やっぱり、私を抱いていれば良いじゃない」",
+      "en": ""
+    },
+    {
+      "id": "hh0629.txt:0x001dc",
+      "sub": "hh0629.txt",
+      "addr": 476,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「紹介はしてくれないと」",
+      "en": ""
+    },
+    {
+      "id": "hh0629.txt:0x00214",
+      "sub": "hh0629.txt",
+      "addr": 532,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「絶対にしない。\n　ほら、動きなさい」",
+      "en": ""
+    },
+    {
+      "id": "hh0629.txt:0x0024c",
+      "sub": "hh0629.txt",
+      "addr": 588,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へいへい」",
+      "en": ""
+    },
+    {
+      "id": "hh0629.txt:0x0025c",
+      "sub": "hh0629.txt",
+      "addr": 604,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はアレシアと楽しんだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x00083",
+      "sub": "hh0630.txt",
+      "addr": 131,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、ぁ、ぁ、ふぁ、ふぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x000ab",
+      "sub": "hh0630.txt",
+      "addr": 171,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺はアレシアを抱いていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x000e7",
+      "sub": "hh0630.txt",
+      "addr": 231,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x000f9",
+      "sub": "hh0630.txt",
+      "addr": 249,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　すでにその肉体に三度の射精を行い、今は四度目\n　に向けてモノを動かしているところだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x00170",
+      "sub": "hh0630.txt",
+      "addr": 368,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "アレシア",
+      "jp": "「んぁ、んぁ、ふぁぅっ……\n　き、急に……ぁ、んぁ、ぁ、ふぁ、ぁ……\n　また、なんの御用ですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x001e5",
+      "sub": "hh0630.txt",
+      "addr": 485,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「シア……お前の姉の件だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x0021f",
+      "sub": "hh0630.txt",
+      "addr": 543,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「んぁ、な、何か、あったの、ふぁん」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x00254",
+      "sub": "hh0630.txt",
+      "addr": 596,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、今の所は何も無い。\n　が、ちょっと、迷宮が不穏な空気でな」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x002b7",
+      "sub": "hh0630.txt",
+      "addr": 695,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅぁ、不穏な空気？」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x002de",
+      "sub": "hh0630.txt",
+      "addr": 734,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺のカン、みたいなものなんだが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x00315",
+      "sub": "hh0630.txt",
+      "addr": 789,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「変な感じなんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x00347",
+      "sub": "hh0630.txt",
+      "addr": 839,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「そ、それで、んぁ、ぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x00370",
+      "sub": "hh0630.txt",
+      "addr": 880,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いざとなれば、シアを地上に帰す。\n　受け入れる準備をしておいてくれ」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x003d7",
+      "sub": "hh0630.txt",
+      "addr": 983,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、そ、そういう、んぁ、事でしたら、ふぁっ、\n　ぁ、ぁ、ぁっ、……ふぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x00428",
+      "sub": "hh0630.txt",
+      "addr": 1064,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　俺はアレシアの返事に満足しながら、四度目の射\n　精を行った。",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x004c8",
+      "sub": "hh0630.txt",
+      "addr": 1224,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、ぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x00573",
+      "sub": "hh0630.txt",
+      "addr": 1395,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「お姉様には、いつ帰って来て頂いても問題ないよ\n　うにしています」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x005c7",
+      "sub": "hh0630.txt",
+      "addr": 1479,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうなのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x005f7",
+      "sub": "hh0630.txt",
+      "addr": 1527,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ええ、お約束します」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x0061e",
+      "sub": "hh0630.txt",
+      "addr": 1566,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x00639",
+      "sub": "hh0630.txt",
+      "addr": 1593,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はアレシアにキスをした。",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x006a3",
+      "sub": "hh0630.txt",
+      "addr": 1699,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「な、なに、急に？」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x006c8",
+      "sub": "hh0630.txt",
+      "addr": 1736,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「頼んだぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x006f4",
+      "sub": "hh0630.txt",
+      "addr": 1780,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「……も、もちろんです」",
+      "en": ""
+    },
+    {
+      "id": "hh0630.txt:0x0071f",
+      "sub": "hh0630.txt",
+      "addr": 1823,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　杞憂に終われば良いのだが……",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x000ae",
+      "sub": "hh0631.txt",
+      "addr": 174,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00144",
+      "sub": "hh0631.txt",
+      "addr": 324,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「姫様？\n　お顔の色が悪いですが？」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00189",
+      "sub": "hh0631.txt",
+      "addr": 393,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「気のせい……よ」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x001bf",
+      "sub": "hh0631.txt",
+      "addr": 447,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「そうは見えません。\n　本日はもうお休みください」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00212",
+      "sub": "hh0631.txt",
+      "addr": 530,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「……わかったわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x0027b",
+      "sub": "hh0631.txt",
+      "addr": 635,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、ぁぁ、うぁ、ぅぁぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x0029d",
+      "sub": "hh0631.txt",
+      "addr": 669,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアは自分のベッドの上で悶えていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x002cb",
+      "sub": "hh0631.txt",
+      "addr": 715,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　彼女の身体には、服が変化した触手が絡み付き、\n　各部を弄っていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00352",
+      "sub": "hh0631.txt",
+      "addr": 850,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「ふぁ、こ、このようなもので……\n　ぅぁ……ぁ、うぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x003ad",
+      "sub": "hh0631.txt",
+      "addr": 941,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「くっ、ま、負ける……わけには……」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x003f1",
+      "sub": "hh0631.txt",
+      "addr": 1009,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅぅぅっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00405",
+      "sub": "hh0631.txt",
+      "addr": 1029,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアは身体を強張らせ、触手に抵抗した。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00435",
+      "sub": "hh0631.txt",
+      "addr": 1077,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　だが、そんなアレシアに触手は遠慮無しに責め続\n　ける。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00472",
+      "sub": "hh0631.txt",
+      "addr": 1138,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　胸、腹、首、腕、足、手……そして陰部。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x004dc",
+      "sub": "hh0631.txt",
+      "addr": 1244,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁぅぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x004ec",
+      "sub": "hh0631.txt",
+      "addr": 1260,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　触手の動きに、アレシアは快楽に包まれていく。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x0053a",
+      "sub": "hh0631.txt",
+      "addr": 1338,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00548",
+      "sub": "hh0631.txt",
+      "addr": 1352,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　しかし、アレシアは耐える。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00584",
+      "sub": "hh0631.txt",
+      "addr": 1412,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「くぅぅぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00596",
+      "sub": "hh0631.txt",
+      "addr": 1430,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　口を開けば、達しそうになる。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x005b8",
+      "sub": "hh0631.txt",
+      "addr": 1464,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　自分から動けば、欲望に負ける事も自覚していた。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x0062a",
+      "sub": "hh0631.txt",
+      "addr": 1578,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「うっ、ぅぅぅぅっ！！」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00646",
+      "sub": "hh0631.txt",
+      "addr": 1606,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアは気合で耐えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00664",
+      "sub": "hh0631.txt",
+      "addr": 1636,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　だが、触手は残酷だった。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00682",
+      "sub": "hh0631.txt",
+      "addr": 1666,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　触手の一本が、アレシアの陰部の割れ目に隠れて\n　いた小さな豆を絞り上げたのだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x006f3",
+      "sub": "hh0631.txt",
+      "addr": 1779,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「っ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x006ff",
+      "sub": "hh0631.txt",
+      "addr": 1791,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアは全身に電気が走ったかのような衝撃を\n　受け、そして失禁しながら達した。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x007b3",
+      "sub": "hh0631.txt",
+      "addr": 1971,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ふぁぁぁぁぁぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x007d7",
+      "sub": "hh0631.txt",
+      "addr": 2007,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　失禁は長く続き、ベッドを汚していく。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x0081d",
+      "sub": "hh0631.txt",
+      "addr": 2077,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、ぁ、うぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00839",
+      "sub": "hh0631.txt",
+      "addr": 2105,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺はそんなアレシアの傍に居た。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x0086a",
+      "sub": "hh0631.txt",
+      "addr": 2154,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なかなか楽しんでいるみたいだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00890",
+      "sub": "hh0631.txt",
+      "addr": 2192,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　アレシアの身体に絡み付いているのは、俺がアレ\n　シアに渡したオモチャだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x008df",
+      "sub": "hh0631.txt",
+      "addr": 2271,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　そう頻繁に地上にこれない俺が、アレシアの為に\n　用意した。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x0093c",
+      "sub": "hh0631.txt",
+      "addr": 2364,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x0095f",
+      "sub": "hh0631.txt",
+      "addr": 2399,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「一日中、つけていたんだろ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x0099d",
+      "sub": "hh0631.txt",
+      "addr": 2461,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x009ba",
+      "sub": "hh0631.txt",
+      "addr": 2490,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「なかなか頑張ったが……\n　あんなものにイかされて、満足してるのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00a21",
+      "sub": "hh0631.txt",
+      "addr": 2593,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ……ぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00a35",
+      "sub": "hh0631.txt",
+      "addr": 2613,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　アレシアは俺に抱き付き、求めて来た。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00a6c",
+      "sub": "hh0631.txt",
+      "addr": 2668,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「子供が出来るぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00a9e",
+      "sub": "hh0631.txt",
+      "addr": 2718,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「……ぅぁ……構わないから……お願い」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00b09",
+      "sub": "hh0631.txt",
+      "addr": 2825,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺はアレシアを精液塗れにしてやった。",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00b86",
+      "sub": "hh0631.txt",
+      "addr": 2950,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「見事に服に擬態しているな」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00bf0",
+      "sub": "hh0631.txt",
+      "addr": 3056,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「うう……持って帰ってくれないの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00c25",
+      "sub": "hh0631.txt",
+      "addr": 3109,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「お前が望まなければ、悪戯もしてこない。\n　普通の服と一緒だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00c84",
+      "sub": "hh0631.txt",
+      "addr": 3204,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「そ、そうだけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00cab",
+      "sub": "hh0631.txt",
+      "addr": 3243,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「それに、それは男嫌いでな。\n　呪文を知らない男を排除する性質がある」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00d03",
+      "sub": "hh0631.txt",
+      "addr": 3331,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「貞操帯の代わりだと思え」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00d3d",
+      "sub": "hh0631.txt",
+      "addr": 3389,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「こ、こんなものなくても……」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00d6c",
+      "sub": "hh0631.txt",
+      "addr": 3436,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0631.txt:0x00d98",
+      "sub": "hh0631.txt",
+      "addr": 3480,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「なんでもないわよ。\n　ふんっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x00067",
+      "sub": "hh0632.txt",
+      "addr": 103,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　アレシアはベッドの上で悶えていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x000ab",
+      "sub": "hh0632.txt",
+      "addr": 171,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ぅぁ、ぁ、ぁぁぁっ、ふぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x000ed",
+      "sub": "hh0632.txt",
+      "addr": 237,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「くぁ、こ、これじゃ、駄目……ぁ、うぁ、ぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x0012a",
+      "sub": "hh0632.txt",
+      "addr": 298,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺が必要か？」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x0015a",
+      "sub": "hh0632.txt",
+      "addr": 346,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「ふぁ、あ、ほ、欲しいの……\n　お願い、ぁ、うぁ、私に……私の……」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x001e1",
+      "sub": "hh0632.txt",
+      "addr": 481,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「私の膣内を掻き回して」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x0020a",
+      "sub": "hh0632.txt",
+      "addr": 522,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「すっかり淫乱娘だな」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x00240",
+      "sub": "hh0632.txt",
+      "addr": 576,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「ぁ、ぅぁ、ぁ……\n　淫乱で、良いから、お、お願い、我慢できないの」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x00289",
+      "sub": "hh0632.txt",
+      "addr": 649,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "　俺はアレシアの欲求を消化してやった。",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x00342",
+      "sub": "hh0632.txt",
+      "addr": 834,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「うう……失態だわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x00367",
+      "sub": "hh0632.txt",
+      "addr": 871,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああいった姿も、かわいかったぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x003a9",
+      "sub": "hh0632.txt",
+      "addr": 937,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「むう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x003c6",
+      "sub": "hh0632.txt",
+      "addr": 966,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ま、エロい行為は拷問に使えるぐらいだからな。\n　お前の自制が利かなくても不思議じゃない」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x00441",
+      "sub": "hh0632.txt",
+      "addr": 1089,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「拷問？\n　……寸止めとかで？」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x00473",
+      "sub": "hh0632.txt",
+      "addr": 1139,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それもするが、要は快楽を覚えこませるんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x004b0",
+      "sub": "hh0632.txt",
+      "addr": 1200,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「人間、一度覚えた快楽はそうそう忘れられない」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x004ef",
+      "sub": "hh0632.txt",
+      "addr": 1263,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あとは……」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x0051d",
+      "sub": "hh0632.txt",
+      "addr": 1309,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アレシア",
+      "jp": "「うう……\n　確かに抗えない」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x0054d",
+      "sub": "hh0632.txt",
+      "addr": 1357,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、お前の欲求は俺が解消してやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x00584",
+      "sub": "hh0632.txt",
+      "addr": 1412,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「頑張って溜め込んでおけ」",
+      "en": ""
+    },
+    {
+      "id": "hh0632.txt:0x005be",
+      "sub": "hh0632.txt",
+      "addr": 1470,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アレシア",
+      "jp": "「ふ、ふんっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00087",
+      "sub": "hh0633.txt",
+      "addr": 135,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「あん、ん、んぁ、んあん、ぁぁん」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x000ad",
+      "sub": "hh0633.txt",
+      "addr": 173,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "　俺はアレシア姫付きのメイド達とベッドの上で快\n　楽に浸っていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00101",
+      "sub": "hh0633.txt",
+      "addr": 257,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前らも、変わった奴だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x0011f",
+      "sub": "hh0633.txt",
+      "addr": 287,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　姫の受けた凌辱を自分達にも、そう希望している\n　のだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x0015c",
+      "sub": "hh0633.txt",
+      "addr": 348,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺にはない思考だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00174",
+      "sub": "hh0633.txt",
+      "addr": 372,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　姫様付きのメイドともなれば、それなりの家の生\n　まれだろうに。",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x001d9",
+      "sub": "hh0633.txt",
+      "addr": 473,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「姫様と同じ苦痛を味わうのは当然です」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00223",
+      "sub": "hh0633.txt",
+      "addr": 547,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "マーガレット",
+      "jp": "「それに、偽りとは言え、姫様に苦痛を与える事を\n　望みました。\n　その罰の意味もあります」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00290",
+      "sub": "hh0633.txt",
+      "addr": 656,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、いいけどな」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x002a8",
+      "sub": "hh0633.txt",
+      "addr": 680,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は快楽に浸っていられる。",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x002e8",
+      "sub": "hh0633.txt",
+      "addr": 744,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「付け加えて、姫様一人では、貴方を受け止める事\n　はできません」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x0033a",
+      "sub": "hh0633.txt",
+      "addr": 826,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前達が搾り取ってくれると」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x0037c",
+      "sub": "hh0633.txt",
+      "addr": 892,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「姫様の身、そう簡単に味わえるとお思いになられ\n　ぬように」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x003ca",
+      "sub": "hh0633.txt",
+      "addr": 970,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「良い度胸だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x003dc",
+      "sub": "hh0633.txt",
+      "addr": 988,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は腰を跳ね上げた。",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00416",
+      "sub": "hh0633.txt",
+      "addr": 1046,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「ふぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00433",
+      "sub": "hh0633.txt",
+      "addr": 1075,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そっちが音を上げるまで、付き合ってやるが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00487",
+      "sub": "hh0633.txt",
+      "addr": 1159,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「なにか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x004a4",
+      "sub": "hh0633.txt",
+      "addr": 1188,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前達、ほとんどが未経験者だろ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x004ec",
+      "sub": "hh0633.txt",
+      "addr": 1260,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「姫様付きのメイドである我らが、易々と異性に身\n　を捧げるとお思いか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00546",
+      "sub": "hh0633.txt",
+      "addr": 1350,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、それは良いんだけどな」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00575",
+      "sub": "hh0633.txt",
+      "addr": 1397,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「結婚してるヤツや、恋人が居るヤツは避けておけ\n　よ」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x005d0",
+      "sub": "hh0633.txt",
+      "addr": 1488,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「意外ですね。\n　若い女性なら、どなたでもと思いましたが？」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x0061e",
+      "sub": "hh0633.txt",
+      "addr": 1566,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「他人の女を抱く時は、ルールがあるんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x0064a",
+      "sub": "hh0633.txt",
+      "addr": 1610,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　自分内ルールで、自分でも良く破れていると思う\n　が、一応はある。",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x006b1",
+      "sub": "hh0633.txt",
+      "addr": 1713,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「承知しました。\n　その件に関しては、ご心配無用でございます」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00714",
+      "sub": "hh0633.txt",
+      "addr": 1812,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「この宴には、強制ではなく自主参加ですので」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00751",
+      "sub": "hh0633.txt",
+      "addr": 1873,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x0075f",
+      "sub": "hh0633.txt",
+      "addr": 1887,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はマーガレット達を入れ替えながら、楽しみ続\n　けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x007fd",
+      "sub": "hh0633.txt",
+      "addr": 2045,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「ふぁ、ぁ、ぁ、うぁ……ぁぁぁぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00849",
+      "sub": "hh0633.txt",
+      "addr": 2121,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "「や、やりますね。\n　……次！」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x0088e",
+      "sub": "hh0633.txt",
+      "addr": 2190,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「はっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x008bc",
+      "sub": "hh0633.txt",
+      "addr": 2236,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「うう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x008ec",
+      "sub": "hh0633.txt",
+      "addr": 2284,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「大丈夫？」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x0091c",
+      "sub": "hh0633.txt",
+      "addr": 2332,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「……気持ち良かった」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00936",
+      "sub": "hh0633.txt",
+      "addr": 2358,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "　俺は頑張った。",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x0094a",
+      "sub": "hh0633.txt",
+      "addr": 2378,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "　ベッドが凄い事になったが、気にしない事にした。",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x0098b",
+      "sub": "hh0633.txt",
+      "addr": 2443,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「散々やった後でなんだが……\n　お前ら、個人的に楽しんだだけじゃないか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x009fa",
+      "sub": "hh0633.txt",
+      "addr": 2554,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「気にしてはいけません」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00a16",
+      "sub": "hh0633.txt",
+      "addr": 2582,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "マーガレット",
+      "jp": "　マーガレットの一人が、腰を叩きながらそう応え\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00a5e",
+      "sub": "hh0633.txt",
+      "addr": 2654,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……お前、もう一回やってやる」",
+      "en": ""
+    },
+    {
+      "id": "hh0633.txt:0x00aa2",
+      "sub": "hh0633.txt",
+      "addr": 2722,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "マーガレット",
+      "jp": "「え、あ、も、もう、無理……」",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,2646 @@
+{
+  "box_file": "hh0000.box",
+  "count": 264,
+  "entries": [
+    {
+      "id": "hh0001.txt:0x00036",
+      "sub": "hh0001.txt",
+      "addr": 54,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　俺はマイケルから貰った情報を持って、ラキアさ\n　んの元にやってきた。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x000c9",
+      "sub": "hh0001.txt",
+      "addr": 201,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「どうしました？」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x000ec",
+      "sub": "hh0001.txt",
+      "addr": 236,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「えーっとだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00100",
+      "sub": "hh0001.txt",
+      "addr": 256,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は少し躊躇したが、踏み出した。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00133",
+      "sub": "hh0001.txt",
+      "addr": 307,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさんを買いたい」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00169",
+      "sub": "hh0001.txt",
+      "addr": 361,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「……お支払い金額の提示をお願いします」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x001a4",
+      "sub": "hh0001.txt",
+      "addr": 420,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　おおおっ。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x001b4",
+      "sub": "hh0001.txt",
+      "addr": 436,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんが拒否しない。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x001d2",
+      "sub": "hh0001.txt",
+      "addr": 466,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　つまり、売っているのだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x001f0",
+      "sub": "hh0001.txt",
+      "addr": 496,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　後は……",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00246",
+      "sub": "hh0001.txt",
+      "addr": 582,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「その前にご注意です」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0026d",
+      "sub": "hh0001.txt",
+      "addr": 621,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00293",
+      "sub": "hh0001.txt",
+      "addr": 659,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「私には最低金額が設定されていますが、それ以上\n　にお支払いされたとしてもご返却いたしません」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00310",
+      "sub": "hh0001.txt",
+      "addr": 784,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「また、提示金額が最低金額に達しなかった場合、\n　その金額は没収となります」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0036e",
+      "sub": "hh0001.txt",
+      "addr": 878,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「没収？」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00396",
+      "sub": "hh0001.txt",
+      "addr": 918,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　挑戦料とお思いください」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x003cc",
+      "sub": "hh0001.txt",
+      "addr": 972,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……な、なるほど」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x003f3",
+      "sub": "hh0001.txt",
+      "addr": 1011,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　低い金額を提示すれば、失うだけ。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00419",
+      "sub": "hh0001.txt",
+      "addr": 1049,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　多過ぎれば損をする。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00433",
+      "sub": "hh0001.txt",
+      "addr": 1075,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　しかし、俺は……",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00449",
+      "sub": "hh0001.txt",
+      "addr": 1097,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　やる！",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00461",
+      "sub": "hh0001.txt",
+      "addr": 1121,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ラキアさんを買う。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00479",
+      "sub": "hh0001.txt",
+      "addr": 1145,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　再チャレンジだ！",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00506",
+      "sub": "hh0001.txt",
+      "addr": 1286,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「残念でした。\n　またのチャレンジをお待ちしております」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00550",
+      "sub": "hh0001.txt",
+      "addr": 1360,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「のぉぉっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x005bf",
+      "sub": "hh0001.txt",
+      "addr": 1471,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「結構です。\n　では、こちらに」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x005f3",
+      "sub": "hh0001.txt",
+      "addr": 1523,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　俺はラキアさんに案内されるがまま、付いて行っ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0062e",
+      "sub": "hh0001.txt",
+      "addr": 1582,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　そこは、ラキアさんの店の裏側。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00652",
+      "sub": "hh0001.txt",
+      "addr": 1618,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　従業員用の待機場所だった。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0069b",
+      "sub": "hh0001.txt",
+      "addr": 1691,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　俺はラキアさんを抱えていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x006bd",
+      "sub": "hh0001.txt",
+      "addr": 1725,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　目の前にはラキアさんの胸がある。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0071f",
+      "sub": "hh0001.txt",
+      "addr": 1823,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「や、優しく……してくだ……はうっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00747",
+      "sub": "hh0001.txt",
+      "addr": 1863,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　思わず、ラキアさんの胸に吸い付いていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0078f",
+      "sub": "hh0001.txt",
+      "addr": 1935,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁ、うあっ、ぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x007a9",
+      "sub": "hh0001.txt",
+      "addr": 1961,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　口内に広がるラキアさんの匂い。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x007cd",
+      "sub": "hh0001.txt",
+      "addr": 1997,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　味。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x007d7",
+      "sub": "hh0001.txt",
+      "addr": 2007,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　舌先で乳首を刺激して立たせる。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00837",
+      "sub": "hh0001.txt",
+      "addr": 2103,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁ、ぁぅぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0084b",
+      "sub": "hh0001.txt",
+      "addr": 2123,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　そして、ピンっと立った乳首を歯で挟み、引っ張っ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x008a2",
+      "sub": "hh0001.txt",
+      "addr": 2210,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ぅぅぅっ\n　ら、乱暴です」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x008c3",
+      "sub": "hh0001.txt",
+      "addr": 2243,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　片方の胸を堪能した後、もう片方にも同じ事をす\n　る。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00918",
+      "sub": "hh0001.txt",
+      "addr": 2328,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「くぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0092e",
+      "sub": "hh0001.txt",
+      "addr": 2350,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　その行為によって、俺のモノはギンギンに膨張し、\n　挿入を待っている。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00979",
+      "sub": "hh0001.txt",
+      "addr": 2425,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　俺は手をラキアさんの陰部に這わせた。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x009bd",
+      "sub": "hh0001.txt",
+      "addr": 2493,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x009cd",
+      "sub": "hh0001.txt",
+      "addr": 2509,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　まだ準備が出来ていない。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x009eb",
+      "sub": "hh0001.txt",
+      "addr": 2539,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　俺は手でラキアさんの陰部を弄りながら、再度、\n　胸に吸い付く。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00a4a",
+      "sub": "hh0001.txt",
+      "addr": 2634,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「くぅぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00a5a",
+      "sub": "hh0001.txt",
+      "addr": 2650,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんは抵抗したりはせず、それに耐えるよ\n　うにジッとしたままだった。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00ab8",
+      "sub": "hh0001.txt",
+      "addr": 2744,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさん」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00b06",
+      "sub": "hh0001.txt",
+      "addr": 2822,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぅぁ……な、なんですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00b33",
+      "sub": "hh0001.txt",
+      "addr": 2867,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……どうして、こんな契約を」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00b55",
+      "sub": "hh0001.txt",
+      "addr": 2901,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ラキアさんが行っている悪魔契約。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00b7b",
+      "sub": "hh0001.txt",
+      "addr": 2939,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　それは“人間に対して、特定の金額で身を許す”\n　と言うものだった。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00bc4",
+      "sub": "hh0001.txt",
+      "addr": 3012,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　契約が精神的な苦行でも、得られる力は大きいら\n　しい。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00c01",
+      "sub": "hh0001.txt",
+      "addr": 3073,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　なるほど。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00c11",
+      "sub": "hh0001.txt",
+      "addr": 3089,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　力の弱い人間に、金で身を売るなど悪魔族として\n　は苦行以外の何者でもないだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00c68",
+      "sub": "hh0001.txt",
+      "addr": 3176,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　契約で決めた金額が安ければ安いほど、得られる\n　力はさらに大きくなる。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00cc2",
+      "sub": "hh0001.txt",
+      "addr": 3266,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさんのイメージとは掛け離れている」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00cf0",
+      "sub": "hh0001.txt",
+      "addr": 3312,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　まあ、その契約を盾に身体を要求している俺が言\n　うのもなんだが……",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00d53",
+      "sub": "hh0001.txt",
+      "addr": 3411,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「誰も……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00d7d",
+      "sub": "hh0001.txt",
+      "addr": 3453,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「誰も払えない金額でした」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00db5",
+      "sub": "hh0001.txt",
+      "addr": 3509,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「昔は……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00ddf",
+      "sub": "hh0001.txt",
+      "addr": 3551,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「それが、時代が進み……\n　お金の価値が変わって……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00e27",
+      "sub": "hh0001.txt",
+      "addr": 3623,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あの額になったのか」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00e41",
+      "sub": "hh0001.txt",
+      "addr": 3649,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　かなり安い。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00e53",
+      "sub": "hh0001.txt",
+      "addr": 3667,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　低級娼婦なみの金額。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00e87",
+      "sub": "hh0001.txt",
+      "addr": 3719,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「……はい」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00e97",
+      "sub": "hh0001.txt",
+      "addr": 3735,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　なるほど、不幸な事だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00eb3",
+      "sub": "hh0001.txt",
+      "addr": 3763,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　しかし、ラキアさんは微笑んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00ef1",
+      "sub": "hh0001.txt",
+      "addr": 3825,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「私の初めての相手が、ダークス様で……\n　よかったとも思っています」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00f47",
+      "sub": "hh0001.txt",
+      "addr": 3911,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさん……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00f5d",
+      "sub": "hh0001.txt",
+      "addr": 3933,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　初めて？",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00f6b",
+      "sub": "hh0001.txt",
+      "addr": 3947,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　え？",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00f75",
+      "sub": "hh0001.txt",
+      "addr": 3957,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　ま、まあ、あの契約を知らなければ、交渉する事\n　も無いか……",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00fb8",
+      "sub": "hh0001.txt",
+      "addr": 4024,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　あのラキアさんの初めて……",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00fd8",
+      "sub": "hh0001.txt",
+      "addr": 4056,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺が……",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x00ff3",
+      "sub": "hh0001.txt",
+      "addr": 4083,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「我慢できない」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01007",
+      "sub": "hh0001.txt",
+      "addr": 4103,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はラキアさんの目を見た。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01063",
+      "sub": "hh0001.txt",
+      "addr": 4195,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01071",
+      "sub": "hh0001.txt",
+      "addr": 4209,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんは、少し迷った後、ゆっくりと頷いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x010a5",
+      "sub": "hh0001.txt",
+      "addr": 4261,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　俺はモノ先をラキアさんの陰部に押し付ける。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01111",
+      "sub": "hh0001.txt",
+      "addr": 4369,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぅっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0111d",
+      "sub": "hh0001.txt",
+      "addr": 4381,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　モノ先がググッとラキアさんの膣口を押し広げよ\n　うとした。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01178",
+      "sub": "hh0001.txt",
+      "addr": 4472,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「っ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01191",
+      "sub": "hh0001.txt",
+      "addr": 4497,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさん、力を抜いて」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x011c9",
+      "sub": "hh0001.txt",
+      "addr": 4553,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぅぁ、で、でも……んっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x011e7",
+      "sub": "hh0001.txt",
+      "addr": 4583,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんは、戸惑いながらもなんとか力を少し\n　緩めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01226",
+      "sub": "hh0001.txt",
+      "addr": 4646,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　その瞬間、俺のモノ先がズブッと膣内への侵入を\n　開始する。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01281",
+      "sub": "hh0001.txt",
+      "addr": 4737,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぅぁぁっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01295",
+      "sub": "hh0001.txt",
+      "addr": 4757,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　俺のモノはズブズブと潜り込み、そしてラキアさ\n　んの膜に引っかかる。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x012fa",
+      "sub": "hh0001.txt",
+      "addr": 4858,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「っ！\n　ぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01311",
+      "sub": "hh0001.txt",
+      "addr": 4881,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　しかし、一瞬だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01327",
+      "sub": "hh0001.txt",
+      "addr": 4903,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　俺のモノは膜をあっさりと破り、さらに奥を目指\n　した。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x013a0",
+      "sub": "hh0001.txt",
+      "addr": 5024,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ふぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x013b2",
+      "sub": "hh0001.txt",
+      "addr": 5042,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　モノ先が、ラキアさんの膣奥にある子宮口らしき\n　場所を突いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x013f7",
+      "sub": "hh0001.txt",
+      "addr": 5111,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　俺はそれを確認するように、さらに二度、三度と\n　モノ先で突き押す。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0145a",
+      "sub": "hh0001.txt",
+      "addr": 5210,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁ……ぁ……ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01476",
+      "sub": "hh0001.txt",
+      "addr": 5238,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　ここが子宮口だと確信した俺は、モノをゆっくり\n　と抜き始めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x014d5",
+      "sub": "hh0001.txt",
+      "addr": 5333,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁ……ぅぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x014e9",
+      "sub": "hh0001.txt",
+      "addr": 5353,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　モノを半分ぐらい抜いたところで、また突き入れ\n　る。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0153e",
+      "sub": "hh0001.txt",
+      "addr": 5438,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0154e",
+      "sub": "hh0001.txt",
+      "addr": 5454,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんの膣内でモノを擦った俺は、頭の中で\n　欲望が膨らみ始める。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x015b3",
+      "sub": "hh0001.txt",
+      "addr": 5555,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁっ、ぁっ、ぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x015d1",
+      "sub": "hh0001.txt",
+      "addr": 5585,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　止まらない。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x015e3",
+      "sub": "hh0001.txt",
+      "addr": 5603,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　俺は腰をガツガツと振り、ラキアさんの膣内を掻\n　き回した。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0163e",
+      "sub": "hh0001.txt",
+      "addr": 5694,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「うぁ、ぁ、うぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0165a",
+      "sub": "hh0001.txt",
+      "addr": 5722,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　あのラキアさんの膣内にモノを突き入れている。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0168c",
+      "sub": "hh0001.txt",
+      "addr": 5772,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　その事実が、俺の欲望をさらに膨らませる。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x016d4",
+      "sub": "hh0001.txt",
+      "addr": 5844,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁ、ぁ、ひ、ひぁ、うぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x016f2",
+      "sub": "hh0001.txt",
+      "addr": 5874,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "　初めてだと言ったラキアさんに、優しくして欲し\n　いと言ったラキアさんに、残酷なまでに激しい行\n　為を強要していた。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01786",
+      "sub": "hh0001.txt",
+      "addr": 6022,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁ、ひ、く、うぁ、ぁ、ぁ、ぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x017b0",
+      "sub": "hh0001.txt",
+      "addr": 6064,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　悪いと思う気持ちはある。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x017ce",
+      "sub": "hh0001.txt",
+      "addr": 6094,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　しかし、それ以上に俺はラキアさんの肉体を求め\n　ていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01827",
+      "sub": "hh0001.txt",
+      "addr": 6183,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「くっ、ぅ、ぅ、ぅぁ、ぅぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01849",
+      "sub": "hh0001.txt",
+      "addr": 6217,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　射精する。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01859",
+      "sub": "hh0001.txt",
+      "addr": 6233,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　射精する。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01869",
+      "sub": "hh0001.txt",
+      "addr": 6249,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　俺の頭の中はそれだけだった。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x018e6",
+      "sub": "hh0001.txt",
+      "addr": 6374,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁぁぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01902",
+      "sub": "hh0001.txt",
+      "addr": 6402,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　俺はラキアさんの膣奥にモノを突き立てながら、\n　射精を開始していた。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01967",
+      "sub": "hh0001.txt",
+      "addr": 6503,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁぁぁ……ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01981",
+      "sub": "hh0001.txt",
+      "addr": 6529,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　ドクンッドクンッドクンッドクンッドクンッ……",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x019b3",
+      "sub": "hh0001.txt",
+      "addr": 6579,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　鼓動にあわせ、モノ先から精液が飛び出している。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x019e7",
+      "sub": "hh0001.txt",
+      "addr": 6631,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　ドクンッドクンッドクンッドクンッドクンッ……",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01a19",
+      "sub": "hh0001.txt",
+      "addr": 6681,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　止まらない。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01a2b",
+      "sub": "hh0001.txt",
+      "addr": 6699,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　俺の精液が、ラキアさんの膣内に、子宮に流し込\n　まれている。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01a6e",
+      "sub": "hh0001.txt",
+      "addr": 6766,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　その征服感が、俺を包み込む。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01aaa",
+      "sub": "hh0001.txt",
+      "addr": 6826,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01aba",
+      "sub": "hh0001.txt",
+      "addr": 6842,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　しかし、その後に来るのは後悔だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01aed",
+      "sub": "hh0001.txt",
+      "addr": 6893,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「悪い……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01afd",
+      "sub": "hh0001.txt",
+      "addr": 6909,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　激しくやりすぎた。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01b2f",
+      "sub": "hh0001.txt",
+      "addr": 6959,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「……ぃ、ぃぇ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01b61",
+      "sub": "hh0001.txt",
+      "addr": 7009,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「良いんです……好きにしてください」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01b89",
+      "sub": "hh0001.txt",
+      "addr": 7049,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　俺は涙目のラキアさんにキスをした。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01bb1",
+      "sub": "hh0001.txt",
+      "addr": 7089,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　あのラキアさんと舌を絡めている。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01bd7",
+      "sub": "hh0001.txt",
+      "addr": 7127,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　俺のモノの興奮は収まらない。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01c06",
+      "sub": "hh0001.txt",
+      "addr": 7174,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あ、あの……ラキアさん」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01c3e",
+      "sub": "hh0001.txt",
+      "addr": 7230,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「な、なんですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01c63",
+      "sub": "hh0001.txt",
+      "addr": 7267,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あの金で、ラキアさんをどれだけ拘束できるんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01c97",
+      "sub": "hh0001.txt",
+      "addr": 7319,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　一回だけか？",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01ca9",
+      "sub": "hh0001.txt",
+      "addr": 7337,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　それとも……",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01cd5",
+      "sub": "hh0001.txt",
+      "addr": 7381,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ひ、一晩です」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01cf6",
+      "sub": "hh0001.txt",
+      "addr": 7414,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01d02",
+      "sub": "hh0001.txt",
+      "addr": 7426,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はラキアさんの肉体を、さらに求めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01d9c",
+      "sub": "hh0001.txt",
+      "addr": 7580,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぅぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01db9",
+      "sub": "hh0001.txt",
+      "addr": 7609,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「かわいかったぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01de9",
+      "sub": "hh0001.txt",
+      "addr": 7657,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「褒めてくださらなくても、大丈夫です」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01e2d",
+      "sub": "hh0001.txt",
+      "addr": 7725,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「それよりも、どこで私の契約を知ったのですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01e6e",
+      "sub": "hh0001.txt",
+      "addr": 7790,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「クヴァルから、報酬だって」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01ed6",
+      "sub": "hh0001.txt",
+      "addr": 7894,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「あの小僧……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01ef9",
+      "sub": "hh0001.txt",
+      "addr": 7929,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　……こ、怖い。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01f0d",
+      "sub": "hh0001.txt",
+      "addr": 7949,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　この女性をさっきまで抱いていたのか。\n　俺は……",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01f51",
+      "sub": "hh0001.txt",
+      "addr": 8017,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさんが、迷宮に出ないのはあの契約があっ\n　たからなのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x01fe0",
+      "sub": "hh0001.txt",
+      "addr": 8160,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「……ええ」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0200a",
+      "sub": "hh0001.txt",
+      "addr": 8202,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「私の契約だと……侵入者から“金を払うから、助\n　けてくれ”と言われた時、断れません」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x02072",
+      "sub": "hh0001.txt",
+      "addr": 8306,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、なるほど」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x02097",
+      "sub": "hh0001.txt",
+      "addr": 8343,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "　金で助けてくれる魔族と変に有名になれば、金で\n　なんでも言う事を聞くんじゃないかと思いつくヤ\n　ツが出てくるかもしれない。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x02161",
+      "sub": "hh0001.txt",
+      "addr": 8545,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「……私を封じるのは簡単です」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0219d",
+      "sub": "hh0001.txt",
+      "addr": 8605,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「私を地上に連れて行き、娼館にでも放り込めば良\n　いんです」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x021f8",
+      "sub": "hh0001.txt",
+      "addr": 8696,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「買い続けられている間、私は逃げられませんし、\n　反抗もできません」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0225b",
+      "sub": "hh0001.txt",
+      "addr": 8795,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「それに、どんな要望にも応じなければなりません」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0228f",
+      "sub": "hh0001.txt",
+      "addr": 8847,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　それは確認した。",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x022bf",
+      "sub": "hh0001.txt",
+      "addr": 8895,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「私は、自分の身を守る為に人間と出会ってはいけ\n　ないんですが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x02322",
+      "sub": "hh0001.txt",
+      "addr": 8994,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ダークス様と出会ったのは運命でしょうか」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0235d",
+      "sub": "hh0001.txt",
+      "addr": 9053,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それだと、光栄だな」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x02391",
+      "sub": "hh0001.txt",
+      "addr": 9105,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「……それで、どうします？」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x023be",
+      "sub": "hh0001.txt",
+      "addr": 9150,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？\n　どうしますとは？」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x023f9",
+      "sub": "hh0001.txt",
+      "addr": 9209,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「私の事です。\n　まだ、契約中ですから、言われた通りに動きます\n　よ」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0245f",
+      "sub": "hh0001.txt",
+      "addr": 9311,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「先ほど言った、地上に行って娼館に就職してこい\n　と命じられれば抵抗できません」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x024c1",
+      "sub": "hh0001.txt",
+      "addr": 9409,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「……ラキアさん。\n　俺が抱いた女を他の連中に渡すと思うか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0251e",
+      "sub": "hh0001.txt",
+      "addr": 9502,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「……でしたね」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x0253f",
+      "sub": "hh0001.txt",
+      "addr": 9535,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「あと、服従する女は好きじゃない。\n　嫌な時は嫌と言ってくれないと、わからないしな」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x025b2",
+      "sub": "hh0001.txt",
+      "addr": 9650,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「そうですか」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x025d1",
+      "sub": "hh0001.txt",
+      "addr": 9681,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「なので、今後は……\n　ラキアさんの意思で抱かれて欲しいかな。\n　契約の件は忘れるから」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x02649",
+      "sub": "hh0001.txt",
+      "addr": 9801,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「…………考えておきますが」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x02676",
+      "sub": "hh0001.txt",
+      "addr": 9846,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「が？」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x026ca",
+      "sub": "hh0001.txt",
+      "addr": 9930,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ダークス様が良い男でないと」",
+      "en": ""
+    },
+    {
+      "id": "hh0001.txt:0x026f9",
+      "sub": "hh0001.txt",
+      "addr": 9977,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……が、頑張る」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00043",
+      "sub": "hh0002.txt",
+      "addr": 67,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「も、もう……早く終わらせてくださいね」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x0007c",
+      "sub": "hh0002.txt",
+      "addr": 124,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ……\n　でも、ラキアさんの膣内が気持ち良いからすぐに\n　終わる」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x000c8",
+      "sub": "hh0002.txt",
+      "addr": 200,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はラキアさんの胸を揉みながら、モノを膣内で\n　動かしていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00149",
+      "sub": "hh0002.txt",
+      "addr": 329,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「んぁ、ぁ、ぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x0016a",
+      "sub": "hh0002.txt",
+      "addr": 362,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「が、気持ち良すぎて、なかなか萎えない」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00196",
+      "sub": "hh0002.txt",
+      "addr": 406,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　すでに一回、射精を終えている。",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x001d4",
+      "sub": "hh0002.txt",
+      "addr": 468,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「も、もう、ダークス様……」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00201",
+      "sub": "hh0002.txt",
+      "addr": 513,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさん」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00213",
+      "sub": "hh0002.txt",
+      "addr": 531,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は腰を速く動かし、ラキアさんの膣内を楽しむ。",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00261",
+      "sub": "hh0002.txt",
+      "addr": 609,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁ、うぁ、ぁ、ぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00281",
+      "sub": "hh0002.txt",
+      "addr": 641,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんは、声を殺しながら俺の行為を受け続\n　ける。",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x002cb",
+      "sub": "hh0002.txt",
+      "addr": 715,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさん。\n　声を出しても……」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x0030e",
+      "sub": "hh0002.txt",
+      "addr": 782,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「お、お店に、ふぁ、聞こえます」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00332",
+      "sub": "hh0002.txt",
+      "addr": 818,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　なるほど。",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x0035c",
+      "sub": "hh0002.txt",
+      "addr": 860,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「んぁ、ぁ、ぁ、うぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x0037e",
+      "sub": "hh0002.txt",
+      "addr": 894,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　しかし、声を殺されているのも盛り上がる。",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x003c6",
+      "sub": "hh0002.txt",
+      "addr": 966,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ぅぁ、ぁ、ぁっ、くぁ、ダ、ダークス様、ふぁ、\n　も、もう少し、ゆ、ゆっくり……」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x0041d",
+      "sub": "hh0002.txt",
+      "addr": 1053,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　俺はさらに速度を上げる。",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00477",
+      "sub": "hh0002.txt",
+      "addr": 1143,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「くぁ……ぁぁ、ぅぅぅぅっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00499",
+      "sub": "hh0002.txt",
+      "addr": 1177,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんに声を上げさせるかのように、モノを\n　激しく動かしていく。",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00520",
+      "sub": "hh0002.txt",
+      "addr": 1312,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁぁぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00538",
+      "sub": "hh0002.txt",
+      "addr": 1336,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんは身体を震わせ、達した。",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00560",
+      "sub": "hh0002.txt",
+      "addr": 1376,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　それに遅れ、俺の射精が開始される。",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x005e3",
+      "sub": "hh0002.txt",
+      "addr": 1507,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぅぁ……ぁ……ぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00601",
+      "sub": "hh0002.txt",
+      "addr": 1537,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　俺のモノ先から飛び出した精液が、ラキアさんの\n　膣内と子宮を満たしていく。",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x0066c",
+      "sub": "hh0002.txt",
+      "addr": 1644,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁ……ん、んん……また、たくさん……\n　出てますね」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x006b4",
+      "sub": "hh0002.txt",
+      "addr": 1716,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさんの身体が気持ち良いから」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x006f6",
+      "sub": "hh0002.txt",
+      "addr": 1782,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「お、お世辞でも、嬉しいです」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00725",
+      "sub": "hh0002.txt",
+      "addr": 1829,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お世辞じゃない事を証明してみせよう」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00769",
+      "sub": "hh0002.txt",
+      "addr": 1897,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00775",
+      "sub": "hh0002.txt",
+      "addr": 1909,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　俺はラキアさんが立てなくなるまで、行為を続け\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x007ca",
+      "sub": "hh0002.txt",
+      "addr": 1994,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁ……ぁぁ……ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00856",
+      "sub": "hh0002.txt",
+      "addr": 2134,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぅぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00873",
+      "sub": "hh0002.txt",
+      "addr": 2163,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「あ、復活した」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x008a1",
+      "sub": "hh0002.txt",
+      "addr": 2209,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「は、初めて……\n　牢屋で捕まっていた女性達に同情を覚えました」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x008f3",
+      "sub": "hh0002.txt",
+      "addr": 2291,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x0091b",
+      "sub": "hh0002.txt",
+      "addr": 2331,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「そう言えば、女性達を捕まえる事をやめていました\n　が……再開しますか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00977",
+      "sub": "hh0002.txt",
+      "addr": 2423,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさんが居るから、別に良いよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x009b9",
+      "sub": "hh0002.txt",
+      "addr": 2489,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「それはそれで嬉しいですが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x009ec",
+      "sub": "hh0002.txt",
+      "addr": 2540,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんは少し迷った後、大きな溜息を吐いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00a68",
+      "sub": "hh0002.txt",
+      "addr": 2664,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「頑張ります」",
+      "en": ""
+    },
+    {
+      "id": "hh0002.txt:0x00a87",
+      "sub": "hh0002.txt",
+      "addr": 2695,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よろしく」",
+      "en": ""
+    },
+    {
+      "id": "hh0003.txt:0x00043",
+      "sub": "hh0003.txt",
+      "addr": 67,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「んぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0003.txt:0x00051",
+      "sub": "hh0003.txt",
+      "addr": 81,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　俺はラキアさんの膣内で、射精を終えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0003.txt:0x00097",
+      "sub": "hh0003.txt",
+      "addr": 151,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「あの……\n　お店に来る度に、こうなるのは止めて欲しいので\n　すが」",
+      "en": ""
+    },
+    {
+      "id": "hh0003.txt:0x000ee",
+      "sub": "hh0003.txt",
+      "addr": 238,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「無理だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0003.txt:0x00116",
+      "sub": "hh0003.txt",
+      "addr": 278,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「どうしてですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0003.txt:0x0013b",
+      "sub": "hh0003.txt",
+      "addr": 315,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさんがかわいいから」",
+      "en": ""
+    },
+    {
+      "id": "hh0003.txt:0x00175",
+      "sub": "hh0003.txt",
+      "addr": 373,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぅ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0003.txt:0x00190",
+      "sub": "hh0003.txt",
+      "addr": 400,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「続けるぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0003.txt:0x001ba",
+      "sub": "hh0003.txt",
+      "addr": 442,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ほ、他の従業員にバレないうちに、終わらせてく\n　ださい」",
+      "en": ""
+    },
+    {
+      "id": "hh0003.txt:0x00206",
+      "sub": "hh0003.txt",
+      "addr": 518,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「任せろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0003.txt:0x00214",
+      "sub": "hh0003.txt",
+      "addr": 532,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はラキアさんの身体を、楽しみ続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0004.txt:0x00029",
+      "sub": "hh0004.txt",
+      "addr": 41,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　色々な客が見ていたラキアさんを、俺一人がこう\n　やって楽しめている事に、もの凄い優越感がある。",
+      "en": ""
+    },
+    {
+      "id": "hh0004.txt:0x000a8",
+      "sub": "hh0004.txt",
+      "addr": 168,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「んぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0004.txt:0x000bc",
+      "sub": "hh0004.txt",
+      "addr": 188,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　そして、制服の下に隠されていた胸や陰部を自由\n　にし、精液を流し込む。",
+      "en": ""
+    },
+    {
+      "id": "hh0004.txt:0x00123",
+      "sub": "hh0004.txt",
+      "addr": 291,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0004.txt:0x00131",
+      "sub": "hh0004.txt",
+      "addr": 305,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　行為の後、俺の精液を子宮に蓄えたまま、接客に\n　戻るラキアさん。",
+      "en": ""
+    },
+    {
+      "id": "hh0004.txt:0x00185",
+      "sub": "hh0004.txt",
+      "addr": 389,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「興奮する！」",
+      "en": ""
+    },
+    {
+      "id": "hh0004.txt:0x001d3",
+      "sub": "hh0004.txt",
+      "addr": 467,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「え？　え？\n　なんですか？\n　急に？」",
+      "en": ""
+    },
+    {
+      "id": "hh0004.txt:0x00201",
+      "sub": "hh0004.txt",
+      "addr": 513,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　俺はラキアさんと楽しんだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0005.txt:0x00036",
+      "sub": "hh0005.txt",
+      "addr": 54,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさん、ラキアさん、ラキアさん」",
+      "en": ""
+    },
+    {
+      "id": "hh0005.txt:0x0007a",
+      "sub": "hh0005.txt",
+      "addr": 122,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁ、うぁ、ぁ、な、なんですか」",
+      "en": ""
+    },
+    {
+      "id": "hh0005.txt:0x000ab",
+      "sub": "hh0005.txt",
+      "addr": 171,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「最高に気持ち良い」",
+      "en": ""
+    },
+    {
+      "id": "hh0005.txt:0x000dd",
+      "sub": "hh0005.txt",
+      "addr": 221,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ふぁ、い、言わないでください」",
+      "en": ""
+    },
+    {
+      "id": "hh0005.txt:0x0011b",
+      "sub": "hh0005.txt",
+      "addr": 283,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「あ、あと、他の人に聞かれるから……」",
+      "en": ""
+    },
+    {
+      "id": "hh0005.txt:0x00152",
+      "sub": "hh0005.txt",
+      "addr": 338,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさん、ラキアさん、ラキアさん」",
+      "en": ""
+    },
+    {
+      "id": "hh0005.txt:0x001d7",
+      "sub": "hh0005.txt",
+      "addr": 471,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ぁぁぁぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0005.txt:0x001eb",
+      "sub": "hh0005.txt",
+      "addr": 491,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　俺はラキアさんを求め続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0005.txt:0x0021a",
+      "sub": "hh0005.txt",
+      "addr": 538,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさん」",
+      "en": ""
+    },
+    {
+      "id": "hh0005.txt:0x00246",
+      "sub": "hh0005.txt",
+      "addr": 582,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「な、なんですか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0005.txt:0x0026b",
+      "sub": "hh0005.txt",
+      "addr": 619,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お尻がかわいい」",
+      "en": ""
+    },
+    {
+      "id": "hh0005.txt:0x0029b",
+      "sub": "hh0005.txt",
+      "addr": 667,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「う……」",
+      "en": ""
+    },
+    {
+      "id": "hh0005.txt:0x002b6",
+      "sub": "hh0005.txt",
+      "addr": 694,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「もう一回」",
+      "en": ""
+    },
+    {
+      "id": "hh0005.txt:0x002c6",
+      "sub": "hh0005.txt",
+      "addr": 710,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はラキアさんと楽しみ続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0006.txt:0x00036",
+      "sub": "hh0006.txt",
+      "addr": 54,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ラキアさんの膣内、ヌルヌルしていて気持ち良い」",
+      "en": ""
+    },
+    {
+      "id": "hh0006.txt:0x0006a",
+      "sub": "hh0006.txt",
+      "addr": 106,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はラキアさんの膣内で、モノを動かす。",
+      "en": ""
+    },
+    {
+      "id": "hh0006.txt:0x000b0",
+      "sub": "hh0006.txt",
+      "addr": 176,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「そ、そうですか」",
+      "en": ""
+    },
+    {
+      "id": "hh0006.txt:0x000d3",
+      "sub": "hh0006.txt",
+      "addr": 211,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「胸も好きだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0006.txt:0x000e5",
+      "sub": "hh0006.txt",
+      "addr": 229,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はラキアさんの胸を弄る。",
+      "en": ""
+    },
+    {
+      "id": "hh0006.txt:0x0011f",
+      "sub": "hh0006.txt",
+      "addr": 287,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ありがとうございます」",
+      "en": ""
+    },
+    {
+      "id": "hh0006.txt:0x00148",
+      "sub": "hh0006.txt",
+      "addr": 328,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「でも一番は……」",
+      "en": ""
+    },
+    {
+      "id": "hh0006.txt:0x00178",
+      "sub": "hh0006.txt",
+      "addr": 376,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「一番は？」",
+      "en": ""
+    },
+    {
+      "id": "hh0006.txt:0x00195",
+      "sub": "hh0006.txt",
+      "addr": 405,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「性格かな」",
+      "en": ""
+    },
+    {
+      "id": "hh0006.txt:0x001bf",
+      "sub": "hh0006.txt",
+      "addr": 447,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0006.txt:0x001cb",
+      "sub": "hh0006.txt",
+      "addr": 459,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　今日のラキアさんは、積極的だった。",
+      "en": ""
+    }
+  ]
+}

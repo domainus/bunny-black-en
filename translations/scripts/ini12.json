@@ -1,0 +1,1646 @@
+{
+  "box_file": "ini12.box",
+  "count": 164,
+  "entries": [
+    {
+      "id": "ini1201.txt:0x006ee",
+      "sub": "ini1201.txt",
+      "addr": 1774,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「んー……」",
+      "en": "\"Mmm...\""
+    },
+    {
+      "id": "ini1201.txt:0x0071a",
+      "sub": "ini1201.txt",
+      "addr": 1818,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「いい天気だぁ」",
+      "en": "\"What lovely weather.\""
+    },
+    {
+      "id": "ini1201.txt:0x0074a",
+      "sub": "ini1201.txt",
+      "addr": 1866,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「気分が良い」",
+      "en": "\"I'm in a great mood.\""
+    },
+    {
+      "id": "ini1201.txt:0x00778",
+      "sub": "ini1201.txt",
+      "addr": 1912,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「今日も気持ち良く斬れそうだ」",
+      "en": "\"My blade's gonna cut real clean today.\""
+    },
+    {
+      "id": "ini1201.txt:0x007b6",
+      "sub": "ini1201.txt",
+      "addr": 1974,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「ふふふ」",
+      "en": "\"Heh heh heh.\""
+    },
+    {
+      "id": "ini1201.txt:0x00859",
+      "sub": "ini1201.txt",
+      "addr": 2137,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「次で何度目の討伐隊かな？」",
+      "en": "\"Which subjugation force is this one gonna be?\""
+    },
+    {
+      "id": "ini1201.txt:0x008c1",
+      "sub": "ini1201.txt",
+      "addr": 2241,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「もう数えてないよ。\n　参加すれば、教えて貰えるんじゃないの？」",
+      "en": "\"I stopped counting. Join up and maybe they'll tell you.\""
+    },
+    {
+      "id": "ini1201.txt:0x00926",
+      "sub": "ini1201.txt",
+      "addr": 2342,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「ははは。\n　あんなのに参加するヤツなんか居るのか？」",
+      "en": "\"Hahaha. Does anyone even sign up for those anymore?\""
+    },
+    {
+      "id": "ini1201.txt:0x0097b",
+      "sub": "ini1201.txt",
+      "addr": 2427,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「最初の頃は、もうちょっと条件は良かったんだけ\n　どね」",
+      "en": "\"The pay used to be a bit better back in the beginning, though.\""
+    },
+    {
+      "id": "ini1201.txt:0x009d8",
+      "sub": "ini1201.txt",
+      "addr": 2520,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「資金不足かな？」",
+      "en": "\"Running low on funds?\""
+    },
+    {
+      "id": "ini1201.txt:0x00a08",
+      "sub": "ini1201.txt",
+      "addr": 2568,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "キャス",
+      "jp": "「かもね。\n　まあ、私達には関係無いさ。\n　じゃあ、行ってくる」",
+      "en": "\"Maybe. Doesn't matter to us either way. Well, I'm heading out.\""
+    },
+    {
+      "id": "ini1201.txt:0x00a6e",
+      "sub": "ini1201.txt",
+      "addr": 2670,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「あいよ。\n　気をつけて」",
+      "en": "\"Later. Watch yourself out there.\""
+    },
+    {
+      "id": "ini1201.txt:0x00b22",
+      "sub": "ini1201.txt",
+      "addr": 2850,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「どうしたの？\n　最近、機嫌が悪いわね」",
+      "en": "\"What's up with you? You've been in a foul mood lately.\""
+    },
+    {
+      "id": "ini1201.txt:0x00b97",
+      "sub": "ini1201.txt",
+      "addr": 2967,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "キャス",
+      "jp": "「ん？\n　そう？\n　そんな事は無いと思うんだけど」",
+      "en": "\"Huh? Really? I didn't think I was.\""
+    },
+    {
+      "id": "ini1201.txt:0x00bef",
+      "sub": "ini1201.txt",
+      "addr": 3055,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「いやいや、遠くからでもイライラしているのがわ\n　かるわよ」",
+      "en": "\"Come on, anyone can tell you're pissed off from a mile away.\""
+    },
+    {
+      "id": "ini1201.txt:0x00c4a",
+      "sub": "ini1201.txt",
+      "addr": 3146,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「そんなつもりは無いんだけど……\n　そうなっているなら気をつけるわ」",
+      "en": "\"Didn't mean to be... If it's showing that much, I'll watch it.\""
+    },
+    {
+      "id": "ini1201.txt:0x00d57",
+      "sub": "ini1201.txt",
+      "addr": 3415,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「やあ、ジョン。\n　調子はどうだい？」",
+      "en": "\"Hey, John. How's it going?\""
+    },
+    {
+      "id": "ini1201.txt:0x00e04",
+      "sub": "ini1201.txt",
+      "addr": 3588,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ジョン",
+      "jp": "「……まあまあだ。\n　それよりロジャー。\n　前の情報、違っていたぞ。\n　俺を殺す気か？」",
+      "en": "\"...Not bad. More importantly, Roger--your last tip was bogus. Trying to get me killed?\""
+    },
+    {
+      "id": "ini1201.txt:0x00e85",
+      "sub": "ini1201.txt",
+      "addr": 3717,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「あの情報は、最初に確度が低いって断っただろ。\n　渡したくない情報だったのに、無理矢理持っていっ\n　たのはそっちじゃないか」",
+      "en": "\"I warned you upfront that intel was shaky! You're the one who forced it out of me.\""
+    },
+    {
+      "id": "ini1201.txt:0x00f21",
+      "sub": "ini1201.txt",
+      "addr": 3873,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「覚えてない」",
+      "en": "\"Don't remember that.\""
+    },
+    {
+      "id": "ini1201.txt:0x00f83",
+      "sub": "ini1201.txt",
+      "addr": 3971,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「まったく……\n　おっと、お姫様のお通りだ。\n　冒険者達を激励するのもお仕事って……大変だね」",
+      "en": "\"Sheesh... Oh, here comes the princess. Rallying adventurers too? Tough job.\""
+    },
+    {
+      "id": "ini1201.txt:0x01001",
+      "sub": "ini1201.txt",
+      "addr": 4097,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「忙しい中、来てくれるのだから感謝しなければ」",
+      "en": "\"She makes time in her busy schedule to visit us. We ought to be grateful.\""
+    },
+    {
+      "id": "ini1201.txt:0x01055",
+      "sub": "ini1201.txt",
+      "addr": 4181,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「兵士達を見送るついでだろ？」",
+      "en": "\"Isn't she just here to see the soldiers off anyway?\""
+    },
+    {
+      "id": "ini1201.txt:0x01091",
+      "sub": "ini1201.txt",
+      "addr": 4241,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「ついででもなんでも、ありがたいことだ。\n　さっさと魔王を倒して、安心させてやりたくなる」",
+      "en": "\"Even so, it's appreciated. Makes me want to slay that Demon Lord fast and ease her mind.\""
+    },
+    {
+      "id": "ini1201.txt:0x01112",
+      "sub": "ini1201.txt",
+      "addr": 4370,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「まあ、賞金も貰えるしね」",
+      "en": "\"Well, there's the bounty too.\""
+    },
+    {
+      "id": "ini1201.txt:0x0114a",
+      "sub": "ini1201.txt",
+      "addr": 4426,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「……否定はせん」",
+      "en": "\"...Won't deny that.\""
+    },
+    {
+      "id": "ini1201.txt:0x0121c",
+      "sub": "ini1201.txt",
+      "addr": 4636,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ジョン",
+      "jp": "「ダークスが生きている？\n　やっぱりか。\n　そう簡単に死ぬヤツじゃないと思っていた」",
+      "en": "\"Darkus is alive? Figures. Knew a guy like him wouldn't die that easily.\""
+    },
+    {
+      "id": "ini1201.txt:0x01300",
+      "sub": "ini1201.txt",
+      "addr": 4864,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「だけど、魔王の手先をやっているみたいだよ」",
+      "en": "\"Looks like he's working as the Demon Lord's lackey, though.\""
+    },
+    {
+      "id": "ini1201.txt:0x0134a",
+      "sub": "ini1201.txt",
+      "addr": 4938,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ジョン",
+      "jp": "「魔王の手先？\n　なにをやっているんだ。\n　アイツは……」",
+      "en": "\"The Demon Lord's lackey? What the hell is that guy doing...?\""
+    },
+    {
+      "id": "ini1201.txt:0x013ac",
+      "sub": "ini1201.txt",
+      "addr": 5036,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「さあ？」",
+      "en": "\"Who knows?\""
+    },
+    {
+      "id": "ini1201.txt:0x013d4",
+      "sub": "ini1201.txt",
+      "addr": 5076,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「しかし、魔王の手先か……本当なのか？」",
+      "en": "\"Still, working for the Demon Lord... Is that for real?\""
+    },
+    {
+      "id": "ini1201.txt:0x01422",
+      "sub": "ini1201.txt",
+      "addr": 5154,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「タツマキ君が直接会って聞いた話だから、間違い\n　は無いと思うよ」",
+      "en": "\"Tatsumaki met him in person and heard it straight from him, so I doubt it's wrong.\""
+    },
+    {
+      "id": "ini1201.txt:0x01483",
+      "sub": "ini1201.txt",
+      "addr": 5251,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「本人談なのか？」",
+      "en": "\"Straight from Darkus himself?\""
+    },
+    {
+      "id": "ini1201.txt:0x014bb",
+      "sub": "ini1201.txt",
+      "addr": 5307,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ええ」",
+      "en": "\"Yep.\""
+    },
+    {
+      "id": "ini1201.txt:0x014e1",
+      "sub": "ini1201.txt",
+      "addr": 5345,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「なら、確かだな」",
+      "en": "\"Then it's true.\""
+    },
+    {
+      "id": "ini1201.txt:0x01519",
+      "sub": "ini1201.txt",
+      "addr": 5401,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「やり難くなりますか？」",
+      "en": "\"Going to make things awkward for you?\""
+    },
+    {
+      "id": "ini1201.txt:0x0154f",
+      "sub": "ini1201.txt",
+      "addr": 5455,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「ははは……まさか。\n　出会ったら、ぶった斬ってやる」",
+      "en": "\"Hahaha... No way. If I run into him, I'll cut him down.\""
+    },
+    {
+      "id": "ini1201.txt:0x01672",
+      "sub": "ini1201.txt",
+      "addr": 5746,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「……生きている？」",
+      "en": "\"...He's alive?\""
+    },
+    {
+      "id": "ini1201.txt:0x016ac",
+      "sub": "ini1201.txt",
+      "addr": 5804,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ええ、そうらしいんですよ」",
+      "en": "\"Yes, so it seems.\""
+    },
+    {
+      "id": "ini1201.txt:0x016e6",
+      "sub": "ini1201.txt",
+      "addr": 5862,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「あの男が……」",
+      "en": "\"That bastard...\""
+    },
+    {
+      "id": "ini1201.txt:0x0171c",
+      "sub": "ini1201.txt",
+      "addr": 5916,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「しかも、魔王の手先として」",
+      "en": "\"And as the Demon Lord's lackey, no less.\""
+    },
+    {
+      "id": "ini1201.txt:0x01756",
+      "sub": "ini1201.txt",
+      "addr": 5974,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「魔王の……」",
+      "en": "\"The Demon Lord's...\""
+    },
+    {
+      "id": "ini1201.txt:0x0178a",
+      "sub": "ini1201.txt",
+      "addr": 6026,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「どうします？」",
+      "en": "\"What'll you do?\""
+    },
+    {
+      "id": "ini1201.txt:0x017e6",
+      "sub": "ini1201.txt",
+      "addr": 6118,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "キャス",
+      "jp": "「どうもこうも……\n　魔王の手先なら、殺しても文句を言われないよな」",
+      "en": "\"What do you think? If he's the Demon Lord's lackey, nobody'll complain if I kill him.\""
+    },
+    {
+      "id": "ini1201.txt:0x01851",
+      "sub": "ini1201.txt",
+      "addr": 6225,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「でしょうね」",
+      "en": "\"Suppose not.\""
+    },
+    {
+      "id": "ini1201.txt:0x0187d",
+      "sub": "ini1201.txt",
+      "addr": 6269,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「ふ、ふふふふふふ……」",
+      "en": "\"Heh, hehehehehe...\""
+    },
+    {
+      "id": "ini1201.txt:0x01983",
+      "sub": "ini1201.txt",
+      "addr": 6531,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「あらあら。\n　キャスのお嬢ちゃん、殺気立っちゃって……」",
+      "en": "\"Oh my. Little Miss Cass is practically radiating bloodlust...\""
+    },
+    {
+      "id": "ini1201.txt:0x019e4",
+      "sub": "ini1201.txt",
+      "addr": 6628,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「まあ、ダークス君が生きているって知っちゃった\n　からね」",
+      "en": "\"Well, she did just find out Darkus is alive.\""
+    },
+    {
+      "id": "ini1201.txt:0x01a45",
+      "sub": "ini1201.txt",
+      "addr": 6725,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「それが、合法的に殺せるんだから、殺気立っちゃ\n　たりもするでしょう」",
+      "en": "\"And now she can legally kill him, so of course she's fired up.\""
+    },
+    {
+      "id": "ini1201.txt:0x01aac",
+      "sub": "ini1201.txt",
+      "addr": 6828,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「はははっ。\n　あのお嬢ちゃんが法を知るほど博学だったとは」",
+      "en": "\"Hahaha! Never knew that girl was scholarly enough to care about the law.\""
+    },
+    {
+      "id": "ini1201.txt:0x01b0f",
+      "sub": "ini1201.txt",
+      "addr": 6927,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ふふ……\n　確かに。\n　彼女はダークス君を見れば、斬りかかっていたか\n　らね」",
+      "en": "\"Heh... True. She used to swing at Darkus on sight anyway.\""
+    },
+    {
+      "id": "ini1201.txt:0x01b82",
+      "sub": "ini1201.txt",
+      "addr": 7042,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「マメに相手するから……」",
+      "en": "\"Only 'cause he actually humors her...\""
+    },
+    {
+      "id": "ini1201.txt:0x01bc2",
+      "sub": "ini1201.txt",
+      "addr": 7106,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「タツマキ君なら、一刀で切り伏せちゃうよね」",
+      "en": "\"If it were you, Tatsumaki, you'd cut her down in one stroke.\""
+    },
+    {
+      "id": "ini1201.txt:0x01c0e",
+      "sub": "ini1201.txt",
+      "addr": 7182,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「殺意を向ける相手に、手加減をする事など知らん\n　だけだ」",
+      "en": "\"I just don't know how to hold back against someone coming at me with intent to kill.\""
+    },
+    {
+      "id": "ini1201.txt:0x01c6f",
+      "sub": "ini1201.txt",
+      "addr": 7279,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ダークス君は、相手が女だって理由で手加減しちゃ\n　うからね」",
+      "en": "\"Darkus goes easy on opponents just because they're women, after all.\""
+    },
+    {
+      "id": "ini1201.txt:0x01cce",
+      "sub": "ini1201.txt",
+      "addr": 7374,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「まあ、キャスのお嬢ちゃんにやられはせんだろう」",
+      "en": "\"Well, I doubt he'll lose to little Miss Cass either way.\""
+    },
+    {
+      "id": "ini1201.txt:0x01d24",
+      "sub": "ini1201.txt",
+      "addr": 7460,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「また、泣かされて帰ってくると？」",
+      "en": "\"Think he'll send her home crying again?\""
+    },
+    {
+      "id": "ini1201.txt:0x01d66",
+      "sub": "ini1201.txt",
+      "addr": 7526,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「そう思わんか？」",
+      "en": "\"Don't you?\""
+    },
+    {
+      "id": "ini1201.txt:0x01d9e",
+      "sub": "ini1201.txt",
+      "addr": 7582,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ははは。\n　コメントは控えるよ」",
+      "en": "\"Hahaha. No comment.\""
+    },
+    {
+      "id": "ini1201.txt:0x01eaf",
+      "sub": "ini1201.txt",
+      "addr": 7855,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「……ん？\n　何者だ、あの女」",
+      "en": "\"...Hm? Who's that woman?\""
+    },
+    {
+      "id": "ini1201.txt:0x01ef4",
+      "sub": "ini1201.txt",
+      "addr": 7924,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「あの女？」",
+      "en": "\"That woman?\""
+    },
+    {
+      "id": "ini1201.txt:0x01f20",
+      "sub": "ini1201.txt",
+      "addr": 7968,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「あの巫女の格好をした……」",
+      "en": "\"The one dressed like a shrine maiden...\""
+    },
+    {
+      "id": "ini1201.txt:0x01f62",
+      "sub": "ini1201.txt",
+      "addr": 8034,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「巫女の格好をしているなら、巫女なんじゃないん\n　ですか？」",
+      "en": "\"If she's dressed like a shrine maiden, isn't she a shrine maiden?\""
+    },
+    {
+      "id": "ini1201.txt:0x01fbf",
+      "sub": "ini1201.txt",
+      "addr": 8127,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「巫女にしては、禍々し過ぎる」",
+      "en": "\"She's way too sinister to be a shrine maiden.\""
+    },
+    {
+      "id": "ini1201.txt:0x02003",
+      "sub": "ini1201.txt",
+      "addr": 8195,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ボクには、普通の巫女に見えるけどね。\n　まあ、君が言うならそうなんだろうね。\n　近付かないようにしておくよ。\n　巻き込まれるのは御免だからね」",
+      "en": "\"Looks normal to me, but if you say so, I'll steer clear. Don't need that kind of trouble.\""
+    },
+    {
+      "id": "ini1201.txt:0x020e4",
+      "sub": "ini1201.txt",
+      "addr": 8420,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「ふふ……\n　ダークスさんなら、喜んで巻き込まれるのに」",
+      "en": "\"Heh... Darkus would jump right into it with a grin.\""
+    },
+    {
+      "id": "ini1201.txt:0x02171",
+      "sub": "ini1201.txt",
+      "addr": 8561,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ボクをあんな見境無しと一緒にしないでくれるか\n　な。\n　ショックだから」",
+      "en": "\"Please don't lump me in with an indiscriminate lecher like him. That hurts.\""
+    },
+    {
+      "id": "ini1201.txt:0x021dd",
+      "sub": "ini1201.txt",
+      "addr": 8669,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「ははは、悪かった」",
+      "en": "\"Hahaha, my bad.\""
+    },
+    {
+      "id": "ini1201.txt:0x022b9",
+      "sub": "ini1201.txt",
+      "addr": 8889,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「ダークス君。\n　頑張っているみたいだね」",
+      "en": "\"Sounds like Darkus is hard at work.\""
+    },
+    {
+      "id": "ini1201.txt:0x0230a",
+      "sub": "ini1201.txt",
+      "addr": 8970,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「噂で、色々と聞くようになったよ」",
+      "en": "\"I've been hearing all kinds of rumors about him.\""
+    },
+    {
+      "id": "ini1201.txt:0x023b2",
+      "sub": "ini1201.txt",
+      "addr": 9138,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「ははは。\n　相変わらずの女好きでか？」",
+      "en": "\"Hahaha. Still chasing skirts as usual?\""
+    },
+    {
+      "id": "ini1201.txt:0x02401",
+      "sub": "ini1201.txt",
+      "addr": 9217,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「それもありますけどね。\n　なんでも、冒険者をやっていた時より、弱くなっ\n　ているみたいなんですよ」",
+      "en": "\"That too, sure. Word is he's gotten weaker than back when he was an adventurer.\""
+    },
+    {
+      "id": "ini1201.txt:0x02485",
+      "sub": "ini1201.txt",
+      "addr": 9349,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「ほう……」",
+      "en": "\"Oh...?\""
+    },
+    {
+      "id": "ini1201.txt:0x024b7",
+      "sub": "ini1201.txt",
+      "addr": 9399,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「その代わり、彼の周りを魔物が固めているようで\n　手強いらしく」",
+      "en": "\"To make up for it, he surrounds himself with monsters, so he's still a tough fight.\""
+    },
+    {
+      "id": "ini1201.txt:0x02516",
+      "sub": "ini1201.txt",
+      "addr": 9494,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「ふふ。\n　なに、出会ったら斬ってやる」",
+      "en": "\"Heh. No matter. If I run into him, I'll cut him down.\""
+    },
+    {
+      "id": "ini1201.txt:0x02565",
+      "sub": "ini1201.txt",
+      "addr": 9573,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「探しに行ったりはしないのですか？」",
+      "en": "\"You aren't going to go looking for him?\""
+    },
+    {
+      "id": "ini1201.txt:0x025a7",
+      "sub": "ini1201.txt",
+      "addr": 9639,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ジョン",
+      "jp": "「賞金でも懸かっていりゃ別だがな。\n　なんでわざわざ、俺があの馬鹿を探しにいかなきゃ\n　いけないんだ」",
+      "en": "\"Maybe if there were a bounty on his head. Why else would I hunt down that idiot?\""
+    },
+    {
+      "id": "ini1201.txt:0x0262d",
+      "sub": "ini1201.txt",
+      "addr": 9773,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「遭遇した時に、斬ってやる程度で十分だ」",
+      "en": "\"Slashing him when our paths cross is plenty.\""
+    },
+    {
+      "id": "ini1201.txt:0x0267b",
+      "sub": "ini1201.txt",
+      "addr": 9851,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「……確かに」",
+      "en": "\"...Fair point.\""
+    },
+    {
+      "id": "ini1201.txt:0x02775",
+      "sub": "ini1201.txt",
+      "addr": 10101,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "アヤカ",
+      "jp": "「む……」",
+      "en": "\"Hmph...\""
+    },
+    {
+      "id": "ini1201.txt:0x0279d",
+      "sub": "ini1201.txt",
+      "addr": 10141,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "キャス",
+      "jp": "「む……」",
+      "en": "\"Hmph...\""
+    },
+    {
+      "id": "ini1201.txt:0x0282d",
+      "sub": "ini1201.txt",
+      "addr": 10285,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「あの二人、何をしてるんだ？」",
+      "en": "\"What are those two doing?\""
+    },
+    {
+      "id": "ini1201.txt:0x02871",
+      "sub": "ini1201.txt",
+      "addr": 10353,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「いや、妙なライバル意識があるみたいで」",
+      "en": "\"Seems they've developed some weird rivalry.\""
+    },
+    {
+      "id": "ini1201.txt:0x028b7",
+      "sub": "ini1201.txt",
+      "addr": 10423,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「はぁ？」",
+      "en": "\"Huh?\""
+    },
+    {
+      "id": "ini1201.txt:0x029af",
+      "sub": "ini1201.txt",
+      "addr": 10671,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「いやー、負けた負けた」",
+      "en": "\"Man, I totally lost.\""
+    },
+    {
+      "id": "ini1201.txt:0x029e5",
+      "sub": "ini1201.txt",
+      "addr": 10725,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「ははは。\n　腕の一本でも折ってやったのか？」",
+      "en": "\"Hahaha. Did you at least break one of his arms?\""
+    },
+    {
+      "id": "ini1201.txt:0x02a34",
+      "sub": "ini1201.txt",
+      "addr": 10804,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "タツマキ",
+      "jp": "「無理無理。\n　本人はまだまだだけど、魔物を使うのが上手くなっ\n　ちゃってるよ」",
+      "en": "\"No chance. He's still rusty himself, sure, but he's gotten scary good with monsters.\""
+    },
+    {
+      "id": "ini1201.txt:0x02aa4",
+      "sub": "ini1201.txt",
+      "addr": 10916,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「適応力の高い奴だ」",
+      "en": "\"Always was quick to adapt.\""
+    },
+    {
+      "id": "ini1201.txt:0x02ad8",
+      "sub": "ini1201.txt",
+      "addr": 10968,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「冒険者やってるよりも、似合ってはいたよ」",
+      "en": "\"Honestly, it suits him better than adventuring ever did.\""
+    },
+    {
+      "id": "ini1201.txt:0x02b20",
+      "sub": "ini1201.txt",
+      "addr": 11040,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「ははは」",
+      "en": "\"Hahaha.\""
+    },
+    {
+      "id": "ini1201.txt:0x02c16",
+      "sub": "ini1201.txt",
+      "addr": 11286,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「おっ、険相が取れたな」",
+      "en": "\"Hey, that grim look on your face is gone.\""
+    },
+    {
+      "id": "ini1201.txt:0x02c54",
+      "sub": "ini1201.txt",
+      "addr": 11348,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「そんなに悪い顔をしてたかな」",
+      "en": "\"Did I really look that bad?\""
+    },
+    {
+      "id": "ini1201.txt:0x02c90",
+      "sub": "ini1201.txt",
+      "addr": 11408,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「かなりな。\n　悪魔にでも魅入られていたのか？」",
+      "en": "\"Pretty bad. Did a demon possess you or something?\""
+    },
+    {
+      "id": "ini1201.txt:0x02ce7",
+      "sub": "ini1201.txt",
+      "addr": 11495,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「あ、ああ。\n　まあ、そんなところだね」",
+      "en": "\"Y-Yeah. Something like that.\""
+    },
+    {
+      "id": "ini1201.txt:0x02d2e",
+      "sub": "ini1201.txt",
+      "addr": 11566,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「で、ダークスに返り討ちにあったと」",
+      "en": "\"And then Darkus beat the crap out of you.\""
+    },
+    {
+      "id": "ini1201.txt:0x02d78",
+      "sub": "ini1201.txt",
+      "addr": 11640,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「目を覚ましに行ったんだよ」",
+      "en": "\"I went there to snap myself out of it.\""
+    },
+    {
+      "id": "ini1201.txt:0x02db2",
+      "sub": "ini1201.txt",
+      "addr": 11698,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「そういう事にしてやろう。\n　よし、酒でも付き合え」",
+      "en": "\"Sure, we'll go with that. Come on, join me for a drink.\""
+    },
+    {
+      "id": "ini1201.txt:0x02e0d",
+      "sub": "ini1201.txt",
+      "addr": 11789,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「仕方が無いな」",
+      "en": "\"Guess I don't have a choice.\""
+    },
+    {
+      "id": "ini1201.txt:0x02f11",
+      "sub": "ini1201.txt",
+      "addr": 12049,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「おや、出かけるのかい？」",
+      "en": "\"Oh, heading out somewhere?\""
+    },
+    {
+      "id": "ini1201.txt:0x02f49",
+      "sub": "ini1201.txt",
+      "addr": 12105,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「ああ、ちょっと遠方に金儲けの話があってな。\n　しばらく不在にする」",
+      "en": "\"Yeah, got a lucrative job out of town. I'll be away for a while.\""
+    },
+    {
+      "id": "ini1201.txt:0x02fb4",
+      "sub": "ini1201.txt",
+      "addr": 12212,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「じゃあ、居ない間がチャンスだね。\n　こっちはこっちで頑張ってるよ」",
+      "en": "\"My chance while you're gone, then. I'll keep busy here.\""
+    },
+    {
+      "id": "ini1201.txt:0x03017",
+      "sub": "ini1201.txt",
+      "addr": 12311,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「うう、身体が二つ欲しい」",
+      "en": "\"Gah, I wish there were two of me.\""
+    },
+    {
+      "id": "ini1201.txt:0x03125",
+      "sub": "ini1201.txt",
+      "addr": 12581,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「この間さ……\n　君がどぶ掃除をしているのを見たんだけど」",
+      "en": "\"Hey, the other day... I saw you cleaning out a drainage ditch.\""
+    },
+    {
+      "id": "ini1201.txt:0x0317e",
+      "sub": "ini1201.txt",
+      "addr": 12670,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「ああ、依頼があってな」",
+      "en": "\"Yeah, took a commission for it.\""
+    },
+    {
+      "id": "ini1201.txt:0x031ea",
+      "sub": "ini1201.txt",
+      "addr": 12778,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「し、仕事は選んだ方が良いと思うよ」",
+      "en": "\"Y-You really ought to be a bit pickier about your jobs.\""
+    },
+    {
+      "id": "ini1201.txt:0x0322c",
+      "sub": "ini1201.txt",
+      "addr": 12844,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「金になるなら、仕事は選ばない。\n　これが俺のモットーだ」",
+      "en": "\"If it pays, I don't turn it down. That's my motto.\""
+    },
+    {
+      "id": "ini1201.txt:0x0328d",
+      "sub": "ini1201.txt",
+      "addr": 12941,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「は、はぁ」",
+      "en": "\"R-Right...\""
+    },
+    {
+      "id": "ini1201.txt:0x0338d",
+      "sub": "ini1201.txt",
+      "addr": 13197,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「君がお金好きなのは知っているが……」",
+      "en": "\"I know how much you love money, but...\""
+    },
+    {
+      "id": "ini1201.txt:0x033d9",
+      "sub": "ini1201.txt",
+      "addr": 13273,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「名誉と金なら、どっちが良いんだい？」",
+      "en": "\"Between honor and gold, which would you pick?\""
+    },
+    {
+      "id": "ini1201.txt:0x0341d",
+      "sub": "ini1201.txt",
+      "addr": 13341,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「名誉だ」",
+      "en": "\"Honor.\""
+    },
+    {
+      "id": "ini1201.txt:0x0344d",
+      "sub": "ini1201.txt",
+      "addr": 13389,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「意外だね」",
+      "en": "\"Well, that's a surprise.\""
+    },
+    {
+      "id": "ini1201.txt:0x03477",
+      "sub": "ini1201.txt",
+      "addr": 13431,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「金はその場だが、名誉は長々と金を呼ぶ」",
+      "en": "\"Gold is one-time, but honor brings in gold for years.\""
+    },
+    {
+      "id": "ini1201.txt:0x034f3",
+      "sub": "ini1201.txt",
+      "addr": 13555,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「……意外じゃなくなったよ」",
+      "en": "\"...And now I'm not surprised anymore.\""
+    },
+    {
+      "id": "ini1201.txt:0x035b0",
+      "sub": "ini1201.txt",
+      "addr": 13744,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「ははは。\n　さあ、稼ぐぞー！」",
+      "en": "\"Hahaha! Time to rake it in!\""
+    },
+    {
+      "id": "ini1201.txt:0x035f5",
+      "sub": "ini1201.txt",
+      "addr": 13813,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「ジョンさん。\n　乗ってるなぁ」",
+      "en": "\"John's really on a roll today.\""
+    },
+    {
+      "id": "ini1201.txt:0x036b7",
+      "sub": "ini1201.txt",
+      "addr": 14007,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「お宝はどこかなー♪」",
+      "en": "\"Now where's all the treasure~\""
+    },
+    {
+      "id": "ini1201.txt:0x036eb",
+      "sub": "ini1201.txt",
+      "addr": 14059,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「お、発見♪」",
+      "en": "\"Ooh, found some!\""
+    },
+    {
+      "id": "ini1201.txt:0x03717",
+      "sub": "ini1201.txt",
+      "addr": 14103,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「ふふふ……」",
+      "en": "\"Heh heh heh...\""
+    },
+    {
+      "id": "ini1201.txt:0x037c6",
+      "sub": "ini1201.txt",
+      "addr": 14278,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「金を置いて、逃げれば許してやる」",
+      "en": "\"Drop your gold and run, and I'll let you live.\""
+    },
+    {
+      "id": "ini1201.txt:0x0380c",
+      "sub": "ini1201.txt",
+      "addr": 14348,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「おお、ジョンさん。\n　魔物相手にも寛容だ」",
+      "en": "\"Whoa, John! Showing mercy even to monsters!\""
+    },
+    {
+      "id": "ini1201.txt:0x03857",
+      "sub": "ini1201.txt",
+      "addr": 14423,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「そして、また金を持って立ちはだかるが良い」",
+      "en": "\"Then come back later with even more gold to block my path.\""
+    },
+    {
+      "id": "ini1201.txt:0x038a7",
+      "sub": "ini1201.txt",
+      "addr": 14503,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「そして強欲！」",
+      "en": "\"And pure greed!\""
+    },
+    {
+      "id": "ini1201.txt:0x038db",
+      "sub": "ini1201.txt",
+      "addr": 14555,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「これこそがジョンさん！\n　ナンバーワン冒険者と呼ばれるだけはあるぜ！」",
+      "en": "\"That's our John! No wonder they call him the number-one adventurer!\""
+    },
+    {
+      "id": "ini1201.txt:0x039ea",
+      "sub": "ini1201.txt",
+      "addr": 14826,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「ジョンさん……？\n　あれ？」",
+      "en": "\"John...? Huh?\""
+    },
+    {
+      "id": "ini1201.txt:0x03a27",
+      "sub": "ini1201.txt",
+      "addr": 14887,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「ああ、ここだ。\n　どうした？」",
+      "en": "\"Yeah, right here. What's up?\""
+    },
+    {
+      "id": "ini1201.txt:0x03a6c",
+      "sub": "ini1201.txt",
+      "addr": 14956,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「仕事の話だけど……\n　本を読んでいたのか？」",
+      "en": "\"About that job... Wait, were you reading a book?\""
+    },
+    {
+      "id": "ini1201.txt:0x03ab9",
+      "sub": "ini1201.txt",
+      "addr": 15033,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「うむ。\n　本を読むぐらいの事はせねばな」",
+      "en": "\"Mm. A man ought to read now and then.\""
+    },
+    {
+      "id": "ini1201.txt:0x03b08",
+      "sub": "ini1201.txt",
+      "addr": 15112,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「何を読んで……その背表紙！\n　クレス家の野望か！」",
+      "en": "\"What are you... Wait, that spine! Is that Ambition of House Cress?!\""
+    },
+    {
+      "id": "ini1201.txt:0x03b5b",
+      "sub": "ini1201.txt",
+      "addr": 15195,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「う、うむ」",
+      "en": "\"M-Mm.\""
+    },
+    {
+      "id": "ini1201.txt:0x03b8b",
+      "sub": "ini1201.txt",
+      "addr": 15243,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「六巻の絶望編と八巻の温泉編は必読だな。\n　よし、仲間を集めて語り明かそうぜ」",
+      "en": "\"Volume 6's Despair arc and Volume 8's Hot Spring arc are must-reads! Let's get the guys and talk all night!\""
+    },
+    {
+      "id": "ini1201.txt:0x03bf8",
+      "sub": "ini1201.txt",
+      "addr": 15352,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「す、すまん。\n　まだ四巻だ」",
+      "en": "\"S-Sorry. I'm only on volume four.\""
+    },
+    {
+      "id": "ini1201.txt:0x03cdd",
+      "sub": "ini1201.txt",
+      "addr": 15581,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「おーい、ジョンさーん」",
+      "en": "\"Heeey, John!\""
+    },
+    {
+      "id": "ini1201.txt:0x03d13",
+      "sub": "ini1201.txt",
+      "addr": 15635,
+      "op": "0x02",
+      "line_count": 4,
+      "speaker_jp": "ジョン",
+      "jp": "「食事中だ。\n　ん？\n　どうした？\n　変な顔をして」",
+      "en": "\"I'm eating. Hm? What's with the weird look?\""
+    },
+    {
+      "id": "ini1201.txt:0x03d6e",
+      "sub": "ini1201.txt",
+      "addr": 15726,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「い、いや、アスパラガスの食べ方が……」",
+      "en": "\"N-Nothing, it's just the way you're eating that asparagus...\""
+    },
+    {
+      "id": "ini1201.txt:0x03db4",
+      "sub": "ini1201.txt",
+      "addr": 15796,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「変か？\n　昔、ダークスから教えて貰った食べ方なんだが」",
+      "en": "\"Is it weird? Darkus taught me to eat it like this ages ago.\""
+    },
+    {
+      "id": "ini1201.txt:0x03e11",
+      "sub": "ini1201.txt",
+      "addr": 15889,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「い、一般的では……ないと思う」",
+      "en": "\"I don't think... that's the normal way.\""
+    },
+    {
+      "id": "ini1201.txt:0x03ef1",
+      "sub": "ini1201.txt",
+      "addr": 16113,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「俺、妖精が見えるんだ」",
+      "en": "\"I can see fairies.\""
+    },
+    {
+      "id": "ini1201.txt:0x03f2d",
+      "sub": "ini1201.txt",
+      "addr": 16173,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「え？\n　あ、ああ……まあ、普通に居ますから。\n　見えてもおかしくないでしょう」",
+      "en": "\"Huh? Oh, right... Well, they're real, so seeing them isn't weird.\""
+    },
+    {
+      "id": "ini1201.txt:0x03f9d",
+      "sub": "ini1201.txt",
+      "addr": 16285,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「いや、そうじゃなくてだな……」",
+      "en": "\"No, that's not what I mean...\""
+    },
+    {
+      "id": "ini1201.txt:0x03fe1",
+      "sub": "ini1201.txt",
+      "addr": 16353,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「ん？」",
+      "en": "\"Hm?\""
+    },
+    {
+      "id": "ini1201.txt:0x04007",
+      "sub": "ini1201.txt",
+      "addr": 16391,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「昨日、徹夜だったからか……\n　この辺りに……ほら」",
+      "en": "\"Maybe 'cause I pulled an all-nighter... Right over here, look.\""
+    },
+    {
+      "id": "ini1201.txt:0x04060",
+      "sub": "ini1201.txt",
+      "addr": 16480,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「ジョンさん。\n　それ、本物の妖精です」",
+      "en": "\"John. That's an actual fairy.\""
+    },
+    {
+      "id": "ini1201.txt:0x040a7",
+      "sub": "ini1201.txt",
+      "addr": 16551,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「え？」",
+      "en": "\"Huh?\""
+    },
+    {
+      "id": "ini1201.txt:0x040d3",
+      "sub": "ini1201.txt",
+      "addr": 16595,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「リアルに妖精にからかわれているだけです。\n　叩いてやってください」",
+      "en": "\"A real fairy's just messing with you. Swat it away.\""
+    },
+    {
+      "id": "ini1201.txt:0x04136",
+      "sub": "ini1201.txt",
+      "addr": 16694,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「そうなのか？」",
+      "en": "\"Seriously?\""
+    },
+    {
+      "id": "ini1201.txt:0x0416a",
+      "sub": "ini1201.txt",
+      "addr": 16746,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「寝てない時に見える妖精は、四日目からですから」",
+      "en": "\"Sleep-deprivation fairies don't show up until day four.\""
+    },
+    {
+      "id": "ini1201.txt:0x0423b",
+      "sub": "ini1201.txt",
+      "addr": 16955,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「ロームスは……」",
+      "en": "\"Lomus is...\""
+    },
+    {
+      "id": "ini1201.txt:0x0426b",
+      "sub": "ini1201.txt",
+      "addr": 17003,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「見た目とは違い、俺とかよりも年上だろう」",
+      "en": "\"Looks aside, she's probably older than us, right?\""
+    },
+    {
+      "id": "ini1201.txt:0x042b9",
+      "sub": "ini1201.txt",
+      "addr": 17081,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「そうだろうな。\n　それがどうしたんだ？」",
+      "en": "\"Probably. Why bring it up?\""
+    },
+    {
+      "id": "ini1201.txt:0x04302",
+      "sub": "ini1201.txt",
+      "addr": 17154,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「ダークスにやられたのかなぁと」",
+      "en": "\"Just wondering if Darkus had his way with her.\""
+    },
+    {
+      "id": "ini1201.txt:0x04346",
+      "sub": "ini1201.txt",
+      "addr": 17222,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「あー……」",
+      "en": "\"Ahhh...\""
+    },
+    {
+      "id": "ini1201.txt:0x04370",
+      "sub": "ini1201.txt",
+      "addr": 17264,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「あれ、ダークスが手を出さない外見なんだよなぁ」",
+      "en": "\"She doesn't really look like the type Darkus goes for, though.\""
+    },
+    {
+      "id": "ini1201.txt:0x043c4",
+      "sub": "ini1201.txt",
+      "addr": 17348,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「そうかもしれないが……\n　どうでもよくないか？」",
+      "en": "\"Maybe not, but... who really cares?\""
+    },
+    {
+      "id": "ini1201.txt:0x04415",
+      "sub": "ini1201.txt",
+      "addr": 17429,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「……確かに」",
+      "en": "\"...Fair point.\""
+    },
+    {
+      "id": "ini1201.txt:0x044e3",
+      "sub": "ini1201.txt",
+      "addr": 17635,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「パン屋のウィットニーが来ているだって？」",
+      "en": "\"Whitney the baker is in town?!\""
+    },
+    {
+      "id": "ini1201.txt:0x04531",
+      "sub": "ini1201.txt",
+      "addr": 17713,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「ああ」",
+      "en": "\"Yeah.\""
+    },
+    {
+      "id": "ini1201.txt:0x04557",
+      "sub": "ini1201.txt",
+      "addr": 17751,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「どこだ？」",
+      "en": "\"Where?!\""
+    },
+    {
+      "id": "ini1201.txt:0x04587",
+      "sub": "ini1201.txt",
+      "addr": 17799,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「謎を探して迷宮に入っていった」",
+      "en": "\"Headed into the dungeon looking for mysteries.\""
+    },
+    {
+      "id": "ini1201.txt:0x045c5",
+      "sub": "ini1201.txt",
+      "addr": 17861,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「追いかけるぞ！」",
+      "en": "\"We're going after her!\""
+    },
+    {
+      "id": "ini1201.txt:0x045fb",
+      "sub": "ini1201.txt",
+      "addr": 17915,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「そりゃ、構わないけど……\n　パンなら売り切れらしいぞ」",
+      "en": "\"Sure, whatever, but... I heard her bread's already sold out.\""
+    },
+    {
+      "id": "ini1201.txt:0x04652",
+      "sub": "ini1201.txt",
+      "addr": 18002,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ジョン",
+      "jp": "「俺はパンが欲しいんじゃない。\n　サインが欲しいんだ」",
+      "en": "\"I don't want her bread. I want her autograph.\""
+    },
+    {
+      "id": "ini1201.txt:0x046ad",
+      "sub": "ini1201.txt",
+      "addr": 18093,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「なんだ。\n　ファンなのか？」",
+      "en": "\"What, you're a fan?\""
+    },
+    {
+      "id": "ini1201.txt:0x046ea",
+      "sub": "ini1201.txt",
+      "addr": 18154,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ジョン",
+      "jp": "「いや、高値で売れる」",
+      "en": "\"Nah, it sells for a fortune.\""
+    },
+    {
+      "id": "ini1201.txt:0x04724",
+      "sub": "ini1201.txt",
+      "addr": 18212,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "戦士な冒険者",
+      "jp": "「……飾ろうよ」",
+      "en": "\"...Just frame it, man.\""
+    }
+  ]
+}

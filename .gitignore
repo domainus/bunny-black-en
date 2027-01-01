@@ -1,0 +1,20 @@
+# Copyrighted game files & build artifacts (never commit)
+extracted/
+work/
+dist/
+*.vfs
+*.vfl
+*.dat
+*.exe
+*.dll
+*.box
+*.obj
+*.agf
+*.aog
+*.ogg
+*.wav
+*.bmp
+*.png
+*.sav/
+__pycache__/
+*.pyc

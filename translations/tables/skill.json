@@ -1,0 +1,7689 @@
+{
+  "table": "skill",
+  "source_files": [
+    "skill.obj"
+  ],
+  "cols": {
+    "107": "tier1",
+    "114": "tier2",
+    "121": "tier3",
+    "128": "tier4",
+    "163": "usage",
+    "164": "flavor"
+  },
+  "count": 548,
+  "entries": [
+    {
+      "id": "skill:tier1:0000",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "剣撃",
+      "en": "Slash",
+      "context": "剣撃"
+    },
+    {
+      "id": "skill:tier2:0001",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "斬剣撃",
+      "en": "Keen Slash",
+      "context": "剣撃"
+    },
+    {
+      "id": "skill:tier3:0002",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "重斬撃",
+      "en": "Heavy Slash",
+      "context": "剣撃"
+    },
+    {
+      "id": "skill:usage:0003",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 2,
+      "jp": "前列に居る場合のみ使用可能。|前列に居る敵一体を攻撃。",
+      "en": "Usable only from the front row.|Attacks one enemy in the front row.",
+      "context": "剣撃"
+    },
+    {
+      "id": "skill:flavor:0004",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "斬る系（剣、刀、両手剣、槍、斧、ナイフ、手裏剣）攻撃の基礎。",
+      "en": "Basic slashing attack (swords, katanas, greatswords, spears, axes, knives, shuriken).",
+      "context": "剣撃"
+    },
+    {
+      "id": "skill:tier1:0005",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "乱舞斬",
+      "en": "Flurry Slash",
+      "context": "乱舞斬"
+    },
+    {
+      "id": "skill:tier2:0006",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "重乱舞斬",
+      "en": "Heavy Flurry Slash",
+      "context": "乱舞斬"
+    },
+    {
+      "id": "skill:usage:0007",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 2,
+      "jp": "前列に居る場合のみ使用可能。|前列に居る複数の敵に数回攻撃。",
+      "en": "Usable only from the front row.|Strikes multiple front-row enemies several times.",
+      "context": "乱舞斬"
+    },
+    {
+      "id": "skill:flavor:0008",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "レベルが上がると攻撃回数が増えるかも。",
+      "en": "Higher skill levels may add more hits.",
+      "context": "乱舞斬"
+    },
+    {
+      "id": "skill:tier1:0009",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "秘剣・鶯",
+      "en": "Secret Blade: Warbler",
+      "context": "秘剣・鶯"
+    },
+    {
+      "id": "skill:tier2:0010",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "秘剣・雲雀",
+      "en": "Secret Blade: Skylark",
+      "context": "秘剣・鶯"
+    },
+    {
+      "id": "skill:tier3:0011",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "秘剣・十姉妹",
+      "en": "Secret Blade: Finch",
+      "context": "秘剣・鶯"
+    },
+    {
+      "id": "skill:tier4:0012",
+      "field": "tier4",
+      "cols": [
+        128
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "秘剣・不如帰",
+      "en": "Secret Blade: Cuckoo",
+      "context": "秘剣・鶯"
+    },
+    {
+      "id": "skill:usage:0013",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "前列に居る場合のみ使用可能。|前列に居る敵一体にかなり大きなダメージの攻撃。",
+      "en": "Usable only from the front row.|Deals massive damage to one enemy in the front row.",
+      "context": "秘剣・鶯"
+    },
+    {
+      "id": "skill:flavor:0014",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "必殺技！",
+      "en": "A true finishing move!",
+      "context": "秘剣・鶯"
+    },
+    {
+      "id": "skill:tier1:0015",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "急所斬り",
+      "en": "Vital Slash",
+      "context": "急所斬り"
+    },
+    {
+      "id": "skill:usage:0016",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 2,
+      "jp": "前列に居る場合のみ使用可能。|小ダメージだが、時々、一撃で相手を倒す。",
+      "en": "Usable only from the front row.|Deals light damage, with a chance to kill the target instantly.",
+      "context": "急所斬り"
+    },
+    {
+      "id": "skill:flavor:0017",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 3,
+      "jp": "ボスっぽい相手には無理かも。",
+      "en": "Probably won't work on boss-type foes.",
+      "context": "急所斬り"
+    },
+    {
+      "id": "skill:tier1:0018",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "脅し斬り",
+      "en": "Intimidate Slash",
+      "context": "脅し斬り"
+    },
+    {
+      "id": "skill:usage:0019",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "前列に居る場合のみ使用可能。|攻撃対象者を萎縮状態にする。",
+      "en": "Usable only from the front row.|Attacks and inflicts Weakened on the target.",
+      "context": "脅し斬り"
+    },
+    {
+      "id": "skill:flavor:0020",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "萎縮すると攻撃力が下がります。",
+      "en": "Weakened lowers attack power.",
+      "context": "脅し斬り"
+    },
+    {
+      "id": "skill:tier1:0021",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "挑発斬り",
+      "en": "Provoke Slash",
+      "context": "挑発斬り"
+    },
+    {
+      "id": "skill:usage:0022",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "前列に居る場合のみ使用可能。|攻撃対象者を興奮状態にする。",
+      "en": "Usable only from the front row.|Attacks and inflicts Frenzy on the target.",
+      "context": "挑発斬り"
+    },
+    {
+      "id": "skill:flavor:0023",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "興奮すると攻撃力が上がって、防御力が下がります。",
+      "en": "Frenzy raises attack power but lowers defense.",
+      "context": "挑発斬り"
+    },
+    {
+      "id": "skill:tier1:0024",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "打撃",
+      "en": "Strike",
+      "context": "打撃"
+    },
+    {
+      "id": "skill:tier2:0025",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "好打撃",
+      "en": "Power Strike",
+      "context": "打撃"
+    },
+    {
+      "id": "skill:tier3:0026",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "絶打撃",
+      "en": "Peerless Strike",
+      "context": "打撃"
+    },
+    {
+      "id": "skill:flavor:0027",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "殴る系（槍、杖、ハンマー）攻撃の基礎。|素手状態で唯一使えるスキル。",
+      "en": "Basic blunt attack (spears, staves, hammers).|The only skill usable while unarmed.",
+      "context": "打撃"
+    },
+    {
+      "id": "skill:tier1:0028",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "突き",
+      "en": "Thrust",
+      "context": "突き"
+    },
+    {
+      "id": "skill:tier2:0029",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "重突き",
+      "en": "Heavy Thrust",
+      "context": "突き"
+    },
+    {
+      "id": "skill:usage:0030",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "前列に居る場合のみ使用可能。|前列に居る敵一体に大ダメージの攻撃。",
+      "en": "Usable only from the front row.|Deals heavy damage to one enemy in the front row.",
+      "context": "突き"
+    },
+    {
+      "id": "skill:flavor:0031",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "斬られるよりも痛い打撃もあります。",
+      "en": "Some blunt blows hurt worse than a blade.",
+      "context": "突き"
+    },
+    {
+      "id": "skill:tier1:0032",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "払い",
+      "en": "Sweep",
+      "context": "払い"
+    },
+    {
+      "id": "skill:flavor:0033",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "雑魚を蹴散らすには便利。",
+      "en": "Handy for clearing out weak foes.",
+      "context": "払い"
+    },
+    {
+      "id": "skill:tier1:0034",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "振り回し",
+      "en": "Wild Swing",
+      "context": "振り回し"
+    },
+    {
+      "id": "skill:usage:0035",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "前列に居る場合のみ使用可能。|前列に居る複数の敵に大ダメージの数回攻撃。",
+      "en": "Usable only from the front row.|Deals heavy damage across multiple hits to front-row enemies.",
+      "context": "振り回し"
+    },
+    {
+      "id": "skill:flavor:0036",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "まさに一掃！",
+      "en": "A total wipeout!",
+      "context": "振り回し"
+    },
+    {
+      "id": "skill:tier1:0037",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "弾き飛ばし",
+      "en": "Knockback",
+      "context": "弾き飛ばし"
+    },
+    {
+      "id": "skill:usage:0038",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "前列に居る場合のみ使用可能。|ダメージ後、強制的に一マス後ろに送り込む。",
+      "en": "Usable only from the front row.|Deals damage and forces the target one tile back.",
+      "context": "弾き飛ばし"
+    },
+    {
+      "id": "skill:flavor:0039",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "後ろのマスに別キャラが居れば、そのキャラにもダメージ。",
+      "en": "If another enemy occupies the tile behind them, they take damage too.",
+      "context": "弾き飛ばし"
+    },
+    {
+      "id": "skill:tier1:0040",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "叩き潰し",
+      "en": "Crush",
+      "context": "叩き潰し"
+    },
+    {
+      "id": "skill:tier1:0041",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "射撃",
+      "en": "Shot",
+      "context": "射撃"
+    },
+    {
+      "id": "skill:tier2:0042",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "名人の矢",
+      "en": "Master's Arrow",
+      "context": "射撃"
+    },
+    {
+      "id": "skill:tier3:0043",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "神の矢",
+      "en": "Divine Arrow",
+      "context": "射撃"
+    },
+    {
+      "id": "skill:usage:0044",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "どこからでも、敵一体を攻撃。",
+      "en": "Attacks one enemy from any row.",
+      "context": "射撃"
+    },
+    {
+      "id": "skill:flavor:0045",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "射つ系（弓、ナイフ、手裏剣）攻撃の基礎。",
+      "en": "Basic ranged attack (bows, knives, shuriken).",
+      "context": "射撃"
+    },
+    {
+      "id": "skill:tier1:0046",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "連射",
+      "en": "Rapid Shot",
+      "context": "連射"
+    },
+    {
+      "id": "skill:tier2:0047",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "多連射",
+      "en": "Multi-Shot",
+      "context": "連射"
+    },
+    {
+      "id": "skill:usage:0048",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 2,
+      "jp": "小ダメージだが、複数回攻撃。",
+      "en": "Deals light damage across multiple hits.",
+      "context": "連射"
+    },
+    {
+      "id": "skill:flavor:0049",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "数撃てば当たる。",
+      "en": "Fire enough shots and some will land.",
+      "context": "連射"
+    },
+    {
+      "id": "skill:tier1:0050",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "乱射",
+      "en": "Barrage",
+      "context": "乱射"
+    },
+    {
+      "id": "skill:usage:0051",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 2,
+      "jp": "敵の前面に居るキャラ全てに攻撃。",
+      "en": "Attacks all enemies in the front row.",
+      "context": "乱射"
+    },
+    {
+      "id": "skill:flavor:0052",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "乱射ですが、結構狙ってます。",
+      "en": "Wild as it looks, there's real aim behind it.",
+      "context": "乱射"
+    },
+    {
+      "id": "skill:tier1:0053",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "霰射",
+      "en": "Hail Shot",
+      "context": "霰射"
+    },
+    {
+      "id": "skill:usage:0054",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "全ての敵に攻撃。",
+      "en": "Attacks all enemies.",
+      "context": "霰射"
+    },
+    {
+      "id": "skill:flavor:0055",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "読み：あられうち",
+      "en": "Rains down like a storm of hail.",
+      "context": "霰射"
+    },
+    {
+      "id": "skill:tier1:0056",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "狙い撃ち",
+      "en": "Snipe",
+      "context": "狙い撃ち"
+    },
+    {
+      "id": "skill:usage:0057",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "小ダメージだが、時々、一撃で相手を倒す。",
+      "en": "Deals light damage, with a chance to kill the target instantly.",
+      "context": "狙い撃ち"
+    },
+    {
+      "id": "skill:tier1:0058",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "毒射ち",
+      "en": "Poison Shot",
+      "context": "毒射ち"
+    },
+    {
+      "id": "skill:usage:0059",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "小ダメージ、一定確率で相手を毒状態にする。",
+      "en": "Deals light damage, with a chance to inflict Poison.",
+      "context": "毒射ち"
+    },
+    {
+      "id": "skill:flavor:0060",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "毒状態になると毎ターン、ダメージを受ける。",
+      "en": "Poisoned targets take damage every turn.",
+      "context": "毒射ち"
+    },
+    {
+      "id": "skill:tier1:0061",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "毒",
+      "en": "Poison",
+      "context": "毒"
+    },
+    {
+      "id": "skill:usage:0062",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "攻撃対象を、一定確率で毒状態にする。",
+      "en": "Chance to inflict Poison on one enemy.",
+      "context": "毒"
+    },
+    {
+      "id": "skill:flavor:0063",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "毒＝毎ターンダメージです。",
+      "en": "Poison = takes damage every turn.",
+      "context": "毒"
+    },
+    {
+      "id": "skill:tier1:0064",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "毒の霧",
+      "en": "Poison Mist",
+      "context": "毒の霧"
+    },
+    {
+      "id": "skill:usage:0065",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "相手を全て、一定確率で毒状態にする。",
+      "en": "Chance to inflict Poison on all enemies.",
+      "context": "毒の霧"
+    },
+    {
+      "id": "skill:flavor:0066",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "命中率は悪くても、全員にやれば……",
+      "en": "Low accuracy, sure, but cast it on everyone and...",
+      "context": "毒の霧"
+    },
+    {
+      "id": "skill:tier1:0067",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "毒界",
+      "en": "Poison Field",
+      "context": "毒界"
+    },
+    {
+      "id": "skill:usage:0068",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、味方全員を高確率で毒状態にする。",
+      "en": "High chance to inflict Poison on all enemies and allies.",
+      "context": "毒界"
+    },
+    {
+      "id": "skill:flavor:0069",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 8,
+      "jp": "敵も味方も巻き込むので注意です。",
+      "en": "Hits allies as well as enemies, so watch out.",
+      "context": "毒界"
+    },
+    {
+      "id": "skill:tier1:0070",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "石化",
+      "en": "Petrify",
+      "context": "石化"
+    },
+    {
+      "id": "skill:usage:0071",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "攻撃対象を、一定確率で石化状態にする。",
+      "en": "Chance to inflict Petrification on one enemy.",
+      "context": "石化"
+    },
+    {
+      "id": "skill:flavor:0072",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "石化＝かなり動けません。",
+      "en": "Petrified = immobilized for a long time.",
+      "context": "石化"
+    },
+    {
+      "id": "skill:tier1:0073",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "石化の霧",
+      "en": "Petrify Mist",
+      "context": "石化の霧"
+    },
+    {
+      "id": "skill:usage:0074",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全員を、一定確率で石化状態にする。",
+      "en": "Chance to inflict Petrification on all enemies.",
+      "context": "石化の霧"
+    },
+    {
+      "id": "skill:flavor:0075",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "全員が石化すれば、勝利は目前。",
+      "en": "Turn them all to stone, and victory is yours.",
+      "context": "石化の霧"
+    },
+    {
+      "id": "skill:tier1:0076",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "石界",
+      "en": "Petrify Field",
+      "context": "石界"
+    },
+    {
+      "id": "skill:usage:0077",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、味方全員を高確率で石化状態にする。",
+      "en": "High chance to inflict Petrification on all enemies and allies.",
+      "context": "石界"
+    },
+    {
+      "id": "skill:tier1:0078",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "麻痺",
+      "en": "Paralyze",
+      "context": "麻痺"
+    },
+    {
+      "id": "skill:usage:0079",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "攻撃対象を、一定確率で麻痺状態にする。",
+      "en": "Chance to inflict Paralysis on one enemy.",
+      "context": "麻痺"
+    },
+    {
+      "id": "skill:flavor:0080",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "麻痺＝動けません。",
+      "en": "Paralyzed = unable to act.",
+      "context": "麻痺"
+    },
+    {
+      "id": "skill:tier1:0081",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "麻痺の霧",
+      "en": "Paralyze Mist",
+      "context": "麻痺の霧"
+    },
+    {
+      "id": "skill:usage:0082",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全員を、一定確率で麻痺状態にする。",
+      "en": "Chance to inflict Paralysis on all enemies.",
+      "context": "麻痺の霧"
+    },
+    {
+      "id": "skill:flavor:0083",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "麻痺は回復しやすいです。",
+      "en": "Paralysis tends to wear off quickly.",
+      "context": "麻痺の霧"
+    },
+    {
+      "id": "skill:tier1:0084",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "麻界",
+      "en": "Paralyze Field",
+      "context": "麻界"
+    },
+    {
+      "id": "skill:usage:0085",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、味方全員を高確率で麻痺状態にする。",
+      "en": "High chance to inflict Paralysis on all enemies and allies.",
+      "context": "麻界"
+    },
+    {
+      "id": "skill:tier1:0086",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "混乱",
+      "en": "Confuse",
+      "context": "混乱"
+    },
+    {
+      "id": "skill:usage:0087",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "攻撃対象を、一定確率で混乱状態にする。",
+      "en": "Chance to inflict Confusion on one enemy.",
+      "context": "混乱"
+    },
+    {
+      "id": "skill:flavor:0088",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "混乱＝行動が変になります。",
+      "en": "Confused = acts erratically.",
+      "context": "混乱"
+    },
+    {
+      "id": "skill:tier1:0089",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "混乱の霧",
+      "en": "Confuse Mist",
+      "context": "混乱の霧"
+    },
+    {
+      "id": "skill:usage:0090",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全員を、一定確率で混乱状態にする。",
+      "en": "Chance to inflict Confusion on all enemies.",
+      "context": "混乱の霧"
+    },
+    {
+      "id": "skill:flavor:0091",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "あまり過信しないように。",
+      "en": "Don't rely on it too heavily.",
+      "context": "混乱の霧"
+    },
+    {
+      "id": "skill:tier1:0092",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "混界",
+      "en": "Confuse Field",
+      "context": "混界"
+    },
+    {
+      "id": "skill:usage:0093",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、味方全員を高確率で混乱状態にする。",
+      "en": "High chance to inflict Confusion on all enemies and allies.",
+      "context": "混界"
+    },
+    {
+      "id": "skill:tier1:0094",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "暗闇",
+      "en": "Blind",
+      "context": "暗闇"
+    },
+    {
+      "id": "skill:usage:0095",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "攻撃対象を、一定確率で暗闇状態にする。",
+      "en": "Chance to inflict Blind on one enemy.",
+      "context": "暗闇"
+    },
+    {
+      "id": "skill:flavor:0096",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "暗闇＝命中率、回避率が下がります。",
+      "en": "Blinded = lowers accuracy and evasion.",
+      "context": "暗闇"
+    },
+    {
+      "id": "skill:tier1:0097",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "暗闇の霧",
+      "en": "Blind Mist",
+      "context": "暗闇の霧"
+    },
+    {
+      "id": "skill:usage:0098",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全員を、一定確率で暗闇状態にする。",
+      "en": "Chance to inflict Blind on all enemies.",
+      "context": "暗闇の霧"
+    },
+    {
+      "id": "skill:flavor:0099",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "うっとおしい敵にどうぞ。",
+      "en": "Great for dealing with annoying foes.",
+      "context": "暗闇の霧"
+    },
+    {
+      "id": "skill:tier1:0100",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "暗界",
+      "en": "Blind Field",
+      "context": "暗界"
+    },
+    {
+      "id": "skill:usage:0101",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、味方全員を高確率で暗闇状態にする。",
+      "en": "High chance to inflict Blind on all enemies and allies.",
+      "context": "暗界"
+    },
+    {
+      "id": "skill:tier1:0102",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "恐怖",
+      "en": "Fear",
+      "context": "恐怖"
+    },
+    {
+      "id": "skill:usage:0103",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "攻撃対象を、一定確率で恐怖状態にする。",
+      "en": "Chance to inflict Fear on one enemy.",
+      "context": "恐怖"
+    },
+    {
+      "id": "skill:flavor:0104",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "恐怖＝時々、行動不能になります。",
+      "en": "Feared = sometimes unable to act.",
+      "context": "恐怖"
+    },
+    {
+      "id": "skill:tier1:0105",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "恐怖の霧",
+      "en": "Fear Mist",
+      "context": "恐怖の霧"
+    },
+    {
+      "id": "skill:usage:0106",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全員を、一定確率で恐怖状態にする。",
+      "en": "Chance to inflict Fear on all enemies.",
+      "context": "恐怖の霧"
+    },
+    {
+      "id": "skill:flavor:0107",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "逃げる事を忘れるぐらい怯えるらしい。",
+      "en": "Supposedly makes them too terrified to even flee.",
+      "context": "恐怖の霧"
+    },
+    {
+      "id": "skill:tier1:0108",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "恐界",
+      "en": "Fear Field",
+      "context": "恐界"
+    },
+    {
+      "id": "skill:usage:0109",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、味方全員を高確率で恐怖状態にする。",
+      "en": "High chance to inflict Fear on all enemies and allies.",
+      "context": "恐界"
+    },
+    {
+      "id": "skill:tier1:0110",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "萎縮",
+      "en": "Weaken",
+      "context": "萎縮"
+    },
+    {
+      "id": "skill:usage:0111",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "攻撃対象を、一定確率で萎縮状態にする。",
+      "en": "Chance to inflict Weakened on one enemy.",
+      "context": "萎縮"
+    },
+    {
+      "id": "skill:flavor:0112",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "萎縮＝攻撃ダメージ半減。",
+      "en": "Weakened = attack damage is halved.",
+      "context": "萎縮"
+    },
+    {
+      "id": "skill:tier1:0113",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "萎縮の霧",
+      "en": "Weaken Mist",
+      "context": "萎縮の霧"
+    },
+    {
+      "id": "skill:usage:0114",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全員を、一定確率で萎縮状態にする。",
+      "en": "Chance to inflict Weakened on all enemies.",
+      "context": "萎縮の霧"
+    },
+    {
+      "id": "skill:flavor:0115",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "強敵相手には必須かも。",
+      "en": "Might be essential against tough foes.",
+      "context": "萎縮の霧"
+    },
+    {
+      "id": "skill:tier1:0116",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "萎界",
+      "en": "Weaken Field",
+      "context": "萎界"
+    },
+    {
+      "id": "skill:usage:0117",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、味方全員を高確率で萎縮状態にする。",
+      "en": "High chance to inflict Weakened on all enemies and allies.",
+      "context": "萎界"
+    },
+    {
+      "id": "skill:tier1:0118",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "興奮",
+      "en": "Frenzy",
+      "context": "興奮"
+    },
+    {
+      "id": "skill:usage:0119",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "攻撃対象を、一定確率で興奮状態にする。",
+      "en": "Chance to inflict Frenzy on one enemy.",
+      "context": "興奮"
+    },
+    {
+      "id": "skill:flavor:0120",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "興奮＝攻撃力上昇、防御力減少。",
+      "en": "Frenzy = raises attack power, lowers defense.",
+      "context": "興奮"
+    },
+    {
+      "id": "skill:tier1:0121",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "興奮の霧",
+      "en": "Frenzy Mist",
+      "context": "興奮の霧"
+    },
+    {
+      "id": "skill:usage:0122",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全員を、一定確率で興奮状態にする。",
+      "en": "Chance to inflict Frenzy on all enemies.",
+      "context": "興奮の霧"
+    },
+    {
+      "id": "skill:flavor:0123",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "攻撃力を上げてしまうので、注意です。",
+      "en": "Watch out, as it boosts their attack power too.",
+      "context": "興奮の霧"
+    },
+    {
+      "id": "skill:tier1:0124",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "興界",
+      "en": "Frenzy Field",
+      "context": "興界"
+    },
+    {
+      "id": "skill:usage:0125",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、味方全員を高確率で興奮状態にする。",
+      "en": "High chance to inflict Frenzy on all enemies and allies.",
+      "context": "興界"
+    },
+    {
+      "id": "skill:usage:0126",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "武器の性能ＵＰ。|攻撃力の高い武器ほど、効果が大きいです。",
+      "en": "Boosts weapon performance.|Stronger weapons gain a bigger bonus.",
+      "context": "武器扱い"
+    },
+    {
+      "id": "skill:flavor:0127",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "所持武器の種類に関わらないので、持ってて損はないかと。",
+      "en": "Works with any weapon type, so it's always worth having.",
+      "context": "武器扱い"
+    },
+    {
+      "id": "skill:usage:0128",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "頭装備の性能ＵＰ。|装備していないと効果がでません。",
+      "en": "Boosts headgear performance.|No effect unless headgear is equipped.",
+      "context": "頭防御"
+    },
+    {
+      "id": "skill:flavor:0129",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "良い頭装備とめぐり合ったら……",
+      "en": "Worth picking up once you find good headgear...",
+      "context": "頭防御"
+    },
+    {
+      "id": "skill:usage:0130",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "盾装備の性能ＵＰ。|装備していないと効果がでません。",
+      "en": "Boosts shield performance.|No effect unless a shield is equipped.",
+      "context": "盾防御"
+    },
+    {
+      "id": "skill:flavor:0131",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "盾装備をする予定が無いなら、不要。",
+      "en": "Skip this if you don't plan on using shields.",
+      "context": "盾防御"
+    },
+    {
+      "id": "skill:usage:0132",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "身体装備の性能ＵＰ。|装備していないと効果がでません。",
+      "en": "Boosts body armor performance.|No effect unless body armor is equipped.",
+      "context": "身体防御"
+    },
+    {
+      "id": "skill:flavor:0133",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "体装備は何かするだろうから、優先的に。",
+      "en": "Everyone wears body armor, so prioritize this.",
+      "context": "身体防御"
+    },
+    {
+      "id": "skill:usage:0134",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "腕装備の性能ＵＰ。|装備していないと効果がでません。",
+      "en": "Boosts arm gear performance.|No effect unless arm gear is equipped.",
+      "context": "腕防御"
+    },
+    {
+      "id": "skill:flavor:0135",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "良い腕装備を入手する事が困難かも。",
+      "en": "Good arm gear can be hard to come by.",
+      "context": "腕防御"
+    },
+    {
+      "id": "skill:usage:0136",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "足装備の性能ＵＰ。|装備していないと効果がでません。",
+      "en": "Boosts footwear performance.|No effect unless footwear is equipped.",
+      "context": "足防御"
+    },
+    {
+      "id": "skill:flavor:0137",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "これは最後の方かな。",
+      "en": "Probably save this one for last.",
+      "context": "足防御"
+    },
+    {
+      "id": "skill:usage:0138",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "回復薬の効果ＵＰ。|回復魔法には効果がありません。",
+      "en": "Boosts healing potion potency.|Does not affect healing magic.",
+      "context": "薬使い"
+    },
+    {
+      "id": "skill:flavor:0139",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "これを取るぐらいなら、小回復を取った方が便利かも。",
+      "en": "Learning Minor Heal might be more useful than this.",
+      "context": "薬使い"
+    },
+    {
+      "id": "skill:tier1:0140",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "火矢",
+      "en": "Fire Bolt",
+      "context": "火矢"
+    },
+    {
+      "id": "skill:tier2:0141",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "火矢",
+      "en": "Fire Bolt II",
+      "context": "火矢"
+    },
+    {
+      "id": "skill:tier3:0142",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "火矢",
+      "en": "Fire Bolt III",
+      "context": "火矢"
+    },
+    {
+      "id": "skill:usage:0143",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "単体に火属性攻撃。",
+      "en": "Fire-element attack on one enemy.",
+      "context": "火矢"
+    },
+    {
+      "id": "skill:flavor:0144",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 4,
+      "jp": "水属性に特に効果がある。",
+      "en": "Especially effective against Water-element foes.",
+      "context": "火矢"
+    },
+    {
+      "id": "skill:tier1:0145",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "火矢砲",
+      "en": "Fire Cannon",
+      "context": "火矢砲"
+    },
+    {
+      "id": "skill:tier2:0146",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "火矢砲",
+      "en": "Fire Cannon II",
+      "context": "火矢砲"
+    },
+    {
+      "id": "skill:tier3:0147",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "火矢砲",
+      "en": "Fire Cannon III",
+      "context": "火矢砲"
+    },
+    {
+      "id": "skill:usage:0148",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に火属性攻撃。",
+      "en": "Fire-element attack on one enemy column.",
+      "context": "火矢砲"
+    },
+    {
+      "id": "skill:tier1:0149",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "火矢幕",
+      "en": "Fire Curtain",
+      "context": "火矢幕"
+    },
+    {
+      "id": "skill:tier2:0150",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "火矢幕",
+      "en": "Fire Curtain II",
+      "context": "火矢幕"
+    },
+    {
+      "id": "skill:tier3:0151",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "火矢幕",
+      "en": "Fire Curtain III",
+      "context": "火矢幕"
+    },
+    {
+      "id": "skill:usage:0152",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に火属性攻撃。",
+      "en": "Fire-element attack on one enemy row.",
+      "context": "火矢幕"
+    },
+    {
+      "id": "skill:tier1:0153",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "火矢陣",
+      "en": "Fire Array",
+      "context": "火矢陣"
+    },
+    {
+      "id": "skill:tier2:0154",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "大火矢陣",
+      "en": "Grand Fire Array",
+      "context": "火矢陣"
+    },
+    {
+      "id": "skill:tier3:0155",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "真・火矢陣",
+      "en": "True Fire Array",
+      "context": "火矢陣"
+    },
+    {
+      "id": "skill:tier4:0156",
+      "field": "tier4",
+      "cols": [
+        128
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "王・火矢陣",
+      "en": "Sovereign Fire Array",
+      "context": "火矢陣"
+    },
+    {
+      "id": "skill:usage:0157",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に火属性攻撃。",
+      "en": "Fire-element attack on all enemies.",
+      "context": "火矢陣"
+    },
+    {
+      "id": "skill:tier1:0158",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "氷水",
+      "en": "Frost Bolt",
+      "context": "氷水"
+    },
+    {
+      "id": "skill:tier2:0159",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "氷水",
+      "en": "Frost Bolt II",
+      "context": "氷水"
+    },
+    {
+      "id": "skill:tier3:0160",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "氷水",
+      "en": "Frost Bolt III",
+      "context": "氷水"
+    },
+    {
+      "id": "skill:usage:0161",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "単体に水属性攻撃。",
+      "en": "Water-element attack on one enemy.",
+      "context": "氷水"
+    },
+    {
+      "id": "skill:flavor:0162",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 4,
+      "jp": "土属性に特に効果がある。",
+      "en": "Especially effective against Earth-element foes.",
+      "context": "氷水"
+    },
+    {
+      "id": "skill:tier1:0163",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "氷水砲",
+      "en": "Frost Cannon",
+      "context": "氷水砲"
+    },
+    {
+      "id": "skill:tier2:0164",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "氷水砲",
+      "en": "Frost Cannon II",
+      "context": "氷水砲"
+    },
+    {
+      "id": "skill:tier3:0165",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "氷水砲",
+      "en": "Frost Cannon III",
+      "context": "氷水砲"
+    },
+    {
+      "id": "skill:usage:0166",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に水属性攻撃。",
+      "en": "Water-element attack on one enemy column.",
+      "context": "氷水砲"
+    },
+    {
+      "id": "skill:tier1:0167",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "氷水幕",
+      "en": "Frost Curtain",
+      "context": "氷水幕"
+    },
+    {
+      "id": "skill:tier2:0168",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "氷水幕",
+      "en": "Frost Curtain II",
+      "context": "氷水幕"
+    },
+    {
+      "id": "skill:tier3:0169",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "氷水幕",
+      "en": "Frost Curtain III",
+      "context": "氷水幕"
+    },
+    {
+      "id": "skill:usage:0170",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に水属性攻撃。",
+      "en": "Water-element attack on one enemy row.",
+      "context": "氷水幕"
+    },
+    {
+      "id": "skill:tier1:0171",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "氷水陣",
+      "en": "Frost Array",
+      "context": "氷水陣"
+    },
+    {
+      "id": "skill:tier2:0172",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "大氷水陣",
+      "en": "Grand Frost Array",
+      "context": "氷水陣"
+    },
+    {
+      "id": "skill:tier3:0173",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "真・氷水陣",
+      "en": "True Frost Array",
+      "context": "氷水陣"
+    },
+    {
+      "id": "skill:tier4:0174",
+      "field": "tier4",
+      "cols": [
+        128
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "王・氷水陣",
+      "en": "Sovereign Frost Array",
+      "context": "氷水陣"
+    },
+    {
+      "id": "skill:usage:0175",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に水属性攻撃。",
+      "en": "Water-element attack on all enemies.",
+      "context": "氷水陣"
+    },
+    {
+      "id": "skill:tier1:0176",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "岩石",
+      "en": "Stone Blast",
+      "context": "岩石"
+    },
+    {
+      "id": "skill:tier2:0177",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "岩石",
+      "en": "Stone Blast II",
+      "context": "岩石"
+    },
+    {
+      "id": "skill:tier3:0178",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "岩石",
+      "en": "Stone Blast III",
+      "context": "岩石"
+    },
+    {
+      "id": "skill:usage:0179",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵単体に土属性攻撃。",
+      "en": "Earth-element attack on one enemy.",
+      "context": "岩石"
+    },
+    {
+      "id": "skill:flavor:0180",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 4,
+      "jp": "風属性に特に効果がある。",
+      "en": "Especially effective against Wind-element foes.",
+      "context": "岩石"
+    },
+    {
+      "id": "skill:tier1:0181",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "岩石砲",
+      "en": "Stone Cannon",
+      "context": "岩石砲"
+    },
+    {
+      "id": "skill:tier2:0182",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "岩石砲",
+      "en": "Stone Cannon II",
+      "context": "岩石砲"
+    },
+    {
+      "id": "skill:tier3:0183",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "岩石砲",
+      "en": "Stone Cannon III",
+      "context": "岩石砲"
+    },
+    {
+      "id": "skill:usage:0184",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に土属性攻撃。",
+      "en": "Earth-element attack on one enemy column.",
+      "context": "岩石砲"
+    },
+    {
+      "id": "skill:tier1:0185",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "岩石幕",
+      "en": "Stone Curtain",
+      "context": "岩石幕"
+    },
+    {
+      "id": "skill:tier2:0186",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "岩石幕",
+      "en": "Stone Curtain II",
+      "context": "岩石幕"
+    },
+    {
+      "id": "skill:tier3:0187",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "岩石幕",
+      "en": "Stone Curtain III",
+      "context": "岩石幕"
+    },
+    {
+      "id": "skill:usage:0188",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に土属性攻撃。",
+      "en": "Earth-element attack on one enemy row.",
+      "context": "岩石幕"
+    },
+    {
+      "id": "skill:tier1:0189",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "岩石陣",
+      "en": "Stone Array",
+      "context": "岩石陣"
+    },
+    {
+      "id": "skill:tier2:0190",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "大岩石陣",
+      "en": "Grand Stone Array",
+      "context": "岩石陣"
+    },
+    {
+      "id": "skill:tier3:0191",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "真・岩石陣",
+      "en": "True Stone Array",
+      "context": "岩石陣"
+    },
+    {
+      "id": "skill:tier4:0192",
+      "field": "tier4",
+      "cols": [
+        128
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "王・岩石陣",
+      "en": "Sovereign Stone Array",
+      "context": "岩石陣"
+    },
+    {
+      "id": "skill:usage:0193",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に土属性攻撃。",
+      "en": "Earth-element attack on all enemies.",
+      "context": "岩石陣"
+    },
+    {
+      "id": "skill:tier1:0194",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "暴風",
+      "en": "Gale",
+      "context": "暴風"
+    },
+    {
+      "id": "skill:tier2:0195",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "暴風",
+      "en": "Gale II",
+      "context": "暴風"
+    },
+    {
+      "id": "skill:tier3:0196",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "暴風",
+      "en": "Gale III",
+      "context": "暴風"
+    },
+    {
+      "id": "skill:usage:0197",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵単体に風属性攻撃。",
+      "en": "Wind-element attack on one enemy.",
+      "context": "暴風"
+    },
+    {
+      "id": "skill:flavor:0198",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 4,
+      "jp": "火属性に特に効果がある。",
+      "en": "Especially effective against Fire-element foes.",
+      "context": "暴風"
+    },
+    {
+      "id": "skill:tier1:0199",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "暴風砲",
+      "en": "Gale Cannon",
+      "context": "暴風砲"
+    },
+    {
+      "id": "skill:tier2:0200",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "暴風砲",
+      "en": "Gale Cannon II",
+      "context": "暴風砲"
+    },
+    {
+      "id": "skill:tier3:0201",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "暴風砲",
+      "en": "Gale Cannon III",
+      "context": "暴風砲"
+    },
+    {
+      "id": "skill:usage:0202",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に風属性攻撃。",
+      "en": "Wind-element attack on one enemy column.",
+      "context": "暴風砲"
+    },
+    {
+      "id": "skill:tier1:0203",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "暴風幕",
+      "en": "Gale Curtain",
+      "context": "暴風幕"
+    },
+    {
+      "id": "skill:tier2:0204",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "暴風幕",
+      "en": "Gale Curtain II",
+      "context": "暴風幕"
+    },
+    {
+      "id": "skill:tier3:0205",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "暴風幕",
+      "en": "Gale Curtain III",
+      "context": "暴風幕"
+    },
+    {
+      "id": "skill:usage:0206",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に風属性攻撃。",
+      "en": "Wind-element attack on one enemy row.",
+      "context": "暴風幕"
+    },
+    {
+      "id": "skill:tier1:0207",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "暴風陣",
+      "en": "Gale Array",
+      "context": "暴風陣"
+    },
+    {
+      "id": "skill:tier2:0208",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "大暴風陣",
+      "en": "Grand Gale Array",
+      "context": "暴風陣"
+    },
+    {
+      "id": "skill:tier3:0209",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "真・暴風陣",
+      "en": "True Gale Array",
+      "context": "暴風陣"
+    },
+    {
+      "id": "skill:tier4:0210",
+      "field": "tier4",
+      "cols": [
+        128
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "王・暴風陣",
+      "en": "Sovereign Gale Array",
+      "context": "暴風陣"
+    },
+    {
+      "id": "skill:usage:0211",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に風属性攻撃。",
+      "en": "Wind-element attack on all enemies.",
+      "context": "暴風陣"
+    },
+    {
+      "id": "skill:tier1:0212",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "雷撃",
+      "en": "Thunderbolt",
+      "context": "雷撃"
+    },
+    {
+      "id": "skill:tier2:0213",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "雷撃",
+      "en": "Thunderbolt II",
+      "context": "雷撃"
+    },
+    {
+      "id": "skill:tier3:0214",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "雷撃",
+      "en": "Thunderbolt III",
+      "context": "雷撃"
+    },
+    {
+      "id": "skill:usage:0215",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵単体に雷属性攻撃。",
+      "en": "Lightning-element attack on one enemy.",
+      "context": "雷撃"
+    },
+    {
+      "id": "skill:flavor:0216",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 4,
+      "jp": "万能的に威力がある。",
+      "en": "Reliably strong against any foe.",
+      "context": "雷撃"
+    },
+    {
+      "id": "skill:tier1:0217",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "雷撃砲",
+      "en": "Thunder Cannon",
+      "context": "雷撃砲"
+    },
+    {
+      "id": "skill:tier2:0218",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "雷撃砲",
+      "en": "Thunder Cannon II",
+      "context": "雷撃砲"
+    },
+    {
+      "id": "skill:tier3:0219",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "雷撃砲",
+      "en": "Thunder Cannon III",
+      "context": "雷撃砲"
+    },
+    {
+      "id": "skill:usage:0220",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に雷属性攻撃。",
+      "en": "Lightning-element attack on one enemy column.",
+      "context": "雷撃砲"
+    },
+    {
+      "id": "skill:tier1:0221",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "雷撃幕",
+      "en": "Thunder Curtain",
+      "context": "雷撃幕"
+    },
+    {
+      "id": "skill:tier2:0222",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "雷撃幕",
+      "en": "Thunder Curtain II",
+      "context": "雷撃幕"
+    },
+    {
+      "id": "skill:tier3:0223",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "雷撃幕",
+      "en": "Thunder Curtain III",
+      "context": "雷撃幕"
+    },
+    {
+      "id": "skill:usage:0224",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に雷属性攻撃。",
+      "en": "Lightning-element attack on one enemy row.",
+      "context": "雷撃幕"
+    },
+    {
+      "id": "skill:tier1:0225",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "雷撃陣",
+      "en": "Thunder Array",
+      "context": "雷撃陣"
+    },
+    {
+      "id": "skill:tier2:0226",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "大雷撃陣",
+      "en": "Grand Thunder Array",
+      "context": "雷撃陣"
+    },
+    {
+      "id": "skill:tier3:0227",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "真・雷撃陣",
+      "en": "True Thunder Array",
+      "context": "雷撃陣"
+    },
+    {
+      "id": "skill:tier4:0228",
+      "field": "tier4",
+      "cols": [
+        128
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "王・雷撃陣",
+      "en": "Sovereign Thunder Array",
+      "context": "雷撃陣"
+    },
+    {
+      "id": "skill:usage:0229",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に雷属性攻撃。",
+      "en": "Lightning-element attack on all enemies.",
+      "context": "雷撃陣"
+    },
+    {
+      "id": "skill:tier1:0230",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "漆黒",
+      "en": "Shadow Bolt",
+      "context": "漆黒"
+    },
+    {
+      "id": "skill:tier2:0231",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "漆黒",
+      "en": "Shadow Bolt II",
+      "context": "漆黒"
+    },
+    {
+      "id": "skill:tier3:0232",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "漆黒",
+      "en": "Shadow Bolt III",
+      "context": "漆黒"
+    },
+    {
+      "id": "skill:usage:0233",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵単体に闇属性攻撃。",
+      "en": "Dark-element attack on one enemy.",
+      "context": "漆黒"
+    },
+    {
+      "id": "skill:flavor:0234",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 4,
+      "jp": "万能的に威力があり、光属性相手に特に効果がある。",
+      "en": "Reliably strong overall, and especially effective against Light-element foes.",
+      "context": "漆黒"
+    },
+    {
+      "id": "skill:tier1:0235",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "漆黒砲",
+      "en": "Shadow Cannon",
+      "context": "漆黒砲"
+    },
+    {
+      "id": "skill:tier2:0236",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "漆黒砲",
+      "en": "Shadow Cannon II",
+      "context": "漆黒砲"
+    },
+    {
+      "id": "skill:tier3:0237",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "漆黒砲",
+      "en": "Shadow Cannon III",
+      "context": "漆黒砲"
+    },
+    {
+      "id": "skill:usage:0238",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に闇属性攻撃。",
+      "en": "Dark-element attack on one enemy column.",
+      "context": "漆黒砲"
+    },
+    {
+      "id": "skill:tier1:0239",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "漆黒幕",
+      "en": "Shadow Curtain",
+      "context": "漆黒幕"
+    },
+    {
+      "id": "skill:tier2:0240",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "漆黒幕",
+      "en": "Shadow Curtain II",
+      "context": "漆黒幕"
+    },
+    {
+      "id": "skill:tier3:0241",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "漆黒幕",
+      "en": "Shadow Curtain III",
+      "context": "漆黒幕"
+    },
+    {
+      "id": "skill:usage:0242",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に闇属性攻撃。",
+      "en": "Dark-element attack on one enemy row.",
+      "context": "漆黒幕"
+    },
+    {
+      "id": "skill:tier1:0243",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "漆黒陣",
+      "en": "Shadow Array",
+      "context": "漆黒陣"
+    },
+    {
+      "id": "skill:tier2:0244",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "大漆黒陣",
+      "en": "Grand Shadow Array",
+      "context": "漆黒陣"
+    },
+    {
+      "id": "skill:tier3:0245",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "真・漆黒陣",
+      "en": "True Shadow Array",
+      "context": "漆黒陣"
+    },
+    {
+      "id": "skill:tier4:0246",
+      "field": "tier4",
+      "cols": [
+        128
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "王・漆黒陣",
+      "en": "Sovereign Shadow Array",
+      "context": "漆黒陣"
+    },
+    {
+      "id": "skill:usage:0247",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に闇属性攻撃。",
+      "en": "Dark-element attack on all enemies.",
+      "context": "漆黒陣"
+    },
+    {
+      "id": "skill:tier1:0248",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "光槍",
+      "en": "Light Spear",
+      "context": "光槍"
+    },
+    {
+      "id": "skill:tier2:0249",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "光槍",
+      "en": "Light Spear II",
+      "context": "光槍"
+    },
+    {
+      "id": "skill:tier3:0250",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "光槍",
+      "en": "Light Spear III",
+      "context": "光槍"
+    },
+    {
+      "id": "skill:usage:0251",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵単体に光属性攻撃。",
+      "en": "Light-element attack on one enemy.",
+      "context": "光槍"
+    },
+    {
+      "id": "skill:flavor:0252",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 4,
+      "jp": "万能的に威力があり、闇属性相手に特に効果がある。",
+      "en": "Reliably strong overall, and especially effective against Dark-element foes.",
+      "context": "光槍"
+    },
+    {
+      "id": "skill:tier1:0253",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "光槍砲",
+      "en": "Light Cannon",
+      "context": "光槍砲"
+    },
+    {
+      "id": "skill:tier2:0254",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "光槍砲",
+      "en": "Light Cannon II",
+      "context": "光槍砲"
+    },
+    {
+      "id": "skill:tier3:0255",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "光槍砲",
+      "en": "Light Cannon III",
+      "context": "光槍砲"
+    },
+    {
+      "id": "skill:usage:0256",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に光属性攻撃。",
+      "en": "Light-element attack on one enemy column.",
+      "context": "光槍砲"
+    },
+    {
+      "id": "skill:tier1:0257",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "光槍幕",
+      "en": "Light Curtain",
+      "context": "光槍幕"
+    },
+    {
+      "id": "skill:tier2:0258",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "光槍幕",
+      "en": "Light Curtain II",
+      "context": "光槍幕"
+    },
+    {
+      "id": "skill:tier3:0259",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "光槍幕",
+      "en": "Light Curtain III",
+      "context": "光槍幕"
+    },
+    {
+      "id": "skill:usage:0260",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に光属性攻撃。",
+      "en": "Light-element attack on one enemy row.",
+      "context": "光槍幕"
+    },
+    {
+      "id": "skill:tier1:0261",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "光槍陣",
+      "en": "Light Array",
+      "context": "光槍陣"
+    },
+    {
+      "id": "skill:tier2:0262",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "大光槍陣",
+      "en": "Grand Light Array",
+      "context": "光槍陣"
+    },
+    {
+      "id": "skill:tier3:0263",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "真・光槍陣",
+      "en": "True Light Array",
+      "context": "光槍陣"
+    },
+    {
+      "id": "skill:tier4:0264",
+      "field": "tier4",
+      "cols": [
+        128
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "王・光槍陣",
+      "en": "Sovereign Light Array",
+      "context": "光槍陣"
+    },
+    {
+      "id": "skill:usage:0265",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に光属性攻撃。",
+      "en": "Light-element attack on all enemies.",
+      "context": "光槍陣"
+    },
+    {
+      "id": "skill:tier1:0266",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無心",
+      "en": "Null Bolt",
+      "context": "無心"
+    },
+    {
+      "id": "skill:tier2:0267",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無心",
+      "en": "Null Bolt II",
+      "context": "無心"
+    },
+    {
+      "id": "skill:tier3:0268",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無心",
+      "en": "Null Bolt III",
+      "context": "無心"
+    },
+    {
+      "id": "skill:usage:0269",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵単体に無属性攻撃。",
+      "en": "Non-elemental attack on one enemy.",
+      "context": "無心"
+    },
+    {
+      "id": "skill:flavor:0270",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 4,
+      "jp": "攻撃相性が無いので、無効化される心配が無い。",
+      "en": "Has no elemental affinity, so it can never be nullified.",
+      "context": "無心"
+    },
+    {
+      "id": "skill:tier1:0271",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無心砲",
+      "en": "Null Cannon",
+      "context": "無心砲"
+    },
+    {
+      "id": "skill:tier2:0272",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無心砲",
+      "en": "Null Cannon II",
+      "context": "無心砲"
+    },
+    {
+      "id": "skill:tier3:0273",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無心砲",
+      "en": "Null Cannon III",
+      "context": "無心砲"
+    },
+    {
+      "id": "skill:usage:0274",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に無属性攻撃。",
+      "en": "Non-elemental attack on one enemy column.",
+      "context": "無心砲"
+    },
+    {
+      "id": "skill:tier1:0275",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無心幕",
+      "en": "Null Curtain",
+      "context": "無心幕"
+    },
+    {
+      "id": "skill:tier2:0276",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無心幕",
+      "en": "Null Curtain II",
+      "context": "無心幕"
+    },
+    {
+      "id": "skill:tier3:0277",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無心幕",
+      "en": "Null Curtain III",
+      "context": "無心幕"
+    },
+    {
+      "id": "skill:usage:0278",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に無属性攻撃。",
+      "en": "Non-elemental attack on one enemy row.",
+      "context": "無心幕"
+    },
+    {
+      "id": "skill:tier1:0279",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無心陣",
+      "en": "Null Array",
+      "context": "無心陣"
+    },
+    {
+      "id": "skill:tier2:0280",
+      "field": "tier2",
+      "cols": [
+        114
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "大無心陣",
+      "en": "Grand Null Array",
+      "context": "無心陣"
+    },
+    {
+      "id": "skill:tier3:0281",
+      "field": "tier3",
+      "cols": [
+        121
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "真・無心陣",
+      "en": "True Null Array",
+      "context": "無心陣"
+    },
+    {
+      "id": "skill:tier4:0282",
+      "field": "tier4",
+      "cols": [
+        128
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "王・無心陣",
+      "en": "Sovereign Null Array",
+      "context": "無心陣"
+    },
+    {
+      "id": "skill:usage:0283",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に無属性攻撃。",
+      "en": "Non-elemental attack on all enemies.",
+      "context": "無心陣"
+    },
+    {
+      "id": "skill:tier1:0284",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "対物理防御",
+      "en": "Physical Guard",
+      "context": "対物理防御"
+    },
+    {
+      "id": "skill:usage:0285",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "術対象者のみ、魔法系以外の攻撃によるダメージ減少。",
+      "en": "Reduces non-magical damage taken by one ally.",
+      "context": "対物理防御"
+    },
+    {
+      "id": "skill:flavor:0286",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "前列で壁をやって居る時には欲しいかも。",
+      "en": "Great to have when tanking in the front row.",
+      "context": "対物理防御"
+    },
+    {
+      "id": "skill:tier1:0287",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "対魔法防御",
+      "en": "Magic Guard",
+      "context": "対魔法防御"
+    },
+    {
+      "id": "skill:usage:0288",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "術対象者のみ、魔法系攻撃によるダメージ減少。",
+      "en": "Reduces magical damage taken by one ally.",
+      "context": "対魔法防御"
+    },
+    {
+      "id": "skill:flavor:0289",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "魔法はやっかいですから。",
+      "en": "Magic attacks are nasty business.",
+      "context": "対魔法防御"
+    },
+    {
+      "id": "skill:tier1:0290",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "対物魔防御",
+      "en": "Omni Guard",
+      "context": "対物魔防御"
+    },
+    {
+      "id": "skill:usage:0291",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "術対象者のみ、あらゆる攻撃からのダメージを減少。",
+      "en": "Reduces all damage taken by one ally.",
+      "context": "対物魔防御"
+    },
+    {
+      "id": "skill:flavor:0292",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "便利だけど、個別ほどの効果は無いです。",
+      "en": "Versatile, though weaker than specialized guards.",
+      "context": "対物魔防御"
+    },
+    {
+      "id": "skill:tier1:0293",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "全対物理防御",
+      "en": "Mass Physical Guard",
+      "context": "全対物理防御"
+    },
+    {
+      "id": "skill:usage:0294",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "術者とその味方全員、魔法系以外の攻撃によるダメージを減少。",
+      "en": "Reduces non-magical damage taken by the caster and all allies.",
+      "context": "全対物理防御"
+    },
+    {
+      "id": "skill:flavor:0295",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "一度、使ってみてください。",
+      "en": "Give it a try at least once.",
+      "context": "全対物理防御"
+    },
+    {
+      "id": "skill:tier1:0296",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "全対魔法防御",
+      "en": "Mass Magic Guard",
+      "context": "全対魔法防御"
+    },
+    {
+      "id": "skill:usage:0297",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "術者とその味方全員、魔法系攻撃によるダメージを減少。",
+      "en": "Reduces magical damage taken by the caster and all allies.",
+      "context": "全対魔法防御"
+    },
+    {
+      "id": "skill:flavor:0298",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵に魔法使いが居る時に。",
+      "en": "Bring this when facing enemy spellcasters.",
+      "context": "全対魔法防御"
+    },
+    {
+      "id": "skill:tier1:0299",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "全対物魔防御",
+      "en": "Mass Omni Guard",
+      "context": "全対物魔防御"
+    },
+    {
+      "id": "skill:usage:0300",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "術者とその味方全員、あらゆる攻撃からのダメージを減少します。",
+      "en": "Reduces all damage taken by the caster and all allies.",
+      "context": "全対物魔防御"
+    },
+    {
+      "id": "skill:flavor:0301",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "強敵を相手にする時には欲しいです。",
+      "en": "Essential when squaring off against tough foes.",
+      "context": "全対物魔防御"
+    },
+    {
+      "id": "skill:tier1:0302",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "防壁防御",
+      "en": "Barrier",
+      "context": "防壁防御"
+    },
+    {
+      "id": "skill:usage:0303",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "術対象者のみ、あらゆる攻撃に対し、一回だけノーダメージ。",
+      "en": "Nullifies the next attack of any kind against one ally.",
+      "context": "防壁防御"
+    },
+    {
+      "id": "skill:flavor:0304",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 2,
+      "jp": "戦闘が終わると解除されます。",
+      "en": "Wears off when the battle ends.",
+      "context": "防壁防御"
+    },
+    {
+      "id": "skill:tier1:0305",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "全防壁防御",
+      "en": "Mass Barrier",
+      "context": "全防壁防御"
+    },
+    {
+      "id": "skill:usage:0306",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "術者とその味方全員、あらゆる攻撃に対し、一回だけノーダメージ。",
+      "en": "Nullifies the next attack of any kind against the caster and all allies.",
+      "context": "全防壁防御"
+    },
+    {
+      "id": "skill:tier1:0307",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "完全結界",
+      "en": "Absolute Ward",
+      "context": "完全結界"
+    },
+    {
+      "id": "skill:usage:0308",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "発動時から次のターンまでの間、術者とその味方全員は一切のダメージを受けないが、攻撃も出来ない。",
+      "en": "Until the next turn, the caster and all allies take no damage, but cannot attack.",
+      "context": "完全結界"
+    },
+    {
+      "id": "skill:flavor:0309",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "鉄壁とはこのスキルの為にある言葉！",
+      "en": "The very definition of an iron wall!",
+      "context": "完全結界"
+    },
+    {
+      "id": "skill:tier1:0310",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "囮",
+      "en": "Decoy",
+      "context": "囮"
+    },
+    {
+      "id": "skill:usage:0311",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘時、空いているマスに囮を出現させ、敵の攻撃を避ける。",
+      "en": "Summons a decoy onto an empty tile in battle to draw enemy attacks.",
+      "context": "囮"
+    },
+    {
+      "id": "skill:flavor:0312",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "意外と便利。",
+      "en": "Surprisingly handy.",
+      "context": "囮"
+    },
+    {
+      "id": "skill:tier1:0313",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "囮群",
+      "en": "Decoy Swarm",
+      "context": "囮群"
+    },
+    {
+      "id": "skill:usage:0314",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘時、空いているマス複数に囮を出現させ、敵の攻撃を避ける。",
+      "en": "Summons decoys onto multiple empty tiles in battle to draw enemy attacks.",
+      "context": "囮群"
+    },
+    {
+      "id": "skill:flavor:0315",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "有効利用する為には、空きマスの位置を考えよう。",
+      "en": "Plan your empty tile placements to get the most out of it.",
+      "context": "囮群"
+    },
+    {
+      "id": "skill:tier1:0316",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "小回復",
+      "en": "Minor Heal",
+      "context": "小回復"
+    },
+    {
+      "id": "skill:usage:0317",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "一人の生命力を少し回復する。",
+      "en": "Restores a small amount of HP to one ally.",
+      "context": "小回復"
+    },
+    {
+      "id": "skill:flavor:0318",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "自分は回復に専念。|後は他の連中に任せた。",
+      "en": "I'll focus on healing.|Leave the fighting to the rest of you.",
+      "context": "小回復"
+    },
+    {
+      "id": "skill:tier1:0319",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "中回復",
+      "en": "Medium Heal",
+      "context": "中回復"
+    },
+    {
+      "id": "skill:usage:0320",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "一人の生命力を回復する。",
+      "en": "Restores a moderate amount of HP to one ally.",
+      "context": "中回復"
+    },
+    {
+      "id": "skill:flavor:0321",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "これを持ってるだけで、危機はかなり回避できるかな。",
+      "en": "Just having this gets you out of most tight spots.",
+      "context": "中回復"
+    },
+    {
+      "id": "skill:tier1:0322",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "大回復",
+      "en": "Major Heal",
+      "context": "大回復"
+    },
+    {
+      "id": "skill:usage:0323",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "一人の生命力をかなり回復する。",
+      "en": "Restores a large amount of HP to one ally.",
+      "context": "大回復"
+    },
+    {
+      "id": "skill:flavor:0324",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "これさえあれば、多少の無茶は可能？",
+      "en": "With this, you can afford to play a little reckless.",
+      "context": "大回復"
+    },
+    {
+      "id": "skill:tier1:0325",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "特回復",
+      "en": "Grand Heal",
+      "context": "特回復"
+    },
+    {
+      "id": "skill:usage:0326",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "一人の生命力を大きく回復する。",
+      "en": "Restores a massive amount of HP to one ally.",
+      "context": "特回復"
+    },
+    {
+      "id": "skill:flavor:0327",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "しぶといの代名詞的な呪文。",
+      "en": "The ultimate spell for refusing to die.",
+      "context": "特回復"
+    },
+    {
+      "id": "skill:tier1:0328",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "全小回復",
+      "en": "Mass Minor Heal",
+      "context": "全小回復"
+    },
+    {
+      "id": "skill:usage:0329",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "味方全員の生命力を少し回復する。",
+      "en": "Restores a small amount of HP to all allies.",
+      "context": "全小回復"
+    },
+    {
+      "id": "skill:flavor:0330",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "全員を小さく回復！",
+      "en": "A little healing for everyone!",
+      "context": "全小回復"
+    },
+    {
+      "id": "skill:tier1:0331",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "全中回復",
+      "en": "Mass Medium Heal",
+      "context": "全中回復"
+    },
+    {
+      "id": "skill:usage:0332",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "味方全員の生命力を回復する。",
+      "en": "Restores a moderate amount of HP to all allies.",
+      "context": "全中回復"
+    },
+    {
+      "id": "skill:flavor:0333",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "全員をそこそこ回復！",
+      "en": "Decent healing for everyone!",
+      "context": "全中回復"
+    },
+    {
+      "id": "skill:tier1:0334",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "全大回復",
+      "en": "Mass Major Heal",
+      "context": "全大回復"
+    },
+    {
+      "id": "skill:usage:0335",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "味方全員の生命力をかなり回復する。",
+      "en": "Restores a large amount of HP to all allies.",
+      "context": "全大回復"
+    },
+    {
+      "id": "skill:flavor:0336",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "全員をかなり回復！",
+      "en": "Heavy healing for everyone!",
+      "context": "全大回復"
+    },
+    {
+      "id": "skill:tier1:0337",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "全特回復",
+      "en": "Mass Grand Heal",
+      "context": "全特回復"
+    },
+    {
+      "id": "skill:usage:0338",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "味方全員の生命力を大きく回復する。",
+      "en": "Restores a massive amount of HP to all allies.",
+      "context": "全特回復"
+    },
+    {
+      "id": "skill:flavor:0339",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "これを覚えれば、かなり死に難くなるかも。",
+      "en": "Learn this, and your party becomes very hard to kill.",
+      "context": "全特回復"
+    },
+    {
+      "id": "skill:tier1:0340",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "リフ",
+      "en": "Cleanse",
+      "context": "リフ"
+    },
+    {
+      "id": "skill:usage:0341",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "一人の状態異常を治癒する。",
+      "en": "Cures status ailments on one ally.",
+      "context": "リフ"
+    },
+    {
+      "id": "skill:flavor:0342",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "状態異常を甘くみてはいけない。",
+      "en": "Never underestimate status ailments.",
+      "context": "リフ"
+    },
+    {
+      "id": "skill:tier1:0343",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "全リフ",
+      "en": "Mass Cleanse",
+      "context": "全リフ"
+    },
+    {
+      "id": "skill:usage:0344",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "味方全員の状態異常を治癒する。",
+      "en": "Cures status ailments on all allies.",
+      "context": "全リフ"
+    },
+    {
+      "id": "skill:flavor:0345",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "どんな状態異常も治します。",
+      "en": "Cures any status ailment.",
+      "context": "全リフ"
+    },
+    {
+      "id": "skill:tier1:0346",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "解呪",
+      "en": "Uncurse",
+      "context": "解呪"
+    },
+    {
+      "id": "skill:usage:0347",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "一人の呪いを解く。",
+      "en": "Removes a curse from one ally.",
+      "context": "解呪"
+    },
+    {
+      "id": "skill:flavor:0348",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "呪いの原因のアイテムは破壊され、ゴミになる。",
+      "en": "The cursed item is destroyed and turned to junk.",
+      "context": "解呪"
+    },
+    {
+      "id": "skill:tier1:0349",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "自動回復",
+      "en": "Regen",
+      "context": "自動回復"
+    },
+    {
+      "id": "skill:usage:0350",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘時、数ターン、自分の生命力が回復する。",
+      "en": "Restores the caster's HP over several turns in battle.",
+      "context": "自動回復"
+    },
+    {
+      "id": "skill:flavor:0351",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 2,
+      "jp": "歩いている時も回復するよ。",
+      "en": "Also heals while walking.",
+      "context": "自動回復"
+    },
+    {
+      "id": "skill:tier1:0352",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "回復の雨",
+      "en": "Healing Rain",
+      "context": "回復の雨"
+    },
+    {
+      "id": "skill:usage:0353",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘時、数ターン、味方全員の生命力が回復する。",
+      "en": "Restores all allies' HP over several turns in battle.",
+      "context": "回復の雨"
+    },
+    {
+      "id": "skill:tier1:0354",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "遠視",
+      "en": "Farsight",
+      "context": "遠視"
+    },
+    {
+      "id": "skill:usage:0355",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "探索時、遠くまで見れる。",
+      "en": "Lets you see farther while exploring.",
+      "context": "遠視"
+    },
+    {
+      "id": "skill:flavor:0356",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "まあ、見た目だけです。",
+      "en": "Just a visual perk, really.",
+      "context": "遠視"
+    },
+    {
+      "id": "skill:tier1:0357",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "転移",
+      "en": "Warp",
+      "context": "転移"
+    },
+    {
+      "id": "skill:usage:0358",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "同じフロアで、歩いた事のある場所にランダムに移動する事ができます。",
+      "en": "Teleports randomly to a previously explored tile on the same floor.",
+      "context": "転移"
+    },
+    {
+      "id": "skill:flavor:0359",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "どこに行くかわからないので、かなりギャンブルかと。",
+      "en": "You never know where you'll land, so it's quite the gamble.",
+      "context": "転移"
+    },
+    {
+      "id": "skill:tier1:0360",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "指定転移",
+      "en": "Target Warp",
+      "context": "指定転移"
+    },
+    {
+      "id": "skill:usage:0361",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "同じフロアで、歩いた事のある場所を指定して移動する事ができます。",
+      "en": "Teleports to a chosen previously explored tile on the same floor.",
+      "context": "指定転移"
+    },
+    {
+      "id": "skill:flavor:0362",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "地図で見えている場所に、移動できます。",
+      "en": "You can warp to any tile visible on the map.",
+      "context": "指定転移"
+    },
+    {
+      "id": "skill:tier1:0363",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "帰還",
+      "en": "Return",
+      "context": "帰還"
+    },
+    {
+      "id": "skill:usage:0364",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "自動的に地下迷宮を脱出する。",
+      "en": "Escapes the dungeon automatically.",
+      "context": "帰還"
+    },
+    {
+      "id": "skill:flavor:0365",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "帰りは楽です。",
+      "en": "Makes the trip home effortless.",
+      "context": "帰還"
+    },
+    {
+      "id": "skill:tier1:0366",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "潜伏",
+      "en": "Stealth",
+      "context": "潜伏"
+    },
+    {
+      "id": "skill:usage:0367",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵が近くに居ても、寄ってこなくなる。",
+      "en": "Prevents nearby enemies from approaching you.",
+      "context": "潜伏"
+    },
+    {
+      "id": "skill:flavor:0368",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "仕事によっては、これの有無が鍵になる場合も。",
+      "en": "Having this can make or break certain jobs.",
+      "context": "潜伏"
+    },
+    {
+      "id": "skill:tier1:0369",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "罠避け",
+      "en": "Trap Evade",
+      "context": "罠避け"
+    },
+    {
+      "id": "skill:usage:0370",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "ダンジョン内の罠に掛らなくなる。|でも、転移の罠には引っかかってしまいます。",
+      "en": "Prevents triggering dungeon traps.|Does not avoid warp traps.",
+      "context": "罠避け"
+    },
+    {
+      "id": "skill:flavor:0371",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱の罠には掛かります。",
+      "en": "Treasure chest traps will still get you.",
+      "context": "罠避け"
+    },
+    {
+      "id": "skill:tier1:0372",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "身代わり",
+      "en": "Cover",
+      "context": "身代わり"
+    },
+    {
+      "id": "skill:usage:0373",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "指定対象がダメージを受ける際、代わりにダメージを受ける。",
+      "en": "Takes damage in place of the designated ally.",
+      "context": "身代わり"
+    },
+    {
+      "id": "skill:flavor:0374",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘が終了すると解除されます。",
+      "en": "Wears off when the battle ends.",
+      "context": "身代わり"
+    },
+    {
+      "id": "skill:usage:0375",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘時、魔法以外の攻撃に対し、ダメージを受け難くなる。",
+      "en": "Reduces non-magical damage taken in battle.",
+      "context": "物理耐性"
+    },
+    {
+      "id": "skill:flavor:0376",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 2,
+      "jp": "常になので、安定します。",
+      "en": "Always active, making it very reliable.",
+      "context": "物理耐性"
+    },
+    {
+      "id": "skill:usage:0377",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘時、魔法攻撃に対しダメージを受け難くなる。",
+      "en": "Reduces magical damage taken in battle.",
+      "context": "魔法耐性"
+    },
+    {
+      "id": "skill:usage:0378",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "爆破の罠で、ダメージを受け難くなる。",
+      "en": "Reduces damage taken from blast traps.",
+      "context": "爆破耐性"
+    },
+    {
+      "id": "skill:flavor:0379",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 3,
+      "jp": "迷宮、宝箱の両方に効果があります。",
+      "en": "Works on both dungeon and treasure chest traps.",
+      "context": "爆破耐性"
+    },
+    {
+      "id": "skill:usage:0380",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "電撃の罠で、ダメージを受け難くなる。",
+      "en": "Reduces damage taken from shock traps.",
+      "context": "電撃耐性"
+    },
+    {
+      "id": "skill:usage:0381",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "火炎の罠で、ダメージを受け難くなる。",
+      "en": "Reduces damage taken from flame traps.",
+      "context": "火炎耐性"
+    },
+    {
+      "id": "skill:usage:0382",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "状態異常からの回復が早くなる。",
+      "en": "Speeds up recovery from status ailments.",
+      "context": "気合"
+    },
+    {
+      "id": "skill:flavor:0383",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "持ってて、損は無いかも。",
+      "en": "Never hurts to have.",
+      "context": "気合"
+    },
+    {
+      "id": "skill:usage:0384",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "生命力ＵＰ。",
+      "en": "Increases max HP.",
+      "context": "生命力ＵＰ"
+    },
+    {
+      "id": "skill:flavor:0385",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無限の体力！",
+      "en": "Boundless stamina!",
+      "context": "生命力ＵＰ"
+    },
+    {
+      "id": "skill:usage:0386",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "武器での攻撃時、威力増加。",
+      "en": "Increases damage dealt with weapon attacks.",
+      "context": "武器攻撃ＵＰ"
+    },
+    {
+      "id": "skill:flavor:0387",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "武器の扱いは任せろ！",
+      "en": "Leave weapon handling to me!",
+      "context": "武器攻撃ＵＰ"
+    },
+    {
+      "id": "skill:usage:0388",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "魔法での攻撃時、威力増加。",
+      "en": "Increases damage dealt with magic attacks.",
+      "context": "魔法攻撃力ＵＰ"
+    },
+    {
+      "id": "skill:flavor:0389",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "効果的に魔法を使おう。",
+      "en": "Put your magic to good use.",
+      "context": "魔法攻撃力ＵＰ"
+    },
+    {
+      "id": "skill:usage:0390",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "経験値の入手量が多くなる。",
+      "en": "Increases EXP gained.",
+      "context": "経験値ＵＰ"
+    },
+    {
+      "id": "skill:flavor:0391",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "何事もコツコツと。",
+      "en": "Steady progress wins the day.",
+      "context": "経験値ＵＰ"
+    },
+    {
+      "id": "skill:usage:0392",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "格が増える。",
+      "en": "Increases Rank (command capacity).",
+      "context": "指揮力"
+    },
+    {
+      "id": "skill:flavor:0393",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "パーティに組み込めるメンバーの幅が広がるよ。",
+      "en": "Expands the range of allies you can field in your party.",
+      "context": "指揮力"
+    },
+    {
+      "id": "skill:usage:0394",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "パーティメンバーの攻撃力ＵＰ。",
+      "en": "Increases party members' attack power.",
+      "context": "猛将の心得"
+    },
+    {
+      "id": "skill:flavor:0395",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "地味に効果が。",
+      "en": "A subtle but steady boost.",
+      "context": "猛将の心得"
+    },
+    {
+      "id": "skill:usage:0396",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "パーティメンバーの守備力ＵＰ。",
+      "en": "Increases party members' defense.",
+      "context": "城主の心得"
+    },
+    {
+      "id": "skill:flavor:0397",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "死に難くなります。",
+      "en": "Makes your party harder to kill.",
+      "context": "城主の心得"
+    },
+    {
+      "id": "skill:usage:0398",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "パーティメンバーの速度ＵＰ。",
+      "en": "Increases party members' speed.",
+      "context": "駿馬の心得"
+    },
+    {
+      "id": "skill:flavor:0399",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "何事も速度があれば……",
+      "en": "With enough speed, anything is possible...",
+      "context": "駿馬の心得"
+    },
+    {
+      "id": "skill:usage:0400",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘時、サイドアタック・バックアタックしやすくなります。",
+      "en": "Makes side attacks and back attacks easier to trigger in battle.",
+      "context": "奇襲準備"
+    },
+    {
+      "id": "skill:flavor:0401",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘を有利に！",
+      "en": "Seize the upper hand in combat!",
+      "context": "奇襲準備"
+    },
+    {
+      "id": "skill:tier1:0402",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "隊列再生",
+      "en": "Reform",
+      "context": "奇襲警戒"
+    },
+    {
+      "id": "skill:usage:0403",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘時、“隊列再生”が可能。|戦闘前の陣形に戻ります。|サイドアタックやバックアタックを喰らった時などに。",
+      "en": "Enables \"Reform\" in battle.|Restores your pre-battle formation.|Useful after taking a side or back attack.",
+      "context": "奇襲警戒"
+    },
+    {
+      "id": "skill:flavor:0404",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "不利にならない為に！",
+      "en": "Never stay at a disadvantage!",
+      "context": "奇襲警戒"
+    },
+    {
+      "id": "skill:usage:0405",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘時、逃げやすくなります。",
+      "en": "Makes fleeing from battle easier.",
+      "context": "撤退用意"
+    },
+    {
+      "id": "skill:flavor:0406",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "いざと言う時にありがたいです。",
+      "en": "A lifesaver in a pinch.",
+      "context": "撤退用意"
+    },
+    {
+      "id": "skill:tier1:0407",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "退陣",
+      "en": "Retreat",
+      "context": "退陣"
+    },
+    {
+      "id": "skill:usage:0408",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘時、高確率で逃げる事ができます。",
+      "en": "Grants a high chance of escaping from battle.",
+      "context": "退陣"
+    },
+    {
+      "id": "skill:flavor:0409",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無理な時は無理。",
+      "en": "Still won't work when escape is impossible.",
+      "context": "退陣"
+    },
+    {
+      "id": "skill:tier1:0410",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "罠解除",
+      "en": "Disarm Trap",
+      "context": "罠解除"
+    },
+    {
+      "id": "skill:usage:0411",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱に仕掛けられた罠を予想し、開く事が出来る。",
+      "en": "Identifies traps on treasure chests and opens them safely.",
+      "context": "罠解除"
+    },
+    {
+      "id": "skill:flavor:0412",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱の開錠料を節約できます。",
+      "en": "Saves money on chest unlocking fees.",
+      "context": "罠解除"
+    },
+    {
+      "id": "skill:tier1:0413",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "鑑定",
+      "en": "Appraise",
+      "context": "鑑定"
+    },
+    {
+      "id": "skill:usage:0414",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "未鑑定のアイテムの詳細を知る。",
+      "en": "Reveals the details of unidentified items.",
+      "context": "鑑定"
+    },
+    {
+      "id": "skill:flavor:0415",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "鑑定料を節約できます。",
+      "en": "Saves money on appraisal fees.",
+      "context": "鑑定"
+    },
+    {
+      "id": "skill:usage:0416",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "鑑定時、アイテムを破損し難くなる。",
+      "en": "Reduces the chance of breaking items during appraisal.",
+      "context": "取り扱い"
+    },
+    {
+      "id": "skill:flavor:0417",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "高級品を失敗する事を考えれば……",
+      "en": "Think how painful it is to botch a rare item...",
+      "context": "取り扱い"
+    },
+    {
+      "id": "skill:usage:0418",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "仲間雇用費が安くなる。",
+      "en": "Reduces ally hiring costs.",
+      "context": "名雇主"
+    },
+    {
+      "id": "skill:flavor:0419",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "大物を雇う前にとろう。",
+      "en": "Grab this before recruiting the heavy hitters.",
+      "context": "名雇主"
+    },
+    {
+      "id": "skill:usage:0420",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "ラキアさんの店でのアイテム購入費、修復費が少しだけ安くなります。",
+      "en": "Slightly lowers item purchase and repair costs at Rakia's shop.",
+      "context": "お得意様"
+    },
+    {
+      "id": "skill:flavor:0421",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "対ラキアさん用スキル？",
+      "en": "An anti-Rakia skill?",
+      "context": "お得意様"
+    },
+    {
+      "id": "skill:usage:0422",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "アイテム買取価格が高くなる。",
+      "en": "Increases item selling prices.",
+      "context": "売り込み上手"
+    },
+    {
+      "id": "skill:flavor:0423",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "対ラキアさん用スキルその２？",
+      "en": "Anti-Rakia skill part two?",
+      "context": "売り込み上手"
+    },
+    {
+      "id": "skill:tier1:0424",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "斬撃攻撃／単",
+      "en": "Slash Attack / Single",
+      "context": "斬撃攻撃Ａ"
+    },
+    {
+      "id": "skill:usage:0425",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 10,
+      "jp": "最前列に居る敵一体を攻撃。",
+      "en": "Attacks one target in the front row.",
+      "context": "斬撃攻撃Ａ"
+    },
+    {
+      "id": "skill:flavor:0426",
+      "field": "flavor",
+      "cols": [
+        164
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 84,
+      "jp": "フレーバーテキスト",
+      "en": "Flavor text",
+      "context": "斬撃攻撃Ａ"
+    },
+    {
+      "id": "skill:tier1:0427",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "斬撃攻撃／前",
+      "en": "Slash Attack / Front",
+      "context": "斬撃攻撃Ｂ"
+    },
+    {
+      "id": "skill:usage:0428",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "隣接ライン（最前列に居る時、相手最前列）に居る複数の敵に数回攻撃。",
+      "en": "Strikes multiple targets in the adjacent front row several times (hits the opposing front row when in the front row).",
+      "context": "斬撃攻撃Ｂ"
+    },
+    {
+      "id": "skill:tier1:0429",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "強斬撃攻撃／単",
+      "en": "Heavy Slash / Single",
+      "context": "斬撃攻撃Ｃ"
+    },
+    {
+      "id": "skill:usage:0430",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "隣接ライン（最前列に居る時、相手最前列）に居る敵一体にかなり大きなダメージの攻撃。",
+      "en": "Deals massive damage to one target in the adjacent front row (hits the opposing front row when in the front row).",
+      "context": "斬撃攻撃Ｃ"
+    },
+    {
+      "id": "skill:tier1:0431",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "斬撃攻撃／毒",
+      "en": "Slash Attack / Poison",
+      "context": "斬撃攻撃毒"
+    },
+    {
+      "id": "skill:tier1:0432",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 2,
+      "jp": "斬撃攻撃／萎縮",
+      "en": "Slash Attack / Weaken",
+      "context": "斬撃攻撃恐怖"
+    },
+    {
+      "id": "skill:tier1:0433",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "斬撃攻撃／必殺",
+      "en": "Slash Attack / Lethal",
+      "context": "斬撃攻撃必殺"
+    },
+    {
+      "id": "skill:tier1:0434",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "打撃攻撃／単",
+      "en": "Strike Attack / Single",
+      "context": "打撃攻撃Ａ"
+    },
+    {
+      "id": "skill:tier1:0435",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "打撃攻撃／前",
+      "en": "Strike Attack / Front",
+      "context": "打撃攻撃Ｂ"
+    },
+    {
+      "id": "skill:usage:0436",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "最前列に居る複数の敵に数回攻撃。",
+      "en": "Strikes multiple targets in the front row several times.",
+      "context": "打撃攻撃Ｂ"
+    },
+    {
+      "id": "skill:tier1:0437",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "強打撃攻撃／単",
+      "en": "Heavy Strike / Single",
+      "context": "打撃攻撃Ｃ"
+    },
+    {
+      "id": "skill:usage:0438",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "ダメージ後、強制的に一マス後ろに送り込む。",
+      "en": "Deals damage and forces the target one tile back.",
+      "context": "打撃攻撃Ｃ"
+    },
+    {
+      "id": "skill:tier1:0439",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "打撃攻撃／毒",
+      "en": "Strike Attack / Poison",
+      "context": "打撃攻撃毒"
+    },
+    {
+      "id": "skill:tier1:0440",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 2,
+      "jp": "打撃攻撃／萎縮",
+      "en": "Strike Attack / Weaken",
+      "context": "打撃攻撃恐怖"
+    },
+    {
+      "id": "skill:tier1:0441",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "打撃攻撃／必殺",
+      "en": "Strike Attack / Lethal",
+      "context": "打撃攻撃必殺"
+    },
+    {
+      "id": "skill:tier1:0442",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "射撃攻撃／単",
+      "en": "Ranged Attack / Single",
+      "context": "射撃攻撃Ａ"
+    },
+    {
+      "id": "skill:usage:0443",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 5,
+      "jp": "敵一体を攻撃。",
+      "en": "Attacks one target.",
+      "context": "射撃攻撃Ａ"
+    },
+    {
+      "id": "skill:tier1:0444",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "連続射撃攻撃／単",
+      "en": "Rapid Shot / Single",
+      "context": "射撃攻撃Ｂ"
+    },
+    {
+      "id": "skill:tier1:0445",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "射撃攻撃／頭全",
+      "en": "Ranged Attack / Front",
+      "context": "射撃攻撃Ｃ"
+    },
+    {
+      "id": "skill:tier1:0446",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "射撃攻撃／毒",
+      "en": "Ranged Attack / Poison",
+      "context": "射撃攻撃毒"
+    },
+    {
+      "id": "skill:tier1:0447",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 2,
+      "jp": "射撃攻撃／萎縮",
+      "en": "Ranged Attack / Weaken",
+      "context": "射撃攻撃恐怖"
+    },
+    {
+      "id": "skill:tier1:0448",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "射撃攻撃／必殺",
+      "en": "Ranged Attack / Lethal",
+      "context": "射撃攻撃必殺"
+    },
+    {
+      "id": "skill:tier1:0449",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "火の魔法／単",
+      "en": "Fire Magic / Single",
+      "context": "火の魔法単"
+    },
+    {
+      "id": "skill:usage:0450",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "単体に火矢攻撃。",
+      "en": "Fire-element Fire Bolt attack on one target.",
+      "context": "火の魔法単"
+    },
+    {
+      "id": "skill:tier1:0451",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "火の魔法／縦",
+      "en": "Fire Magic / Col",
+      "context": "火の魔法縦"
+    },
+    {
+      "id": "skill:usage:0452",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に火矢攻撃。",
+      "en": "Fire-element Fire Bolt attack on one column.",
+      "context": "火の魔法縦"
+    },
+    {
+      "id": "skill:tier1:0453",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "火の魔法／横",
+      "en": "Fire Magic / Row",
+      "context": "火の魔法横"
+    },
+    {
+      "id": "skill:usage:0454",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に火矢攻撃。",
+      "en": "Fire-element Fire Bolt attack on one row.",
+      "context": "火の魔法横"
+    },
+    {
+      "id": "skill:tier1:0455",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "火の魔法／全",
+      "en": "Fire Magic / All",
+      "context": "火の魔法全"
+    },
+    {
+      "id": "skill:usage:0456",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に火矢攻撃。",
+      "en": "Fire-element Fire Bolt attack on all targets.",
+      "context": "火の魔法全"
+    },
+    {
+      "id": "skill:tier1:0457",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "水の魔法／単",
+      "en": "Water Magic / Single",
+      "context": "水の魔法単"
+    },
+    {
+      "id": "skill:usage:0458",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "単体に氷水攻撃。",
+      "en": "Water-element Frost Bolt attack on one target.",
+      "context": "水の魔法単"
+    },
+    {
+      "id": "skill:tier1:0459",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "水の魔法／縦",
+      "en": "Water Magic / Col",
+      "context": "水の魔法縦"
+    },
+    {
+      "id": "skill:usage:0460",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に氷水攻撃。",
+      "en": "Water-element Frost Bolt attack on one column.",
+      "context": "水の魔法縦"
+    },
+    {
+      "id": "skill:tier1:0461",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "水の魔法／横",
+      "en": "Water Magic / Row",
+      "context": "水の魔法横"
+    },
+    {
+      "id": "skill:usage:0462",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に氷水攻撃。",
+      "en": "Water-element Frost Bolt attack on one row.",
+      "context": "水の魔法横"
+    },
+    {
+      "id": "skill:tier1:0463",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "水の魔法／全",
+      "en": "Water Magic / All",
+      "context": "水の魔法全"
+    },
+    {
+      "id": "skill:usage:0464",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に氷水攻撃。",
+      "en": "Water-element Frost Bolt attack on all targets.",
+      "context": "水の魔法全"
+    },
+    {
+      "id": "skill:tier1:0465",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "土の魔法／単",
+      "en": "Earth Magic / Single",
+      "context": "土の魔法単"
+    },
+    {
+      "id": "skill:usage:0466",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵単体に岩石攻撃。",
+      "en": "Earth-element Stone Blast attack on one target.",
+      "context": "土の魔法単"
+    },
+    {
+      "id": "skill:tier1:0467",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "土の魔法／縦",
+      "en": "Earth Magic / Col",
+      "context": "土の魔法縦"
+    },
+    {
+      "id": "skill:usage:0468",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に岩石攻撃。",
+      "en": "Earth-element Stone Blast attack on one column.",
+      "context": "土の魔法縦"
+    },
+    {
+      "id": "skill:tier1:0469",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "土の魔法／横",
+      "en": "Earth Magic / Row",
+      "context": "土の魔法横"
+    },
+    {
+      "id": "skill:usage:0470",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に岩石攻撃。",
+      "en": "Earth-element Stone Blast attack on one row.",
+      "context": "土の魔法横"
+    },
+    {
+      "id": "skill:tier1:0471",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "土の魔法／全",
+      "en": "Earth Magic / All",
+      "context": "土の魔法全"
+    },
+    {
+      "id": "skill:usage:0472",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に岩石攻撃。",
+      "en": "Earth-element Stone Blast attack on all targets.",
+      "context": "土の魔法全"
+    },
+    {
+      "id": "skill:tier1:0473",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "風の魔法／単",
+      "en": "Wind Magic / Single",
+      "context": "風の魔法単"
+    },
+    {
+      "id": "skill:usage:0474",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵単体に暴風攻撃。",
+      "en": "Wind-element Gale attack on one target.",
+      "context": "風の魔法単"
+    },
+    {
+      "id": "skill:tier1:0475",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "風の魔法／縦",
+      "en": "Wind Magic / Col",
+      "context": "風の魔法縦"
+    },
+    {
+      "id": "skill:usage:0476",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に暴風攻撃。",
+      "en": "Wind-element Gale attack on one column.",
+      "context": "風の魔法縦"
+    },
+    {
+      "id": "skill:tier1:0477",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "風の魔法／横",
+      "en": "Wind Magic / Row",
+      "context": "風の魔法横"
+    },
+    {
+      "id": "skill:usage:0478",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に暴風攻撃。",
+      "en": "Wind-element Gale attack on one row.",
+      "context": "風の魔法横"
+    },
+    {
+      "id": "skill:tier1:0479",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "風の魔法／全",
+      "en": "Wind Magic / All",
+      "context": "風の魔法全"
+    },
+    {
+      "id": "skill:usage:0480",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に暴風攻撃。",
+      "en": "Wind-element Gale attack on all targets.",
+      "context": "風の魔法全"
+    },
+    {
+      "id": "skill:tier1:0481",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "雷の魔法／単",
+      "en": "Lightning Magic / Single",
+      "context": "雷の魔法単"
+    },
+    {
+      "id": "skill:usage:0482",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵単体に雷撃攻撃。",
+      "en": "Lightning-element Thunderbolt attack on one target.",
+      "context": "雷の魔法単"
+    },
+    {
+      "id": "skill:tier1:0483",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "雷の魔法／縦",
+      "en": "Lightning Magic / Col",
+      "context": "雷の魔法縦"
+    },
+    {
+      "id": "skill:usage:0484",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に雷撃攻撃。",
+      "en": "Lightning-element Thunderbolt attack on one column.",
+      "context": "雷の魔法縦"
+    },
+    {
+      "id": "skill:tier1:0485",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "雷の魔法／横",
+      "en": "Lightning Magic / Row",
+      "context": "雷の魔法横"
+    },
+    {
+      "id": "skill:usage:0486",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に雷撃攻撃。",
+      "en": "Lightning-element Thunderbolt attack on one row.",
+      "context": "雷の魔法横"
+    },
+    {
+      "id": "skill:tier1:0487",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "雷の魔法／全",
+      "en": "Lightning Magic / All",
+      "context": "雷の魔法全"
+    },
+    {
+      "id": "skill:usage:0488",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に雷撃攻撃。",
+      "en": "Lightning-element Thunderbolt attack on all targets.",
+      "context": "雷の魔法全"
+    },
+    {
+      "id": "skill:tier1:0489",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "闇の魔法／単",
+      "en": "Dark Magic / Single",
+      "context": "闇の魔法単"
+    },
+    {
+      "id": "skill:usage:0490",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵単体に漆黒攻撃。",
+      "en": "Dark-element Shadow Bolt attack on one target.",
+      "context": "闇の魔法単"
+    },
+    {
+      "id": "skill:tier1:0491",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "闇の魔法／縦",
+      "en": "Dark Magic / Col",
+      "context": "闇の魔法縦"
+    },
+    {
+      "id": "skill:usage:0492",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に漆黒攻撃。",
+      "en": "Dark-element Shadow Bolt attack on one column.",
+      "context": "闇の魔法縦"
+    },
+    {
+      "id": "skill:tier1:0493",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "闇の魔法／横",
+      "en": "Dark Magic / Row",
+      "context": "闇の魔法横"
+    },
+    {
+      "id": "skill:usage:0494",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に漆黒攻撃。",
+      "en": "Dark-element Shadow Bolt attack on one row.",
+      "context": "闇の魔法横"
+    },
+    {
+      "id": "skill:tier1:0495",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "闇の魔法／全",
+      "en": "Dark Magic / All",
+      "context": "闇の魔法全"
+    },
+    {
+      "id": "skill:usage:0496",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に漆黒攻撃。",
+      "en": "Dark-element Shadow Bolt attack on all targets.",
+      "context": "闇の魔法全"
+    },
+    {
+      "id": "skill:tier1:0497",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "光の魔法／単",
+      "en": "Light Magic / Single",
+      "context": "光の魔法単"
+    },
+    {
+      "id": "skill:usage:0498",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵単体に光槍攻撃。",
+      "en": "Light-element Light Spear attack on one target.",
+      "context": "光の魔法単"
+    },
+    {
+      "id": "skill:tier1:0499",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "光の魔法／縦",
+      "en": "Light Magic / Col",
+      "context": "光の魔法縦"
+    },
+    {
+      "id": "skill:usage:0500",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に光槍攻撃。",
+      "en": "Light-element Light Spear attack on one column.",
+      "context": "光の魔法縦"
+    },
+    {
+      "id": "skill:tier1:0501",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "光の魔法／横",
+      "en": "Light Magic / Row",
+      "context": "光の魔法横"
+    },
+    {
+      "id": "skill:usage:0502",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に光槍攻撃。",
+      "en": "Light-element Light Spear attack on one row.",
+      "context": "光の魔法横"
+    },
+    {
+      "id": "skill:tier1:0503",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "光の魔法／全",
+      "en": "Light Magic / All",
+      "context": "光の魔法全"
+    },
+    {
+      "id": "skill:usage:0504",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に光槍攻撃。",
+      "en": "Light-element Light Spear attack on all targets.",
+      "context": "光の魔法全"
+    },
+    {
+      "id": "skill:tier1:0505",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無の魔法／単",
+      "en": "Null Magic / Single",
+      "context": "無の魔法単"
+    },
+    {
+      "id": "skill:usage:0506",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵単体に無心攻撃。",
+      "en": "Non-elemental Null Bolt attack on one target.",
+      "context": "無の魔法単"
+    },
+    {
+      "id": "skill:tier1:0507",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無の魔法／縦",
+      "en": "Null Magic / Col",
+      "context": "無の魔法縦"
+    },
+    {
+      "id": "skill:usage:0508",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一列（縦）に無心攻撃。",
+      "en": "Non-elemental Null Bolt attack on one column.",
+      "context": "無の魔法縦"
+    },
+    {
+      "id": "skill:tier1:0509",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無の魔法／横",
+      "en": "Null Magic / Row",
+      "context": "無の魔法横"
+    },
+    {
+      "id": "skill:usage:0510",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵、一行（横）に無心攻撃。",
+      "en": "Non-elemental Null Bolt attack on one row.",
+      "context": "無の魔法横"
+    },
+    {
+      "id": "skill:tier1:0511",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "無の魔法／全",
+      "en": "Null Magic / All",
+      "context": "無の魔法全"
+    },
+    {
+      "id": "skill:usage:0512",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "敵全体に無心攻撃。",
+      "en": "Non-elemental Null Bolt attack on all targets.",
+      "context": "無の魔法全"
+    },
+    {
+      "id": "skill:tier1:0513",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "溶解液",
+      "en": "Acidic Ooze",
+      "context": "溶解液"
+    },
+    {
+      "id": "skill:usage:0514",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "攻撃対象の武器の使用回数を減らす。",
+      "en": "Reduces the remaining uses of the target's weapon.",
+      "context": "溶解液"
+    },
+    {
+      "id": "skill:tier1:0515",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "吸魔",
+      "en": "Mana Drain",
+      "context": "吸魔"
+    },
+    {
+      "id": "skill:usage:0516",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "攻撃対象の魔法の使用回数を減らす。",
+      "en": "Reduces the remaining uses of the target's magic.",
+      "context": "吸魔"
+    },
+    {
+      "id": "skill:tier1:0517",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "ドレイン",
+      "en": "Drain",
+      "context": "ドレイン"
+    },
+    {
+      "id": "skill:usage:0518",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "攻撃対象の経験値を減らす。",
+      "en": "Reduces the target's EXP.",
+      "context": "ドレイン"
+    },
+    {
+      "id": "skill:tier1:0519",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "Ｄドレイン",
+      "en": "D-Drain",
+      "context": "Ｄドレイン"
+    },
+    {
+      "id": "skill:usage:0520",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "攻撃対象のレベルを減らす。",
+      "en": "Reduces the target's level.",
+      "context": "Ｄドレイン"
+    },
+    {
+      "id": "skill:tier1:0521",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "牙攻撃／単",
+      "en": "Fang Attack / Single",
+      "context": "牙攻撃"
+    },
+    {
+      "id": "skill:usage:0522",
+      "field": "usage",
+      "cols": [
+        163
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 27,
+      "jp": "効果説明",
+      "en": "Effect description",
+      "context": "牙攻撃"
+    },
+    {
+      "id": "skill:tier1:0523",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "毒牙攻撃／単",
+      "en": "Venom Fang / Single",
+      "context": "毒牙攻撃"
+    },
+    {
+      "id": "skill:tier1:0524",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "麻痺牙攻撃／単",
+      "en": "Paralyze Fang / Single",
+      "context": "麻痺牙攻撃"
+    },
+    {
+      "id": "skill:tier1:0525",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "ブレス攻撃",
+      "en": "Breath Attack",
+      "context": "ブレス攻撃"
+    },
+    {
+      "id": "skill:tier1:0526",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "光ブレス攻撃",
+      "en": "Light Breath",
+      "context": "光ブレス攻撃"
+    },
+    {
+      "id": "skill:tier1:0527",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "闇ブレス攻撃",
+      "en": "Dark Breath",
+      "context": "闇ブレス攻撃"
+    },
+    {
+      "id": "skill:tier1:0528",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "特殊ブレス攻撃",
+      "en": "Special Breath",
+      "context": "特殊ブレス攻撃"
+    },
+    {
+      "id": "skill:tier1:0529",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "マジョリティアタック／単",
+      "en": "Majority Attack / Single",
+      "context": "マジョリティアタックＡ"
+    },
+    {
+      "id": "skill:tier1:0530",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "マジョリティアタック／全",
+      "en": "Majority Attack / All",
+      "context": "マジョリティアタックＢ"
+    },
+    {
+      "id": "skill:tier1:0531",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "ドライアトアタック／単",
+      "en": "Dryat Attack / Single",
+      "context": "ドライアトアタックＡ"
+    },
+    {
+      "id": "skill:tier1:0532",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "ドライアトアタック／縦",
+      "en": "Dryat Attack / Col",
+      "context": "ドライアトアタックＢ"
+    },
+    {
+      "id": "skill:tier1:0533",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 2,
+      "jp": "ベチャアタック／単",
+      "en": "Becha Attack / Single",
+      "context": "ベチャアタックＡ"
+    },
+    {
+      "id": "skill:tier1:0534",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "フランデルクアタック／縦",
+      "en": "Frandelk Attack / Col",
+      "context": "フランデルクアタックＡ"
+    },
+    {
+      "id": "skill:tier1:0535",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "フランデルクアタック／横",
+      "en": "Frandelk Attack / Row",
+      "context": "フランデルクアタックＢ"
+    },
+    {
+      "id": "skill:tier1:0536",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "ファイアアタック／全",
+      "en": "Fire Attack / All",
+      "context": "ファイアアタックＡ"
+    },
+    {
+      "id": "skill:tier1:0537",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "飛竜アタック／全",
+      "en": "Wyvern Attack / All",
+      "context": "飛竜アタックＡ"
+    },
+    {
+      "id": "skill:tier1:0538",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "アイスアタック／全",
+      "en": "Ice Attack / All",
+      "context": "アイスアタックＡ"
+    },
+    {
+      "id": "skill:tier1:0539",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "プクアタック／全",
+      "en": "Puku Attack / All",
+      "context": "プクアタックＡ"
+    },
+    {
+      "id": "skill:tier1:0540",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "オトーアタック／全",
+      "en": "Oto Attack / All",
+      "context": "オトーアタックＡ"
+    },
+    {
+      "id": "skill:tier1:0541",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "マシュンアタック／全",
+      "en": "Mushun Attack / All",
+      "context": "マシュンアタックＡ"
+    },
+    {
+      "id": "skill:tier1:0542",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "ゴツンアタック／全",
+      "en": "Gotsun Attack / All",
+      "context": "ゴツンアタックＡ"
+    },
+    {
+      "id": "skill:tier1:0543",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "タツマキ斬り／単",
+      "en": "Tatsumaki Slash / Single",
+      "context": "タツマキ斬りＡ"
+    },
+    {
+      "id": "skill:tier1:0544",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "タツマキ斬り／全",
+      "en": "Tatsumaki Slash / All",
+      "context": "タツマキ斬りＢ"
+    },
+    {
+      "id": "skill:tier1:0545",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "クヴァル打／単",
+      "en": "Kval Strike / Single",
+      "context": "クヴァル打Ａ"
+    },
+    {
+      "id": "skill:tier1:0546",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "クヴァル打／全",
+      "en": "Kval Strike / All",
+      "context": "クヴァル打Ｂ"
+    },
+    {
+      "id": "skill:tier1:0547",
+      "field": "tier1",
+      "cols": [
+        107
+      ],
+      "files": [
+        "skill.obj"
+      ],
+      "count": 1,
+      "jp": "クヴァル打／前",
+      "en": "Kval Strike / Front",
+      "context": "クヴァル打Ｃ"
+    }
+  ]
+}

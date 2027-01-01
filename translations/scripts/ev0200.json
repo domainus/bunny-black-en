@@ -1,0 +1,316 @@
+{
+  "box_file": "ev0200.box",
+  "count": 31,
+  "entries": [
+    {
+      "id": "ev0201.txt:0x00070",
+      "sub": "ev0201.txt",
+      "addr": 112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "「ウォール……」",
+      "en": ""
+    },
+    {
+      "id": "ev0201.txt:0x00091",
+      "sub": "ev0201.txt",
+      "addr": 145,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「女……じゃないんだよな？」",
+      "en": ""
+    },
+    {
+      "id": "ev0201.txt:0x000cd",
+      "sub": "ev0201.txt",
+      "addr": 205,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "「違う」",
+      "en": ""
+    },
+    {
+      "id": "ev0201.txt:0x000e6",
+      "sub": "ev0201.txt",
+      "addr": 230,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「じゃあ、その女の部分はなんなんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0201.txt:0x0012c",
+      "sub": "ev0201.txt",
+      "addr": 300,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "「趣味」",
+      "en": ""
+    },
+    {
+      "id": "ev0201.txt:0x00145",
+      "sub": "ev0201.txt",
+      "addr": 325,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「えっとだな……」",
+      "en": ""
+    },
+    {
+      "id": "ev0201.txt:0x0015b",
+      "sub": "ev0201.txt",
+      "addr": 347,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ツッコミどころが多過ぎる。",
+      "en": ""
+    },
+    {
+      "id": "ev0201.txt:0x00197",
+      "sub": "ev0201.txt",
+      "addr": 407,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "「専門の職人が居て、頼めば掘ってくれる」",
+      "en": ""
+    },
+    {
+      "id": "ev0201.txt:0x001df",
+      "sub": "ev0201.txt",
+      "addr": 479,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ウォール",
+      "jp": "「堀り過ぎるとダメージを受けてしまうし、脆くな\n　るので職人選びを失敗すると痛い目にあう。\n　信頼のおける職人を選ぶべきだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0201.txt:0x0027d",
+      "sub": "ev0201.txt",
+      "addr": 637,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ウォール",
+      "jp": "「モデルが人間の女なのは幸運に恵まれるからで、\n　上級者はもっと下半身まで掘り込むが……」",
+      "en": ""
+    },
+    {
+      "id": "ev0201.txt:0x002f8",
+      "sub": "ev0201.txt",
+      "addr": 760,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "「まあ、基本は俺ぐらいまでだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0201.txt:0x00327",
+      "sub": "ev0201.txt",
+      "addr": 807,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「へー」",
+      "en": ""
+    },
+    {
+      "id": "ev0201.txt:0x0034f",
+      "sub": "ev0201.txt",
+      "addr": 847,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ウォール",
+      "jp": "「ただ、侵入者達は俺が人間の女を取り込んだと思っ\n　ていて、目の敵のように襲ってくる。\n　ちょっと怖い」",
+      "en": ""
+    },
+    {
+      "id": "ev0201.txt:0x003ca",
+      "sub": "ev0201.txt",
+      "addr": 970,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「な、なるほど」",
+      "en": ""
+    },
+    {
+      "id": "ev0202.txt:0x00070",
+      "sub": "ev0202.txt",
+      "addr": 112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "「ボリボリ……」",
+      "en": ""
+    },
+    {
+      "id": "ev0202.txt:0x00091",
+      "sub": "ev0202.txt",
+      "addr": 145,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「美味そうな音を立てているな。\n　何を食べているんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0202.txt:0x000ea",
+      "sub": "ev0202.txt",
+      "addr": 234,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "「岩だ」",
+      "en": ""
+    },
+    {
+      "id": "ev0202.txt:0x00103",
+      "sub": "ev0202.txt",
+      "addr": 259,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「………………」",
+      "en": ""
+    },
+    {
+      "id": "ev0202.txt:0x00133",
+      "sub": "ev0202.txt",
+      "addr": 307,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "「食べるか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0202.txt:0x00152",
+      "sub": "ev0202.txt",
+      "addr": 338,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「い、いや……気持ちだけで十分だ」",
+      "en": ""
+    },
+    {
+      "id": "ev0203.txt:0x00070",
+      "sub": "ev0203.txt",
+      "addr": 112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "「もっちもっち……」",
+      "en": ""
+    },
+    {
+      "id": "ev0203.txt:0x00088",
+      "sub": "ev0203.txt",
+      "addr": 136,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "　……この音は岩じゃない。",
+      "en": ""
+    },
+    {
+      "id": "ev0203.txt:0x000a6",
+      "sub": "ev0203.txt",
+      "addr": 166,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "　いや、しかし……",
+      "en": ""
+    },
+    {
+      "id": "ev0203.txt:0x000bc",
+      "sub": "ev0203.txt",
+      "addr": 188,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "　……",
+      "en": ""
+    },
+    {
+      "id": "ev0203.txt:0x000c6",
+      "sub": "ev0203.txt",
+      "addr": 198,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "　臆するな俺！",
+      "en": ""
+    },
+    {
+      "id": "ev0203.txt:0x000d8",
+      "sub": "ev0203.txt",
+      "addr": 216,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "　頑張れ俺！",
+      "en": ""
+    },
+    {
+      "id": "ev0203.txt:0x000f5",
+      "sub": "ev0203.txt",
+      "addr": 245,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「お、美味そうな音を立てているな。\n　何を食べているんだ？」",
+      "en": ""
+    },
+    {
+      "id": "ev0203.txt:0x00152",
+      "sub": "ev0203.txt",
+      "addr": 338,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "「ドロ団子だ」",
+      "en": ""
+    },
+    {
+      "id": "ev0203.txt:0x00171",
+      "sub": "ev0203.txt",
+      "addr": 369,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「………………」",
+      "en": ""
+    },
+    {
+      "id": "ev0203.txt:0x001a1",
+      "sub": "ev0203.txt",
+      "addr": 417,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ウォール",
+      "jp": "「食べるか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0203.txt:0x001c0",
+      "sub": "ev0203.txt",
+      "addr": 448,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「い、いや……遠慮する」",
+      "en": ""
+    }
+  ]
+}

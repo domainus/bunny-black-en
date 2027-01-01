@@ -1,0 +1,3135 @@
+{
+  "table": "tone",
+  "source_files": [
+    "tone.obj"
+  ],
+  "cols": {
+    "1": "tone_1",
+    "2": "tone_2",
+    "3": "tone_3",
+    "4": "tone_4",
+    "5": "tone_5",
+    "6": "tone_6",
+    "7": "tone_7",
+    "8": "tone_8",
+    "9": "tone_9",
+    "10": "tone_10"
+  },
+  "count": 218,
+  "entries": [
+    {
+      "id": "tone:tone:0000",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#に決まってる",
+      "en": "It's definitely #!"
+    },
+    {
+      "id": "tone:tone:0001",
+      "field": "tone",
+      "cols": [
+        2
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 4,
+      "jp": "#だよ",
+      "en": "It's #."
+    },
+    {
+      "id": "tone:tone:0002",
+      "field": "tone",
+      "cols": [
+        3,
+        8,
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 6,
+      "jp": "#じゃないかな",
+      "en": "Isn't it #?"
+    },
+    {
+      "id": "tone:tone:0003",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 29,
+      "jp": "#かな",
+      "en": "Maybe #?"
+    },
+    {
+      "id": "tone:tone:0004",
+      "field": "tone",
+      "cols": [
+        5
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 5,
+      "jp": "#だと思う",
+      "en": "I think it's #."
+    },
+    {
+      "id": "tone:tone:0005",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 14,
+      "jp": "#よ",
+      "en": "It's #, you know."
+    },
+    {
+      "id": "tone:tone:0006",
+      "field": "tone",
+      "cols": [
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#んじゃないかな",
+      "en": "Might be #, right?"
+    },
+    {
+      "id": "tone:tone:0007",
+      "field": "tone",
+      "cols": [
+        3,
+        8,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 7,
+      "jp": "#と思う",
+      "en": "I'd say #."
+    },
+    {
+      "id": "tone:tone:0008",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#に決まりだよ",
+      "en": "It's gotta be #!"
+    },
+    {
+      "id": "tone:tone:0009",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 10,
+      "jp": "ベトー",
+      "en": "Betooo!"
+    },
+    {
+      "id": "tone:tone:0010",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 13,
+      "jp": "#だ",
+      "en": "It's #."
+    },
+    {
+      "id": "tone:tone:0011",
+      "field": "tone",
+      "cols": [
+        3
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "俺は#と予想する",
+      "en": "My money's on #."
+    },
+    {
+      "id": "tone:tone:0012",
+      "field": "tone",
+      "cols": [
+        6,
+        7,
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 3,
+      "jp": "罠は#",
+      "en": "The trap is #."
+    },
+    {
+      "id": "tone:tone:0013",
+      "field": "tone",
+      "cols": [
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "罠は#んじゃないか",
+      "en": "Trap's probably #, right?"
+    },
+    {
+      "id": "tone:tone:0014",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#に決まっている",
+      "en": "It is surely #."
+    },
+    {
+      "id": "tone:tone:0015",
+      "field": "tone",
+      "cols": [
+        3
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 5,
+      "jp": "#じゃないか",
+      "en": "It's #, isn't it?"
+    },
+    {
+      "id": "tone:tone:0016",
+      "field": "tone",
+      "cols": [
+        8,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 6,
+      "jp": "#んじゃないか",
+      "en": "Could be #, no?"
+    },
+    {
+      "id": "tone:tone:0017",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#と宣言します",
+      "en": "I declare it's #!"
+    },
+    {
+      "id": "tone:tone:0018",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 24,
+      "jp": "#です",
+      "en": "It is #."
+    },
+    {
+      "id": "tone:tone:0019",
+      "field": "tone",
+      "cols": [
+        3,
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#と予想します",
+      "en": "I predict #."
+    },
+    {
+      "id": "tone:tone:0020",
+      "field": "tone",
+      "cols": [
+        4,
+        5,
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 10,
+      "jp": "#と思います",
+      "en": "I believe it is #."
+    },
+    {
+      "id": "tone:tone:0021",
+      "field": "tone",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 3,
+      "jp": "絶対に#だ",
+      "en": "No doubt, it's #!"
+    },
+    {
+      "id": "tone:tone:0022",
+      "field": "tone",
+      "cols": [
+        5
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だと思うぜ",
+      "en": "I reckon it's #."
+    },
+    {
+      "id": "tone:tone:0023",
+      "field": "tone",
+      "cols": [
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "絶対に#",
+      "en": "Definitely #!"
+    },
+    {
+      "id": "tone:tone:0024",
+      "field": "tone",
+      "cols": [
+        7,
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#ぞ",
+      "en": "It's #, I tell ya!"
+    },
+    {
+      "id": "tone:tone:0025",
+      "field": "tone",
+      "cols": [
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#と思うぜ",
+      "en": "Betting on #, yeah."
+    },
+    {
+      "id": "tone:tone:0026",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#に決まってます",
+      "en": "It's definitely #, sir."
+    },
+    {
+      "id": "tone:tone:0027",
+      "field": "tone",
+      "cols": [
+        3,
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 11,
+      "jp": "#かしら",
+      "en": "Could it be #?"
+    },
+    {
+      "id": "tone:tone:0028",
+      "field": "tone",
+      "cols": [
+        4,
+        5,
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 10,
+      "jp": "#かも",
+      "en": "Maybe #."
+    },
+    {
+      "id": "tone:tone:0029",
+      "field": "tone",
+      "cols": [
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 4,
+      "jp": "#わよ",
+      "en": "It's #, darling."
+    },
+    {
+      "id": "tone:tone:0030",
+      "field": "tone",
+      "cols": [
+        8,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 3,
+      "jp": "#んじゃない",
+      "en": "Wouldn't it be #?"
+    },
+    {
+      "id": "tone:tone:0031",
+      "field": "tone",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#に決まりです",
+      "en": "It is certainly #."
+    },
+    {
+      "id": "tone:tone:0032",
+      "field": "tone",
+      "cols": [
+        3,
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 6,
+      "jp": "#と考えます",
+      "en": "I judge it to be #."
+    },
+    {
+      "id": "tone:tone:0033",
+      "field": "tone",
+      "cols": [
+        4,
+        5,
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 5,
+      "jp": "#かと……",
+      "en": "Perhaps #..."
+    },
+    {
+      "id": "tone:tone:0034",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 3,
+      "jp": "#と断言します",
+      "en": "I state with certainty: #."
+    },
+    {
+      "id": "tone:tone:0035",
+      "field": "tone",
+      "cols": [
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "罠は#かと……",
+      "en": "The trap might be #..."
+    },
+    {
+      "id": "tone:tone:0036",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 24,
+      "jp": "わかんない",
+      "en": "Dunno."
+    },
+    {
+      "id": "tone:tone:0037",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 10,
+      "jp": "わかりません",
+      "en": "I do not know."
+    },
+    {
+      "id": "tone:tone:0038",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#でござる",
+      "en": "It is #, indeed!"
+    },
+    {
+      "id": "tone:tone:0039",
+      "field": "tone",
+      "cols": [
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#でござろう",
+      "en": "'Twould be #, methinks."
+    },
+    {
+      "id": "tone:tone:0040",
+      "field": "tone",
+      "cols": [
+        3
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#では",
+      "en": "Might it be #?"
+    },
+    {
+      "id": "tone:tone:0041",
+      "field": "tone",
+      "cols": [
+        4,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 4,
+      "jp": "#かと",
+      "en": "Perchance #."
+    },
+    {
+      "id": "tone:tone:0042",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "意見はござらん",
+      "en": "I have no counsel to offer."
+    },
+    {
+      "id": "tone:tone:0043",
+      "field": "tone",
+      "cols": [
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#のでは",
+      "en": "Could it not be #?"
+    },
+    {
+      "id": "tone:tone:0044",
+      "field": "tone",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 3,
+      "jp": "#でございます",
+      "en": "It is #, most assuredly."
+    },
+    {
+      "id": "tone:tone:0045",
+      "field": "tone",
+      "cols": [
+        2
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#のように感じます",
+      "en": "I sense that it is #."
+    },
+    {
+      "id": "tone:tone:0046",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "意見はありません",
+      "en": "I have no opinion."
+    },
+    {
+      "id": "tone:tone:0047",
+      "field": "tone",
+      "cols": [
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#ように感じます",
+      "en": "It feels like #."
+    },
+    {
+      "id": "tone:tone:0048",
+      "field": "tone",
+      "cols": [
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#と具申します",
+      "en": "I respectfully submit: #."
+    },
+    {
+      "id": "tone:tone:0049",
+      "field": "tone",
+      "cols": [
+        4
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 4,
+      "jp": "#ではないかと",
+      "en": "Might it not be #?"
+    },
+    {
+      "id": "tone:tone:0050",
+      "field": "tone",
+      "cols": [
+        5
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#のように思えます",
+      "en": "It appears to be #."
+    },
+    {
+      "id": "tone:tone:0051",
+      "field": "tone",
+      "cols": [
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 4,
+      "jp": "#のではないかと",
+      "en": "Could it perhaps be #?"
+    },
+    {
+      "id": "tone:tone:0052",
+      "field": "tone",
+      "cols": [
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#ように思えます",
+      "en": "It seems like #."
+    },
+    {
+      "id": "tone:tone:0053",
+      "field": "tone",
+      "cols": [
+        6,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 3,
+      "jp": "#はよ",
+      "en": "It's #, trust me."
+    },
+    {
+      "id": "tone:tone:0054",
+      "field": "tone",
+      "cols": [
+        2
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#か",
+      "en": "So it's #?"
+    },
+    {
+      "id": "tone:tone:0055",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 12,
+      "jp": "#？",
+      "en": "#?"
+    },
+    {
+      "id": "tone:tone:0056",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        6,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 4,
+      "jp": "きっと#です",
+      "en": "I'm sure it's #."
+    },
+    {
+      "id": "tone:tone:0057",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "多分#です",
+      "en": "It is probably #."
+    },
+    {
+      "id": "tone:tone:0058",
+      "field": "tone",
+      "cols": [
+        5
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "多分#だ",
+      "en": "Probably #."
+    },
+    {
+      "id": "tone:tone:0059",
+      "field": "tone",
+      "cols": [
+        6,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "多分#",
+      "en": "Likely #."
+    },
+    {
+      "id": "tone:tone:0060",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 11,
+      "jp": "#！",
+      "en": "#!"
+    },
+    {
+      "id": "tone:tone:0061",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#だぎょ！",
+      "en": "It's #, glub!"
+    },
+    {
+      "id": "tone:tone:0062",
+      "field": "tone",
+      "cols": [
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#だぎょ",
+      "en": "It's #, glub."
+    },
+    {
+      "id": "tone:tone:0063",
+      "field": "tone",
+      "cols": [
+        3,
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#ぎょ",
+      "en": "#, glub."
+    },
+    {
+      "id": "tone:tone:0064",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#……ぎょ？",
+      "en": "#... glub?"
+    },
+    {
+      "id": "tone:tone:0065",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#ですわ",
+      "en": "It is #, naturally."
+    },
+    {
+      "id": "tone:tone:0066",
+      "field": "tone",
+      "cols": [
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#のかしら",
+      "en": "I wonder if it's #?"
+    },
+    {
+      "id": "tone:tone:0067",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        3
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 3,
+      "jp": "#ね",
+      "en": "It's #, right?"
+    },
+    {
+      "id": "tone:tone:0068",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#かな？",
+      "en": "Maybe #?"
+    },
+    {
+      "id": "tone:tone:0069",
+      "field": "tone",
+      "cols": [
+        6,
+        7,
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 3,
+      "jp": "#わね",
+      "en": "It's #, isn't it."
+    },
+    {
+      "id": "tone:tone:0070",
+      "field": "tone",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だにゃーお",
+      "en": "It's #, meooow!"
+    },
+    {
+      "id": "tone:tone:0071",
+      "field": "tone",
+      "cols": [
+        2
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だにゃー",
+      "en": "It's #, meoow."
+    },
+    {
+      "id": "tone:tone:0072",
+      "field": "tone",
+      "cols": [
+        3
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だにゃ",
+      "en": "It's #, meow."
+    },
+    {
+      "id": "tone:tone:0073",
+      "field": "tone",
+      "cols": [
+        4
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だにゃ……",
+      "en": "It's #, meow..."
+    },
+    {
+      "id": "tone:tone:0074",
+      "field": "tone",
+      "cols": [
+        5
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だにゃ？",
+      "en": "It's #, meow?"
+    },
+    {
+      "id": "tone:tone:0075",
+      "field": "tone",
+      "cols": [
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#にゃーお",
+      "en": "#, meooow!"
+    },
+    {
+      "id": "tone:tone:0076",
+      "field": "tone",
+      "cols": [
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#にゃー",
+      "en": "#, meoow."
+    },
+    {
+      "id": "tone:tone:0077",
+      "field": "tone",
+      "cols": [
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#にゃ",
+      "en": "#, meow."
+    },
+    {
+      "id": "tone:tone:0078",
+      "field": "tone",
+      "cols": [
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#にゃ……",
+      "en": "#, meow..."
+    },
+    {
+      "id": "tone:tone:0079",
+      "field": "tone",
+      "cols": [
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#にゃ？",
+      "en": "#, meow?"
+    },
+    {
+      "id": "tone:tone:0080",
+      "field": "tone",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 3,
+      "jp": "#だ！",
+      "en": "It's #!"
+    },
+    {
+      "id": "tone:tone:0081",
+      "field": "tone",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 3,
+      "jp": "きっと#よ",
+      "en": "I'm sure it's #, dear."
+    },
+    {
+      "id": "tone:tone:0082",
+      "field": "tone",
+      "cols": [
+        4
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#かしらね",
+      "en": "Could it be #, I wonder?"
+    },
+    {
+      "id": "tone:tone:0083",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "知らないわよ",
+      "en": "How should I know?"
+    },
+    {
+      "id": "tone:tone:0084",
+      "field": "tone",
+      "cols": [
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "きっと#わよ",
+      "en": "Surely it's #!"
+    },
+    {
+      "id": "tone:tone:0085",
+      "field": "tone",
+      "cols": [
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#わ",
+      "en": "It's #, hm."
+    },
+    {
+      "id": "tone:tone:0086",
+      "field": "tone",
+      "cols": [
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#のかしらね",
+      "en": "Might it be #, I wonder?"
+    },
+    {
+      "id": "tone:tone:0087",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "あはは……なんだろ？",
+      "en": "Ahaha... what could it be?"
+    },
+    {
+      "id": "tone:tone:0088",
+      "field": "tone",
+      "cols": [
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "きっと#だよ",
+      "en": "I bet it's #!"
+    },
+    {
+      "id": "tone:tone:0089",
+      "field": "tone",
+      "cols": [
+        4
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "うーん",
+      "en": "Hmm..."
+    },
+    {
+      "id": "tone:tone:0090",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "ほほほほ#",
+      "en": "Hohohoho, #!"
+    },
+    {
+      "id": "tone:tone:0091",
+      "field": "tone",
+      "cols": [
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "ほほほ#",
+      "en": "Hohoho, #."
+    },
+    {
+      "id": "tone:tone:0092",
+      "field": "tone",
+      "cols": [
+        3,
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "ほほ#",
+      "en": "Hoho, #."
+    },
+    {
+      "id": "tone:tone:0093",
+      "field": "tone",
+      "cols": [
+        4,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "ほ#",
+      "en": "Ho, #."
+    },
+    {
+      "id": "tone:tone:0094",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        6,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 4,
+      "jp": "#じゃろ",
+      "en": "'Tis #, aye."
+    },
+    {
+      "id": "tone:tone:0095",
+      "field": "tone",
+      "cols": [
+        2
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#じゃて",
+      "en": "'Tis #, I say."
+    },
+    {
+      "id": "tone:tone:0096",
+      "field": "tone",
+      "cols": [
+        3
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#じゃの",
+      "en": "'Tis #, hmm."
+    },
+    {
+      "id": "tone:tone:0097",
+      "field": "tone",
+      "cols": [
+        4,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#かの",
+      "en": "Might be #, hmm?"
+    },
+    {
+      "id": "tone:tone:0098",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#……かもしれん",
+      "en": "#... perhaps."
+    },
+    {
+      "id": "tone:tone:0099",
+      "field": "tone",
+      "cols": [
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#て",
+      "en": "#, I tell ye."
+    },
+    {
+      "id": "tone:tone:0100",
+      "field": "tone",
+      "cols": [
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#の",
+      "en": "#, aye."
+    },
+    {
+      "id": "tone:tone:0101",
+      "field": "tone",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だケロケロ",
+      "en": "It's #, ribbit-ribbit!"
+    },
+    {
+      "id": "tone:tone:0102",
+      "field": "tone",
+      "cols": [
+        2
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だケロ",
+      "en": "It's #, ribbit!"
+    },
+    {
+      "id": "tone:tone:0103",
+      "field": "tone",
+      "cols": [
+        3,
+        7,
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 3,
+      "jp": "#ケロ",
+      "en": "#, ribbit."
+    },
+    {
+      "id": "tone:tone:0104",
+      "field": "tone",
+      "cols": [
+        4,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#かなケロ",
+      "en": "Maybe #, ribbit."
+    },
+    {
+      "id": "tone:tone:0105",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#かもしれないケロ",
+      "en": "Could be #, ribbit."
+    },
+    {
+      "id": "tone:tone:0106",
+      "field": "tone",
+      "cols": [
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#ケロケロ",
+      "en": "#, ribbit-ribbit!"
+    },
+    {
+      "id": "tone:tone:0107",
+      "field": "tone",
+      "cols": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 8,
+      "jp": "ワウ",
+      "en": "Woof."
+    },
+    {
+      "id": "tone:tone:0108",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 4,
+      "jp": "ワウ？",
+      "en": "Woof?"
+    },
+    {
+      "id": "tone:tone:0109",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "ワウッ",
+      "en": "Woof!"
+    },
+    {
+      "id": "tone:tone:0110",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#クマッ！",
+      "en": "#, bear!"
+    },
+    {
+      "id": "tone:tone:0111",
+      "field": "tone",
+      "cols": [
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#クマッ",
+      "en": "#, grr!"
+    },
+    {
+      "id": "tone:tone:0112",
+      "field": "tone",
+      "cols": [
+        3,
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#クマ",
+      "en": "#, bear."
+    },
+    {
+      "id": "tone:tone:0113",
+      "field": "tone",
+      "cols": [
+        4,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#クマ……",
+      "en": "#, bear..."
+    },
+    {
+      "id": "tone:tone:0114",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#クマ？",
+      "en": "#, bear?"
+    },
+    {
+      "id": "tone:tone:0115",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#ブー！",
+      "en": "#, oink!"
+    },
+    {
+      "id": "tone:tone:0116",
+      "field": "tone",
+      "cols": [
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#ブー",
+      "en": "#, oink."
+    },
+    {
+      "id": "tone:tone:0117",
+      "field": "tone",
+      "cols": [
+        3,
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#ブ",
+      "en": "#, snort."
+    },
+    {
+      "id": "tone:tone:0118",
+      "field": "tone",
+      "cols": [
+        4,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#ブ……",
+      "en": "#, oink..."
+    },
+    {
+      "id": "tone:tone:0119",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#ブ？",
+      "en": "#, oink?"
+    },
+    {
+      "id": "tone:tone:0120",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "ドリッ",
+      "en": "Dori!"
+    },
+    {
+      "id": "tone:tone:0121",
+      "field": "tone",
+      "cols": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 6,
+      "jp": "ドリ",
+      "en": "Dori."
+    },
+    {
+      "id": "tone:tone:0122",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "ドリ～",
+      "en": "Dori~"
+    },
+    {
+      "id": "tone:tone:0123",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "ツルッ",
+      "en": "Tsuru!"
+    },
+    {
+      "id": "tone:tone:0124",
+      "field": "tone",
+      "cols": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 6,
+      "jp": "ツル",
+      "en": "Tsuru."
+    },
+    {
+      "id": "tone:tone:0125",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "ツル～",
+      "en": "Tsuru~"
+    },
+    {
+      "id": "tone:tone:0126",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "ホネッ",
+      "en": "Hone!"
+    },
+    {
+      "id": "tone:tone:0127",
+      "field": "tone",
+      "cols": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 6,
+      "jp": "ホネ",
+      "en": "Hone."
+    },
+    {
+      "id": "tone:tone:0128",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "ホネ～",
+      "en": "Hone~"
+    },
+    {
+      "id": "tone:tone:0129",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "フニッ",
+      "en": "Funi!"
+    },
+    {
+      "id": "tone:tone:0130",
+      "field": "tone",
+      "cols": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 6,
+      "jp": "フニ",
+      "en": "Funi."
+    },
+    {
+      "id": "tone:tone:0131",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "フニ～",
+      "en": "Funi~"
+    },
+    {
+      "id": "tone:tone:0132",
+      "field": "tone",
+      "cols": [
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#ー",
+      "en": "#--"
+    },
+    {
+      "id": "tone:tone:0133",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#～",
+      "en": "#~"
+    },
+    {
+      "id": "tone:tone:0134",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "ミラッ",
+      "en": "Mira!"
+    },
+    {
+      "id": "tone:tone:0135",
+      "field": "tone",
+      "cols": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 6,
+      "jp": "ミラ",
+      "en": "Mira."
+    },
+    {
+      "id": "tone:tone:0136",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "ミラ～",
+      "en": "Mira~"
+    },
+    {
+      "id": "tone:tone:0137",
+      "field": "tone",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だ斬ろう",
+      "en": "It's #! Let's slash it!"
+    },
+    {
+      "id": "tone:tone:0138",
+      "field": "tone",
+      "cols": [
+        2
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だ裂こう",
+      "en": "It's #! Let's cleave it!"
+    },
+    {
+      "id": "tone:tone:0139",
+      "field": "tone",
+      "cols": [
+        3
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だ壊そう",
+      "en": "It's #! Let's smash it!"
+    },
+    {
+      "id": "tone:tone:0140",
+      "field": "tone",
+      "cols": [
+        4
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だ逃げよう",
+      "en": "It's #! Let's run!"
+    },
+    {
+      "id": "tone:tone:0141",
+      "field": "tone",
+      "cols": [
+        5
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だ捨てよう",
+      "en": "It's #! Let's ditch it!"
+    },
+    {
+      "id": "tone:tone:0142",
+      "field": "tone",
+      "cols": [
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "つまらん#ぞ",
+      "en": "Boring--it's #!"
+    },
+    {
+      "id": "tone:tone:0143",
+      "field": "tone",
+      "cols": [
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#な",
+      "en": "It's #, yeah."
+    },
+    {
+      "id": "tone:tone:0144",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 10,
+      "jp": "ベト～",
+      "en": "Beto~"
+    },
+    {
+      "id": "tone:tone:0145",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 10,
+      "jp": "ナメェ",
+      "en": "Nameee~"
+    },
+    {
+      "id": "tone:tone:0146",
+      "field": "tone",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#モエッ",
+      "en": "#, moe!"
+    },
+    {
+      "id": "tone:tone:0147",
+      "field": "tone",
+      "cols": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 6,
+      "jp": "モエ",
+      "en": "Moe."
+    },
+    {
+      "id": "tone:tone:0148",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "モエ～",
+      "en": "Moe~"
+    },
+    {
+      "id": "tone:tone:0149",
+      "field": "tone",
+      "cols": [
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "モエッ",
+      "en": "Moe!"
+    },
+    {
+      "id": "tone:tone:0150",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 5,
+      "jp": "捨て置け",
+      "en": "Leave it be."
+    },
+    {
+      "id": "tone:tone:0151",
+      "field": "tone",
+      "cols": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 5,
+      "jp": "開けてしまえ",
+      "en": "Just open it."
+    },
+    {
+      "id": "tone:tone:0152",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#ダー！",
+      "en": "IT'S #!"
+    },
+    {
+      "id": "tone:tone:0153",
+      "field": "tone",
+      "cols": [
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#ダー",
+      "en": "It's #--"
+    },
+    {
+      "id": "tone:tone:0154",
+      "field": "tone",
+      "cols": [
+        3,
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#ダ",
+      "en": "It's #."
+    },
+    {
+      "id": "tone:tone:0155",
+      "field": "tone",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#じゃ",
+      "en": "'Tis #."
+    },
+    {
+      "id": "tone:tone:0156",
+      "field": "tone",
+      "cols": [
+        4
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#じゃと思う",
+      "en": "I think 'tis #."
+    },
+    {
+      "id": "tone:tone:0157",
+      "field": "tone",
+      "cols": [
+        5
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#じゃと……",
+      "en": "'Tis #, I'd wager..."
+    },
+    {
+      "id": "tone:tone:0158",
+      "field": "tone",
+      "cols": [
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#んじゃ",
+      "en": "'Tis #, aye!"
+    },
+    {
+      "id": "tone:tone:0159",
+      "field": "tone",
+      "cols": [
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#んじゃ……",
+      "en": "'Tis #..."
+    },
+    {
+      "id": "tone:tone:0160",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "イモ！",
+      "en": "Imo!"
+    },
+    {
+      "id": "tone:tone:0161",
+      "field": "tone",
+      "cols": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 6,
+      "jp": "イモ",
+      "en": "Imo."
+    },
+    {
+      "id": "tone:tone:0162",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "イモ？",
+      "en": "Imo?"
+    },
+    {
+      "id": "tone:tone:0163",
+      "field": "tone",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#である",
+      "en": "It is #."
+    },
+    {
+      "id": "tone:tone:0164",
+      "field": "tone",
+      "cols": [
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#であろう",
+      "en": "It is likely #."
+    },
+    {
+      "id": "tone:tone:0165",
+      "field": "tone",
+      "cols": [
+        4,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 4,
+      "jp": "#かもな",
+      "en": "Could be #, huh."
+    },
+    {
+      "id": "tone:tone:0166",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 4,
+      "jp": "#かもしれん",
+      "en": "Might be #."
+    },
+    {
+      "id": "tone:tone:0167",
+      "field": "tone",
+      "cols": [
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#と断言する",
+      "en": "I state flatly: #."
+    },
+    {
+      "id": "tone:tone:0168",
+      "field": "tone",
+      "cols": [
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#と推察します",
+      "en": "I deduce it is #."
+    },
+    {
+      "id": "tone:tone:0169",
+      "field": "tone",
+      "cols": [
+        4,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#と想像します",
+      "en": "I surmise it is #."
+    },
+    {
+      "id": "tone:tone:0170",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 10,
+      "jp": "俺に聞くな",
+      "en": "Don't ask me."
+    },
+    {
+      "id": "tone:tone:0171",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 10,
+      "jp": "我、関せず",
+      "en": "Not my concern."
+    },
+    {
+      "id": "tone:tone:0172",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 20,
+      "jp": "ボー……",
+      "en": "Booo..."
+    },
+    {
+      "id": "tone:tone:0173",
+      "field": "tone",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "罠は#ね",
+      "en": "The trap's #, right?"
+    },
+    {
+      "id": "tone:tone:0174",
+      "field": "tone",
+      "cols": [
+        3
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だわ",
+      "en": "It's #, for sure."
+    },
+    {
+      "id": "tone:tone:0175",
+      "field": "tone",
+      "cols": [
+        4
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#なんじゃない",
+      "en": "Isn't it just #?"
+    },
+    {
+      "id": "tone:tone:0176",
+      "field": "tone",
+      "cols": [
+        5
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だと思うけど……",
+      "en": "I think it's #, though..."
+    },
+    {
+      "id": "tone:tone:0177",
+      "field": "tone",
+      "cols": [
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "罠は#わよ",
+      "en": "The trap's #, you know."
+    },
+    {
+      "id": "tone:tone:0178",
+      "field": "tone",
+      "cols": [
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#と思うけど……",
+      "en": "I'd guess #, though..."
+    },
+    {
+      "id": "tone:tone:0179",
+      "field": "tone",
+      "cols": [
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 6,
+      "jp": "#ですね",
+      "en": "It's #, indeed."
+    },
+    {
+      "id": "tone:tone:0180",
+      "field": "tone",
+      "cols": [
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "罠はありません",
+      "en": "There is no trap."
+    },
+    {
+      "id": "tone:tone:0181",
+      "field": "tone",
+      "cols": [
+        4
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#じゃないの",
+      "en": "Isn't it #?"
+    },
+    {
+      "id": "tone:tone:0182",
+      "field": "tone",
+      "cols": [
+        5
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だと思うけどね",
+      "en": "I think it's #, personally."
+    },
+    {
+      "id": "tone:tone:0183",
+      "field": "tone",
+      "cols": [
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#んじゃないの",
+      "en": "Could it be #?"
+    },
+    {
+      "id": "tone:tone:0184",
+      "field": "tone",
+      "cols": [
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#と思うけどね",
+      "en": "I'd say #, personally."
+    },
+    {
+      "id": "tone:tone:0185",
+      "field": "tone",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "これは#ですね",
+      "en": "This one is #."
+    },
+    {
+      "id": "tone:tone:0186",
+      "field": "tone",
+      "cols": [
+        4,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#かもしれません",
+      "en": "It may well be #."
+    },
+    {
+      "id": "tone:tone:0187",
+      "field": "tone",
+      "cols": [
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "罠は#ですね",
+      "en": "The trap is #, yes."
+    },
+    {
+      "id": "tone:tone:0188",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#です！",
+      "en": "It is #!"
+    },
+    {
+      "id": "tone:tone:0189",
+      "field": "tone",
+      "cols": [
+        4,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "開けないに一票",
+      "en": "My vote's on not opening it."
+    },
+    {
+      "id": "tone:tone:0190",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "逃げない？",
+      "en": "Shouldn't we run?"
+    },
+    {
+      "id": "tone:tone:0191",
+      "field": "tone",
+      "cols": [
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#と思うわ",
+      "en": "I think it's #, dear."
+    },
+    {
+      "id": "tone:tone:0192",
+      "field": "tone",
+      "cols": [
+        4
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#じゃない？",
+      "en": "It's #, right?"
+    },
+    {
+      "id": "tone:tone:0193",
+      "field": "tone",
+      "cols": [
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "きっと#はよ",
+      "en": "I'm sure it's #!"
+    },
+    {
+      "id": "tone:tone:0194",
+      "field": "tone",
+      "cols": [
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#んじゃない？",
+      "en": "Might be #?"
+    },
+    {
+      "id": "tone:tone:0195",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#だろう",
+      "en": "Most likely #."
+    },
+    {
+      "id": "tone:tone:0196",
+      "field": "tone",
+      "cols": [
+        4,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "うーむ",
+      "en": "Hmm..."
+    },
+    {
+      "id": "tone:tone:0197",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "わからん",
+      "en": "No idea."
+    },
+    {
+      "id": "tone:tone:0198",
+      "field": "tone",
+      "cols": [
+        1
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だぜ",
+      "en": "It's #, man!"
+    },
+    {
+      "id": "tone:tone:0199",
+      "field": "tone",
+      "cols": [
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#だろ",
+      "en": "Gotta be #, right?"
+    },
+    {
+      "id": "tone:tone:0200",
+      "field": "tone",
+      "cols": [
+        3
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だと思うけどな",
+      "en": "I think it's #, anyway."
+    },
+    {
+      "id": "tone:tone:0201",
+      "field": "tone",
+      "cols": [
+        4,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#かな……",
+      "en": "Maybe #..."
+    },
+    {
+      "id": "tone:tone:0202",
+      "field": "tone",
+      "cols": [
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#ぜ",
+      "en": "It's #, pal!"
+    },
+    {
+      "id": "tone:tone:0203",
+      "field": "tone",
+      "cols": [
+        8
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#と思うけどな",
+      "en": "Feels like #, anyway."
+    },
+    {
+      "id": "tone:tone:0204",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 20,
+      "jp": "知らぬ",
+      "en": "I know not."
+    },
+    {
+      "id": "tone:tone:0205",
+      "field": "tone",
+      "cols": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 10,
+      "jp": "マイフレンドに任せる",
+      "en": "I'll leave it to my friend."
+    },
+    {
+      "id": "tone:tone:0206",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#に違いない",
+      "en": "It has to be #!"
+    },
+    {
+      "id": "tone:tone:0207",
+      "field": "tone",
+      "cols": [
+        3
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だぞ",
+      "en": "It's #, watch out!"
+    },
+    {
+      "id": "tone:tone:0208",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#と見切った",
+      "en": "I've seen through it: #!"
+    },
+    {
+      "id": "tone:tone:0209",
+      "field": "tone",
+      "cols": [
+        2,
+        7
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#と推察する",
+      "en": "I deduce it's #."
+    },
+    {
+      "id": "tone:tone:0210",
+      "field": "tone",
+      "cols": [
+        5
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#だといいな",
+      "en": "Hope it's #."
+    },
+    {
+      "id": "tone:tone:0211",
+      "field": "tone",
+      "cols": [
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#といいな",
+      "en": "Sure hope it's #."
+    },
+    {
+      "id": "tone:tone:0212",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "絶対#です",
+      "en": "It's absolutely #!"
+    },
+    {
+      "id": "tone:tone:0213",
+      "field": "tone",
+      "cols": [
+        4,
+        9
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#と思うけど",
+      "en": "I think it's #, though."
+    },
+    {
+      "id": "tone:tone:0214",
+      "field": "tone",
+      "cols": [
+        1,
+        6
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "#と見た！",
+      "en": "I've got it pegged as #!"
+    },
+    {
+      "id": "tone:tone:0215",
+      "field": "tone",
+      "cols": [
+        4
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 1,
+      "jp": "#じゃない",
+      "en": "Probably #?"
+    },
+    {
+      "id": "tone:tone:0216",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "わからないわ",
+      "en": "I have no idea."
+    },
+    {
+      "id": "tone:tone:0217",
+      "field": "tone",
+      "cols": [
+        5,
+        10
+      ],
+      "files": [
+        "tone.obj"
+      ],
+      "count": 2,
+      "jp": "不得手なもので",
+      "en": "Not my strong suit, I'm afraid."
+    }
+  ]
+}

@@ -1,0 +1,3665 @@
+{
+  "box_file": "hh0400.box",
+  "count": 366,
+  "entries": [
+    {
+      "id": "hh0401.txt:0x00070",
+      "sub": "hh0401.txt",
+      "addr": 112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「おーい、ダークス」",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x00095",
+      "sub": "hh0401.txt",
+      "addr": 149,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？\n　なんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x000ca",
+      "sub": "hh0401.txt",
+      "addr": 202,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「お前、冒険者で転移魔法の使い手を知ってるか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x0010b",
+      "sub": "hh0401.txt",
+      "addr": 267,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「転移魔法の使い手？\n　そりゃ、何人か知ってるが……何かあったのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x00172",
+      "sub": "hh0401.txt",
+      "addr": 370,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "トージョ",
+      "jp": "「いや、暴れまわるだけ暴れまわった後、危なくなっ\n　たら一人だけ逃げるヤツが居てな」",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x001e7",
+      "sub": "hh0401.txt",
+      "addr": 487,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "トージョ",
+      "jp": "「敵ながらムカつくからなんとかしたいと思ってい\n　るんだが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x00239",
+      "sub": "hh0401.txt",
+      "addr": 569,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほど。\n　逃げる時に転移魔法を使うヤツって事か」",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x00283",
+      "sub": "hh0401.txt",
+      "addr": 643,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　転移魔法は高位の魔法だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x002a1",
+      "sub": "hh0401.txt",
+      "addr": 673,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　そう簡単に誰でも使えるわけじゃない。",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x002cb",
+      "sub": "hh0401.txt",
+      "addr": 715,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　しかも、術の発動に時間が掛かる。",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x002f1",
+      "sub": "hh0401.txt",
+      "addr": 753,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　戦闘中に使えるヤツなんか居ない。",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x00317",
+      "sub": "hh0401.txt",
+      "addr": 791,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　が……",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x00330",
+      "sub": "hh0401.txt",
+      "addr": 816,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「一人だけ心当たりがある」",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x00398",
+      "sub": "hh0401.txt",
+      "addr": 920,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "トージョ",
+      "jp": "「本当か？」",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x003b5",
+      "sub": "hh0401.txt",
+      "addr": 949,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、自分だけ逃げるって性格から考えて、間違\n　いないだろう」",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x00444",
+      "sub": "hh0401.txt",
+      "addr": 1092,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "トージョ",
+      "jp": "「そうか。\n　よし、お前に任せた！」",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x0047a",
+      "sub": "hh0401.txt",
+      "addr": 1146,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x004a2",
+      "sub": "hh0401.txt",
+      "addr": 1186,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "トージョ",
+      "jp": "「ああ、ちゃんとラキアに通すから、引き受けてく\n　れよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0401.txt:0x004ec",
+      "sub": "hh0401.txt",
+      "addr": 1260,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「え、えーっと……」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x00062",
+      "sub": "hh0402.txt",
+      "addr": 98,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、やっぱりヤツだ。\n　ドロシー・アゼリンド」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x000ef",
+      "sub": "hh0402.txt",
+      "addr": 239,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「知り合い？」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x0010e",
+      "sub": "hh0402.txt",
+      "addr": 270,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「二～三回組んだ事がある。\n　腕の良い魔法使いだが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x00158",
+      "sub": "hh0402.txt",
+      "addr": 344,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そっちよりも性格の方が問題だな」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x00198",
+      "sub": "hh0402.txt",
+      "addr": 408,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「性格？」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x001b3",
+      "sub": "hh0402.txt",
+      "addr": 435,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「一言でまとめるなら、嵐みたいなヤツだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x001f9",
+      "sub": "hh0402.txt",
+      "addr": 505,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「つまり？」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x00216",
+      "sub": "hh0402.txt",
+      "addr": 534,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「やっかいなヤツって事だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x0028c",
+      "sub": "hh0402.txt",
+      "addr": 652,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "「あらあら？\n　ダークスじゃない」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x002cf",
+      "sub": "hh0402.txt",
+      "addr": 719,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ドロシー",
+      "jp": "「ふふふ……\n　こうして巡り合えるなんて、運命を感じるわ。\n　敵と味方なんて……物語みたいじゃない」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x00346",
+      "sub": "hh0402.txt",
+      "addr": 838,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「愛し合ってる二人ならな」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x00380",
+      "sub": "hh0402.txt",
+      "addr": 896,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "「あら、愛し合ってないの？\n　私はこんなに愛しているのに」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x003cc",
+      "sub": "hh0402.txt",
+      "addr": 972,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「だったら、服を脱いで股を開いて貰おうか」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x00416",
+      "sub": "hh0402.txt",
+      "addr": 1046,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "「ふふ……高圧的な男性も悪くないけど、どちらか\n　と言えば私、強引に奪ってくれる人が好きよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x00484",
+      "sub": "hh0402.txt",
+      "addr": 1156,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「腕ずくでやれって事か？」",
+      "en": ""
+    },
+    {
+      "id": "hh0402.txt:0x004be",
+      "sub": "hh0402.txt",
+      "addr": 1214,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ええ、できるものならね」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x0006f",
+      "sub": "hh0403.txt",
+      "addr": 111,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「あれ？\n　どこに行ったの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x0009f",
+      "sub": "hh0403.txt",
+      "addr": 159,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「残念だが、逃げられた」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x000d5",
+      "sub": "hh0403.txt",
+      "addr": 213,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「ええ？\n　呪文を唱える暇なんてなかったと思うけど……\n　転移魔法を無詠唱なんて、人間技じゃないわよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x0014e",
+      "sub": "hh0403.txt",
+      "addr": 334,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「人間の技じゃない。\n　あいつの持っている杖の技だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x001a1",
+      "sub": "hh0403.txt",
+      "addr": 417,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「杖の技？\n　って事は……魔法のアイテム？」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x001df",
+      "sub": "hh0403.txt",
+      "addr": 479,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そうだ。\n　無詠唱で、一人だけを対象に転移魔法が使える」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x00238",
+      "sub": "hh0403.txt",
+      "addr": 568,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「そんな物を持たれているなら、捕まえる事なんて\n　無理じゃない」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x0028a",
+      "sub": "hh0403.txt",
+      "addr": 650,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、普通は無理だが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x002c4",
+      "sub": "hh0403.txt",
+      "addr": 708,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「何か手があるの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x002e9",
+      "sub": "hh0403.txt",
+      "addr": 745,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「実は、そんなに便利な杖じゃないんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x0032d",
+      "sub": "hh0403.txt",
+      "addr": 813,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x00346",
+      "sub": "hh0403.txt",
+      "addr": 838,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「なに、任せろ。\n　今の戦闘は、ヤツの手が変わってないかチェック\n　しただけだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x003b6",
+      "sub": "hh0403.txt",
+      "addr": 950,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「はぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x003d3",
+      "sub": "hh0403.txt",
+      "addr": 979,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「とりあえず、今回はもう無理だな。\n　一端、引き上げよう」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x0041f",
+      "sub": "hh0403.txt",
+      "addr": 1055,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「次でドロシーを捕まえる」",
+      "en": ""
+    },
+    {
+      "id": "hh0403.txt:0x0044c",
+      "sub": "hh0403.txt",
+      "addr": 1100,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "一度、迷宮から出て、再挑戦だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x0006f",
+      "sub": "hh0404.txt",
+      "addr": 111,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「で、もったいぶられた転移の杖の便利じゃない点っ\n　てのはなんなの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x000c7",
+      "sub": "hh0404.txt",
+      "addr": 199,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「もったいぶりたいんだけど？」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x00103",
+      "sub": "hh0404.txt",
+      "addr": 259,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「怒るわよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x00120",
+      "sub": "hh0404.txt",
+      "addr": 288,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「あの杖での移動は、杖が通った場所じゃないと駄\n　目なんだ」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x0017b",
+      "sub": "hh0404.txt",
+      "addr": 379,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「杖の通った場所？」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x001a0",
+      "sub": "hh0404.txt",
+      "addr": 416,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「杖のあった場所でも良い。\n　杖が行った事の無い場所にはいけないって代物だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x0020b",
+      "sub": "hh0404.txt",
+      "addr": 523,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「へー」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x00224",
+      "sub": "hh0404.txt",
+      "addr": 548,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そして、目安的には最大で一日。\n　最低が一呼吸前にあった場所に移動できる」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x0028f",
+      "sub": "hh0404.txt",
+      "addr": 655,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「なるほど」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x002ac",
+      "sub": "hh0404.txt",
+      "addr": 684,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「過去にあった場所に移動するには、かなりの集中\n　力が必要となる為、緊急時はそれなりに最近にあっ\n　た場所に移動している」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x00346",
+      "sub": "hh0404.txt",
+      "addr": 838,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「って事は……歩いたルートをチェックすれば、捕\n　まえられるのね」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x0039a",
+      "sub": "hh0404.txt",
+      "addr": 922,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ。\n　そこで、仕掛けを用意する」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x003df",
+      "sub": "hh0404.txt",
+      "addr": 991,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「仕掛け？」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x003fc",
+      "sub": "hh0404.txt",
+      "addr": 1020,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そう仕掛け。\n　転移魔法で一番怖いのはなんだと思う？」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x00453",
+      "sub": "hh0404.txt",
+      "addr": 1107,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「えーっと……あ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x00478",
+      "sub": "hh0404.txt",
+      "addr": 1144,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「仕掛けの準備、任せたぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0404.txt:0x004b0",
+      "sub": "hh0404.txt",
+      "addr": 1200,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「わかったわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0405.txt:0x00071",
+      "sub": "hh0405.txt",
+      "addr": 113,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "「殲滅！\n　なにもかも殲滅よ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0405.txt:0x000ec",
+      "sub": "hh0405.txt",
+      "addr": 236,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「うわ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0405.txt:0x00109",
+      "sub": "hh0405.txt",
+      "addr": 265,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「大暴れだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0405.txt:0x00135",
+      "sub": "hh0405.txt",
+      "addr": 309,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「みたいね」",
+      "en": ""
+    },
+    {
+      "id": "hh0405.txt:0x00152",
+      "sub": "hh0405.txt",
+      "addr": 338,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「仕掛けは？」",
+      "en": ""
+    },
+    {
+      "id": "hh0405.txt:0x0017e",
+      "sub": "hh0405.txt",
+      "addr": 382,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「一応」",
+      "en": ""
+    },
+    {
+      "id": "hh0405.txt:0x001a4",
+      "sub": "hh0405.txt",
+      "addr": 420,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「でも、全部をカバーできるわけじゃないから」",
+      "en": ""
+    },
+    {
+      "id": "hh0405.txt:0x001ee",
+      "sub": "hh0405.txt",
+      "addr": 494,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「できるだけ、近い距離が良いわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0405.txt:0x0021f",
+      "sub": "hh0405.txt",
+      "addr": 543,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……了解した」",
+      "en": ""
+    },
+    {
+      "id": "hh0406.txt:0x00071",
+      "sub": "hh0406.txt",
+      "addr": 113,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「あら、また来たの」",
+      "en": ""
+    },
+    {
+      "id": "hh0406.txt:0x00096",
+      "sub": "hh0406.txt",
+      "addr": 150,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「何度だって来るさ。\n　お前を捕まえにね」",
+      "en": ""
+    },
+    {
+      "id": "hh0406.txt:0x000e1",
+      "sub": "hh0406.txt",
+      "addr": 225,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ロマンチックな言葉だわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0406.txt:0x0010e",
+      "sub": "hh0406.txt",
+      "addr": 270,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　仕掛けはメリルに任せた……",
+      "en": ""
+    },
+    {
+      "id": "hh0406.txt:0x0012e",
+      "sub": "hh0406.txt",
+      "addr": 302,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺がやらなければいけないのは、ドロシーの精神\n　を揺さぶる事。",
+      "en": ""
+    },
+    {
+      "id": "hh0406.txt:0x00173",
+      "sub": "hh0406.txt",
+      "addr": 371,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　集中力を乱せば、移動距離も短くなる。",
+      "en": ""
+    },
+    {
+      "id": "hh0406.txt:0x0019d",
+      "sub": "hh0406.txt",
+      "addr": 413,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　そうすれば、捕らえる事が出来るだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0406.txt:0x001d6",
+      "sub": "hh0406.txt",
+      "addr": 470,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ドロシーを集中攻撃だ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0407.txt:0x00059",
+      "sub": "hh0407.txt",
+      "addr": 89,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「あっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0407.txt:0x00067",
+      "sub": "hh0407.txt",
+      "addr": 103,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーが逃げると思った瞬間、ドロシーは足を\n　もつれさせた。",
+      "en": ""
+    },
+    {
+      "id": "hh0407.txt:0x000ac",
+      "sub": "hh0407.txt",
+      "addr": 172,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　コケる。",
+      "en": ""
+    },
+    {
+      "id": "hh0407.txt:0x000dc",
+      "sub": "hh0407.txt",
+      "addr": 220,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　と思われたが、地面に顔がぶつかる前に消えた。",
+      "en": ""
+    },
+    {
+      "id": "hh0407.txt:0x0010e",
+      "sub": "hh0407.txt",
+      "addr": 270,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　転移したのだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0407.txt:0x00126",
+      "sub": "hh0407.txt",
+      "addr": 294,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　だが、逃がしたわけじゃない。",
+      "en": ""
+    },
+    {
+      "id": "hh0407.txt:0x00148",
+      "sub": "hh0407.txt",
+      "addr": 328,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　彼女の居た位置に、ゴロンと岩が落ちてきたのを\n　見て、俺は確認した。",
+      "en": ""
+    },
+    {
+      "id": "hh0407.txt:0x00193",
+      "sub": "hh0407.txt",
+      "addr": 403,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　捕まえたと。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00028",
+      "sub": "hh0408.txt",
+      "addr": 40,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "",
+      "jp": "　俺は爆笑していた。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00085",
+      "sub": "hh0408.txt",
+      "addr": 133,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「な、なによこれは！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x000ac",
+      "sub": "hh0408.txt",
+      "addr": 172,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「残念だったな」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x000c0",
+      "sub": "hh0408.txt",
+      "addr": 192,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　転移魔法は移動先にある空間と自分を入れ替える\n　魔法だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x000ff",
+      "sub": "hh0408.txt",
+      "addr": 255,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　だから、転移魔法でもっとも注意しなければいけ\n　ない点は、移動先の空間が空いているかどうかだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00164",
+      "sub": "hh0408.txt",
+      "addr": 356,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　その点、あの杖は良く出来ている。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0018a",
+      "sub": "hh0408.txt",
+      "addr": 394,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　杖の移動した場所にしか移動できないのだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x001b8",
+      "sub": "hh0408.txt",
+      "addr": 440,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　移動先には、少なくとも杖が移動できるだけの空\n　間があると言う事だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00203",
+      "sub": "hh0408.txt",
+      "addr": 515,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "　それゆえ、本来の転移魔法で行われる移動先の確\n　認手順が省かれ、無詠唱での転移を可能にしてい\n　るわけだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00282",
+      "sub": "hh0408.txt",
+      "addr": 642,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「だから、俺達は仕掛けた」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x002ad",
+      "sub": "hh0408.txt",
+      "addr": 685,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「お前の歩いた道に、壁をな」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x002e9",
+      "sub": "hh0408.txt",
+      "addr": 745,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「く、ううう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0030c",
+      "sub": "hh0408.txt",
+      "addr": 780,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「しかし、杖が引っかかれば良いなと思ったが、ま\n　さかこんな風にお前が引っかかるとはな」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00369",
+      "sub": "hh0408.txt",
+      "addr": 873,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　通常、転移は立ったまま行われるから、こんな風\n　に壁にハマるとは想像もしていなかった。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x003e2",
+      "sub": "hh0408.txt",
+      "addr": 994,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「こ、殺すっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00403",
+      "sub": "hh0408.txt",
+      "addr": 1027,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「それは怖い」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00415",
+      "sub": "hh0408.txt",
+      "addr": 1045,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はドロシーの周囲で杖を探す。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00439",
+      "sub": "hh0408.txt",
+      "addr": 1081,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　どうやら、転移時にコケたのがよくなかったらし\n　い。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00474",
+      "sub": "hh0408.txt",
+      "addr": 1140,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ドロシーから少し離れた場所の壁に刺さっていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x004a8",
+      "sub": "hh0408.txt",
+      "addr": 1192,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　手は届かないだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x004c2",
+      "sub": "hh0408.txt",
+      "addr": 1218,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　まあ、届いたとしても、転移の杖は連続使用でき\n　ない。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0050c",
+      "sub": "hh0408.txt",
+      "addr": 1292,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「これで、お前は捕らわれの身だ」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0053d",
+      "sub": "hh0408.txt",
+      "addr": 1341,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「何か言う事はあるか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00575",
+      "sub": "hh0408.txt",
+      "addr": 1397,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「な、舐めないで欲しいわね」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00595",
+      "sub": "hh0408.txt",
+      "addr": 1429,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーは詠唱を始めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x005c0",
+      "sub": "hh0408.txt",
+      "addr": 1472,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「退避っ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x005d0",
+      "sub": "hh0408.txt",
+      "addr": 1488,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は周囲に居るメリルや他の者達に注意を呼びか\n　けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00629",
+      "sub": "hh0408.txt",
+      "addr": 1577,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "「杖が無くても魔法ぐらい使えるわ！\n　近付いたら、消し炭にするからね！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00683",
+      "sub": "hh0408.txt",
+      "addr": 1667,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なるほどなるほど」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0069b",
+      "sub": "hh0408.txt",
+      "addr": 1691,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　射程距離は短いが、なかなか的確な魔法だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x006c9",
+      "sub": "hh0408.txt",
+      "addr": 1737,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　当たったら、痛いだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x006f4",
+      "sub": "hh0408.txt",
+      "addr": 1780,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「では、近付かないでおこう」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00730",
+      "sub": "hh0408.txt",
+      "addr": 1840,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00749",
+      "sub": "hh0408.txt",
+      "addr": 1865,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「さらばだ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00777",
+      "sub": "hh0408.txt",
+      "addr": 1911,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "「え？\n　え？」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x007b4",
+      "sub": "hh0408.txt",
+      "addr": 1972,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺はドロシーから離れた。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x007d2",
+      "sub": "hh0408.txt",
+      "addr": 2002,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　危ないからだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x007e6",
+      "sub": "hh0408.txt",
+      "addr": 2022,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーが転移の杖で逃げているのは、用心深い\n　からで、弱いからじゃない。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00837",
+      "sub": "hh0408.txt",
+      "addr": 2103,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　魔法使いとして、ドロシーは一流だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0085f",
+      "sub": "hh0408.txt",
+      "addr": 2143,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　そんなドロシーなら、魔法で壁を削って抜け出す\n　事もできるだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x008a8",
+      "sub": "hh0408.txt",
+      "addr": 2216,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　このまま放置して、逃すわけにはいかない。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x008e3",
+      "sub": "hh0408.txt",
+      "addr": 2275,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「メリル」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0090b",
+      "sub": "hh0408.txt",
+      "addr": 2315,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「はいはい。\n　わかってるわよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00959",
+      "sub": "hh0408.txt",
+      "addr": 2393,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺はドロシーがハマっている壁の裏側に来た。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00989",
+      "sub": "hh0408.txt",
+      "addr": 2441,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　予想通り、ドロシーの尻があった。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x009af",
+      "sub": "hh0408.txt",
+      "addr": 2479,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　俺は服を捲くった。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x009e9",
+      "sub": "hh0408.txt",
+      "addr": 2537,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　ドロシーの形の良い尻がビクッとした。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00a20",
+      "sub": "hh0408.txt",
+      "addr": 2592,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「聞こえるか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00a34",
+      "sub": "hh0408.txt",
+      "addr": 2612,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はドロシーの尻に話しかける。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00a74",
+      "sub": "hh0408.txt",
+      "addr": 2676,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「そ、その声は……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00a99",
+      "sub": "hh0408.txt",
+      "addr": 2713,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「聞こえるようだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00ab1",
+      "sub": "hh0408.txt",
+      "addr": 2737,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　壁はそれほど高く無い。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00acd",
+      "sub": "hh0408.txt",
+      "addr": 2765,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　ちょっと声を上げれば、向こう側に聞こえる。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00b19",
+      "sub": "hh0408.txt",
+      "addr": 2841,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "「ま、まさか……ちょっと待って、え、あっ……\n　嘘でしょ」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00b58",
+      "sub": "hh0408.txt",
+      "addr": 2904,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーは足を暴れさせた。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00b85",
+      "sub": "hh0408.txt",
+      "addr": 2949,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「嘘だと思うか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00bb7",
+      "sub": "hh0408.txt",
+      "addr": 2999,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "「ま、待って！\n　待って、話し合いましょう！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00bf7",
+      "sub": "hh0408.txt",
+      "addr": 3063,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ほう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00c07",
+      "sub": "hh0408.txt",
+      "addr": 3079,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はドロシーの尻を撫でた。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00c43",
+      "sub": "hh0408.txt",
+      "addr": 3139,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「はうっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00c60",
+      "sub": "hh0408.txt",
+      "addr": 3168,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ははははは」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00c72",
+      "sub": "hh0408.txt",
+      "addr": 3186,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はドロシーの尻を撫でながら、下着をズラした。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00ce4",
+      "sub": "hh0408.txt",
+      "addr": 3300,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぁ、ぁ、う、嘘……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00d0b",
+      "sub": "hh0408.txt",
+      "addr": 3339,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「大事な部分が丸見えだな」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00d45",
+      "sub": "hh0408.txt",
+      "addr": 3397,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「み、見ないで！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00d68",
+      "sub": "hh0408.txt",
+      "addr": 3432,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そう言われてもな……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00d84",
+      "sub": "hh0408.txt",
+      "addr": 3460,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は暴れるドロシーの足を避けながら、無防備に\n　なった陰部に顔を寄せる。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00def",
+      "sub": "hh0408.txt",
+      "addr": 3567,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ひううっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00e01",
+      "sub": "hh0408.txt",
+      "addr": 3585,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺の舌が、ドロシーの陰部の筋をなぞった。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00e4b",
+      "sub": "hh0408.txt",
+      "addr": 3659,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「や、やめ、止めて！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00e65",
+      "sub": "hh0408.txt",
+      "addr": 3685,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　そしてそのまま、俺の舌はドロシーの筋を広げ、\n　膣口を責めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00ee8",
+      "sub": "hh0408.txt",
+      "addr": 3816,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ひぃぃっ！！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00efc",
+      "sub": "hh0408.txt",
+      "addr": 3836,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーは俺の行為に、かなり敏感に反応する。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00f2e",
+      "sub": "hh0408.txt",
+      "addr": 3886,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　前から予想していた通り、男性経験は無いようだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00f6f",
+      "sub": "hh0408.txt",
+      "addr": 3951,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ありがたく、楽しませて貰おう」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00faf",
+      "sub": "hh0408.txt",
+      "addr": 4015,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「あ、あああっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x00fc5",
+      "sub": "hh0408.txt",
+      "addr": 4037,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺の舌は執拗にドロシーの陰部を愛撫する。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0100f",
+      "sub": "hh0408.txt",
+      "addr": 4111,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "「うぁ、うぁっ、ぁぁ、うあぁぁ……\n　やめ……ひぁぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0104a",
+      "sub": "hh0408.txt",
+      "addr": 4170,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ドロシー",
+      "jp": "　そして、十分にほぐれた事を確認した後、俺はド\n　ロシーの尻にキスし、膨張して準備を整えていた\n　股間のモノを押し付けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x010e6",
+      "sub": "hh0408.txt",
+      "addr": 4326,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ひっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x010f6",
+      "sub": "hh0408.txt",
+      "addr": 4342,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　見えなくても何をされるか理解したのだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01126",
+      "sub": "hh0408.txt",
+      "addr": 4390,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーの身体が緊張で強張るのがわかる。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01161",
+      "sub": "hh0408.txt",
+      "addr": 4449,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ドロシー」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0118d",
+      "sub": "hh0408.txt",
+      "addr": 4493,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「……な、なに」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x011ae",
+      "sub": "hh0408.txt",
+      "addr": 4526,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「痛いのと優しいの、どちらが良い？」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x011f2",
+      "sub": "hh0408.txt",
+      "addr": 4594,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「え、あ……ひぃっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0120c",
+      "sub": "hh0408.txt",
+      "addr": 4620,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーが答える前に、俺はモノを乱暴に捻じ込\n　んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01287",
+      "sub": "hh0408.txt",
+      "addr": 4743,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぁ……ぁぁぁ……うぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x012a7",
+      "sub": "hh0408.txt",
+      "addr": 4775,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺の質問によって、一瞬だけ緊張を解いた隙を狙っ\n　たのだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x012e8",
+      "sub": "hh0408.txt",
+      "addr": 4840,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺のモノはドロシーの処女膜を突き破り、かなり\n　奥にまで侵入していた。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01335",
+      "sub": "hh0408.txt",
+      "addr": 4917,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　だが、最奥じゃない。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0134f",
+      "sub": "hh0408.txt",
+      "addr": 4943,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺はさらに奥を求め、膣壁を抉じ開けながらモノ\n　を突き進めた。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x013b0",
+      "sub": "hh0408.txt",
+      "addr": 5040,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「あああああっっ！！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x013ca",
+      "sub": "hh0408.txt",
+      "addr": 5066,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　そして、俺のモノ先がドロシーの子宮を突き上げ\n　る。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01421",
+      "sub": "hh0408.txt",
+      "addr": 5153,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「うぁぁ……ぁ……ぁぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01443",
+      "sub": "hh0408.txt",
+      "addr": 5187,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーがかなり苦しんでいるようなので、俺は\n　少しだけ動きを止めてやる。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x014b0",
+      "sub": "hh0408.txt",
+      "addr": 5296,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぁ、うぁ……ぁ……はぁ、はぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x014f4",
+      "sub": "hh0408.txt",
+      "addr": 5364,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「よ、よくも……ひあっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01512",
+      "sub": "hh0408.txt",
+      "addr": 5394,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーが恨みを吐くのを確認し、俺は腰を動か\n　した。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0156b",
+      "sub": "hh0408.txt",
+      "addr": 5483,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0157f",
+      "sub": "hh0408.txt",
+      "addr": 5503,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーの尻を叩くように、俺は肉体をぶつける。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x015cf",
+      "sub": "hh0408.txt",
+      "addr": 5583,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ドロシー",
+      "jp": "「うぁ、うぁ、うぁぁぁっ！\n　動かないで、あ、ひぁ、ひぁ、動いちゃ……\n　ぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0162d",
+      "sub": "hh0408.txt",
+      "addr": 5677,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーの膣内はキツく、少し動き難いが、俺は\n　気にせずに腰を動かし続ける。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0169c",
+      "sub": "hh0408.txt",
+      "addr": 5788,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ひぁ、ひぁ、ひぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x016ba",
+      "sub": "hh0408.txt",
+      "addr": 5818,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　壁にハマって固定される為、俺の突き入れから逃\n　れる事は出来ない。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0171f",
+      "sub": "hh0408.txt",
+      "addr": 5919,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぁ、ぁぁぁ、ぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0173b",
+      "sub": "hh0408.txt",
+      "addr": 5947,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺のモノが深く突き入れられる度に、ドロシーの\n　下半身がビクビクと痙攣したかのように震える。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x017ba",
+      "sub": "hh0408.txt",
+      "addr": 6074,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「うぁぁ……くぁ、ふぁ、苦し……うぁぁぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x017e8",
+      "sub": "hh0408.txt",
+      "addr": 6120,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　壁の向こう側でドロシーがどんな顔をしているの\n　か見えないのが残念だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01835",
+      "sub": "hh0408.txt",
+      "addr": 6197,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　だが、みえない分、想像力が俺を興奮させる。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01881",
+      "sub": "hh0408.txt",
+      "addr": 6273,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「うぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01893",
+      "sub": "hh0408.txt",
+      "addr": 6291,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　目の前は壁だが、その分、俺の意識は下半身に集\n　中する。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x018ee",
+      "sub": "hh0408.txt",
+      "addr": 6382,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぁっ、ぁぁっ、うぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01912",
+      "sub": "hh0408.txt",
+      "addr": 6418,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　自然と俺の腰の動きが速くなり、パンパンと肉が\n　ぶつかる音が大きくなっていく。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01983",
+      "sub": "hh0408.txt",
+      "addr": 6531,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ふぁ、ふぁ、ふぁ、あっ、ぁぁぁぁっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x019af",
+      "sub": "hh0408.txt",
+      "addr": 6575,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　そして、一度目の射精が近付く。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x019ef",
+      "sub": "hh0408.txt",
+      "addr": 6639,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ひっ、ひっ、っ、っ、うぁぁぁっ！！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01a19",
+      "sub": "hh0408.txt",
+      "addr": 6681,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺は自分のモノをドロシーの膣内で刺激しながら、\n　頭の中を欲望で満たしていく。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01a8a",
+      "sub": "hh0408.txt",
+      "addr": 6794,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぁっ、ぁっ、ぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01aa2",
+      "sub": "hh0408.txt",
+      "addr": 6818,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　射精する。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01ab2",
+      "sub": "hh0408.txt",
+      "addr": 6834,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーの膣内で射精する。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01ad2",
+      "sub": "hh0408.txt",
+      "addr": 6866,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ドロシー",
+      "jp": "　その意識で頭の中を支配された時、俺はドロシー\n　の腰を強く掴んで固定し、自分のモノを膣内深く\n　に潜り込ませた。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01b66",
+      "sub": "hh0408.txt",
+      "addr": 7014,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「っっっ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01b76",
+      "sub": "hh0408.txt",
+      "addr": 7030,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　そして、その態勢のまま、俺は大量の精液を放っ\n　た。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01bf2",
+      "sub": "hh0408.txt",
+      "addr": 7154,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　モノ先から飛び出した精液は、ドロシーの膣内を\n　満たし、子宮へと流れ込んでいく。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01c65",
+      "sub": "hh0408.txt",
+      "addr": 7269,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぁ、ぁ……ぁ……な、なに……うぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01c97",
+      "sub": "hh0408.txt",
+      "addr": 7319,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　射精した。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01ca7",
+      "sub": "hh0408.txt",
+      "addr": 7335,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーの膣内で射精した。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01cc7",
+      "sub": "hh0408.txt",
+      "addr": 7367,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　その事に、俺は満足感を覚える。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01ceb",
+      "sub": "hh0408.txt",
+      "addr": 7403,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　だが、それは一瞬だ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01d05",
+      "sub": "hh0408.txt",
+      "addr": 7429,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺の心は、あっと言う間に飢える。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01d2b",
+      "sub": "hh0408.txt",
+      "addr": 7467,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　もっとだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01d3b",
+      "sub": "hh0408.txt",
+      "addr": 7483,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　この快楽をもっとだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01d55",
+      "sub": "hh0408.txt",
+      "addr": 7509,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺は腰を動かす。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01d87",
+      "sub": "hh0408.txt",
+      "addr": 7559,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぁぁぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01d95",
+      "sub": "hh0408.txt",
+      "addr": 7573,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺の精液によって汚されたドロシーの膣内は、先\n　ほどよりも動き安い。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01e21",
+      "sub": "hh0408.txt",
+      "addr": 7713,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺は延々とドロシーの膣内を楽しんだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01e99",
+      "sub": "hh0408.txt",
+      "addr": 7833,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「よう」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01ec1",
+      "sub": "hh0408.txt",
+      "addr": 7873,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぁ……うぁ……ぁ……ぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01ee5",
+      "sub": "hh0408.txt",
+      "addr": 7909,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　顔側に来た俺に対し、ドロシーは何もしなかった。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01f19",
+      "sub": "hh0408.txt",
+      "addr": 7961,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　何も出来ないと言う方が正しい。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01f3d",
+      "sub": "hh0408.txt",
+      "addr": 7997,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　どんな魔法でも、それなりの集中力は必要とする。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01f71",
+      "sub": "hh0408.txt",
+      "addr": 8049,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　今のドロシーには、初級の魔法すら使えないだろう。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01fc3",
+      "sub": "hh0408.txt",
+      "addr": 8131,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「うぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x01fe6",
+      "sub": "hh0408.txt",
+      "addr": 8166,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なかなか良かったぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x02000",
+      "sub": "hh0408.txt",
+      "addr": 8192,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はドロシーの膣内で、五度の射精を繰り返した。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x02034",
+      "sub": "hh0408.txt",
+      "addr": 8244,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　その後、後ろの穴の中でも二度。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x02074",
+      "sub": "hh0408.txt",
+      "addr": 8308,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「うぁ……こ、殺せ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0209d",
+      "sub": "hh0408.txt",
+      "addr": 8349,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「何を言ってる。\n　まだ、俺はお前を味わい尽くしてない」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x020f6",
+      "sub": "hh0408.txt",
+      "addr": 8438,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぇ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x02104",
+      "sub": "hh0408.txt",
+      "addr": 8452,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺はドロシーの眼前に、モノを突き出した。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0213f",
+      "sub": "hh0408.txt",
+      "addr": 8511,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「咥えろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0218b",
+      "sub": "hh0408.txt",
+      "addr": 8587,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「……き、貴様……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x021a3",
+      "sub": "hh0408.txt",
+      "addr": 8611,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーは俺を睨む。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x021bd",
+      "sub": "hh0408.txt",
+      "addr": 8637,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　なるほど。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x021da",
+      "sub": "hh0408.txt",
+      "addr": 8666,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「無理にとは言わない」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x021f4",
+      "sub": "hh0408.txt",
+      "addr": 8692,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はドロシーの顔側から立ち去ろうとする。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0223e",
+      "sub": "hh0408.txt",
+      "addr": 8766,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ま……待て！」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0225f",
+      "sub": "hh0408.txt",
+      "addr": 8799,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「咥えるのか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0228f",
+      "sub": "hh0408.txt",
+      "addr": 8847,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「う、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x022ae",
+      "sub": "hh0408.txt",
+      "addr": 8878,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「咥えないなら、また尻の方に行くぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x022f2",
+      "sub": "hh0408.txt",
+      "addr": 8946,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ひっ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0230f",
+      "sub": "hh0408.txt",
+      "addr": 8975,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「咥えろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x02339",
+      "sub": "hh0408.txt",
+      "addr": 9017,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぅ……ぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x02353",
+      "sub": "hh0408.txt",
+      "addr": 9043,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーは、俺のモノに恐る恐る舌を伸ばした。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x023a1",
+      "sub": "hh0408.txt",
+      "addr": 9121,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ううう……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x023b3",
+      "sub": "hh0408.txt",
+      "addr": 9139,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーの舌先が、俺のモノに触れる。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x023dd",
+      "sub": "hh0408.txt",
+      "addr": 9181,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　これが精一杯だと言う顔で俺に懇願するが、俺は\n　許さない。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0242b",
+      "sub": "hh0408.txt",
+      "addr": 9259,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「尻側に行くか」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0245b",
+      "sub": "hh0408.txt",
+      "addr": 9307,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぁ、ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0246d",
+      "sub": "hh0408.txt",
+      "addr": 9325,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺はドロシーの口内を延々と楽しんだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0252b",
+      "sub": "hh0408.txt",
+      "addr": 9515,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「連れて帰るの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0254e",
+      "sub": "hh0408.txt",
+      "addr": 9550,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ん？\n　意外か？」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x02581",
+      "sub": "hh0408.txt",
+      "addr": 9601,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「貴方の事だから、解放するかと思ったのに」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x025bc",
+      "sub": "hh0408.txt",
+      "addr": 9660,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「解放はするが……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x025e1",
+      "sub": "hh0408.txt",
+      "addr": 9697,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「任務内容が“転移魔法”を使う魔法使いの討伐だ\n　からな」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0262d",
+      "sub": "hh0408.txt",
+      "addr": 9773,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「すぐに逃がしちゃ、流石に駄目だろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0266f",
+      "sub": "hh0408.txt",
+      "addr": 9839,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「確かに」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0268a",
+      "sub": "hh0408.txt",
+      "addr": 9866,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、しばらくは楽しませて貰うさ」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x026cc",
+      "sub": "hh0408.txt",
+      "addr": 9932,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そっちがメインじゃないの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x026fb",
+      "sub": "hh0408.txt",
+      "addr": 9979,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x02723",
+      "sub": "hh0408.txt",
+      "addr": 10019,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「転移の杖は取り上げて構わないわよね」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0275a",
+      "sub": "hh0408.txt",
+      "addr": 10074,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「構わないが……その杖、ドロシー以外には使えな\n　いぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x027b1",
+      "sub": "hh0408.txt",
+      "addr": 10161,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そうなの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x027d0",
+      "sub": "hh0408.txt",
+      "addr": 10192,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「使用を制限する事で、性能を上げているタイプだ\n　からな」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x02829",
+      "sub": "hh0408.txt",
+      "addr": 10281,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「へー……\n　そういえば、この杖の事に関してよく知っていた\n　わね」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x0288d",
+      "sub": "hh0408.txt",
+      "addr": 10381,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「こういうのってネタが命だから、あの魔法使いが\n　喋ったとは思えないけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x028ed",
+      "sub": "hh0408.txt",
+      "addr": 10477,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは。\n　そういった事に詳しい知り合いが居たんだよ」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x02944",
+      "sub": "hh0408.txt",
+      "addr": 10564,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「その人から？」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x02965",
+      "sub": "hh0408.txt",
+      "addr": 10597,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ。\n　ドロシーに振られて荒れている所を、酔っ払わせ\n　て聞き出した」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x029cf",
+      "sub": "hh0408.txt",
+      "addr": 10703,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……悪党」",
+      "en": ""
+    },
+    {
+      "id": "hh0408.txt:0x029ec",
+      "sub": "hh0408.txt",
+      "addr": 10732,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは。\n　いやー、まさかこんな風に役立つとはな」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x00083",
+      "sub": "hh0409.txt",
+      "addr": 131,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ん、んぁ、ぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x000a1",
+      "sub": "hh0409.txt",
+      "addr": 161,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺はドロシーと交わっていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x000df",
+      "sub": "hh0409.txt",
+      "addr": 223,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「んぁ、あん、ん、んぁ……ま、まだ、やるの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x0011e",
+      "sub": "hh0409.txt",
+      "addr": 286,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x0012a",
+      "sub": "hh0409.txt",
+      "addr": 298,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　ドロシーの子宮には、俺の流し込んだ精液が大量\n　に蓄えられている。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x0018f",
+      "sub": "hh0409.txt",
+      "addr": 399,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ふんっ……さっさと終わらせてちょうだい」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x001ca",
+      "sub": "hh0409.txt",
+      "addr": 458,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「そういうな。\n　俺は存分に楽しむつもりだぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x001fd",
+      "sub": "hh0409.txt",
+      "addr": 509,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　捕まえてから、俺はかなりの回数をドロシーとやっ\n　ている。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x0023e",
+      "sub": "hh0409.txt",
+      "addr": 574,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "　ドロシーを討伐する任務だったから、杖を取り上\n　げて終わりと言うわけにはいかない。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x00297",
+      "sub": "hh0409.txt",
+      "addr": 663,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　しばらくは牢屋生活を送って貰う。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x002bd",
+      "sub": "hh0409.txt",
+      "addr": 701,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　そして、俺の相手も。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x002e4",
+      "sub": "hh0409.txt",
+      "addr": 740,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「集中しろ」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x00310",
+      "sub": "hh0409.txt",
+      "addr": 784,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ふんっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x0031e",
+      "sub": "hh0409.txt",
+      "addr": 798,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺はドロシーの膣内でモノを動かす。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x00384",
+      "sub": "hh0409.txt",
+      "addr": 900,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「んんっ、んぁ、ぁ、ふぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x003a6",
+      "sub": "hh0409.txt",
+      "addr": 934,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーも、行為には慣れてきている。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x003d0",
+      "sub": "hh0409.txt",
+      "addr": 976,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　一方的にされては退屈と、自分が楽しめるように\n　動いたりもしている。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x0041b",
+      "sub": "hh0409.txt",
+      "addr": 1051,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　抵抗してくれないのが、少々寂しい。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x0045f",
+      "sub": "hh0409.txt",
+      "addr": 1119,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ふぁん、ん、ぁ、あん、あん、ぁぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x00496",
+      "sub": "hh0409.txt",
+      "addr": 1174,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そろそろ、出すぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x004ca",
+      "sub": "hh0409.txt",
+      "addr": 1226,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「んぁ、ま、待って……」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x004e6",
+      "sub": "hh0409.txt",
+      "addr": 1254,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーが、催促するように腰を動かしてくる。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x00534",
+      "sub": "hh0409.txt",
+      "addr": 1332,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「んぁ、ぁ、ぁ、ぁぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x00552",
+      "sub": "hh0409.txt",
+      "addr": 1362,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺はドロシーの意図を察し、射精を我慢して腰を\n　動かし続けた。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x005b3",
+      "sub": "hh0409.txt",
+      "addr": 1459,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぁ、ぁ……ぁ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x005cb",
+      "sub": "hh0409.txt",
+      "addr": 1483,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーの動きが止まった。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x00607",
+      "sub": "hh0409.txt",
+      "addr": 1543,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x00613",
+      "sub": "hh0409.txt",
+      "addr": 1555,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　そのドロシーに、俺はモノを深く突き込んだ。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x0065f",
+      "sub": "hh0409.txt",
+      "addr": 1631,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「っ……」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x0066d",
+      "sub": "hh0409.txt",
+      "addr": 1645,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　そして、俺とドロシーは同時に大きく達した。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x006fa",
+      "sub": "hh0409.txt",
+      "addr": 1786,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ふぁぁぁぁぁぁぁぁぁんっ！！」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x0071e",
+      "sub": "hh0409.txt",
+      "addr": 1822,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺のモノ先からは、大量の精液が飛び出している。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x00752",
+      "sub": "hh0409.txt",
+      "addr": 1874,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　それに応えるように、ドロシーは身体を震わせて\n　いた。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x0079c",
+      "sub": "hh0409.txt",
+      "addr": 1948,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「達した時のお前の顔は、かわいいぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x007e0",
+      "sub": "hh0409.txt",
+      "addr": 2016,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「くっ……そ、そういう事を言わない」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x00815",
+      "sub": "hh0409.txt",
+      "addr": 2069,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「テレるな」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x00825",
+      "sub": "hh0409.txt",
+      "addr": 2085,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺はドロシーの胸を揉みながら、また腰を動かす。",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x00875",
+      "sub": "hh0409.txt",
+      "addr": 2165,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ふぁっ、あ、ま、また……」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x008a2",
+      "sub": "hh0409.txt",
+      "addr": 2210,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「何度でもやってやるぞ」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x008da",
+      "sub": "hh0409.txt",
+      "addr": 2266,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ぁぁん」",
+      "en": ""
+    },
+    {
+      "id": "hh0409.txt:0x008e8",
+      "sub": "hh0409.txt",
+      "addr": 2280,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　俺はドロシーと楽しい時間を過ごした。",
+      "en": ""
+    },
+    {
+      "id": "hh0410.txt:0x00083",
+      "sub": "hh0410.txt",
+      "addr": 131,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "「またやるの？\n　好きね」",
+      "en": ""
+    },
+    {
+      "id": "hh0410.txt:0x000af",
+      "sub": "hh0410.txt",
+      "addr": 175,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「まあ、男だからな」",
+      "en": ""
+    },
+    {
+      "id": "hh0410.txt:0x000d4",
+      "sub": "hh0410.txt",
+      "addr": 212,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そっちは本ばかりか？」",
+      "en": ""
+    },
+    {
+      "id": "hh0410.txt:0x0010c",
+      "sub": "hh0410.txt",
+      "addr": 268,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ええ、興味深い本ばかりで嬉しいわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0410.txt:0x00134",
+      "sub": "hh0410.txt",
+      "addr": 308,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　牢屋に居る間、退屈だと言うのでラキアさんに頼\n　んで魔法関係の本を貸して貰っている。",
+      "en": ""
+    },
+    {
+      "id": "hh0410.txt:0x001ab",
+      "sub": "hh0410.txt",
+      "addr": 427,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ドロシー",
+      "jp": "「ああ、そうだ。\n　前に頼んだ実験機材。\n　手に入るの？」",
+      "en": ""
+    },
+    {
+      "id": "hh0410.txt:0x001f8",
+      "sub": "hh0410.txt",
+      "addr": 504,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「入るが……ここで実験されてもなぁ」",
+      "en": ""
+    },
+    {
+      "id": "hh0410.txt:0x0023c",
+      "sub": "hh0410.txt",
+      "addr": 572,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ドロシー",
+      "jp": "「絶対に迷惑は掛けないから！\n　ね。\n　ほら、サービスするし」",
+      "en": ""
+    },
+    {
+      "id": "hh0410.txt:0x00280",
+      "sub": "hh0410.txt",
+      "addr": 640,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "　ドロシーが俺に抱きついてくる。",
+      "en": ""
+    },
+    {
+      "id": "hh0410.txt:0x002b1",
+      "sub": "hh0410.txt",
+      "addr": 689,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0410.txt:0x002bd",
+      "sub": "hh0410.txt",
+      "addr": 701,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　弱い男だなぁ。",
+      "en": ""
+    },
+    {
+      "id": "hh0410.txt:0x002d1",
+      "sub": "hh0410.txt",
+      "addr": 721,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　俺は。",
+      "en": ""
+    },
+    {
+      "id": "hh0410.txt:0x00323",
+      "sub": "hh0410.txt",
+      "addr": 803,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　実験を許した。",
+      "en": ""
+    },
+    {
+      "id": "hh0410.txt:0x00337",
+      "sub": "hh0410.txt",
+      "addr": 823,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　もちろん、迷惑は掛った。",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x00046",
+      "sub": "hh0411.txt",
+      "addr": 70,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "",
+      "jp": "　ドロシー解放を決めた俺は、ドロシーに会いに来\n　ていた。",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x000cf",
+      "sub": "hh0411.txt",
+      "addr": 207,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「準備は出来ているわ」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x000f6",
+      "sub": "hh0411.txt",
+      "addr": 246,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そうか」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x00120",
+      "sub": "hh0411.txt",
+      "addr": 288,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "「ここの書物って貴重なのが多いから帰りたくない\n　んだけど……」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x00172",
+      "sub": "hh0411.txt",
+      "addr": 370,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x001d6",
+      "sub": "hh0411.txt",
+      "addr": 470,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「すみません」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x001e8",
+      "sub": "hh0411.txt",
+      "addr": 488,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんが不意にやってきた。",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x00219",
+      "sub": "hh0411.txt",
+      "addr": 537,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「どうしたんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x00249",
+      "sub": "hh0411.txt",
+      "addr": 585,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「失礼します」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x002b3",
+      "sub": "hh0411.txt",
+      "addr": 691,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「え、あ、うぁっ」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x002d8",
+      "sub": "hh0411.txt",
+      "addr": 728,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "　ラキアさんが、ドロシーのマントを捲ると、本が\n　ドサドサと落ちてきた。",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x0036d",
+      "sub": "hh0411.txt",
+      "addr": 877,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「流石に地上に持ち帰られると不味いですから」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x00421",
+      "sub": "hh0411.txt",
+      "addr": 1057,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「そ、そんなぁ！」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x00451",
+      "sub": "hh0411.txt",
+      "addr": 1105,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「あと……」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x00470",
+      "sub": "hh0411.txt",
+      "addr": 1136,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんは、さらにドロシーの身体検査をして、\n　本やアイテムを見つけ出した。",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x00547",
+      "sub": "hh0411.txt",
+      "addr": 1351,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「申し訳ありません」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x0057b",
+      "sub": "hh0411.txt",
+      "addr": 1403,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ううう……本気で全部、取られた」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x005bb",
+      "sub": "hh0411.txt",
+      "addr": 1467,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「ダークス様。\n　この方の体内に隠されたこのアイテムは買取でお\n　願いします」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x0061c",
+      "sub": "hh0411.txt",
+      "addr": 1564,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺が？」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x00644",
+      "sub": "hh0411.txt",
+      "addr": 1604,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「はい」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x0065d",
+      "sub": "hh0411.txt",
+      "addr": 1629,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x00678",
+      "sub": "hh0411.txt",
+      "addr": 1656,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　断れなかった。",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x006d6",
+      "sub": "hh0411.txt",
+      "addr": 1750,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ドロシー",
+      "jp": "「ダークス」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x006f3",
+      "sub": "hh0411.txt",
+      "addr": 1779,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「なんだ？」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x0071f",
+      "sub": "hh0411.txt",
+      "addr": 1823,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ドロシー",
+      "jp": "「帰りたくない。\n　ここで本を読んで研究する」",
+      "en": ""
+    },
+    {
+      "id": "hh0411.txt:0x0075f",
+      "sub": "hh0411.txt",
+      "addr": 1887,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「帰れっ！」",
+      "en": ""
+    }
+  ]
+}

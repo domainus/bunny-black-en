@@ -1,0 +1,856 @@
+{
+  "box_file": "ev0800.box",
+  "count": 85,
+  "entries": [
+    {
+      "id": "ev0801.txt:0x000da",
+      "sub": "ev0801.txt",
+      "addr": 218,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「そろそろ、狩り時かな」",
+      "en": ""
+    },
+    {
+      "id": "ev0801.txt:0x00118",
+      "sub": "ev0801.txt",
+      "addr": 280,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「なにか狙っている獲物でも居るのかい？」",
+      "en": ""
+    },
+    {
+      "id": "ev0801.txt:0x00160",
+      "sub": "ev0801.txt",
+      "addr": 352,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「ああ、ダークスさんをね」",
+      "en": ""
+    },
+    {
+      "id": "ev0801.txt:0x001a0",
+      "sub": "ev0801.txt",
+      "addr": 416,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「……わざわざ、探すのかい？」",
+      "en": ""
+    },
+    {
+      "id": "ev0801.txt:0x001de",
+      "sub": "ev0801.txt",
+      "addr": 478,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「いや、アテはあってね」",
+      "en": ""
+    },
+    {
+      "id": "ev0801.txt:0x0021c",
+      "sub": "ev0801.txt",
+      "addr": 540,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ロジャーマルコ",
+      "jp": "「へぇ。\n　まあ、アテは無くても、女を連れて歩けば向こう\n　から来ると思うけどね」",
+      "en": ""
+    },
+    {
+      "id": "ev0801.txt:0x00290",
+      "sub": "ev0801.txt",
+      "addr": 656,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「確かに」",
+      "en": ""
+    },
+    {
+      "id": "ev0802.txt:0x000da",
+      "sub": "ev0802.txt",
+      "addr": 218,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「お願いします」",
+      "en": ""
+    },
+    {
+      "id": "ev0802.txt:0x00110",
+      "sub": "ev0802.txt",
+      "addr": 272,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "アウゼバッハ卿",
+      "jp": "「……うむ。\n　しかし、成果はわからぬぞ」",
+      "en": ""
+    },
+    {
+      "id": "ev0802.txt:0x0015b",
+      "sub": "ev0802.txt",
+      "addr": 347,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「構いません」",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x0006e",
+      "sub": "ev0803.txt",
+      "addr": 110,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「ダークス様。\n　伝言があります」",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x000a2",
+      "sub": "ev0803.txt",
+      "addr": 162,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「俺に？」",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x000ca",
+      "sub": "ev0803.txt",
+      "addr": 202,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "「はい。\n　タツマキと名乗る方からです」",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x00104",
+      "sub": "ev0803.txt",
+      "addr": 260,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「え？」",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x0012a",
+      "sub": "ev0803.txt",
+      "addr": 298,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「お知り合いではないのですか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x0015b",
+      "sub": "ev0803.txt",
+      "addr": 347,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いや、知り合いだが……\n　よくここに伝言が届いたな」",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x001a5",
+      "sub": "ev0803.txt",
+      "addr": 421,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　魔王の間よりも深い場所なのに……",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x00213",
+      "sub": "ev0803.txt",
+      "addr": 531,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ラキア",
+      "jp": "「私の部下が地上より持ち帰りました。\n　人間に化けていたのですが、どうも見破られたよ\n　うで……」",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x00288",
+      "sub": "ev0803.txt",
+      "addr": 648,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ああ、なるほど。\n　ヤツならありえるな」",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x002d1",
+      "sub": "ev0803.txt",
+      "addr": 721,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "「ともかく、こちらが伝言です」",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x00302",
+      "sub": "ev0803.txt",
+      "addr": 770,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　ラキアさんが差し出すメモを、俺は受け取った。",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x00334",
+      "sub": "ev0803.txt",
+      "addr": 820,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　そのメモは、タツマキからの挑戦状だった。",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x00362",
+      "sub": "ev0803.txt",
+      "addr": 866,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　ふふ。",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x0036e",
+      "sub": "ev0803.txt",
+      "addr": 878,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　無視だな。",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x0037e",
+      "sub": "ev0803.txt",
+      "addr": 894,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　そう思ったが……",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x00394",
+      "sub": "ev0803.txt",
+      "addr": 916,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ラキア",
+      "jp": "“来たら女の子をプレゼント！\n　先着優先！”",
+      "en": ""
+    },
+    {
+      "id": "ev0803.txt:0x003c5",
+      "sub": "ev0803.txt",
+      "addr": 965,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ラキア",
+      "jp": "　と書いてあった。",
+      "en": ""
+    },
+    {
+      "id": "ev0804.txt:0x0006e",
+      "sub": "ev0804.txt",
+      "addr": 110,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「そんな挑戦、無視すれば良いんじゃないの？」",
+      "en": ""
+    },
+    {
+      "id": "ev0804.txt:0x000ad",
+      "sub": "ev0804.txt",
+      "addr": 173,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　確かにメリットは無い。",
+      "en": ""
+    },
+    {
+      "id": "ev0804.txt:0x000c9",
+      "sub": "ev0804.txt",
+      "addr": 201,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "　その場所にいかなければ、良いのだから。",
+      "en": ""
+    },
+    {
+      "id": "ev0804.txt:0x00102",
+      "sub": "ev0804.txt",
+      "addr": 258,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「だが、男として避けて通れない道があるのだ！」",
+      "en": ""
+    },
+    {
+      "id": "ev0804.txt:0x0017c",
+      "sub": "ev0804.txt",
+      "addr": 380,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「なるほど。\n　女の子プレゼントが、避けて通れない道ね」",
+      "en": ""
+    },
+    {
+      "id": "ev0804.txt:0x001c6",
+      "sub": "ev0804.txt",
+      "addr": 454,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「………………」",
+      "en": ""
+    },
+    {
+      "id": "ev0804.txt:0x001f4",
+      "sub": "ev0804.txt",
+      "addr": 500,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「絶対、罠だと思うけど」",
+      "en": ""
+    },
+    {
+      "id": "ev0804.txt:0x0021d",
+      "sub": "ev0804.txt",
+      "addr": 541,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「男には、罠だとわかっていても進まなければなら\n　ない事があるんだ！」",
+      "en": ""
+    },
+    {
+      "id": "ev0804.txt:0x00282",
+      "sub": "ev0804.txt",
+      "addr": 642,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「……わ、わかったから。\n　血走った目でこっちを見ないで」",
+      "en": ""
+    },
+    {
+      "id": "ev0805.txt:0x00035",
+      "sub": "ev0805.txt",
+      "addr": 53,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「この冒険者達の数の多さ……」",
+      "en": ""
+    },
+    {
+      "id": "ev0805.txt:0x00064",
+      "sub": "ev0805.txt",
+      "addr": 100,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「タツマキか」",
+      "en": ""
+    },
+    {
+      "id": "ev0805.txt:0x000be",
+      "sub": "ev0805.txt",
+      "addr": 190,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「挑戦状まで出してきたのに、小細工するの？」",
+      "en": ""
+    },
+    {
+      "id": "ev0805.txt:0x000fb",
+      "sub": "ev0805.txt",
+      "addr": 251,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「楽しむ為には、どんな努力も怠らないヤツだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0805.txt:0x00145",
+      "sub": "ev0805.txt",
+      "addr": 325,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "メリル",
+      "jp": "「楽しむ為って……\n　強い敵と戦うのが趣味じゃないの？」",
+      "en": ""
+    },
+    {
+      "id": "ev0805.txt:0x0018f",
+      "sub": "ev0805.txt",
+      "addr": 399,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「強いヤツを斬るのが趣味なんだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0805.txt:0x001cd",
+      "sub": "ev0805.txt",
+      "addr": 461,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「……好きになれそうには無いわ」",
+      "en": ""
+    },
+    {
+      "id": "ev0805.txt:0x001fe",
+      "sub": "ev0805.txt",
+      "addr": 510,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ははは。\n　剣を握って無い時は、良いヤツなんだがな」",
+      "en": ""
+    },
+    {
+      "id": "ev0806.txt:0x00070",
+      "sub": "ev0806.txt",
+      "addr": 112,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「ふふふ……」",
+      "en": ""
+    },
+    {
+      "id": "ev0806.txt:0x0009e",
+      "sub": "ev0806.txt",
+      "addr": 158,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「早く来てください。\n　ダークスさん」",
+      "en": ""
+    },
+    {
+      "id": "ev0806.txt:0x000e5",
+      "sub": "ev0806.txt",
+      "addr": 229,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「真っ二つにしてあげますから」",
+      "en": ""
+    },
+    {
+      "id": "ev0807.txt:0x00062",
+      "sub": "ev0807.txt",
+      "addr": 98,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「よし、来たぞ！\n　……うおおっ！」",
+      "en": ""
+    },
+    {
+      "id": "ev0807.txt:0x0009a",
+      "sub": "ev0807.txt",
+      "addr": 154,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "　いきなり、斬りかかられた。",
+      "en": ""
+    },
+    {
+      "id": "ev0807.txt:0x000c7",
+      "sub": "ev0807.txt",
+      "addr": 199,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「ずるいぞ！」",
+      "en": ""
+    },
+    {
+      "id": "ev0807.txt:0x00123",
+      "sub": "ev0807.txt",
+      "addr": 291,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「ふふふふふ……\n　待たされましたからね」",
+      "en": ""
+    },
+    {
+      "id": "ev0807.txt:0x0015f",
+      "sub": "ev0807.txt",
+      "addr": 351,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「いいだろう。\n　勝負だ！」",
+      "en": ""
+    },
+    {
+      "id": "ev0807.txt:0x0018d",
+      "sub": "ev0807.txt",
+      "addr": 397,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「が！」",
+      "en": ""
+    },
+    {
+      "id": "ev0807.txt:0x001a6",
+      "sub": "ev0807.txt",
+      "addr": 422,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「その前に確認しておきたい」",
+      "en": ""
+    },
+    {
+      "id": "ev0807.txt:0x001e2",
+      "sub": "ev0807.txt",
+      "addr": 482,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「なんですか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0807.txt:0x00203",
+      "sub": "ev0807.txt",
+      "addr": 515,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ここに来たら、女の子をプレゼントってあったが、\n　美人なんだろうな？」",
+      "en": ""
+    },
+    {
+      "id": "ev0807.txt:0x0026c",
+      "sub": "ev0807.txt",
+      "addr": 620,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「残念ながら、あれは嘘です」",
+      "en": ""
+    },
+    {
+      "id": "ev0807.txt:0x00299",
+      "sub": "ev0807.txt",
+      "addr": 665,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……殺すっ！」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x00071",
+      "sub": "ev0808.txt",
+      "addr": 113,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「負けた……」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x00090",
+      "sub": "ev0808.txt",
+      "addr": 144,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「残念だったな」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x000c0",
+      "sub": "ev0808.txt",
+      "addr": 192,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「無念だ。\n　が、楽しめた」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x000ee",
+      "sub": "ev0808.txt",
+      "addr": 238,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「気楽に言ってくれる」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x00124",
+      "sub": "ev0808.txt",
+      "addr": 292,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "タツマキ",
+      "jp": "「ははは。\n　死闘こそ、拙者の生きがいだ」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x00160",
+      "sub": "ev0808.txt",
+      "addr": 352,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "ダークス",
+      "jp": "「はいはい。\n　さて、女の子をプレゼントってのが嘘なのはわかっ\n　たが……」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x001bf",
+      "sub": "ev0808.txt",
+      "addr": 447,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「実は、お前が女って事は無いよな」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x00201",
+      "sub": "ev0808.txt",
+      "addr": 513,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「残念ながら……」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x00224",
+      "sub": "ev0808.txt",
+      "addr": 548,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「妹とかいるか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x00256",
+      "sub": "ev0808.txt",
+      "addr": 598,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「鬼のような姉なら居るが……」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x00285",
+      "sub": "ev0808.txt",
+      "addr": 645,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「鬼か……」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x002b1",
+      "sub": "ev0808.txt",
+      "addr": 689,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「ええ、そりゃもう……」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x002dc",
+      "sub": "ev0808.txt",
+      "addr": 732,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "　まあ、このタツマキの姉ならそれなりの年だろう。",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x0031d",
+      "sub": "ev0808.txt",
+      "addr": 797,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「そのお姉さん、結婚してて子供が居るとか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x00397",
+      "sub": "ev0808.txt",
+      "addr": 919,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「なぜか結婚はできたが、男の子だ」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x003ca",
+      "sub": "ev0808.txt",
+      "addr": 970,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「……」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x003f2",
+      "sub": "ev0808.txt",
+      "addr": 1010,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「まだ、質問があるか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x0041b",
+      "sub": "ev0808.txt",
+      "addr": 1051,
+      "op": "0x02",
+      "line_count": 2,
+      "speaker_jp": "ダークス",
+      "jp": "「ない。\n　負けたんだから、しばらくは大人しくして貰うぞ」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x00476",
+      "sub": "ev0808.txt",
+      "addr": 1142,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "「……従おう」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x00497",
+      "sub": "ev0808.txt",
+      "addr": 1175,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "　ふう……",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x004a5",
+      "sub": "ev0808.txt",
+      "addr": 1189,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "　さて、問題は俺の下半身の欲求不満だが……",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x004d3",
+      "sub": "ev0808.txt",
+      "addr": 1235,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "タツマキ",
+      "jp": "　メリルに解消して貰う事にしよう。",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x00541",
+      "sub": "ev0808.txt",
+      "addr": 1345,
+      "op": "0x02",
+      "line_count": 3,
+      "speaker_jp": "メリル",
+      "jp": "「え？\n　あれ？\n　おかしくない？」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x00578",
+      "sub": "ev0808.txt",
+      "addr": 1400,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「おかしくないから、ほら」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x005b0",
+      "sub": "ev0808.txt",
+      "addr": 1456,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「物陰に引き摺り込まないで」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x005dd",
+      "sub": "ev0808.txt",
+      "addr": 1501,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "ダークス",
+      "jp": "「人前が良いのか？」",
+      "en": ""
+    },
+    {
+      "id": "ev0808.txt:0x0060f",
+      "sub": "ev0808.txt",
+      "addr": 1551,
+      "op": "0x02",
+      "line_count": 1,
+      "speaker_jp": "メリル",
+      "jp": "「ち、違うっ！」",
+      "en": ""
+    }
+  ]
+}

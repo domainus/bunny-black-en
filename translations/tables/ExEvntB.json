@@ -1,0 +1,1261 @@
+{
+  "table": "ExEvntB",
+  "source_files": [
+    "ExEvntB.obj"
+  ],
+  "cols": {
+    "0": "title",
+    "5": "note"
+  },
+  "count": 96,
+  "entries": [
+    {
+      "id": "ExEvntB:title:0000",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "お世話になった方",
+      "en": "Someone Who Helped Us Out"
+    },
+    {
+      "id": "ExEvntB:note:0001",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "店には落とし穴がある設定です。",
+      "en": "Canonically, the shop has a trapdoor."
+    },
+    {
+      "id": "ExEvntB:title:0002",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "夢を壊してみよう",
+      "en": "Let's Crush Some Dreams"
+    },
+    {
+      "id": "ExEvntB:note:0003",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "あらゆる事には個人差があります",
+      "en": "Results vary from person to person."
+    },
+    {
+      "id": "ExEvntB:title:0004",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "家庭的なフォーゼロッテ",
+      "en": "Domesticated Fourzelotte"
+    },
+    {
+      "id": "ExEvntB:note:0005",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "意外と一人遊びが上手だったりする。",
+      "en": "She's surprisingly good at entertaining herself."
+    },
+    {
+      "id": "ExEvntB:title:0006",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "隠し芸",
+      "en": "Party Tricks"
+    },
+    {
+      "id": "ExEvntB:note:0007",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "宴会は、準備が大変なんです。",
+      "en": "Prepping for a banquet is hard work."
+    },
+    {
+      "id": "ExEvntB:title:0008",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "シア帰国後",
+      "en": "After Shia Returns Home"
+    },
+    {
+      "id": "ExEvntB:note:0009",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "シアのお姫様バージョンの服装が無いんです。",
+      "en": "We didn't have a princess outfit sprite for Shia."
+    },
+    {
+      "id": "ExEvntB:title:0010",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "アレシアの子",
+      "en": "Alesia's Child"
+    },
+    {
+      "id": "ExEvntB:note:0011",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "王族の子供は、色々と問題になりますから。",
+      "en": "Royal children cause all sorts of complications."
+    },
+    {
+      "id": "ExEvntB:title:0012",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "子の行く末",
+      "en": "The Child's Future"
+    },
+    {
+      "id": "ExEvntB:note:0013",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "冒険者として活躍する事になります。",
+      "en": "They go on to make a name as an adventurer."
+    },
+    {
+      "id": "ExEvntB:title:0014",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "マイケル動乱",
+      "en": "The Michael Uprising"
+    },
+    {
+      "id": "ExEvntB:note:0015",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "迷宮各所にある落書きはクヴァル君が迷宮を調べる際に書いていたんですよ。",
+      "en": "The graffiti around the dungeons was left by Kval while surveying them."
+    },
+    {
+      "id": "ExEvntB:title:0016",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "ロジャーマルコの復讐",
+      "en": "Roger Marco's Revenge"
+    },
+    {
+      "id": "ExEvntB:note:0017",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "怒りを持続させるのには大きな労力が必要なんです。",
+      "en": "Staying angry takes a ton of energy."
+    },
+    {
+      "id": "ExEvntB:title:0018",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "メリル迷宮総長",
+      "en": "Dungeon Overseer Merril"
+    },
+    {
+      "id": "ExEvntB:note:0019",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "実家に帰った時、一族総出で祝われたそうです。",
+      "en": "When she went home, her whole clan threw her a celebration."
+    },
+    {
+      "id": "ExEvntB:title:0020",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "ゴランの秘密",
+      "en": "Goran's Secret"
+    },
+    {
+      "id": "ExEvntB:note:0021",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "細かい作業が得意です。",
+      "en": "He's great at delicate work."
+    },
+    {
+      "id": "ExEvntB:title:0022",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "ギュンギュスカー商会",
+      "en": "Gyungyuskar Trading Co."
+    },
+    {
+      "id": "ExEvntB:note:0023",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "商会はあらゆる商品を揃えてくれる便利な組織です。",
+      "en": "A handy outfit that can source just about anything."
+    },
+    {
+      "id": "ExEvntB:title:0024",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "驚きのアウゼバッハ卿",
+      "en": "The Amazing Lord Auzebach"
+    },
+    {
+      "id": "ExEvntB:note:0025",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "耐える男、アウゼバッハ卿。",
+      "en": "Lord Auzebach, a man of pure endurance."
+    },
+    {
+      "id": "ExEvntB:title:0026",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "アウゼバッハの正体",
+      "en": "Auzebach's True Identity"
+    },
+    {
+      "id": "ExEvntB:note:0027",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "普通の人です。",
+      "en": "He's just a normal guy."
+    },
+    {
+      "id": "ExEvntB:title:0028",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "相談するトージョ",
+      "en": "Toujou Asks for Advice"
+    },
+    {
+      "id": "ExEvntB:note:0029",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "サイズなんか関係無いです。",
+      "en": "Size really doesn't matter."
+    },
+    {
+      "id": "ExEvntB:title:0030",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "変身能力に関して",
+      "en": "On Shapeshifting"
+    },
+    {
+      "id": "ExEvntB:note:0031",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "ポージングはオリジナルです。",
+      "en": "The poses are totally original."
+    },
+    {
+      "id": "ExEvntB:title:0032",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "キャス四方山話１",
+      "en": "Cass Side Chat 1"
+    },
+    {
+      "id": "ExEvntB:note:0033",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "キャスの仲間達は、良い娘ばかりです。",
+      "en": "Cass's friends are all great girls."
+    },
+    {
+      "id": "ExEvntB:title:0034",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "キャス四方山話２",
+      "en": "Cass Side Chat 2"
+    },
+    {
+      "id": "ExEvntB:note:0035",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "その後……",
+      "en": "And afterward..."
+    },
+    {
+      "id": "ExEvntB:title:0036",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "タツマキ四方山話",
+      "en": "Tatsumaki Side Chat"
+    },
+    {
+      "id": "ExEvntB:note:0037",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "タツマキ君のお姉さんって、凄く強いんです。",
+      "en": "Tatsumaki's big sister is crazy strong."
+    },
+    {
+      "id": "ExEvntB:title:0038",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "ドロシー四方山話",
+      "en": "Dorothy Side Chat"
+    },
+    {
+      "id": "ExEvntB:note:0039",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "ドロシーの私生活スタイルは……まあ、その……",
+      "en": "Dorothy's private lifestyle is... well, you know..."
+    },
+    {
+      "id": "ExEvntB:title:0040",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "戦士娘",
+      "en": "Warrior Girl"
+    },
+    {
+      "id": "ExEvntB:note:0041",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "シアとの間の子が霞むので、おまけコーナー行きになっちゃいました。",
+      "en": "It overshadowed Shia's child, so it got moved to the extras."
+    },
+    {
+      "id": "ExEvntB:title:0042",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "侍娘",
+      "en": "Samurai Girl"
+    },
+    {
+      "id": "ExEvntB:note:0043",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "侍娘は食に拘ります。",
+      "en": "The Samurai Girl is picky about her food."
+    },
+    {
+      "id": "ExEvntB:title:0044",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "騎士娘",
+      "en": "Knight Girl"
+    },
+    {
+      "id": "ExEvntB:note:0045",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "希望すれば、お風呂が使えます。",
+      "en": "You can use the bath if you ask."
+    },
+    {
+      "id": "ExEvntB:title:0046",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "忍者娘",
+      "en": "Ninja Girl"
+    },
+    {
+      "id": "ExEvntB:note:0047",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "こういったプレイも……同意の元で行われております。",
+      "en": "Even this kind of play... is strictly consensual."
+    },
+    {
+      "id": "ExEvntB:title:0048",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "魔法使い娘",
+      "en": "Mage Girl"
+    },
+    {
+      "id": "ExEvntB:note:0049",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "魔力を欲する魔法使いにはとても喜ばれております。|（注：個人の感想です）",
+      "en": "Mages hungry for mana love it.|(Note: Individual impressions may vary.)"
+    },
+    {
+      "id": "ExEvntB:title:0050",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "神官娘",
+      "en": "Cleric Girl"
+    },
+    {
+      "id": "ExEvntB:note:0051",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "性欲はダークスを越える逸材です。",
+      "en": "Her sex drive even puts Darkus to shame."
+    },
+    {
+      "id": "ExEvntB:title:0052",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "盗賊娘",
+      "en": "Thief Girl"
+    },
+    {
+      "id": "ExEvntB:note:0053",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "納得したいようです。",
+      "en": "She just wants to be convinced."
+    },
+    {
+      "id": "ExEvntB:title:0054",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "魔法戦士娘",
+      "en": "Spellblade Girl"
+    },
+    {
+      "id": "ExEvntB:note:0055",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "これなら、本編でやっても良かったかな。",
+      "en": "Honestly, we probably could've kept this in the main game."
+    },
+    {
+      "id": "ExEvntB:title:0056",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "神官戦士娘",
+      "en": "Paladin Girl"
+    },
+    {
+      "id": "ExEvntB:note:0057",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "こっちも……",
+      "en": "This one too..."
+    },
+    {
+      "id": "ExEvntB:title:0058",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "巫女",
+      "en": "Shrine Maiden"
+    },
+    {
+      "id": "ExEvntB:note:0059",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "ロープには切れ目が入っていて、力を入れれば千切れるようになっています。",
+      "en": "The rope is pre-scored so she can snap it if she pulls hard."
+    },
+    {
+      "id": "ExEvntB:title:0060",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "学者娘",
+      "en": "Scholar Girl"
+    },
+    {
+      "id": "ExEvntB:note:0061",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "太ももを重視されたキャラです。",
+      "en": "A character designed with maximum focus on thighs."
+    },
+    {
+      "id": "ExEvntB:title:0062",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "メイド１",
+      "en": "Maid 1"
+    },
+    {
+      "id": "ExEvntB:note:0063",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "報酬が欲しいです。",
+      "en": "She wants her pay."
+    },
+    {
+      "id": "ExEvntB:title:0064",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "メイド２",
+      "en": "Maid 2"
+    },
+    {
+      "id": "ExEvntB:note:0065",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "クヴァルが頑張った時、解放されている筈なんですが……",
+      "en": "She was supposed to be freed when Kval went all out, yet..."
+    },
+    {
+      "id": "ExEvntB:title:0066",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘メイド１",
+      "en": "Battle Maid 1"
+    },
+    {
+      "id": "ExEvntB:note:0067",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘メイドの胸が小さいのは個人の問題です。",
+      "en": "The Battle Maid's small bust is strictly a personal trait."
+    },
+    {
+      "id": "ExEvntB:title:0068",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "戦闘メイド２",
+      "en": "Battle Maid 2"
+    },
+    {
+      "id": "ExEvntB:note:0069",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "これもシアとの間の子が霞むので……",
+      "en": "This also overshadowed Shia's child, so..."
+    },
+    {
+      "id": "ExEvntB:title:0070",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "村娘",
+      "en": "Village Girl"
+    },
+    {
+      "id": "ExEvntB:note:0071",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "満喫中です。",
+      "en": "She's enjoying herself to the fullest."
+    },
+    {
+      "id": "ExEvntB:title:0072",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "もうちょい心配しろ",
+      "en": "Worry a Little More"
+    },
+    {
+      "id": "ExEvntB:note:0073",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "冒険者ってこんなものです。",
+      "en": "That's adventurers for you."
+    },
+    {
+      "id": "ExEvntB:title:0074",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "ダークス対策",
+      "en": "Anti-Darkus Countermeasures"
+    },
+    {
+      "id": "ExEvntB:note:0075",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "効果的！",
+      "en": "Super effective!"
+    },
+    {
+      "id": "ExEvntB:title:0076",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "アリトン",
+      "en": "Ariton"
+    },
+    {
+      "id": "ExEvntB:note:0077",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "この会話をする前にアリトンの戦闘を知らないと成り立たないので……",
+      "en": "This chat only makes sense if you've seen Ariton fight first..."
+    },
+    {
+      "id": "ExEvntB:title:0078",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "フライングカーグ１",
+      "en": "Flying Garg 1"
+    },
+    {
+      "id": "ExEvntB:note:0079",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "まあ、雰囲気を壊すかなぁと思ったのでおまけコーナー行きに。",
+      "en": "Thought it might kill the mood, so it went to the extras."
+    },
+    {
+      "id": "ExEvntB:title:0080",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "フライングカーグ２",
+      "en": "Flying Garg 2"
+    },
+    {
+      "id": "ExEvntB:note:0081",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "同じく。",
+      "en": "Same here."
+    },
+    {
+      "id": "ExEvntB:title:0082",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "飛竜",
+      "en": "Wyvern"
+    },
+    {
+      "id": "ExEvntB:note:0083",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "絵が無くて……",
+      "en": "We didn't have art for it..."
+    },
+    {
+      "id": "ExEvntB:title:0084",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "地下迷宮での方向転換",
+      "en": "Turning Around in the Dungeon"
+    },
+    {
+      "id": "ExEvntB:note:0085",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "集団行動は、実はかなり難しいんです。",
+      "en": "Moving as a group is actually pretty hard."
+    },
+    {
+      "id": "ExEvntB:title:0086",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "もしも……",
+      "en": "What If..."
+    },
+    {
+      "id": "ExEvntB:note:0087",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "シアが迷宮に居る間にアレシアを抱いている事がバレたら。",
+      "en": "What if Shia found out he was bedding Alesia while she's in the dungeon?"
+    },
+    {
+      "id": "ExEvntB:title:0088",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "極楽",
+      "en": "Pure Bliss"
+    },
+    {
+      "id": "ExEvntB:note:0089",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "言っちゃうよね。",
+      "en": "You just have to say it."
+    },
+    {
+      "id": "ExEvntB:title:0090",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "ゴランからの部下推薦",
+      "en": "Goran's Subordinate Pitch"
+    },
+    {
+      "id": "ExEvntB:note:0091",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "ボツイベント……こんなユニットが居れば。",
+      "en": "Cut event... If only we had a unit like this."
+    },
+    {
+      "id": "ExEvntB:title:0092",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "コヒ",
+      "en": "Kohi"
+    },
+    {
+      "id": "ExEvntB:note:0093",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "ボツイベントです。",
+      "en": "A cut event."
+    },
+    {
+      "id": "ExEvntB:title:0094",
+      "field": "title",
+      "cols": [
+        0
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "告白に拘るゴラン",
+      "en": "Goran's Obsession with Confessions"
+    },
+    {
+      "id": "ExEvntB:note:0095",
+      "field": "note",
+      "cols": [
+        5
+      ],
+      "files": [
+        "ExEvntB.obj"
+      ],
+      "count": 1,
+      "jp": "ボツイベント……|うう、これは中に入れたかった。",
+      "en": "Cut event...|Ugh, I really wanted to put this in the game."
+    }
+  ]
+}

@@ -1,0 +1,1409 @@
+{
+  "table": "commands",
+  "source_files": [
+    "cmdbtl.obj",
+    "cmddun.obj",
+    "cmdgate.obj",
+    "cmdhome.obj",
+    "cmdshop.obj",
+    "dun002a.obj",
+    "dun008a.obj",
+    "dun009a.obj",
+    "mis000.obj",
+    "mis030.obj",
+    "mis040.obj"
+  ],
+  "cols": {
+    "0": "label"
+  },
+  "count": 106,
+  "entries": [
+    {
+      "id": "commands:label:0000",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdbtl.obj"
+      ],
+      "count": 1,
+      "jp": "ささやく",
+      "en": "Whisper"
+    },
+    {
+      "id": "commands:label:0001",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "出入り口",
+      "en": "Entrance/Exit"
+    },
+    {
+      "id": "commands:label:0002",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "登り階段／使用不可",
+      "en": "Stairs Up (Locked)"
+    },
+    {
+      "id": "commands:label:0003",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "降り階段／使用不可",
+      "en": "Stairs Down (Locked)"
+    },
+    {
+      "id": "commands:label:0004",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "落とし穴",
+      "en": "Pitfall"
+    },
+    {
+      "id": "commands:label:0005",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "落石",
+      "en": "Falling Rocks"
+    },
+    {
+      "id": "commands:label:0006",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "電流",
+      "en": "Electric Shock"
+    },
+    {
+      "id": "commands:label:0007",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "炎",
+      "en": "Fire"
+    },
+    {
+      "id": "commands:label:0008",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "霧",
+      "en": "Fog"
+    },
+    {
+      "id": "commands:label:0009",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "闇",
+      "en": "Darkness"
+    },
+    {
+      "id": "commands:label:0010",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "幻",
+      "en": "Illusion"
+    },
+    {
+      "id": "commands:label:0011",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "泉",
+      "en": "Spring"
+    },
+    {
+      "id": "commands:label:0012",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "不思議な光",
+      "en": "Mysterious Light"
+    },
+    {
+      "id": "commands:label:0013",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "移動床／北",
+      "en": "Conveyor / North"
+    },
+    {
+      "id": "commands:label:0014",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "移動床／東",
+      "en": "Conveyor / East"
+    },
+    {
+      "id": "commands:label:0015",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "移動床／南",
+      "en": "Conveyor / South"
+    },
+    {
+      "id": "commands:label:0016",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "移動床／西",
+      "en": "Conveyor / West"
+    },
+    {
+      "id": "commands:label:0017",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "氷床",
+      "en": "Ice Floor"
+    },
+    {
+      "id": "commands:label:0018",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "回転床ランダム",
+      "en": "Spinner (Random)"
+    },
+    {
+      "id": "commands:label:0019",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "回転床／北",
+      "en": "Spinner / North"
+    },
+    {
+      "id": "commands:label:0020",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "回転床／東",
+      "en": "Spinner / East"
+    },
+    {
+      "id": "commands:label:0021",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "回転床／南",
+      "en": "Spinner / South"
+    },
+    {
+      "id": "commands:label:0022",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "回転床／西",
+      "en": "Spinner / West"
+    },
+    {
+      "id": "commands:label:0023",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "テレポーターランダム",
+      "en": "Teleporter (Random)"
+    },
+    {
+      "id": "commands:label:0024",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "手",
+      "en": "Hand"
+    },
+    {
+      "id": "commands:label:0025",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "アラーム",
+      "en": "Alarm"
+    },
+    {
+      "id": "commands:label:0026",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj",
+        "mis000.obj"
+      ],
+      "count": 2,
+      "jp": "掃除",
+      "en": "Clean"
+    },
+    {
+      "id": "commands:label:0027",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "鍵扉",
+      "en": "Locked Door"
+    },
+    {
+      "id": "commands:label:0028",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "スイッチＯＮ",
+      "en": "Switch ON"
+    },
+    {
+      "id": "commands:label:0029",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "スイッチＯＦＦ",
+      "en": "Switch OFF"
+    },
+    {
+      "id": "commands:label:0030",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱00",
+      "en": "Chest 00"
+    },
+    {
+      "id": "commands:label:0031",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱01",
+      "en": "Chest 01"
+    },
+    {
+      "id": "commands:label:0032",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱02",
+      "en": "Chest 02"
+    },
+    {
+      "id": "commands:label:0033",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱03",
+      "en": "Chest 03"
+    },
+    {
+      "id": "commands:label:0034",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱04",
+      "en": "Chest 04"
+    },
+    {
+      "id": "commands:label:0035",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱05",
+      "en": "Chest 05"
+    },
+    {
+      "id": "commands:label:0036",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱06",
+      "en": "Chest 06"
+    },
+    {
+      "id": "commands:label:0037",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱07",
+      "en": "Chest 07"
+    },
+    {
+      "id": "commands:label:0038",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱08",
+      "en": "Chest 08"
+    },
+    {
+      "id": "commands:label:0039",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱09",
+      "en": "Chest 09"
+    },
+    {
+      "id": "commands:label:0040",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱10",
+      "en": "Chest 10"
+    },
+    {
+      "id": "commands:label:0041",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱11",
+      "en": "Chest 11"
+    },
+    {
+      "id": "commands:label:0042",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱12",
+      "en": "Chest 12"
+    },
+    {
+      "id": "commands:label:0043",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱13",
+      "en": "Chest 13"
+    },
+    {
+      "id": "commands:label:0044",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱14",
+      "en": "Chest 14"
+    },
+    {
+      "id": "commands:label:0045",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱15",
+      "en": "Chest 15"
+    },
+    {
+      "id": "commands:label:0046",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱16",
+      "en": "Chest 16"
+    },
+    {
+      "id": "commands:label:0047",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱17",
+      "en": "Chest 17"
+    },
+    {
+      "id": "commands:label:0048",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱18",
+      "en": "Chest 18"
+    },
+    {
+      "id": "commands:label:0049",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱19",
+      "en": "Chest 19"
+    },
+    {
+      "id": "commands:label:0050",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱20",
+      "en": "Chest 20"
+    },
+    {
+      "id": "commands:label:0051",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱21",
+      "en": "Chest 21"
+    },
+    {
+      "id": "commands:label:0052",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱22",
+      "en": "Chest 22"
+    },
+    {
+      "id": "commands:label:0053",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱23",
+      "en": "Chest 23"
+    },
+    {
+      "id": "commands:label:0054",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱24",
+      "en": "Chest 24"
+    },
+    {
+      "id": "commands:label:0055",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱25",
+      "en": "Chest 25"
+    },
+    {
+      "id": "commands:label:0056",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱26",
+      "en": "Chest 26"
+    },
+    {
+      "id": "commands:label:0057",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱27",
+      "en": "Chest 27"
+    },
+    {
+      "id": "commands:label:0058",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱28",
+      "en": "Chest 28"
+    },
+    {
+      "id": "commands:label:0059",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱29",
+      "en": "Chest 29"
+    },
+    {
+      "id": "commands:label:0060",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱30",
+      "en": "Chest 30"
+    },
+    {
+      "id": "commands:label:0061",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱31",
+      "en": "Chest 31"
+    },
+    {
+      "id": "commands:label:0062",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱32",
+      "en": "Chest 32"
+    },
+    {
+      "id": "commands:label:0063",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱33",
+      "en": "Chest 33"
+    },
+    {
+      "id": "commands:label:0064",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱34",
+      "en": "Chest 34"
+    },
+    {
+      "id": "commands:label:0065",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱35",
+      "en": "Chest 35"
+    },
+    {
+      "id": "commands:label:0066",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱36",
+      "en": "Chest 36"
+    },
+    {
+      "id": "commands:label:0067",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱37",
+      "en": "Chest 37"
+    },
+    {
+      "id": "commands:label:0068",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱38",
+      "en": "Chest 38"
+    },
+    {
+      "id": "commands:label:0069",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱39",
+      "en": "Chest 39"
+    },
+    {
+      "id": "commands:label:0070",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱40",
+      "en": "Chest 40"
+    },
+    {
+      "id": "commands:label:0071",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱41",
+      "en": "Chest 41"
+    },
+    {
+      "id": "commands:label:0072",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱42",
+      "en": "Chest 42"
+    },
+    {
+      "id": "commands:label:0073",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱43",
+      "en": "Chest 43"
+    },
+    {
+      "id": "commands:label:0074",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱44",
+      "en": "Chest 44"
+    },
+    {
+      "id": "commands:label:0075",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱45",
+      "en": "Chest 45"
+    },
+    {
+      "id": "commands:label:0076",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱46",
+      "en": "Chest 46"
+    },
+    {
+      "id": "commands:label:0077",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱47",
+      "en": "Chest 47"
+    },
+    {
+      "id": "commands:label:0078",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱48",
+      "en": "Chest 48"
+    },
+    {
+      "id": "commands:label:0079",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱49",
+      "en": "Chest 49"
+    },
+    {
+      "id": "commands:label:0080",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmddun.obj"
+      ],
+      "count": 1,
+      "jp": "宝箱50",
+      "en": "Chest 50"
+    },
+    {
+      "id": "commands:label:0081",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdgate.obj",
+        "cmdshop.obj"
+      ],
+      "count": 2,
+      "jp": "部屋へ",
+      "en": "To Room"
+    },
+    {
+      "id": "commands:label:0082",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdgate.obj",
+        "cmdhome.obj"
+      ],
+      "count": 2,
+      "jp": "店へ",
+      "en": "To Shop"
+    },
+    {
+      "id": "commands:label:0083",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdgate.obj"
+      ],
+      "count": 1,
+      "jp": "地上へ",
+      "en": "To Surface"
+    },
+    {
+      "id": "commands:label:0084",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdgate.obj"
+      ],
+      "count": 1,
+      "jp": "魔界門へ",
+      "en": "To Demon Realm Gate"
+    },
+    {
+      "id": "commands:label:0085",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdgate.obj"
+      ],
+      "count": 1,
+      "jp": "竜の巣へ",
+      "en": "To Dragon's Nest"
+    },
+    {
+      "id": "commands:label:0086",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdhome.obj",
+        "cmdshop.obj"
+      ],
+      "count": 2,
+      "jp": "扉の間へ",
+      "en": "To Hall of Doors"
+    },
+    {
+      "id": "commands:label:0087",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdhome.obj"
+      ],
+      "count": 1,
+      "jp": "寝る",
+      "en": "Sleep"
+    },
+    {
+      "id": "commands:label:0088",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdhome.obj"
+      ],
+      "count": 1,
+      "jp": "魔力発散",
+      "en": "Mana Release"
+    },
+    {
+      "id": "commands:label:0089",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdhome.obj"
+      ],
+      "count": 1,
+      "jp": "スキル修練",
+      "en": "Skill Training"
+    },
+    {
+      "id": "commands:label:0090",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdhome.obj"
+      ],
+      "count": 1,
+      "jp": "アイテム・スキル使用",
+      "en": "Use Item / Skill"
+    },
+    {
+      "id": "commands:label:0091",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdshop.obj"
+      ],
+      "count": 1,
+      "jp": "仕事選択",
+      "en": "Select Mission"
+    },
+    {
+      "id": "commands:label:0092",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdshop.obj"
+      ],
+      "count": 1,
+      "jp": "仲間雇用",
+      "en": "Hire Allies"
+    },
+    {
+      "id": "commands:label:0093",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdshop.obj"
+      ],
+      "count": 1,
+      "jp": "アイテム使用",
+      "en": "Use Item"
+    },
+    {
+      "id": "commands:label:0094",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdshop.obj"
+      ],
+      "count": 1,
+      "jp": "購入",
+      "en": "Buy"
+    },
+    {
+      "id": "commands:label:0095",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdshop.obj"
+      ],
+      "count": 1,
+      "jp": "売却",
+      "en": "Sell"
+    },
+    {
+      "id": "commands:label:0096",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "cmdshop.obj"
+      ],
+      "count": 1,
+      "jp": "メンテナンス",
+      "en": "Maintenance"
+    },
+    {
+      "id": "commands:label:0097",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "dun002a.obj"
+      ],
+      "count": 1,
+      "jp": "調べる",
+      "en": "Inspect"
+    },
+    {
+      "id": "commands:label:0098",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "dun008a.obj",
+        "dun009a.obj"
+      ],
+      "count": 2,
+      "jp": "登り階段",
+      "en": "Stairs Up"
+    },
+    {
+      "id": "commands:label:0099",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "dun008a.obj",
+        "dun009a.obj"
+      ],
+      "count": 2,
+      "jp": "降り階段",
+      "en": "Stairs Down"
+    },
+    {
+      "id": "commands:label:0100",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "dun008a.obj",
+        "dun009a.obj"
+      ],
+      "count": 2,
+      "jp": "エレベーター",
+      "en": "Elevator"
+    },
+    {
+      "id": "commands:label:0101",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "dun008a.obj",
+        "dun009a.obj"
+      ],
+      "count": 2,
+      "jp": "シュート",
+      "en": "Chute"
+    },
+    {
+      "id": "commands:label:0102",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "dun008a.obj",
+        "dun009a.obj"
+      ],
+      "count": 2,
+      "jp": "テレポーター",
+      "en": "Teleporter"
+    },
+    {
+      "id": "commands:label:0103",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "mis030.obj"
+      ],
+      "count": 1,
+      "jp": "目的地到達",
+      "en": "Destination Reached"
+    },
+    {
+      "id": "commands:label:0104",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "mis040.obj"
+      ],
+      "count": 1,
+      "jp": "警告",
+      "en": "Warning"
+    },
+    {
+      "id": "commands:label:0105",
+      "field": "label",
+      "cols": [
+        0
+      ],
+      "files": [
+        "mis040.obj"
+      ],
+      "count": 1,
+      "jp": "ゴール",
+      "en": "Goal"
+    }
+  ]
+}

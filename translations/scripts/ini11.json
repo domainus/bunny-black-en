@@ -1,0 +1,132 @@
+{
+  "box_file": "ini11.box",
+  "count": 14,
+  "entries": [
+    {
+      "id": "ini1100.txt:0x00159",
+      "sub": "ini1100.txt",
+      "addr": 345,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "よし！",
+      "en": "Alright!"
+    },
+    {
+      "id": "ini1100.txt:0x001a1",
+      "sub": "ini1100.txt",
+      "addr": 417,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "これで三組か……|頑張ろう。",
+      "en": "That's three groups...|Keep at it."
+    },
+    {
+      "id": "ini1100.txt:0x001ed",
+      "sub": "ini1100.txt",
+      "addr": 493,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "これで七組か……|あと少しだ。",
+      "en": "That's seven groups...|Almost there."
+    },
+    {
+      "id": "ini1100.txt:0x00244",
+      "sub": "ini1100.txt",
+      "addr": 580,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "これで十分だな。",
+      "en": "That should be enough."
+    },
+    {
+      "id": "ini1100.txt:0x002e9",
+      "sub": "ini1100.txt",
+      "addr": 745,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "偵察は、これで十分だな。",
+      "en": "That's enough recon."
+    },
+    {
+      "id": "ini1100.txt:0x0030a",
+      "sub": "ini1100.txt",
+      "addr": 778,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "偵察は十分だろう。",
+      "en": "That should cover the recon."
+    },
+    {
+      "id": "ini1100.txt:0x0034c",
+      "sub": "ini1100.txt",
+      "addr": 844,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "偵察……これで半分ぐらいかな。",
+      "en": "Recon... about halfway done, maybe?"
+    },
+    {
+      "id": "ini1100.txt:0x003ad",
+      "sub": "ini1100.txt",
+      "addr": 941,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "敵の気配は無い。|守備できたようだな。",
+      "en": "No sign of enemies.|Looks like we held the line."
+    },
+    {
+      "id": "ini1100.txt:0x00437",
+      "sub": "ini1100.txt",
+      "addr": 1079,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "守備は、これで十分だな。",
+      "en": "That should be enough defense."
+    },
+    {
+      "id": "ini1100.txt:0x0049b",
+      "sub": "ini1100.txt",
+      "addr": 1179,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "敵の気配は無い。|仕事は終わりのようだな。",
+      "en": "No sign of enemies.|Looks like the job is done."
+    },
+    {
+      "id": "ini1100.txt:0x0054d",
+      "sub": "ini1100.txt",
+      "addr": 1357,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "急がないと……",
+      "en": "Gotta hurry..."
+    },
+    {
+      "id": "ini1100.txt:0x00570",
+      "sub": "ini1100.txt",
+      "addr": 1392,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "やばい、急がないと……",
+      "en": "Crap, I need to hurry..."
+    },
+    {
+      "id": "ini1100.txt:0x0059b",
+      "sub": "ini1100.txt",
+      "addr": 1435,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "時間が掛かり過ぎた……失敗だ。",
+      "en": "Took too long... Mission failed."
+    },
+    {
+      "id": "ini1100.txt:0x00606",
+      "sub": "ini1100.txt",
+      "addr": 1542,
+      "op": "0x3c",
+      "speaker_jp": "",
+      "jp": "地図としてはこれで十分か？",
+      "en": "Should be enough of the map, right?"
+    }
+  ]
+}
